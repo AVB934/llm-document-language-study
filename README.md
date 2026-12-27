@@ -3,6 +3,8 @@
 Code, data and results of the English pilot rounds. **Everything here is pilot data, not the main study.** The main English replies are
 planned for January 2027.
 
+**New here? [MODELS.md](MODELS.md) follows each model one by one:** what it was used for, its settings, replies, results and problems.
+
 ## Task status (27 December 2026)
 
 | Task | Status |
@@ -96,6 +98,7 @@ Note: `paid_round2_2026-12-27/README.md` is an older note, written before the Fl
 | To see | Open |
 |---|---|
 | Main figures | The tables above in this file |
+| Each model, one by one | `MODELS.md` |
 | Paid round 2 results. **The judge did not pass its hand checks** | `paid_round2_2026-12-27/results_flash/out/results.txt` |
 | Paid round 1 results | `paid_round_2026-12-22/results_2026-12-26/out/results.txt`, `paid_round_2026-12-22/metrics_round_2026-12-27/out/metrics.txt` |
 | Free pilot results | `metrics_2026-12-21/out/`, `english_analysis_2026-12-19/out/` |
@@ -205,7 +208,7 @@ These checks describe the project as it was on the day they were written. The fi
 
 ## File safety
 
-- This repository has 2,371 files. `MANIFEST_sha256.csv` lists the SHA-256 hash of the other 2,370. Many scripts refuse to run if a file they need has changed,
+- This repository has 2,372 files. `MANIFEST_sha256.csv` lists the SHA-256 hash of the other 2,371. Many scripts refuse to run if a file they need has changed,
   so please do not edit or re-save files.
 - `.gitattributes` stops git from changing line endings, which would change the hashes.
 - The copied files equal the originals, except these. In the scripts, only comment lines were added; the code is unchanged.
@@ -213,5 +216,5 @@ These checks describe the project as it was on the day they were written. The fi
   - 11 `mk_*.py` files in `corpus_main/tools/` got two comment lines at the top.
   - 7 small tools got comment lines that explain the steps: `brief.py`, `build_final.py`, `precheck.py`, `replace_doc.py` and `report.py`
     in `corpus_main/tools/`, `corpus_main/flaw_build/check_candidates.py`, and `model_check_2026-12-13/count_tokens.py`.
-- 15 folder notes named `README.md` and `paid_round2_2026-12-27/GLM_5.4_STORY.md` were written for this repository. They have no original.
+- 15 folder notes named `README.md` and `paid_round2_2026-12-27/GLM_5.4_STORY.md` were written for this repository, and so was `MODELS.md`. They have no original.
 - Keep this repository private. Some saved replies hold an OpenRouter account ID. It is not an API key.
