@@ -86,25 +86,57 @@ and `paid_round2_2026-12-27/glm_32k_test/`.
 
 ## Folder guide
 
-Folder names are unchanged, because the scripts find each other by name. Most folders have a `CHANGES.md` or `README.md` with details.
+Folder names are unchanged, because the scripts find each other by name. Every top folder has a short note: a `README.md`, a
+`CHANGES.md`, or the file named here.
 
 Note: `paid_round2_2026-12-27/README.md` is an older note, written before the Flash results.
 
+### 1. Start here
+
+| To see | Open |
+|---|---|
+| Main figures | The tables above in this file |
+| Paid round 2 results. **The judge did not pass its hand checks** | `paid_round2_2026-12-27/results_flash/out/results.txt` |
+| Paid round 1 results | `paid_round_2026-12-22/results_2026-12-26/out/results.txt`, `paid_round_2026-12-22/metrics_round_2026-12-27/out/metrics.txt` |
+| Free pilot results | `metrics_2026-12-21/out/`, `english_analysis_2026-12-19/out/` |
+| How to check the numbers | `REPRODUCE.md` |
+
+### 2. Documents, planted flaws and prompts
+
 | Folder | What it holds |
 |---|---|
-| `corpus_main/` | Clean documents (`manual/`), flawed documents and answer key (`flaw_build/`), prompt v2 (`study_config/`), building tools |
+| `corpus_main/` | Clean documents, documents with flaws, answer key, prompt v2 |
 | `document_builder.ipynb` | Notebook used to build the clean documents |
-| `_backups/`, `replant_21-C4_2026-12-15/`, `gemma_screen_2026-12-14/` | Inputs and records of the last answer key changes |
-| `freeze_record_2026-12-15/` | What was fixed before the free pilot |
-| `pilot5_english_free/`, `pilot5_results_2026-12-16/`, `parser_fix_2026-12-16/` | Free pilot: run script, replies, parser |
-| `judge_2026-12-16/`, `judge_2026-12-17/` | Judge instructions, scoring rule, free pilot judge run, hand marks |
-| `english_analysis_2026-12-19/`, `metrics_2026-12-21/`, `handcheck2_2026-12-20/` | Free pilot analysis; one unmarked check sheet |
-| `prompt_v3_2026-12-21/`, `prompt_v3_plan_2026-12-21/`, `paid_plan_2026-12-21/` | Prompt v3 and plans for the paid rounds |
+| `prompt_v3_2026-12-21/` | Prompt v3, used in the paid rounds |
+
+### 3. The three rounds
+
+| Round | Replies | Judge | Hand marks | Results |
+|---|---|---|---|---|
+| Free pilot | `pilot5_results_2026-12-16/` (run script: `pilot5_english_free/`, parser: `parser_fix_2026-12-16/`) | `judge_2026-12-16/`, `judge_2026-12-17/` | `judge_2026-12-16/`; `handcheck2_2026-12-20/` (not filled in) | `english_analysis_2026-12-19/`, `metrics_2026-12-21/` |
+| Paid round 1 | `paid_round_2026-12-22/raw/` | `paid_round_2026-12-22/judge_v9/` | `paid_round_2026-12-22/handcheck_locked_final_2026-12-26/` | `paid_round_2026-12-22/results_2026-12-26/`, `paid_round_2026-12-22/metrics_round_2026-12-27/` |
+| Paid round 2 | `paid_round2_2026-12-27/raw/` | `paid_round2_2026-12-27/judge_runs/` | `paid_round2_2026-12-27/handcheck_flash10/`, `paid_round2_2026-12-27/handcheck_flash24/` | `paid_round2_2026-12-27/results_flash/` |
+
+### 4. Checks that failed and models left out
+
+| What | Where |
+|---|---|
+| Judge checks for Mistral 5 Flash: both NOT PASSED | `paid_round2_2026-12-27/compare_flash10/`, `paid_round2_2026-12-27/compare_flash24/` |
+| GLM 5.4: 3 of 4 test replies unusable | `paid_round2_2026-12-27/GLM_5.4_STORY.md` |
+| Gemma as judge: three practice runs without an answer | `judge_2026-12-17/` |
+| Other models that were looked at | `model_check_2026-12-13/`, `qwen_check_2026-12-19/`, `intellect_check_2026-12-20/`, `intellect_pilot_2026-12-20/`, `flint_check_2026-12-20/` |
+| Small Telugu tests | `telugu_check_2026-12-14/`, `names_check_2026-12-14/`, `telugu_doc/` |
+
+### 5. Plans, early tests and old records (safe to skip)
+
+| Folder | What it holds |
+|---|---|
+| `paid_plan_2026-12-21/`, `prompt_v3_plan_2026-12-21/` | Plans for the paid rounds and for prompt v3 |
 | `paid_test_2026-12-21/`, `mistral_check_2026-12-21/` | Small test calls; later scripts load this code |
-| `paid_round_2026-12-22/` | Paid round 1: replies, judge runs, locked hand marks, results |
-| `paid_round2_2026-12-27/` | Paid round 2: replies, judge run, locked hand marks, both comparisons, results |
-| `model_check_…`, `names_check_…`, `telugu_check_…`, `qwen_check_…`, `intellect_…`, `flint_check_…`, `telugu_doc/` | How the study models were chosen |
-| `facts_2026-12-24/` | Running times and costs |
+| `freeze_record_2026-12-15/` | What was fixed before the free pilot: `freeze_record.md` |
+| `names_check_2026-12-15/` | Check of all 24 prompts |
+| `_backups/`, `replant_21-C4_2026-12-15/`, `gemma_screen_2026-12-14/` | Inputs and records of the last answer key changes |
+| `facts_2026-12-24/` | Running times and costs: `FACTS.md` |
 
 ## What was left out
 
@@ -148,6 +180,10 @@ Run in this copy on 27 December 2026, offline:
 | `paid_round_2026-12-22/tests/test_parse_round.py` | 104 of 105, 1 expected failure |
 | `paid_round_2026-12-22/handcheck18/tests/test_build_handcheck18.py` | 24 of 25, 1 expected failure |
 
+After the folder notes and code comments were added, these tests were run again in a temporary copy, with the same results. Four were not
+run again, because they open the real judge file or do not block it: `test_results_round.py`, `test_metrics_round.py`,
+`test_compare_hand24.py` and `test_metrics.py`. Their results above are from the earlier run on the same day.
+
 The other tests were not run in this copy. Run the tests one at a time: some of them check that no other file changes meanwhile.
 
 ### The 10 expected failures
@@ -169,9 +205,13 @@ These checks describe the project as it was on the day they were written. The fi
 
 ## File safety
 
-- `MANIFEST_sha256.csv` lists the SHA-256 hash of every file except itself. Many scripts refuse to run if a file they need has changed,
+- This repository has 2,371 files. `MANIFEST_sha256.csv` lists the SHA-256 hash of the other 2,370. Many scripts refuse to run if a file they need has changed,
   so please do not edit or re-save files.
 - `.gitattributes` stops git from changing line endings, which would change the hashes.
-- The copied files equal the originals, except `.gitignore`, which has different content here, and 11 `mk_*.py` files in
-  `corpus_main/tools/`, which got two comment lines at the top.
+- The copied files equal the originals, except these. In the scripts, only comment lines were added; the code is unchanged.
+  - `.gitignore` has different content here.
+  - 11 `mk_*.py` files in `corpus_main/tools/` got two comment lines at the top.
+  - 7 small tools got comment lines that explain the steps: `brief.py`, `build_final.py`, `precheck.py`, `replace_doc.py` and `report.py`
+    in `corpus_main/tools/`, `corpus_main/flaw_build/check_candidates.py`, and `model_check_2026-12-13/count_tokens.py`.
+- 15 folder notes named `README.md` and `paid_round2_2026-12-27/GLM_5.4_STORY.md` were written for this repository. They have no original.
 - Keep this repository private. Some saved replies hold an OpenRouter account ID. It is not an API key.

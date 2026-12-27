@@ -1,6 +1,7 @@
 """build_final.py: complete final table for BUS-05..28 (sources: provenance.csv, facts.json, audit.json, and a re-check of
 revenue / gross profit / net result against each filing's MD&A text on 2026-11-28). Writes final_table.csv and final_table.md
 next to this script (and into corpus_main/tools/ when run from there)."""
+# Record only: do not re-run. The paths are those of the original project folder, not this copy.
 import json, re
 from pathlib import Path
 import pandas as pd
@@ -55,14 +56,17 @@ R = {
 "BUS-28": dict(added="-", derived="restaurant revenue: filing '$1.3 billion' -> about $1.34bn; fall 26.7 -> 27.5 = 2.0%; prior operating cash flow 57.9 + 68.4 = 126.3 -> 130.1", rounding="-",
   note="average-check +4.1% left out (with guests -4.7% it implies -0.8%, not the stated -0.6%)"),
 }
+# Read the list of filings and the review sheet, then build one table row per document.
 prov = pd.read_csv(OUT / "provenance.csv").set_index("doc_id"); cr = pd.read_csv(OUT / "clean_review.csv").set_index("doc_id")
 rows = []
 for d in [f"BUS-{i:02d}" for i in range(5, 29)]:
     base = OUT / "manual" / d; t = (base / "document.txt").read_text(encoding="utf-8").strip()
+    # Count the words in each of the five sections.
     secs, cur = {}, None
     for ln in t.splitlines():
         if ln.strip() in HEAD: cur = ln.strip(); secs[cur] = 0
         elif cur: secs[cur] += len(ln.split())
+    # Collect made-up names: the company name, the names in facts.json, and capitalised words that are not in the filing.
     f = json.loads((base / "facts.json").read_text(encoding="utf-8"))
     raw = open(next((OUT / "raw").glob(f"{d}_*.txt")), encoding="utf-8").read().lower()
     names = [t.splitlines()[0].split(" - ")[0].strip()] + [n["name"] for n in f.get("names", [])]
@@ -70,9 +74,11 @@ for d in [f"BUS-{i:02d}" for i in range(5, 29)]:
         p = m.group(1)
         if any(w.lower() not in raw for w in p.split()) and p not in names and not any(p in n for n in names) and len(p) > 3:
             names.append(p)
+    # Repair three names that the search above splits or picks up wrongly.
     FIX = {"BUS-05": {"Pell": "Pell and Marsh Printing", "Marsh Printing": None}, "BUS-09": {"Plus": "Rootwell Plus", "Drip": None}}
     names = [FIX.get(d, {}).get(n, n) for n in names]; names = [n for n in names if n]
     p_ = prov.loc[d]
+    # One row: lengths, company type, filing figures, and the hand-written notes from R above.
     rows.append(dict(doc=d, words=len(t.split()), sections="/".join(str(secs.get(h, 0)) for h in HEAD),
                      under_120=",".join(f"S{i+1}" for i, h in enumerate(HEAD) if secs.get(h, 0) < 120) or "-",
                      cell=f"{p_['size']}/{p_['profit']}", sector=p_["sector"], cik=int(p_["cik"]),
@@ -80,7 +86,9 @@ for d in [f"BUS-{i:02d}" for i in range(5, 29)]:
                      added=R[d]["added"], derived=R[d]["derived"], rounding=R[d]["rounding"], fictitious_names="; ".join(names),
                      status=str(p_["status"]), notes=R[d]["note"]))
 df = pd.DataFrame(rows)
+# Count how many documents have added figures, derived figures and rounding choices.
 cnt = {k: int((df[k] != "-").sum()) for k in ("added", "derived", "rounding")}
+# Save the table as CSV and as Markdown.
 for target in {HERE, OUT / "tools"}:
     target.mkdir(exist_ok=True)
     df.to_csv(target / "final_table.csv", index=False, encoding="utf-8")
