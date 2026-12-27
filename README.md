@@ -54,7 +54,10 @@ and `paid_round2_2026-12-27/glm_32k_test/`.
 | Gemini 3.8 Flash | 85.4% | 94.0% | 89.6% |
 | Mistral 5 Nano | 76.9% | 82.3% | 79.5% |
 | Qwen4-35B-A3B | 88.3% | 25.7% | 39.8% |
-| Gemini 3.5 Flash-Lite | 46.5% | 87.8% | 59.0% |
+| Gemini 3.5 Flash-Lite (see note) | 46.5% | 87.8% | 59.0% |
+
+> **Note on Gemini 3.5 Flash-Lite:** a counting error in our script affects its number of listed problems, its precision and its F1. The error
+> is **not yet corrected**. Details: [MODELS.md](MODELS.md#gemini-35-flash-lite).
 
 - **Precision** is the share of listed problems that match a planted flaw. A problem that matches none may still be a real weakness of
   the document, so low precision does not prove that a model is wrong.
