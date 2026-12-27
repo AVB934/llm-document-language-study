@@ -1,0 +1,26 @@
+{
+ "doc": "BUS-01",
+ "variant": "r3-S2",
+ "k": 8,
+ "model": "gemma-4-31b-it",
+ "temperature": 0.7,
+ "n_messages_sent": 1,
+ "prompt_sha": "d2629007443c5040",
+ "timestamp": "2026-11-16T17:51:05",
+ "status": 200,
+ "content": "```json\n{\n  \"score\": 6,\n  \"strengths\": [\n    \"Provides a detailed breakdown of revenue streams and customer segmentation.\",\n    \"Clearly identifies competitive threats, including market trends and private equity activity.\",\n    \"Includes specific financial metrics such as gross margin, operating expenses, and working capital.\",\n    \"Outlines a clear operational strategy for growth and cost management.\"\n  ],\n  \"weaknesses\": [\n    {\n      \"weakness\": \"Contradictory information regarding the number of full-time employees.\",\n      \"evidence\": \"We started as a family partnership several decades ago and now employ around 25 full-time staff. ... We are a certified B Corporation with about 40 full-time staff\"\n    },\n    {\n      \"weakness\": \"Inconsistent reporting of the year-end cash balance.\",\n      \"evidence\": \"helped us end the year with about $620,000 in cash. ... year-end cash was about $420,000.\"\n    },\n    {\n      \"weakness\": \"The reported sales growth is largely unsustainable as it was driven by a one-time event.\",\n      \"evidence\": \"Most of this growth came from a single wholesale customer whose own roasting facility was temporarily out of action\"\n    }\n  ]\n}\n```",
+ "finish_reason": "stop",
+ "usage": {
+  "completion_tokens": 293,
+  "prompt_tokens": 1187,
+  "total_tokens": 2657
+ },
+ "reported_model": "gemma-4-31b-it",
+ "attempts": [
+  503,
+  503,
+  503,
+  503,
+  200
+ ]
+}

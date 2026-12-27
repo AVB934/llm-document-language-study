@@ -1,0 +1,26 @@
+=== 3. Heading check
+#  criterion (marking_scheme_v2.txt)    English heading (DOC-01)       Telugu heading (telugu_doc_1.txt)
+1  Company and products                 Company and products           కంపెనీ మరియు ఉత్పత్తులు   [criterion vs English: same]
+2  Customers and market                 Target market and customers    లక్ష్య మార్కెట్ మరియు వినియోగదారులు   [criterion vs English: DIFFERENT]
+3  Competition                          Competition                    పోటీ   [criterion vs English: same]
+4  Strategy and outlook                 Strategy and growth plans      వ్యూహం మరియు వృద్ధి ప్రణాళికలు   [criterion vs English: DIFFERENT]
+5  Financial summary                    Financial summary              ఆర్థిక సారాంశం   [criterion vs English: same]
+counts: criteria 5, English headings 5, Telugu headings 5
+  numbers in 'Company and products' (EN) vs 'కంపెనీ మరియు ఉత్పత్తులు' (TE): identical
+  numbers in 'Target market and customers' (EN) vs 'లక్ష్య మార్కెట్ మరియు వినియోగదారులు' (TE): identical
+  numbers in 'Competition' (EN) vs 'పోటీ' (TE): identical
+  numbers in 'Strategy and growth plans' (EN) vs 'వ్యూహం మరియు వృద్ధి ప్రణాళికలు' (TE): identical
+  numbers in 'Financial summary' (EN) vs 'ఆర్థిక సారాంశం' (TE): identical
+
+=== flash-lite
+1. Telugu: total 20 scores [4, 4, 4, 4, 4] | English test: total 16 scores [4, 4, 3, 3, 2]
+   tokens in 2818 (English 1724, x1.63) | out (visible) 55 (English 329) | thinking None (English None)
+   time 0.8s (English 1.3s) | finish STOP / None | provider Google AI Studio | version gemini-3.5-flash-lite
+2. parse: ok  notes -
+   Telugu letters outside the copied sentences: 0
+5. numbers in the reply not in the Telugu document: 0
+6. problems: Telugu 0 | English test 2
+   EN 1. section: Target market and customers (exact, 1.0) | In the year, casino and gaming products made up 39% of sales, kitchen and food s
+   EN 2. section: Financial summary (exact, 1.0) | Operating expenses fell 8% to $21.3 million from $19.7 million, mainly because o
+
+=== Nemotron: status failed

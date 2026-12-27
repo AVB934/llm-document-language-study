@@ -1,0 +1,22 @@
+{
+ "doc": "BUS-01",
+ "variant": "r2-S2",
+ "k": 8,
+ "model": "gemma-4-31b-it",
+ "temperature": 0.7,
+ "n_messages_sent": 1,
+ "prompt_sha": "c619ff234357c116",
+ "timestamp": "2026-11-16T14:13:21",
+ "status": 200,
+ "content": "```json\n{\n  \"score\": 8,\n  \"strengths\": [\n    \"Comprehensive overview covering products, market, competition, strategy, and financials.\",\n    \"Diversified customer base with 600 wholesale accounts and low concentration risk.\",\n    \"Strong alignment between brand identity (B Corp) and target market values.\",\n    \"Clear operational strategy for cost control and capacity expansion.\",\n    \"Transparent financial reporting including margins, cash flow, and debt reduction.\"\n  ],\n  \"weaknesses\": [\n    {\n      \"weakness\": \"Recent revenue growth is largely unsustainable because it was driven by a one-time temporary contract.\",\n      \"evidence\": \"Most of this growth came from a single wholesale customer whose own roasting facility was temporarily out of action; we roasted their coffee for them until it reopened.\"\n    },\n    {\n      \"weakness\": \"The company faces a significant resource disadvantage compared to larger, PE-backed competitors.\",\n      \"evidence\": \"Many competitors have far greater financial and marketing resources than we do.\"\n    }\n  ]\n}\n```",
+ "finish_reason": "stop",
+ "usage": {
+  "completion_tokens": 233,
+  "prompt_tokens": 1190,
+  "total_tokens": 2394
+ },
+ "reported_model": "gemma-4-31b-it",
+ "attempts": [
+  200
+ ]
+}

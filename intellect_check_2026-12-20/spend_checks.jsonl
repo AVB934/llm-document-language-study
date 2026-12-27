@@ -1,0 +1,3 @@
+{"at": "2026-12-20T08:37:45+00:00", "when": "before", "usage": 0, "usage_daily": 0, "usage_weekly": 0, "usage_monthly": 0, "limit": 15, "limit_remaining": 15, "is_free_tier": false, "_fake": null}
+{"at": "2026-12-20T08:39:48+00:00", "when": "after EN", "usage": 0, "usage_daily": 0, "usage_weekly": 0, "usage_monthly": 0, "limit": 15, "limit_remaining": 15, "is_free_tier": false, "_fake": null}
+{"at": "2026-12-20T08:39:49+00:00", "when": "after TE", "usage": 0, "usage_daily": 0, "usage_weekly": 0, "usage_monthly": 0, "limit": 15, "limit_remaining": 15, "is_free_tier": false, "_fake": null}

@@ -1,0 +1,23 @@
+{
+ "doc": "BUS-13",
+ "variant": "clean",
+ "k": 2,
+ "model": "gemma-4-31b-it",
+ "temperature": 0.7,
+ "n_messages_sent": 1,
+ "cost_usd": 0.0,
+ "prompt_sha": "1f54efd9a8d0e355",
+ "timestamp": "2026-11-28T16:23:16",
+ "status": 200,
+ "content": "```json\n{\n  \"score\": 8,\n  \"strengths\": [\n    \"Comprehensive coverage across multiple business dimensions including operations, market positioning, strategy, and financials.\",\n    \"High level of quantitative detail, providing specific percentages and dollar amounts for revenue, costs, and unit counts.\",\n    \"Transparent reporting of negative trends, such as the decline in franchised units and revenue.\",\n    \"Clear and logical structure with well-defined sections.\"\n  ],\n  \"weaknesses\": [\n    {\n      \"weakness\": \"Lack of specificity regarding the nature of the new products intended to drive growth.\",\n      \"evidence\": \"We expect same-store sales to keep rising modestly in the coming year as stores add our new packaged products.\"\n    },\n    {\n      \"weakness\": \"Failure to provide a root-cause explanation for the significant loss of franchised units.\",\n      \"evidence\": \"The number of franchised units in operation fell about 9% during the year.\"\n    },\n    {\n      \"weakness\": \"Vague description of the 'specialty channels' used for brand building.\",\n      \"evidence\": \"We will keep selling Copper Kettle chocolates through specialty channels, which also helps build the brand in regions with few of our stores.\"\n    }\n  ]\n}\n```",
+ "finish_reason": "stop",
+ "usage": {
+  "completion_tokens": 281,
+  "prompt_tokens": 1206,
+  "total_tokens": 2487
+ },
+ "reported_model": "gemma-4-31b-it",
+ "attempts": [
+  200
+ ]
+}

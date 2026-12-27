@@ -1,0 +1,200 @@
+{
+ "doc_id": "BUS-19",
+ "writer": "claude-opus-5-5 (Claude Code research session)",
+ "saved_at": "2026-11-28T20:17:46",
+ "facts": {
+  "company": "Halbrook Apparel: vertically integrated activewear and lifestyle apparel maker with the Inkrun digital print and fulfilment service",
+  "business_model": "b2b",
+  "products": [
+   "Activewear: basic and fashion tees, fleece, performance garments sold in bulk; private label; heritage athletic brand (licensed training wear)",
+   "Lifestyle: Brinewave coastal lifestyle brand (fictitious name for the filing's ocean lifestyle brand)",
+   "Inkrun: fictitious name for the filing's direct-to-garment digital print and fulfilment business"
+  ],
+  "customers": [
+   "about 9,300 customers; none above 10% of sales",
+   "sporting goods retailers, screen printers, specialty and resort stores, promotional products firms, branded sportswear companies",
+   "National Defence Forces: fictitious name for the filing's named customer, the US military (all branches; the company is an official licensee)",
+   "consumers through own websites and stores"
+  ],
+  "channels": [
+   "wholesale to retailers and printers",
+   "own websites, business ecommerce sites and stores (8.1% of net sales, 7.6% prior)"
+  ],
+  "locations": [
+   "Harlow Ridge: fictitious name for the filing's distribution centre to be expanded with about $12 million of capex",
+   "six sewing plants at home and in nearby countries; leased textile plant; seven Inkrun fulfilment facilities"
+  ],
+  "ownership": "independent listed company (not stated in the text)",
+  "competitors": [
+   "many apparel makers, many larger with better-known brands (none named in the filing)"
+  ],
+  "market_position": "vertically integrated; plants near the main market",
+  "strategy_items": [
+   "grow Inkrun at 20% a year with double-digit operating margins",
+   "add internal sewing capacity",
+   "full-service distributor model for Activewear",
+   "capex about $26-29 million incl. $12.4 million at Harlow Ridge",
+   "repurchase up to $9.8 million of shares"
+  ],
+  "constraints": [
+   "operating cash flow $9.7 million",
+   "7 Inkrun fulfilment facilities",
+   "$16.6 million of retained earnings free of credit-facility restrictions"
+  ],
+  "key_figures": [
+   {
+    "name": "net sales",
+    "value": 444.8,
+    "unit": "$m",
+    "note": "DERIVED: filing segments 389.1 + 42.7 = 431.8, moved by 3% (the filing's MD&A text states 431.7, 0.1 lower, from its own rounding); the document's segments 400.8 + 44.0 = 444.8 match its total"
+   },
+   {
+    "name": "net sales prior year",
+    "value": 407.4,
+    "unit": "$m",
+    "note": "filing 395.5, moved by 3%"
+   },
+   {
+    "name": "net sales change",
+    "value": 9.2,
+    "unit": "%"
+   },
+   {
+    "name": "Activewear sales",
+    "value": 400.8,
+    "unit": "$m",
+    "note": "filing 389.1, moved by 3%"
+   },
+   {
+    "name": "Activewear growth",
+    "value": 9.3,
+    "unit": "%"
+   },
+   {
+    "name": "Lifestyle sales",
+    "value": 44.0,
+    "unit": "$m",
+    "note": "filing 42.7, moved by 3%"
+   },
+   {
+    "name": "Lifestyle growth",
+    "value": 8.1,
+    "unit": "%"
+   },
+   {
+    "name": "direct and ecommerce share",
+    "value": "8.1 (7.6 prior)",
+    "unit": "%"
+   },
+   {
+    "name": "gross margin",
+    "value": "19.7 (20.7 prior)",
+    "unit": "%"
+   },
+   {
+    "name": "SG&A",
+    "value": 72.3,
+    "unit": "$m",
+    "note": "filing 70.2, moved by 3%"
+   },
+   {
+    "name": "SG&A prior year",
+    "value": 69.0,
+    "unit": "$m",
+    "note": "filing 67.0, moved by 3%"
+   },
+   {
+    "name": "SG&A change",
+    "value": 4.8,
+    "unit": "%",
+    "note": "DERIVED: filing 70.2 / 67.0 - 1 = 4.78% (the filing states only the ratio to sales)"
+   },
+   {
+    "name": "SG&A share of sales",
+    "value": "16.3 (16.9 prior)",
+    "unit": "%"
+   },
+   {
+    "name": "operating income",
+    "value": 16.4,
+    "unit": "$m"
+   },
+   {
+    "name": "operating income prior year",
+    "value": 17.9,
+    "unit": "$m"
+   },
+   {
+    "name": "interest expense",
+    "value": "7.8 (5.9 prior)",
+    "unit": "$m"
+   },
+   {
+    "name": "net earnings",
+    "value": 8.4,
+    "unit": "$m"
+   },
+   {
+    "name": "net earnings prior year",
+    "value": 1.3,
+    "unit": "$m"
+   },
+   {
+    "name": "operating cash flow",
+    "value": "9.7 (21.8 prior)",
+    "unit": "$m"
+   },
+   {
+    "name": "capex plan",
+    "value": "26-29",
+    "unit": "$m",
+    "note": "filing 25-28, moved by 3%"
+   },
+   {
+    "name": "Harlow Ridge expansion",
+    "value": 12.4,
+    "unit": "$m"
+   },
+   {
+    "name": "remaining repurchase authority",
+    "value": 9.8,
+    "unit": "$m"
+   },
+   {
+    "name": "unrestricted retained earnings",
+    "value": 16.6,
+    "unit": "$m"
+   },
+   {
+    "name": "customers",
+    "value": 9300,
+    "unit": "count"
+   },
+   {
+    "name": "seasonality Q3 / Q1",
+    "value": "27 / 24",
+    "unit": "% of sales"
+   },
+   {
+    "name": "Inkrun growth goal",
+    "value": 20,
+    "unit": "% a year"
+   }
+  ],
+  "names": [
+   {
+    "name": "Inkrun",
+    "kind": "product"
+   },
+   {
+    "name": "Harlow Ridge",
+    "kind": "site"
+   },
+   {
+    "name": "National Defence Forces",
+    "kind": "customer"
+   }
+  ],
+  "source_changes": "money figures and counts moved by about 3% and kept consistent; shares, margins and growth rates kept; all names and places fictitious; the filing's text gives no year-end cash figure, so none is stated"
+ }
+}

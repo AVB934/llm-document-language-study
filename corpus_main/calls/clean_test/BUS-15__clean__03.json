@@ -1,0 +1,23 @@
+{
+ "doc": "BUS-15",
+ "variant": "clean",
+ "k": 3,
+ "model": "gemma-4-31b-it",
+ "temperature": 0.7,
+ "n_messages_sent": 1,
+ "cost_usd": 0.0,
+ "prompt_sha": "801f589a71abf69c",
+ "timestamp": "2026-11-28T17:23:17",
+ "status": 200,
+ "content": "```json\n{\n  \"score\": 9,\n  \"strengths\": [\n    \"Provides detailed quantitative financial data with clear year-over-year comparisons\",\n    \"Clearly delineates the different brand portfolios (Corewave and Glidepath) and their specific purposes\",\n    \"Includes specific budgetary figures for future R&D and platform investments\",\n    \"Comprehensive analysis of the competitive landscape, including both direct and indirect competitors\",\n    \"Transparent reporting of financial losses and asset impairments\"\n  ],\n  \"weaknesses\": [\n    {\n      \"weakness\": \"Ambiguous comparison regarding financing approval rates, failing to explicitly state the time period for the comparison figure.\",\n      \"evidence\": \"about 54% of applications were approved this year, compared with 55%.\"\n    },\n    {\n      \"weakness\": \"Lack of specificity regarding the location of the company's secondary distribution center.\",\n      \"evidence\": \"Our own distribution centres at Ashby Crossing and one other site\"\n    }\n  ]\n}\n```",
+ "finish_reason": "stop",
+ "usage": {
+  "completion_tokens": 224,
+  "prompt_tokens": 1167,
+  "total_tokens": 2858
+ },
+ "reported_model": "gemma-4-31b-it",
+ "attempts": [
+  200
+ ]
+}

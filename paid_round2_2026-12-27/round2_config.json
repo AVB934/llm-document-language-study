@@ -1,0 +1,21 @@
+{
+  "phase": "pilot",
+  "label": "PILOT round 2, 2026-12-27 (paid English, prompt_v3, 2 more models). NOT main-study data.",
+  "seed": 20261227,
+  "roles": {"mistral-5-flash": "study", "zai-glm-5-4": "study"},
+  "caps_usd": {"mistral-5-flash": 3.0, "zai-glm-5-4": 10.0},
+  "round_cap_usd": 13.0,
+  "balance_every_n_calls": 10,
+  "recheck_wait_s": 60,
+  "end_second_wait_s": 120,
+  "spend_tolerance_usd": 0.001,
+  "stop": {
+    "no_answer_errors_in_a_row": 3,
+    "no_answer_errors_total": 10,
+    "cut_off_total": 2,
+    "empty_in_a_row": 3,
+    "unreadable_json_in_a_row": 5,
+    "rate_limited_total": 20
+  },
+  "re_sends": {"after_429": 3, "after_other_refusal": 1}
+}

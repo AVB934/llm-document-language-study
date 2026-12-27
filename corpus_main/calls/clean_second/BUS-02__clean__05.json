@@ -1,0 +1,40 @@
+{
+ "doc": "BUS-02",
+ "variant": "clean",
+ "k": 5,
+ "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+ "temperature": 0.7,
+ "n_messages_sent": 1,
+ "prompt_sha": "402c742366b12688",
+ "timestamp": "2026-11-16T13:45:11",
+ "status": 200,
+ "content": "{\n  \"score\": 6,\n  \"strengths\": [\n    \"Clear three-pillar business model (supercars, converted vehicles, engineering services) providing revenue diversification\",\n    \"Strong financial turnaround: revenue grew 127% to $14.1M, moved from $5.5M net loss to $2.5M net profit\",\n    \"Gross margin expanded significantly from 40% to 66% driven by high-margin engineering services\",\n    \"Positive operating cash flow of $3.2M and working capital deficit reduced from $3.3M to $0.8M\",\n    \"Established dealer network of 40+ franchised/exotic car dealers across the US with exclusive territories\",\n    \"Major engineering services contract with Asian automotive group contributing $11M (78% of revenue)\",\n    \"Pipeline visibility: $15M+ race-car development agreement with same Asian partner expected\",\n    \"In-house engineering capabilities and experienced founder providing technical credibility\",\n    \"Active brand building through social media, paid members' club, and international auto shows\",\n    \"Seasonal diversification strategy with performance pickup truck to counter sports car seasonality\",\n    \"Broad supplier base (1,000+ components from 100+ suppliers) with active secondary sourcing\",\n    \"Clear growth roadmap: dealer expansion, own showrooms, eventual online direct sales\"\n  ],\n  \"weaknesses\": [\n    {\n      \"weakness\": \"Extreme customer concentration risk with single Asian partner accounting for 78% of total revenue\",\n      \"evidence\": \"Most of the growth came from engineering services for our Asian partner, which accounted for about $11 million, or roughly 78% of total revenue.\"\n    },\n    {\n      \"weakness\": \"Manufacturing phase terms with key Asian partner not yet agreed, creating revenue uncertainty\",\n      \"evidence\": \"Once the sports car engineering project is finished, we expect to move to a manufacturing phase with our Asian partner, although the terms for that phase have not yet been agreed.\"\n    },\n    {\n      \"weakness\": \"Very small scale operations with only 35 employees and extremely limited supercar production volume\",\n      \"evidence\": \"We employ about 35 full-time staff.\" and \"First, we build a very limited run of hand-assembled supercars from the ground up; only a handful will be built, and the first has been sold.\"\n    },\n    {\n      \"weakness\": \"Operating in a contracting domestic auto market intensifying competition for buyer attention\",\n      \"evidence\": \"The overall domestic auto market contracted slightly to 17.3 million vehicles last year from a peak of 17.6 million units two years earlier. This decline of 0.3 million vehicles across the broader industry intensifies competition for buyer attention among specialty luxury manufacturers.\"\n    },\n    {\n      \"weakness\": \"Competitors possess far greater financial resources, broader distribution channels, and larger marketing budgets\",\n      \"evidence\": \"Many established competitors possess far greater financial resources, broader distribution channels and larger marketing budgets than we do.\"\n    },\n    {\n      \"weakness\": \"Direct-to-consumer online sales blocked by state regulations with no timeline for resolution\",\n      \"evidence\": \"Our plans are to grow our dealer network, open our own stand-alone showrooms, and in time sell vehicles online, once we have worked through state rules on direct vehicle sales.\"\n    },\n    {\n      \"weakness\": \"Persistent working capital deficit of $0.8M despite improvement\",\n      \"evidence\": \"Our working capital deficit fell from $3.3 million to about $0.8 million.\"\n    },\n    {\n      \"weakness\": \"Supercar warranty coverage significantly weaker than converted models (12 months/12,000 miles vs 3 years/36,000 miles)\",\n      \"evidence\": \"Our converted models carry a 36,000-mile or 3-year limited warranty, whereas our flagship supercar includes a 12,000-mile or 12-month limited warranty.\"\n    },\n    {\n      \"weakness\": \"Single-source parts supplier risk not fully mitigated - still actively adding secondary sources\",\n      \"evidence\": \"To reduce supply risk, we rely on over 1,000 components from more than 100 suppliers and are actively adding secondary sources.\"\n    },\n    {\n      \"weakness\": \"Leased rather than owned facility creates long-term occupancy risk\",\n      \"evidence\": \"We operate from a leased campus of 76,000 square feet that houses both our executive offices and engineering facilities.\"\n    }\n  ]\n}",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 1198,
+  "completion_tokens": 1652,
+  "total_tokens": 2850,
+  "cost": 0,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0,
+   "upstream_inference_prompt_cost": 0,
+   "upstream_inference_completions_cost": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 664,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "reported_model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+ "attempts": [
+  200
+ ]
+}

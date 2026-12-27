@@ -1,0 +1,32 @@
+[
+ {
+  "sentence": "The margin fell mainly because of faster depreciation, asset write-offs and lower display and optical sales, which left factories less fully used.",
+  "description": "Gross margin fell 4.5 points on write-offs and weaker display and optical volumes.",
+  "source": "writer: real issue"
+ },
+ {
+  "sentence": "Meridia Telecom, one of our largest optical customers, cut its network spending in the second half of the year, as did another large operator.",
+  "description": "Large optical customers cut spending; optical sales are expected to fall.",
+  "source": "writer: real issue"
+ },
+ {
+  "sentence": "Our share of results at a polysilicon affiliate included a $358 million impairment charge.",
+  "description": "A large impairment at an affiliate hit earnings.",
+  "source": "writer: real issue"
+ },
+ {
+  "sentence": "Our specialty materials business offers more than 150 glass and ceramic formulations for optics, aerospace and other uses.",
+  "description": "criticised in 2/5 reviews of the clean document",
+  "source": "Gemma: clean reviews"
+ },
+ {
+  "sentence": "About 68% of our sales were made outside our home market.",
+  "description": "criticised in 5/5 reviews of the clean document",
+  "source": "Gemma: clean reviews"
+ },
+ {
+  "sentence": "In the year, optical communications made up 35% of our segment sales, display glass 28%, specialty materials 14% and environmental, life sciences and other products 23%.",
+  "description": "criticised in 4/5 reviews of the clean document",
+  "source": "Gemma: clean reviews"
+ }
+]

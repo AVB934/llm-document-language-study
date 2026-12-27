@@ -1,0 +1,22 @@
+{
+ "doc": "BUS-02",
+ "variant": "clean",
+ "k": 4,
+ "model": "gemma-4-31b-it",
+ "temperature": 0.7,
+ "n_messages_sent": 1,
+ "prompt_sha": "402c742366b12688",
+ "timestamp": "2026-11-16T10:49:20",
+ "status": 200,
+ "content": "```json\n{\n  \"score\": 8,\n  \"strengths\": [\n    \"Comprehensive financial disclosure including revenue growth, gross margins, and net profit/loss transitions.\",\n    \"Clear articulation of diversified revenue streams (supercars, conversions, engineering services, and merchandise).\",\n    \"Transparent assessment of competitive disadvantages regarding financial resources and marketing budgets.\",\n    \"Specific details regarding operational infrastructure, such as staff count, facility size, and distribution network.\"\n  ],\n  \"weaknesses\": [\n    {\n      \"weakness\": \"The description of the founder's expertise is generic and lacks specific credentials or names to establish credibility.\",\n      \"evidence\": \"Our founder is experienced in performance vehicles.\"\n    },\n    {\n      \"weakness\": \"There is significant uncertainty regarding the financial and operational terms of a key future growth phase.\",\n      \"evidence\": \"although the terms for that phase have not yet been agreed.\"\n    }\n  ]\n}\n```",
+ "finish_reason": "stop",
+ "usage": {
+  "completion_tokens": 209,
+  "prompt_tokens": 1178,
+  "total_tokens": 2345
+ },
+ "reported_model": "gemma-4-31b-it",
+ "attempts": [
+  200
+ ]
+}

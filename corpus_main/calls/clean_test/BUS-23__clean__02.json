@@ -1,0 +1,23 @@
+{
+ "doc": "BUS-23",
+ "variant": "clean",
+ "k": 2,
+ "model": "gemma-4-31b-it",
+ "temperature": 0.7,
+ "n_messages_sent": 1,
+ "cost_usd": 0.0,
+ "prompt_sha": "cbed7451b66d347d",
+ "timestamp": "2026-11-28T19:44:25",
+ "status": 200,
+ "content": "```json\n{\n  \"score\": 4,\n  \"strengths\": [\n    \"Diversified product portfolio spanning grid systems, naval protection, and wind energy\",\n    \"Positive top-line growth with a 16% increase in revenue\",\n    \"Strong liquidity position with no debt and significant cash reserves\",\n    \"Improvement in gross margin percentages\"\n  ],\n  \"weaknesses\": [\n    {\n      \"weakness\": \"High customer concentration risk\",\n      \"evidence\": \"Corvanta Wind, our largest customer, provided 34% of revenue in the year\"\n    },\n    {\n      \"weakness\": \"Lack of operational profitability despite reported net income\",\n      \"evidence\": \"excluding the gain and other items we made a loss of $13.4 million\"\n    },\n    {\n      \"weakness\": \"Severe long-term financial instability\",\n      \"evidence\": \"Our accumulated deficit was $990.3 million at year end, after many years of operating losses.\"\n    },\n    {\n      \"weakness\": \"Exposure to intellectual property disputes and licensing costs\",\n      \"evidence\": \"Patents held by others cover some of our products and processes, and we may need licences or have to design around them.\"\n    }\n  ]\n}\n```",
+ "finish_reason": "stop",
+ "usage": {
+  "completion_tokens": 287,
+  "prompt_tokens": 1156,
+  "total_tokens": 2627
+ },
+ "reported_model": "gemma-4-31b-it",
+ "attempts": [
+  200
+ ]
+}

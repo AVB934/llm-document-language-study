@@ -1,0 +1,14 @@
+parse_round2.py report (PILOT round 2, 2026-12-27). Counts only; no scores.
+
+mistral-5-flash: 120 replies (answered attempt used: try1 120) | refused attempts skipped 0 | parse ok 120 | left out 0 | copied exact 670/723 | all quotes found TRUE 92 FALSE 28 n/a 0
+total: 120 replies = 1 x 120, each id once: YES | judge inputs 120 | left out 0
+
+leak check: 0 hits (whole words: model ids, qwen, qwen4, mistral, nano, gemini, flash, lite, alibaba, glm, zai, z-ai, zhipu, DOC-xx|rN ids)
+blind codes: Q-XXXX, seed 20261227
+
+inputs:
+  run_round2.py  923b9a3028a86de157af199e51b6c18a36dd713ef37fa8736efd0d52a92ef0f7
+  round2_config.json  4e51826c62373543acd23fa62dec3018940d95352a0d8dfdb5bf94f83bd77047
+  run_order.json  d0172f053fc4b2322e33be12916a37fba882c6e5a1a1891f5df86402eff96501
+  logs/mistral-5-flash.jsonl  58073c414791da7e60b99945d46428309709457b909e81a7d8da05c29b693b6b
+  raw/ (manifest: sorted 'path sha256' lines)  b3c8fd561e3d44492e3a358f9056362111dc3d602633a2c26a28c9aa41fa52c5

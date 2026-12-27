@@ -1,0 +1,9 @@
+parser parse_reply_2026-12-16.py sha256 0f6a2a87
+
+EN: outcome ok | finish stop | parser ok | language English
+EN: total 18 (stated 18, differs False) | scores Company and products 4, Target market and customers 4, Competition 4, Strategy and growth plans 3, Financial summary 3 | problems 5 | names new
+EN: issues 0
+EN: notes 0
+EN: letters Telugu/Latin: whole 0/1029 | copied 0/409 | explanations 0/516 | used for the label 0/500 | Telugu outside problems 0 | problems with no ' - ' 0 (Telugu in them 0)
+
+TE: outcome not parsed (empty) | attempts 1 | stop not_a_429

@@ -1,0 +1,41 @@
+PASS config: prices $0.15 / $0.50, cap $2 
+PASS same instructions, scoring rule and inputs as v8 (11 hashes) 
+PASS refused: run without --i-approve 
+PASS refused: model mistral-large-latest 
+PASS refused: model zai-glm-5-3 
+PASS refused: model zai-glm-5-3-flash-x 
+PASS refused: model None 
+PASS refused: unknown set, dry run with a model, short option 
+PASS refused: probe before its dry run 
+PASS refused: check30 and round480 before the probe 
+PASS nothing sent so far, no folder made 
+PASS dry run of the probe: nothing sent, key not loaded 
+PASS dry run never overwrites 
+PASS probe passes 
+PASS request: exact settings, nothing else 
+PASS request: right address, POST, two messages, instructions unchanged 
+PASS probe is made up: no real changed sentence in it 
+PASS probe is not sent twice 
+PASS setting refused (400): stop, one attempt, reason shown, key hidden 
+PASS setting refused: $0, no record, next step stays closed 
+PASS probe 429: no retry, may be run again later 
+PASS probe without token counts does not open the next step; worst case charged 
+PASS check30 dry run: 30 messages equal to those GLM-5.3 was sent 
+PASS --max-calls 2: two sent, exit 0 
+PASS text and parts answers both usable; thinking not in the answer 
+PASS round480 closed at 2 of 30 
+PASS rest sent, none twice 
+PASS bodies sent are 30 different messages 
+PASS spend = probe + 30 answers, exact 
+PASS screen and files: key absent; answers and thinking not on screen 
+PASS at most 18 calls in any 60 s 
+PASS round480 dry run: file equal to the saved v8 one 
+PASS round480: first 10 then the remaining 470, none twice 
+PASS sealed: no blind code, answer or thinking on screen; codes never sent 
+PASS network never tried 
+PASS real key file never opened 
+PASS no write outside the test folder 
+PASS test folder removed; no real run folder made 
+PASS old files unchanged 
+
+part A: 39/39 passed | run_judge_v9.py sha256 db540868d99ccb6b8c0d6ad29f651c1f15d3acd8b0b9bac504e91cec3749152e

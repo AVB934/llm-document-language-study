@@ -1,0 +1,24 @@
+{
+ "doc": "BUS-18",
+ "variant": "clean",
+ "k": 3,
+ "model": "gemma-4-31b-it",
+ "temperature": 0.7,
+ "n_messages_sent": 1,
+ "cost_usd": 0.0,
+ "prompt_sha": "60ad90d2976a6572",
+ "timestamp": "2026-11-28T17:13:43",
+ "status": 200,
+ "content": "```json\n{\n  \"score\": 8,\n  \"strengths\": [\n    \"Comprehensive coverage across key business dimensions including products, target market, competition, strategy, and financials.\",\n    \"Strong use of quantitative data to provide concrete context (e.g., revenue figures, client counts, and market size).\",\n    \"Clear explanation of the revenue model and how the company generates fees.\",\n    \"Effective identification of the 'network effect' as a competitive advantage.\"\n  ],\n  \"weaknesses\": [\n    {\n      \"weakness\": \"The document notes a significant drop in gross margin but fails to explain the underlying cause.\",\n      \"evidence\": \"Gross margin fell to 40% from 47%.\"\n    },\n    {\n      \"weakness\": \"There is no explanation for why the net loss is increasing despite a 13% growth in revenue.\",\n      \"evidence\": \"Net loss was $38.2 million, compared with $29.1 million in the prior year.\"\n    },\n    {\n      \"weakness\": \"The document lacks a strategic justification for spending heavily on share repurchases while the company is incurring substantial net losses.\",\n      \"evidence\": \"We spent $88.1 million on share repurchases\"\n    }\n  ]\n}\n```",
+ "finish_reason": "stop",
+ "usage": {
+  "completion_tokens": 287,
+  "prompt_tokens": 1147,
+  "total_tokens": 2633
+ },
+ "reported_model": "gemma-4-31b-it",
+ "attempts": [
+  503,
+  200
+ ]
+}

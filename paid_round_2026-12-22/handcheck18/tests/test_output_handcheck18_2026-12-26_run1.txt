@@ -1,0 +1,27 @@
+[PASS] real inputs have the pinned hashes
+[PASS] exit 0, exactly three files
+[PASS] exactly the 18 unusable replies, in the seeded random order
+[PASS] order is neither sorted by code nor in judge order
+[PASS] replies in both sheets are counted and marked
+[PASS] pick file has no model or status column
+[PASS] 18 blocks, blind codes, right order
+[PASS] every problem shown, in order
+[PASS] the right 4 flaws under each reply
+[PASS] 72 empty mark boxes, 'of 72 flaws', only 0 to 3 allowed
+[PASS] no judge answer, model name, status or 'unusable' word in the sheet file
+[PASS] no judge answer in any output or on the screen
+[PASS] layout equals the 24-reply sheet (styles, widths, instructions, headings)
+[PASS] second build refused, files unchanged
+[PASS] no reply in both sheets: 0
+[PASS] no_approve: stopped, nothing written
+[PASS] pin_replies: stopped, nothing written
+[PASS] pin_judge_status: stopped, nothing written
+[PASS] pin_flaws: stopped, nothing written
+[PASS] pin_pick24: stopped, nothing written
+[PASS] wrong_number: stopped, nothing written
+[PASS] model_name: stopped, nothing written
+[PASS] bad_char: stopped, nothing written
+[PASS] real files unchanged, no new file in handcheck18/
+[PASS] temp folder removed
+
+25/25 passed

@@ -1,0 +1,23 @@
+{
+ "doc": "BUS-11",
+ "variant": "clean",
+ "k": 1,
+ "model": "gemma-4-31b-it",
+ "temperature": 0.7,
+ "n_messages_sent": 1,
+ "cost_usd": 0.0,
+ "prompt_sha": "f62651d87a91be42",
+ "timestamp": "2026-11-28T16:18:41",
+ "status": 200,
+ "content": "```json\n{\n  \"score\": 8,\n  \"strengths\": [\n    \"Provides a comprehensive overview covering products, target markets, competition, strategy, and financials.\",\n    \"Heavy use of specific quantitative data (e.g., number of stores, student reach, exact financial figures).\",\n    \"Clear and logical structure with helpful headings.\",\n    \"Detailed transparency regarding contract terms and renewal rates.\"\n  ],\n  \"weaknesses\": [\n    {\n      \"weakness\": \"Lack of root-cause analysis for the decline in sales, providing only a generic reason.\",\n      \"evidence\": \"wholesale sales fell 13.5% to $216.7 million from $250.6 million because of lower demand.\"\n    },\n    {\n      \"weakness\": \"Insufficient detail regarding the actual functionality or nature of the digital study services.\",\n      \"evidence\": \"sells digital study services, including Studyhall, directly to students.\"\n    },\n    {\n      \"weakness\": \"Absence of overall financial targets or revenue projections for the coming year beyond a specific subset of new stores.\",\n      \"evidence\": \"We plan to keep capital spending close to this year's $45.0 million, mainly for contract renewals, new stores and digital products.\"\n    }\n  ]\n}\n```",
+ "finish_reason": "stop",
+ "usage": {
+  "completion_tokens": 289,
+  "prompt_tokens": 1252,
+  "total_tokens": 2657
+ },
+ "reported_model": "gemma-4-31b-it",
+ "attempts": [
+  200
+ ]
+}

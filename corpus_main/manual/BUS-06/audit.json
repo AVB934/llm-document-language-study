@@ -1,0 +1,16 @@
+{
+ "text_sha": "bbe2f245c8e00989",
+ "version": "v4 (Dunmore removed; new hook rules)",
+ "auditor": "claude-opus-5-5 (Claude Code research session), separate pass after drafting, AUDIT_PROMPT instructions",
+ "inconsistencies": [],
+ "checked": [
+  "net sales (6842 - 6267) / 6267 = +9.18%; gross margin 42.09% and 41.81%; SG&A 30.09%, +8.43% on 1898.9",
+  "sales bridge 491 + 191 - 107 = 575; openings 78 - 26 = 52; distribution 98% + 2% = 100%",
+  "inventory 983 vs 775 with 30% held ahead: the comparable-sales claim now says floor stock stays lean and extra goods are held in distribution centres, so no conflict",
+  "goods bought ahead to rise to about a third of inventory (from 30%) once the 930,000-square-foot Ostley Ridge centre opens: same size in Company and Strategy",
+  "planned capital spending of about $319 million (net of $57 million allowances) vs $659 million operating cash flow and $307 million spent this year: consistent",
+  "prices below department stores (Company, Competition) vs department-store markdowns that at times come close: consistent",
+  "core shopper women aged 25 to 49 (Target, Strategy); eastern Millbrook, western Calder Springs, Ostley Ridge serves western stores: consistent",
+  "layaway and tailoring in selected stores (from the filing); no invented customer"
+ ]
+}

@@ -1,0 +1,27 @@
+[
+ {
+  "sentence": "Most of the growth came from engineering services for our Asian partner, which accounted for about $11 million, or roughly 78% of total revenue.",
+  "description": "Most revenue comes from one overseas engineering client.",
+  "source": "writer: real issue, Gemma: clean reviews"
+ },
+ {
+  "sentence": "Once the sports car engineering project is finished, we expect to move to a manufacturing phase with our Asian partner, although the terms for that phase have not yet been agreed.",
+  "description": "The follow-on manufacturing deal with the main client has no agreed terms.",
+  "source": "writer: real issue, Gemma: clean reviews"
+ },
+ {
+  "sentence": "We also plan to reduce our reliance on single-source parts suppliers.",
+  "description": "Relies on single-source parts suppliers.",
+  "source": "writer: real issue"
+ },
+ {
+  "sentence": "We believe our long track record and in-house engineering give us credibility that newer firms lack.",
+  "description": "hedged or unsupported statement already in the text",
+  "source": "pattern: weak statement"
+ },
+ {
+  "sentence": "Our founder is experienced in performance vehicles.",
+  "description": "criticised in 5/5 reviews of the clean document",
+  "source": "Gemma: clean reviews"
+ }
+]

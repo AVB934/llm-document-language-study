@@ -1,0 +1,40 @@
+[hash] instructions: d022b766... OK
+[hash] clash: f80117f4... OK
+[hash] judge_inputs: 0e67d3cf... OK
+[hash] code_key: 42b5e308... OK
+[hash] validator: 5773aca9... OK
+[hash] parsed_replies: 561ca541... OK
+[hash] answer_key: f20201b5... OK
+[hash] hand_levels: 03305c96... OK
+[messages] 20 replies x 3 models = 60 calls | system message sha256 d022b766... (= judge_instructions_v1.txt)
+[leak check] hidden words found in any message: none
+[leak check] soft words that occur only inside reviewers' own problem text (allowed, unchanged): none
+[endpoints] z-ai/glm-5.3:free: Decart (tag decart/fp4, status 0, uptime 30 min 100, max out 943718, price 0/0, temperature True, response_format True)
+[endpoints] google/gemma-4-31b-it:free: Google AI Studio (tag google-ai-studio, status 0, uptime 30 min 100, max out 32768, price 0/0, temperature True, response_format True)
+[spend] before: usage 0 (daily 0) | free daily requests {'used': 0, 'limit': 1000, 'remaining': 1000}
+[z-ai/glm-5.3:free] R-3RCP: ok 16.4s via Decart | in 1096 out 1073 (reasoning 966) finish stop
+[z-ai/glm-5.3:free] R-UWMA: ok 15.5s via Decart | in 1093 out 1030 (reasoning 923) finish stop
+[z-ai/glm-5.3:free] R-PWKU: ok 116.5s via Decart | in 1208 out 7244 (reasoning 7137) finish stop
+[z-ai/glm-5.3:free] R-9HW3: http_error 429; retrying ONCE in 5s
+[z-ai/glm-5.3:free] R-9HW3: ok 33.3s via Decart | in 2058 out 2077 (reasoning 1970) finish stop
+[z-ai/glm-5.3:free] R-MWVH: ok 14.0s via Decart | in 1049 out 836 (reasoning 729) finish stop
+[z-ai/glm-5.3:free] R-7NGG: ok 18.7s via Decart | in 1174 out 1341 (reasoning 1234) finish stop
+[z-ai/glm-5.3:free] R-9RVU: ok 123.1s via Decart | in 1013 out 7494 (reasoning 7387) finish stop
+[z-ai/glm-5.3:free] R-F7QX: ok 57.6s via Decart | in 2117 out 3688 (reasoning 3581) finish stop
+[z-ai/glm-5.3:free] R-TNMM: ok 13.5s via Decart | in 921 out 861 (reasoning 754) finish stop
+[spend] after 10 calls: usage 0 (daily 0) | free daily requests {'used': 7, 'limit': 1000, 'remaining': 993}
+[z-ai/glm-5.3:free] R-4UFE: ok 14.4s via Decart | in 1002 out 918 (reasoning 811) finish stop
+[z-ai/glm-5.3:free] R-9YCQ: ok 17.6s via Decart | in 990 out 1203 (reasoning 1096) finish stop
+[z-ai/glm-5.3:free] R-EDNA: ok 19.9s via Decart | in 990 out 1279 (reasoning 1172) finish stop
+[z-ai/glm-5.3:free] R-CANF: ok 20.5s via Decart | in 1140 out 1371 (reasoning 1264) finish stop
+[z-ai/glm-5.3:free] R-FNXR: ok 16.7s via Decart | in 888 out 898 (reasoning 791) finish stop
+[z-ai/glm-5.3:free] R-7K7U: ok 15.3s via Decart | in 974 out 998 (reasoning 891) finish stop
+[z-ai/glm-5.3:free] R-QH7K: ok 12.1s via Decart | in 885 out 800 (reasoning 693) finish stop
+[z-ai/glm-5.3:free] R-9G7G: ok 10.9s via Decart | in 955 out 727 (reasoning 620) finish stop
+[z-ai/glm-5.3:free] R-QTY3: ok 15.6s via Decart | in 980 out 1100 (reasoning 993) finish stop
+[z-ai/glm-5.3:free] R-GNAJ: ok 22.3s via Decart | in 1181 out 1453 (reasoning 1346) finish stop
+[spend] after 20 calls: usage 0 (daily 0) | free daily requests {'used': 18, 'limit': 1000, 'remaining': 982}
+[z-ai/glm-5.3:free] R-RA33: ok 12.0s via Decart | in 1070 out 816 (reasoning 709) finish stop
+[spend] after: usage 0 (daily 0) | free daily requests {'used': 18, 'limit': 1000, 'remaining': 982}
+
+=== summary === stopped: none

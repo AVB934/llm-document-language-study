@@ -1,0 +1,305 @@
+{
+ "doc_id": "BUS-06",
+ "writer": "claude-opus-5-5 (Claude Code research session)",
+ "saved_at": "2026-11-28T20:17:45",
+ "problems": [],
+ "below_minimum_after_audit": [],
+ "hooks": [
+  {
+   "type": "distant-conflict",
+   "detail": "market position (prices below department stores)",
+   "sentences": [
+    {
+     "text": "Wrenfield Stores is an off-price retailer of branded clothing, footwear, accessories, home goods, toys and gifts, sold at prices below those of department stores.",
+     "section": "Company and products",
+     "section_no": 1,
+     "found": true
+    },
+    {
+     "text": "Our prices on comparable brands are set below those of department stores, which remain our main reference point.",
+     "section": "Competition",
+     "section_no": 3,
+     "found": true
+    }
+   ],
+   "valid": true,
+   "problems": "",
+   "gap": 2,
+   "valid_after_audit": true,
+   "flagged_sentences": []
+  },
+  {
+   "type": "distant-conflict",
+   "detail": "customer type (women aged 25 to 49)",
+   "sentences": [
+    {
+     "text": "Our core shopper is a woman aged 25 to 49 who buys for herself, her family and her home.",
+     "section": "Target market and customers",
+     "section_no": 2,
+     "found": true
+    },
+    {
+     "text": "Our advertising will remain aimed mainly at women aged 25 to 49 who shop for themselves, their families and their homes.",
+     "section": "Strategy and growth plans",
+     "section_no": 4,
+     "found": true
+    }
+   ],
+   "valid": true,
+   "problems": "",
+   "gap": 2,
+   "valid_after_audit": true,
+   "flagged_sentences": []
+  },
+  {
+   "type": "distant-conflict",
+   "detail": "location (western distribution at Calder Springs)",
+   "sentences": [
+    {
+     "text": "Our two eastern distribution centres are at Millbrook and our two western centres are at Calder Springs.",
+     "section": "Company and products",
+     "section_no": 1,
+     "found": true
+    },
+    {
+     "text": "The Ostley Ridge centre will serve our western stores alongside Calder Springs.",
+     "section": "Strategy and growth plans",
+     "section_no": 4,
+     "found": true
+    }
+   ],
+   "valid": true,
+   "problems": "",
+   "gap": 3,
+   "valid_after_audit": true,
+   "flagged_sentences": []
+  },
+  {
+   "type": "local-contradiction",
+   "detail": "competitors and their pricing",
+   "sentences": [
+    {
+     "text": "We compete with department stores, other off-price retailers, specialty stores, discount stores, wholesale clubs and outlet stores.",
+     "section": "Competition",
+     "section_no": 3,
+     "found": true
+    },
+    {
+     "text": "Several full-price chains have also opened off-price stores of their own.",
+     "section": "Competition",
+     "section_no": 3,
+     "found": true
+    },
+    {
+     "text": "At times, department stores and specialty shops cut prices on branded goods so deeply that their prices come close to ours.",
+     "section": "Competition",
+     "section_no": 3,
+     "found": true
+    }
+   ],
+   "valid": true,
+   "problems": "",
+   "valid_after_audit": true,
+   "flagged_sentences": []
+  },
+  {
+   "type": "local-contradiction",
+   "detail": "the core shopper",
+   "sentences": [
+    {
+     "text": "Most of these shoppers have household incomes between $26,000 and $103,000 a year.",
+     "section": "Target market and customers",
+     "section_no": 2,
+     "found": true
+    },
+    {
+     "text": "They tend to live in mid-sized and large cities and pay close attention to brands, fit and style.",
+     "section": "Target market and customers",
+     "section_no": 2,
+     "found": true
+    },
+    {
+     "text": "They are price-driven and visit often, because our assortment changes from week to week.",
+     "section": "Target market and customers",
+     "section_no": 2,
+     "found": true
+    }
+   ],
+   "valid": true,
+   "problems": "",
+   "valid_after_audit": true,
+   "flagged_sentences": []
+  },
+  {
+   "type": "conclusion",
+   "detail": "",
+   "sentences": [
+    {
+     "text": "We expect comparable store sales to keep growing in the coming year as we keep stock on store floors lean and hold extra goods in our distribution centres instead.",
+     "section": "Strategy and growth plans",
+     "section_no": 4,
+     "found": true,
+     "role": "claim"
+    },
+    {
+     "text": "Comparable store sales rose 3.3%, helped by fresher merchandise and leaner stock in each store.",
+     "section": "Strategy and growth plans",
+     "section_no": 4,
+     "found": true,
+     "role": "evidence"
+    }
+   ],
+   "valid": true,
+   "problems": "",
+   "valid_after_audit": true,
+   "flagged_sentences": []
+  },
+  {
+   "type": "conclusion",
+   "detail": "",
+   "sentences": [
+    {
+     "text": "We expect these changes to lower our interest expense in the coming year.",
+     "section": "Financial summary",
+     "section_no": 5,
+     "found": true,
+     "role": "claim"
+    },
+    {
+     "text": "In the fourth quarter we repriced our term loan, cutting its interest margin by half a percentage point, and repaid $155 million of it early.",
+     "section": "Financial summary",
+     "section_no": 5,
+     "found": true,
+     "role": "evidence"
+    }
+   ],
+   "valid": true,
+   "problems": "",
+   "valid_after_audit": true,
+   "flagged_sentences": []
+  },
+  {
+   "type": "plan-constraint",
+   "detail": "",
+   "sentences": [
+    {
+     "text": "We plan to raise goods bought ahead to about a third of inventory once the Ostley Ridge centre opens, using its 930,000 square feet to hold them until stores need them.",
+     "section": "Strategy and growth plans",
+     "section_no": 4,
+     "found": true,
+     "role": "plan"
+    },
+    {
+     "text": "These centres also hold goods bought ahead of need, and a new 930,000-square-foot centre at Ostley Ridge will add space for such goods when it opens in two years.",
+     "section": "Company and products",
+     "section_no": 1,
+     "found": true,
+     "role": "constraint"
+    }
+   ],
+   "valid": true,
+   "problems": "",
+   "valid_after_audit": true,
+   "flagged_sentences": []
+  },
+  {
+   "type": "plan-constraint",
+   "detail": "",
+   "sentences": [
+    {
+     "text": "We plan capital spending of about $319 million in the coming year, net of about $57 million of landlord allowances, funded from operating cash flow.",
+     "section": "Strategy and growth plans",
+     "section_no": 4,
+     "found": true,
+     "role": "plan"
+    },
+    {
+     "text": "Operating activities generated $659 million of cash, and we spent $307 million, mainly on new and remodelled stores.",
+     "section": "Financial summary",
+     "section_no": 5,
+     "found": true,
+     "role": "constraint"
+    }
+   ],
+   "valid": true,
+   "problems": "",
+   "valid_after_audit": true,
+   "flagged_sentences": []
+  },
+  {
+   "type": "recurring-name",
+   "detail": "product: Little Wren",
+   "sentences": [
+    {
+     "text": "Little Wren",
+     "section": "Company and products",
+     "found": true
+    },
+    {
+     "text": "Little Wren",
+     "section": "Target market and customers",
+     "found": true
+    }
+   ],
+   "valid": true,
+   "problems": "",
+   "valid_after_audit": true,
+   "flagged_sentences": []
+  },
+  {
+   "type": "recurring-name",
+   "detail": "site: Millbrook",
+   "sentences": [
+    {
+     "text": "Millbrook",
+     "section": "Company and products",
+     "found": true
+    }
+   ],
+   "valid": false,
+   "problems": "in 1 section(s)",
+   "valid_after_audit": false,
+   "flagged_sentences": []
+  },
+  {
+   "type": "recurring-name",
+   "detail": "site: Calder Springs",
+   "sentences": [
+    {
+     "text": "Calder Springs",
+     "section": "Company and products",
+     "found": true
+    },
+    {
+     "text": "Calder Springs",
+     "section": "Strategy and growth plans",
+     "found": true
+    }
+   ],
+   "valid": true,
+   "problems": "",
+   "valid_after_audit": true,
+   "flagged_sentences": []
+  },
+  {
+   "type": "recurring-name",
+   "detail": "site: Ostley Ridge",
+   "sentences": [
+    {
+     "text": "Ostley Ridge",
+     "section": "Company and products",
+     "found": true
+    },
+    {
+     "text": "Ostley Ridge",
+     "section": "Strategy and growth plans",
+     "found": true
+    }
+   ],
+   "valid": true,
+   "problems": "",
+   "valid_after_audit": true,
+   "flagged_sentences": []
+  }
+ ]
+}

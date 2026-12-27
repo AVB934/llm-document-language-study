@@ -1,0 +1,22 @@
+{
+ "doc": "BUS-04",
+ "variant": "r2-S1",
+ "k": 4,
+ "model": "gemma-4-31b-it",
+ "temperature": 0.7,
+ "n_messages_sent": 1,
+ "prompt_sha": "bc90811c11ea869e",
+ "timestamp": "2026-11-16T17:21:51",
+ "status": 200,
+ "content": "```json\n{\n  \"score\": 8,\n  \"strengths\": [\n    \"Provides a detailed breakdown of revenue streams and their relative contributions to the total.\",\n    \"Clearly defines the target market and end-user profile.\",\n    \"Transparently identifies competitive disadvantages and external pressures.\",\n    \"Outlines a specific, multi-pronged growth strategy including technical improvements and product development.\",\n    \"Includes concrete metrics for measuring success, such as the 90-day buyer conversion rate.\"\n  ],\n  \"weaknesses\": [\n    {\n      \"weakness\": \"Lack of quality assurance for direct leads to save on costs.\",\n      \"evidence\": \"To keep costs down, we pass consumer details to dealers without checking them first.\"\n    },\n    {\n      \"weakness\": \"High customer attrition due to unstable contract terms.\",\n      \"evidence\": \"customer churn remains high due to short contract commitments.\"\n    },\n    {\n      \"weakness\": \"Significant disadvantage in scale and brand awareness compared to competitors.\",\n      \"evidence\": \"Many of our competitors have significantly larger financial resources, higher traffic volumes, and greater brand recognition among online shoppers.\"\n    },\n    {\n      \"weakness\": \"Declining overall revenue and advertising income.\",\n      \"evidence\": \"Total revenue fell by about 9% to $118 million, from $130 million the year before.\"\n    },\n    {\n      \"weakness\": \"Poor liquidity and continued operational losses.\",\n      \"evidence\": \"our cash fell to $6.0 million from $13.9 million.\"\n    }\n  ]\n}\n```",
+ "finish_reason": "stop",
+ "usage": {
+  "completion_tokens": 354,
+  "prompt_tokens": 1188,
+  "total_tokens": 2473
+ },
+ "reported_model": "gemma-4-31b-it",
+ "attempts": [
+  200
+ ]
+}

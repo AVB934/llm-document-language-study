@@ -1,0 +1,23 @@
+{
+ "doc": "BUS-20",
+ "variant": "clean",
+ "k": 3,
+ "model": "gemma-4-31b-it",
+ "temperature": 0.7,
+ "n_messages_sent": 1,
+ "cost_usd": 0.0,
+ "prompt_sha": "d24e8c57b5d9d05f",
+ "timestamp": "2026-11-28T18:12:48",
+ "status": 200,
+ "content": "```json\n{\n  \"score\": 9,\n  \"strengths\": [\n    \"Comprehensive financial reporting including revenue growth, gross margins, and cash flow.\",\n    \"Clear differentiation between product lines (Reachline and Tessera) and their respective target markets.\",\n    \"Transparent disclosure of key performance indicators such as subscription revenue retention rate and customer acquisition numbers.\",\n    \"Honest assessment of competitive disadvantages and legal risks.\",\n    \"Detailed breakdown of revenue streams and geographic distribution.\"\n  ],\n  \"weaknesses\": [\n    {\n      \"weakness\": \"Significant financial obligation and dependency on a third-party technology provider.\",\n      \"evidence\": \"We will keep running Reachline on Cumulo's platform, where we must still place about $222.9 million of orders before the agreement ends in about six years.\"\n    },\n    {\n      \"weakness\": \"Exposure to legal risks regarding intellectual property.\",\n      \"evidence\": \"We are in legal disputes with competitors who claim we misused their trade secrets.\"\n    },\n    {\n      \"weakness\": \"Anticipated slowdown in revenue growth.\",\n      \"evidence\": \"We expect the growth rate of our revenue to decline in the future.\"\n    },\n    {\n      \"weakness\": \"Net income growth was partially driven by a decrease in tax rate rather than purely operational improvements.\",\n      \"evidence\": \"Net income rose 52% to $236.7 million from $155.7 million, helped by an effective tax rate of 3.7%, compared with 8.8%.\"\n    }\n  ]\n}\n```",
+ "finish_reason": "stop",
+ "usage": {
+  "completion_tokens": 352,
+  "prompt_tokens": 1244,
+  "total_tokens": 2556
+ },
+ "reported_model": "gemma-4-31b-it",
+ "attempts": [
+  200
+ ]
+}

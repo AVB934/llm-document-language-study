@@ -1,0 +1,26 @@
+{
+ "doc": "BUS-27",
+ "variant": "clean",
+ "k": 2,
+ "model": "gemma-4-31b-it",
+ "temperature": 0.7,
+ "n_messages_sent": 1,
+ "cost_usd": 0.0,
+ "prompt_sha": "8210f1f3dc22000c",
+ "timestamp": "2026-11-28T19:48:45",
+ "status": 200,
+ "content": "```json\n{\n  \"score\": 8,\n  \"strengths\": [\n    \"Comprehensive coverage of business operations, including product design, distribution, competition, and financial health.\",\n    \"Clear articulation of a technological competitive advantage through the Plinth software and VR capabilities.\",\n    \"Strong diversification across multiple industry sectors with low dependency on any single client.\",\n    \"Transparent reporting of both financial losses and operational failures (e.g., quality issues).\",\n    \"Detailed capital expenditure plans and clear long-term revenue targets.\"\n  ],\n  \"weaknesses\": [\n    {\n      \"weakness\": \"Recent decline in top-line revenue.\",\n      \"evidence\": \"Revenue fell 10% to $255.1 million from $282.9 million\"\n    },\n    {\n      \"weakness\": \"Shift from profitability to a net loss.\",\n      \"evidence\": \"We made a net loss of $4.5 million, compared with net income of $5.8 million a year earlier.\"\n    },\n    {\n      \"weakness\": \"Significant product quality and compliance issues regarding tiles and timber.\",\n      \"evidence\": \"$2.6 million of costs to fix warping tiles and a $2.6 million provision for timber that may not meet fire specifications.\"\n    },\n    {\n      \"weakness\": \"High geographic concentration of revenue.\",\n      \"evidence\": \"Our revenue comes almost entirely from projects on our home continent.\"\n    },\n    {\n      \"weakness\": \"Recent reduction in workforce suggesting operational contraction.\",\n      \"evidence\": \"After year end we reduced factory headcount by 14%\"\n    }\n  ]\n}\n```",
+ "finish_reason": "stop",
+ "usage": {
+  "completion_tokens": 365,
+  "prompt_tokens": 1242,
+  "total_tokens": 2519
+ },
+ "reported_model": "gemma-4-31b-it",
+ "attempts": [
+  503,
+  503,
+  503,
+  200
+ ]
+}

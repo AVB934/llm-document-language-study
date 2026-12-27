@@ -1,0 +1,25 @@
+{
+ "doc": "BUS-20",
+ "variant": "clean",
+ "k": 4,
+ "model": "gemma-4-31b-it",
+ "temperature": 0.7,
+ "n_messages_sent": 1,
+ "cost_usd": 0.0,
+ "prompt_sha": "d24e8c57b5d9d05f",
+ "timestamp": "2026-11-28T18:09:59",
+ "status": 200,
+ "content": "```json\n{\n  \"score\": 8,\n  \"strengths\": [\n    \"Detailed financial transparency, including specific figures for revenue, net income, and cash reserves\",\n    \"Clear distinction between the two primary product lines (Reachline and Tessera) and their respective market roles\",\n    \"Explicit disclosure of third-party dependencies and the associated financial obligations\",\n    \"Provision of key performance indicators such as the subscription revenue retention rate and customer growth\"\n  ],\n  \"weaknesses\": [\n    {\n      \"weakness\": \"Lack of geographic specificity regarding where the company is based and where its 'other regions' are located.\",\n      \"evidence\": \"About 54% of subscription revenue comes from our home market and 46% from other regions.\"\n    },\n    {\n      \"weakness\": \"Failure to name the primary competitor, making it difficult to conduct external market research.\",\n      \"evidence\": \"Our main competitor in commercial software also builds its customer relationship application on Cumulo's platform and sells health data.\"\n    },\n    {\n      \"weakness\": \"Insufficient detail regarding the legal risks and the specific parties involved in litigation.\",\n      \"evidence\": \"We are in legal disputes with competitors who claim we misused their trade secrets.\"\n    }\n  ]\n}\n```",
+ "finish_reason": "stop",
+ "usage": {
+  "completion_tokens": 282,
+  "prompt_tokens": 1244,
+  "total_tokens": 2585
+ },
+ "reported_model": "gemma-4-31b-it",
+ "attempts": [
+  503,
+  503,
+  200
+ ]
+}

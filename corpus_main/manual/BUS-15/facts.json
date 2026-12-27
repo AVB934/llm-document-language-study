@@ -1,0 +1,220 @@
+{
+ "company": "Ridgeline Fitness: designs and markets home and commercial cardio and strength fitness equipment",
+ "business_model": "consumer",
+ "products": [
+  "Corewave (cardio, home gyms, dumbbells; main Direct brand)",
+  "Glidepath (low-impact cardio)",
+  "Pathmate connected-fitness digital platform",
+  "brand licensing"
+ ],
+ "customers": [
+  "consumers (occasional exercisers to serious athletes)",
+  "Retail: sporting goods stores, online retailers, warehouse stores, specialty dealers, bike shops, commercial gym buyers",
+  "an online retailer and a sporting goods chain each above 10% of net sales (named in the filing; not named here)"
+ ],
+ "channels": [
+  "Direct: television and online advertising, websites, call centres; consumer financing (about 54% approval)",
+  "Retail network; about half of Retail orders shipped directly from manufacturers"
+ ],
+ "locations": [
+  "Ashby Crossing: fictitious name for one of the two company-run distribution centres (the filing names their states)",
+  "outside manufacturers abroad (one main factory per product)"
+ ],
+ "ownership": "independent listed company (not stated in the text)",
+ "competitors": [
+  "Arcway Fitness and Strivelab (fictitious names for large fitness equipment makers named in the filing)",
+  "commercial machine makers",
+  "connected-fitness companies",
+  "apps, videos, classes, gyms"
+ ],
+ "market_position": "competes on quality, brand, innovation and price",
+ "strategy_items": [
+  "connected fitness, international Retail, licensing",
+  "Corewave stays the Direct brand",
+  "more Retail floor space and commercial sales",
+  "capital spending about $7.8-9.7 million (Pathmate, tooling)",
+  "R&D close to $13.9 million",
+  "about half of Retail orders shipped direct"
+ ],
+ "constraints": [
+  "cash $10.8 million; $23.3 million available under a $38.8 million credit line",
+  "cash used in operations $21.9 million"
+ ],
+ "key_figures": [
+  {
+   "name": "net sales",
+   "value": 300.0,
+   "unit": "$m"
+  },
+  {
+   "name": "net sales prior year",
+   "value": 384.9,
+   "unit": "$m"
+  },
+  {
+   "name": "sales change",
+   "value": -22.1,
+   "unit": "%"
+  },
+  {
+   "name": "Direct sales",
+   "value": 116.1,
+   "unit": "$m"
+  },
+  {
+   "name": "Direct prior year",
+   "value": 179.5,
+   "unit": "$m"
+  },
+  {
+   "name": "Retail sales",
+   "value": 181.6,
+   "unit": "$m"
+  },
+  {
+   "name": "Retail prior year",
+   "value": 202.4,
+   "unit": "$m"
+  },
+  {
+   "name": "sales mix Retail / Direct / royalties",
+   "value": "60 / 39 / 1",
+   "unit": "%",
+   "note": "DERIVED: segment sales from the filing's stated falls (Direct -$65.3m = -35.3%, Retail -$21.5m = -10.3%); royalties = total - Direct - Retail"
+  },
+  {
+   "name": "gross profit",
+   "value": 107.3,
+   "unit": "$m"
+  },
+  {
+   "name": "gross profit prior year",
+   "value": 176.2,
+   "unit": "$m"
+  },
+  {
+   "name": "gross margin",
+   "value": 35.8,
+   "unit": "%"
+  },
+  {
+   "name": "gross margin prior year",
+   "value": 45.8,
+   "unit": "%"
+  },
+  {
+   "name": "operating expenses",
+   "value": 204.8,
+   "unit": "$m"
+  },
+  {
+   "name": "operating expenses prior year",
+   "value": 156.2,
+   "unit": "$m"
+  },
+  {
+   "name": "impairment",
+   "value": 69.8,
+   "unit": "$m"
+  },
+  {
+   "name": "operating loss",
+   "value": 97.5,
+   "unit": "$m"
+  },
+  {
+   "name": "operating income prior year",
+   "value": 20.0,
+   "unit": "$m"
+  },
+  {
+   "name": "net loss",
+   "value": 90.0,
+   "unit": "$m"
+  },
+  {
+   "name": "net income prior year",
+   "value": 14.3,
+   "unit": "$m"
+  },
+  {
+   "name": "cash used in operations",
+   "value": 21.9,
+   "unit": "$m"
+  },
+  {
+   "name": "operating cash prior year",
+   "value": 20.7,
+   "unit": "$m"
+  },
+  {
+   "name": "inventories",
+   "value": 53.2,
+   "unit": "$m"
+  },
+  {
+   "name": "inventories prior year",
+   "value": 66.4,
+   "unit": "$m"
+  },
+  {
+   "name": "capital spending",
+   "value": 8.7,
+   "unit": "$m"
+  },
+  {
+   "name": "cash",
+   "value": 10.8,
+   "unit": "$m"
+  },
+  {
+   "name": "credit line",
+   "value": 38.8,
+   "unit": "$m"
+  },
+  {
+   "name": "credit available",
+   "value": 23.3,
+   "unit": "$m"
+  },
+  {
+   "name": "planned capital spending",
+   "value": "7.8-9.7",
+   "unit": "$m"
+  },
+  {
+   "name": "R&D",
+   "value": 13.9,
+   "unit": "$m"
+  },
+  {
+   "name": "cardio share",
+   "value": 77,
+   "unit": "%"
+  },
+  {
+   "name": "financing approval",
+   "value": 54,
+   "unit": "%"
+  }
+ ],
+ "names": [
+  {
+   "name": "Corewave",
+   "kind": "product"
+  },
+  {
+   "name": "Pathmate",
+   "kind": "product line"
+  },
+  {
+   "name": "Glidepath",
+   "kind": "brand"
+  },
+  {
+   "name": "Ashby Crossing",
+   "kind": "site"
+  }
+ ],
+ "source_changes": "figures moved by about 3% from the filing and kept consistent; all names are fictitious"
+}

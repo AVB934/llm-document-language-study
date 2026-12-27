@@ -1,0 +1,206 @@
+{
+ "doc_id": "BUS-08",
+ "writer": "claude-opus-5-5 (Claude Code research session)",
+ "saved_at": "2026-11-28T20:17:45",
+ "facts": {
+  "company": "Corrin Geosystems: designs and makes seismic instruments (sold and rented), plus industrial, imaging and security sensing products",
+  "business_model": "b2b",
+  "products": [
+   "traditional seismic products (geophones, hydrophones, cables, connectors)",
+   "TerraNode cable-free land recorders; TerraNode C new land model",
+   "SeaNode ocean-bottom recorders",
+   "rental fleet: about 32,000 SeaNode stations and about 86,000 land channels",
+   "industrial products (water meter parts, vibration sensors), imaging equipment for printers, ground sensors for border security"
+  ],
+  "customers": [
+   "seismic contractors (main)",
+   "oil and gas producers with their own crews",
+   "manufacturers, research institutes, distributors (industrial)",
+   "government agencies (security)",
+   "Kestrel Marine Surveys and a sister company: about 26% of revenue (fictitious name for the filing's unnamed marine customer)",
+   "another contractor: about 20%",
+   "a customer that bought about 5,000 TerraNode C stations; a customer that ordered about 31,000 (unnamed in the filing)"
+  ],
+  "channels": [
+   "direct sale and rental from own fleet"
+  ],
+  "locations": [
+   "Bramfield plant: SeaNode and most seismic production, most engineers",
+   "a plant abroad with about 31% of the roughly 810 employees"
+  ],
+  "ownership": "independent listed company (not stated in the text)",
+  "competitors": [
+   "Valdane Instruments and Torvik Sensing (traditional and land wireless)",
+   "low-cost manufacturers abroad",
+   "Halcyon Subsea and Nordvik Nodes (ocean-bottom)",
+   "two equipment rental firms",
+   "large defence contractors (security)"
+  ],
+  "market_position": "sells on price, field record, durability and support; contractors tend to standardise on one supplier",
+  "strategy_items": [
+   "keep SeaNode production at Bramfield",
+   "invest about $6.2 million in the rental fleet next year",
+   "spend up to $5.2 million on property, plant and equipment",
+   "avoid long-term debt; use the $31 million credit agreement only for short-term needs",
+   "deliver the 31,000-station TerraNode C order",
+   "grow industrial products"
+  ],
+  "constraints": [
+   "cash and short-term investments $19.5 million",
+   "operating cash flow $5.8 million",
+   "$27.8 million available under the credit agreement, nothing drawn"
+  ],
+  "key_figures": [
+   {
+    "name": "revenue",
+    "value": 98.8,
+    "unit": "$m"
+   },
+   {
+    "name": "revenue prior year",
+    "value": 78.1,
+    "unit": "$m"
+   },
+   {
+    "name": "revenue change",
+    "value": 26.5,
+    "unit": "%"
+   },
+   {
+    "name": "gross profit",
+    "value": 32.3,
+    "unit": "$m"
+   },
+   {
+    "name": "gross profit prior year",
+    "value": 11.3,
+    "unit": "$m"
+   },
+   {
+    "name": "gross margin",
+    "value": 32.7,
+    "unit": "%"
+   },
+   {
+    "name": "gross margin prior year",
+    "value": 14.5,
+    "unit": "%"
+   },
+   {
+    "name": "operating expenses",
+    "value": 38.5,
+    "unit": "$m"
+   },
+   {
+    "name": "operating expenses prior year",
+    "value": 32.7,
+    "unit": "$m"
+   },
+   {
+    "name": "operating loss",
+    "value": 6.2,
+    "unit": "$m"
+   },
+   {
+    "name": "operating loss prior year",
+    "value": 21.4,
+    "unit": "$m"
+   },
+   {
+    "name": "gain on building sale",
+    "value": 7.2,
+    "unit": "$m"
+   },
+   {
+    "name": "net loss",
+    "value": 0.1,
+    "unit": "$m"
+   },
+   {
+    "name": "net loss prior year",
+    "value": 19.8,
+    "unit": "$m"
+   },
+   {
+    "name": "operating cash flow",
+    "value": 5.8,
+    "unit": "$m"
+   },
+   {
+    "name": "operating cash used prior year",
+    "value": 10.7,
+    "unit": "$m"
+   },
+   {
+    "name": "rental equipment investment",
+    "value": 35.1,
+    "unit": "$m"
+   },
+   {
+    "name": "receivable from Kestrel Marine Surveys",
+    "value": 8.8,
+    "unit": "$m"
+   },
+   {
+    "name": "credit agreement limit",
+    "value": 31,
+    "unit": "$m"
+   },
+   {
+    "name": "credit available",
+    "value": 27.8,
+    "unit": "$m"
+   },
+   {
+    "name": "cash and short-term investments",
+    "value": 19.5,
+    "unit": "$m"
+   },
+   {
+    "name": "revenue mix oil and gas / industrial / imaging and security",
+    "value": "70 / 15 / 15",
+    "unit": "%",
+    "note": "derived from the filing's segment growth figures"
+   },
+   {
+    "name": "planned fleet investment",
+    "value": 6.2,
+    "unit": "$m"
+   },
+   {
+    "name": "planned property spending (maximum)",
+    "value": 5.2,
+    "unit": "$m"
+   },
+   {
+    "name": "employees",
+    "value": 810,
+    "unit": "people"
+   },
+   {
+    "name": "share of employees abroad",
+    "value": 31,
+    "unit": "%"
+   }
+  ],
+  "names": [
+   {
+    "name": "SeaNode",
+    "kind": "product"
+   },
+   {
+    "name": "TerraNode",
+    "kind": "product"
+   },
+   {
+    "name": "Bramfield",
+    "kind": "site"
+   },
+   {
+    "name": "Kestrel Marine Surveys",
+    "kind": "customer"
+   }
+  ],
+  "source_changes": "figures moved by about 3% from the filing and kept consistent; all names, places, competitors and customers are fictitious"
+ }
+}

@@ -1,0 +1,80 @@
+[
+ {
+  "type": "distant-conflict",
+  "fact": "sales force, brokers and distribution partners",
+  "sentences": [
+   "In most markets we sell through our own sales force, third-party brokers and distribution partners.",
+   "We will keep selling through our own sales force and brokers, while giving retailers clearer priority."
+  ]
+ },
+ {
+  "type": "distant-conflict",
+  "fact": "non-core businesses being sold (discontinued operations)",
+  "sentences": [
+   "We have agreed to sell our international biscuits business and other operations abroad, and we have sold our fresh foods businesses, so that we can focus on the two core segments.",
+   "The businesses being sold are reported as discontinued operations, which made a loss after impairment charges on the fresh foods businesses."
+  ]
+ },
+ {
+  "type": "distant-conflict",
+  "fact": "snacks delivered to stores by independent distributors",
+  "sentences": [
+   "Many of our snacks are delivered directly to stores by independent contractor distributors.",
+   "Independent distributors will keep delivering our snacks directly to stores."
+  ]
+ },
+ {
+  "type": "local-contradiction",
+  "topic": "competitors",
+  "sentences": [
+   "We also compete with private label products, which usually sell at lower prices than branded goods.",
+   "Competitors sell through traditional retailers and online, and all of them compete for retailer merchandising support and consumer spending.",
+   "We compete mainly on brand recognition, taste, nutritional value, price, promotion, innovation, shelf space and customer service."
+  ]
+ },
+ {
+  "type": "local-contradiction",
+  "topic": "Meals and Beverages segment",
+  "sentences": [
+   "Our Meals and Beverages segment sells Hearthpot condensed and ready-to-serve soups, broths and stocks.",
+   "It also sells pasta and dinner sauces, gravies, beans, canned poultry, baby food and vegetable juices.",
+   "The segment serves retail and foodservice customers in Selvany and Kelland."
+  ]
+ },
+ {
+  "type": "conclusion",
+  "claim": "We expect retailer consolidation to keep creating large, sophisticated customers with greater bargaining power.",
+  "evidence": [
+   "Our five largest customers took 43% of net sales, compared with 46% a year earlier."
+  ]
+ },
+ {
+  "type": "conclusion",
+  "claim": "We expect to give more focus to growing our snacks business.",
+  "evidence": [
+   "Snacks operating earnings rose 34% in the year, while Meals and Beverages operating earnings fell 9%."
+  ]
+ },
+ {
+  "type": "conclusion",
+  "claim": "We expect annual savings to reach about $875.5 million within three years once all phases are complete.",
+  "evidence": [
+   "Our cost programmes are expected to save $731 million before tax in the coming year."
+  ]
+ },
+ {
+  "type": "plan-constraint",
+  "plan": "We plan to use the net proceeds from pending sales, including about $2.27 billion for the international biscuits business, to reduce debt.",
+  "constraint": "Borrowings due within one year were $1.651 billion at year end."
+ },
+ {
+  "type": "plan-constraint",
+  "plan": "We plan to spend about $360.5 million on capital projects in the coming year, including a new snack production line.",
+  "constraint": "Operating cash flow rose to $1.44 billion from $1.344 billion."
+ },
+ {
+  "type": "plan-constraint",
+  "plan": "The programmes identified so far will need about $556 million to $608 million of cash spending.",
+  "constraint": "We paid dividends of $435.7 million in the year."
+ }
+]

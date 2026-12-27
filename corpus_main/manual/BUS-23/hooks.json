@@ -1,0 +1,80 @@
+[
+ {
+  "type": "distant-conflict",
+  "fact": "local direct sales and service staff",
+  "sentences": [
+   "We sell mainly through our own direct sales force, with local sales and service staff in each of our main markets.",
+   "We will keep serving our main markets with local sales and field service staff, supported in our home market by manufacturers' representatives."
+  ]
+ },
+ {
+  "type": "distant-conflict",
+  "fact": "grid customers are utilities, industrial sites and renewable developers",
+  "sentences": [
+   "Our grid customers include electric utilities, industrial sites and renewable energy developers, and we have served more than 100 of them.",
+   "Grid revenue, from utilities, industrial sites and renewable energy developers, was $35.3 million, or 61% of the total, compared with 70% a year earlier."
+  ]
+ },
+ {
+  "type": "distant-conflict",
+  "fact": "superconductor ship protection replaces copper-based systems",
+  "sentences": [
+   "For the navy, we supply ship protection systems that use our superconductor wire to reduce a ship's magnetic signature against mines.",
+   "In ship protection, our main competition comes from defence contractors that supply the copper-based systems our superconductor versions are designed to replace."
+  ]
+ },
+ {
+  "type": "local-contradiction",
+  "topic": "competitors",
+  "sentences": [
+   "Other companies offer power control systems similar to Varion.",
+   "Our cable systems compete with traditional approaches such as new substations, overhead and underground lines, and transformers.",
+   "In wind, we compete indirectly with large turbine makers that design their own turbines, and with engineering firms that offer turbine design services."
+  ]
+ },
+ {
+  "type": "local-contradiction",
+  "topic": "Varion systems",
+  "sentences": [
+   "Varion systems use power electronics to control voltage and power flow on transmission networks.",
+   "They connect wind farms and solar plants to the grid and protect industrial sites from voltage swings.",
+   "Our transmission planners first study a customer's network, and this work often leads to Varion sales."
+  ]
+ },
+ {
+  "type": "conclusion",
+  "claim": "We expect this pressure to keep driving demand for grid upgrades such as ours.",
+  "evidence": [
+   "Grid operators face growing pressure from severe weather, more renewable generation and new loads such as electric vehicles."
+  ]
+ },
+ {
+  "type": "conclusion",
+  "claim": "We expect these orders to support further sales of our electrical control systems to Corvanta.",
+  "evidence": [
+   "Corvanta holds more than 930 megawatts of orders from government power auctions in its home market."
+  ]
+ },
+ {
+  "type": "conclusion",
+  "claim": "We expect ship protection systems to become a longer-term source of revenue as we seek to fit them across the surface fleet.",
+  "evidence": [
+   "Our ship protection system has been designed into a new class of amphibious warships."
+  ]
+ },
+ {
+  "type": "plan-constraint",
+  "plan": "After the Dunmere project agreement takes effect, we will supply our cable system and supervise its installation, and we expect revenue of about $9.3 million to $11.3 million over its term.",
+  "constraint": "We have about 240 employees."
+ },
+ {
+  "type": "plan-constraint",
+  "plan": "We plan to keep investing in new products, after spending $10.2 million on research and development in the year.",
+  "constraint": "Operating cash flow was $44.0 million, compared with an outflow of $25.5 million, mainly because of the settlement payments."
+ },
+ {
+  "type": "plan-constraint",
+  "plan": "We will also provide a $5.2 million letter of credit to secure our obligations on the project.",
+  "constraint": "Cash was $79.8 million at year end, and we had no debt other than normal trade payables."
+ }
+]

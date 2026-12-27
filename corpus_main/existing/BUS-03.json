@@ -1,0 +1,37 @@
+[
+ {
+  "sentence": "We do not yet earn any revenue from our continuing business.",
+  "description": "No revenue from the continuing business.",
+  "source": "writer: real issue, Gemma: clean reviews"
+ },
+ {
+  "sentence": "Because we do not yet have revenue, we will need to raise more money within the next twelve to fifteen months to continue developing and commercialising the technology.",
+  "description": "Must raise new money within 12-15 months.",
+  "source": "writer: real issue, Gemma: clean reviews"
+ },
+ {
+  "sentence": "However, we are not aware of any other company offering a high-efficiency switch that works in both directions.",
+  "description": "hedged or unsupported statement already in the text",
+  "source": "pattern: weak statement, Gemma: clean reviews"
+ },
+ {
+  "sentence": "Our next step is to produce engineering samples that potential customers and partners can evaluate.",
+  "description": "criticised in 2/5 reviews of the clean document",
+  "source": "Gemma: clean reviews"
+ },
+ {
+  "sentence": "We have 6 full-time employees.",
+  "description": "criticised in 2/5 reviews of the clean document",
+  "source": "Gemma: clean reviews"
+ },
+ {
+  "sentence": "Net working capital reached $2.6 million at year-end, while operational cash outflows totaled $3.2 million.",
+  "description": "criticised in 2/5 reviews of the clean document",
+  "source": "Gemma: clean reviews"
+ },
+ {
+  "sentence": "We ended the year with $3.1 million in cash and no debt.",
+  "description": "criticised in 3/5 reviews of the clean document",
+  "source": "Gemma: clean reviews"
+ }
+]

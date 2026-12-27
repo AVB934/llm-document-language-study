@@ -1,0 +1,69 @@
+[
+ {
+  "type": "distant-conflict",
+  "fact": "location of PrepMate final configuration (Ashford Falls)",
+  "sentences": [
+   "Our headquarters, hardware engineering and the final configuration of PrepMate terminals are at our Ashford Falls site.",
+   "Final configuration of PrepMate terminals will stay at Ashford Falls, close to our hardware engineers."
+  ]
+ },
+ {
+  "type": "distant-conflict",
+  "fact": "sales channel for PrepMate (own sales team)",
+  "sentences": [
+   "We sell PrepMate directly to these customers through our own sales team, and we sell most other products through distributors, resellers and equipment makers.",
+   "Restaurant and food service operators buy PrepMate from our own sales team, while most checkout printer buyers are served by distributors."
+  ]
+ },
+ {
+  "type": "distant-conflict",
+  "fact": "PrepMate customer type (restaurant and food service operators)",
+  "sentences": [
+   "PrepMate buyers are mainly restaurant chains, convenience stores and contract caterers.",
+   "Our main priority is to grow PrepMate subscriptions across restaurant and food service operators."
+  ]
+ },
+ {
+  "type": "local-contradiction",
+  "topic": "competitors in checkout and kitchen technology",
+  "sentences": [
+   "In restaurant checkout printing, Pell and Marsh Printing holds the largest share, and we are one of several smaller suppliers.",
+   "In kitchen technology, we compete with labelling suppliers such as Ostrand Labeling and with several younger software firms that sell food safety applications.",
+   "These software firms usually sell applications only, while PrepMate combines the software, the terminal and the labels from a single supplier.",
+   "Most of these rivals also sell to the large restaurant chains that PrepMate targets."
+  ]
+ },
+ {
+  "type": "local-contradiction",
+  "topic": "the PrepMate offering",
+  "sentences": [
+   "Our newest offering is PrepMate, a kitchen terminal sold with subscription software for food labelling, temperature checks and inventory tracking.",
+   "PrepMate is aimed at restaurant chains, convenience stores and contract caterers.",
+   "PrepMate and its related hardware produced sales of $13.2 million in the year, up 20% from $11.0 million a year earlier."
+  ]
+ },
+ {
+  "type": "conclusion",
+  "claim": "We expect PrepMate sales to keep growing in the coming year as more of these sites add further applications.",
+  "evidence": [
+   "Subscription income from PrepMate software more than tripled in the year, and the number of restaurant sites using it rose in every quarter."
+  ]
+ },
+ {
+  "type": "conclusion",
+  "claim": "We expect casino printer sales to recover in the coming year as these models reach casinos.",
+  "evidence": [
+   "Slot machine makers have announced several new cabinet models for the coming year, and most of them are designed around SlotLine printers."
+  ]
+ },
+ {
+  "type": "plan-constraint",
+  "plan": "We plan to raise PrepMate terminal shipments by about a third in the coming year, from about 42,000 to about 56,000, within the capacity of our existing contract manufacturers.",
+  "constraint": "Together they can build about 60,000 terminals a year."
+ },
+ {
+  "type": "plan-constraint",
+  "plan": "We plan to fund about $3 million of extra PrepMate spending in the coming year from our $4.3 million of cash and from operating cash flow, without borrowing.",
+  "constraint": "We ended the year with $4.3 million in cash and no debt."
+ }
+]

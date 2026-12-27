@@ -1,0 +1,13 @@
+PASS fake problem_counts runs (sealed mode; only open fake practice replies)
+PASS Gemini: n 2, problems 3.5 (SD 2.12), matched 1.5, unmatched 2.0 (SD 0.0), unmatched vs L2 2.5
+PASS matched vs unmatched: a problem linked at L1 only counts as matched (main) but unmatched in the L2-only column
+PASS Nemotron: n 1, problems 4, SD blank (n 1), unmatched 0, L2-only 0
+PASS Muse: two flaws on the same problem count once -> unmatched 9 of 10
+PASS all 3: problems 5.25, unmatched 3.25 (SD of [2,2,0,9]), L2-only 3.5, totals 21 / 13
+PASS Gemini+Nemotron: problems 3.67, unmatched 1.33, L2-only 1.67 (Muse excluded)
+PASS output files written
+PASS problem_no above n_problems -> STOP, nothing written
+PASS SEALED: a test reply in the join file -> STOP, nothing written
+PASS python -I problem_counts.py --help starts
+
+11/11 passed

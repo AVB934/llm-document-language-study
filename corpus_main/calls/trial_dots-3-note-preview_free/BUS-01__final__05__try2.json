@@ -1,0 +1,41 @@
+{
+ "doc": "BUS-01",
+ "k": 5,
+ "round": 2,
+ "model": "dots-studio/dots-3-note-preview:free",
+ "temperature": 0.7,
+ "max_tokens": 4000,
+ "prompt_sha": "d2580e232ad1174d",
+ "timestamp": "2026-11-17T08:30:59",
+ "status": 200,
+ "content": "{\"score\": 7, \"strengths\": [\"Strong financial performance with sales growth of 28% and a net profit of $280,000.\", \"Diversified customer base with over 600 wholesale accounts and no single account exceeding 15% of sales.\", \"Direct sourcing from small-scale farmer cooperatives in more than ten countries, supporting ethical practices.\", \"B Corporation certification emphasizing commitment to social and environmental values.\", \"Plans for expansion, including installing a second roaster to increase capacity by 40%.\", \"Improved gross margin to 45% and reduced operating expenses as a share of sales from 44% to 38%.\", \"Healthy cash position with $420,000 in year-end cash and steady repayment of long-term equipment loans.\"], \"weaknesses\": [{\"weakness\": \"High reliance on wholesale customers, making the business vulnerable to changes in wholesale demand.\", \"evidence\": \"Most of our revenue (about 92%) comes from wholesale customers\"}, {\"weakness\": \"Recent growth was significantly driven by a single customer's temporary situation, which may not be sustainable.\", \"evidence\": \"Most of this growth came from a single wholesale customer whose own roasting facility was temporarily out of action\"}, {\"weakness\": \"Inconsistent reporting of staff numbers in the document, leading to uncertainty about actual staff size.\", \"evidence\": \"employ around 25 full-time staff\"}, {\"weakness\": \"Intense competition from larger companies with greater financial and marketing resources.\", \"evidence\": \"Many competitors have far greater financial and marketing resources than we do\"}, {\"weakness\": \"Risk of losing shelf space in supermarkets due to frequent reviews by buyers.\", \"evidence\": \"Supermarket buyers review their coffee ranges once or twice a year, so shelf space can be lost at short notice\"}, {\"weakness\": \"Exposure to volatile green coffee prices, which can impact costs and profitability.\", \"evidence\": \"Green coffee prices are likely to stay volatile\"}, {\"weakness\": \"Seasonal sales pattern, with stronger performance in the second half of the year, leading to uneven revenue flow.\", \"evidence\": \"Sales are seasonal, and the second half of the year is usually stronger than the first\"}]}",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 1199,
+  "completion_tokens": 3814,
+  "total_tokens": 5013,
+  "cost": 0,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0,
+   "upstream_inference_prompt_cost": 0,
+   "upstream_inference_completions_cost": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 3830,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "reported_model": "dots-studio/dots-3-note-preview:free",
+ "attempts": [
+  200
+ ],
+ "outcome": "ok"
+}

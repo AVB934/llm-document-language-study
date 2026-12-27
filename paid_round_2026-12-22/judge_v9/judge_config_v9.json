@@ -1,0 +1,49 @@
+{
+  "_about": "Settings for run_judge_v9.py: paid judge zai-glm-5-3-flash on Mistral's own API. Written 2026-12-26. Judge instructions, scoring rule, builder, validator, flaws and the 480 blind replies are the ones pinned in judge_config_v8.json (read through run_judge_v8.py, unchanged).",
+  "model": "zai-glm-5-3-flash",
+  "url": "https://api.mistral.ai/v1/chat/completions",
+  "request": {
+    "temperature": 0,
+    "response_format": {
+      "type": "json_object"
+    },
+    "reasoning_effort": "high",
+    "max_tokens": 65536
+  },
+  "price_units": {
+    "_note": "1 unit = 0.00000001 dollar (1e-8). $0.15 per million input tokens = 15 units a token, $0.50 per million output tokens = 50. Cached input is charged at the full input price.",
+    "input_per_token": 15,
+    "output_per_token": 50
+  },
+  "cap_units": 200000000,
+  "per_minute": 18,
+  "request_timeout_seconds": 1800,
+  "retry_pause_seconds": 20,
+  "stop_after_failed_in_a_row": 3,
+  "files": {
+    "run_judge_v8": {
+      "path": "../judge/run_judge_v8.py",
+      "sha256": "534be11395b052cac0adcd982a01d94ea3b4440c944542535a6afff3054ff348"
+    },
+    "judge_config_v8": {
+      "path": "../judge/judge_config_v8.json",
+      "sha256": "da57ecc90a5bce0522630f9d33c465b6e86c4fb88d1640ec446e5e9ea0912fd4"
+    },
+    "messages_480": {
+      "path": "../judge/judge_run1/dryrun/messages.jsonl",
+      "sha256": "863a8b2d41b7de8f6e59affa421bcde8ede054905537db7971fc9a545999475f"
+    },
+    "messages_pilot5": {
+      "path": "../../judge_2026-12-17/judge_pilot_run1/dryrun/messages.jsonl",
+      "sha256": "d862eedfb7ecb812ca3a2b35fc2cc9556d8e06bcd7dd29a7576488224de0a963"
+    },
+    "check10_pick": {
+      "path": "../../judge_2026-12-17/handcheck_pick_2026-12-19.csv",
+      "sha256": "0c8162d8d1437a01796b704996a77e86fc4177c8a2a9af0ee3508d39a088d21e"
+    },
+    "mistral_check": {
+      "path": "../../mistral_check_2026-12-21/mistral_check.py",
+      "sha256": "570339bf293b0a5aa60e9b96984709168f002a3e32437db03c9c4276d7d2972f"
+    }
+  }
+}

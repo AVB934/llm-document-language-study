@@ -1,0 +1,192 @@
+{
+ "company": "Merrow Foods: branded food and beverage maker (Meals and Beverages; Snacks), selling non-core businesses",
+ "business_model": "b2b",
+ "products": [
+  "Hearthpot: fictitious name for the filing's flagship soup brand (condensed and ready-to-serve soups, broths)",
+  "sauces, gravies, beans, canned poultry, baby food, vegetable juices",
+  "cookies, crackers, bakery, pretzels, chips, popcorn, nuts",
+  "Corran Snacks: fictitious name for the filing's acquired snack company (Snyder's-Lance)"
+ ],
+ "customers": [
+  "retailers of all kinds; five largest 43% of net sales (46% prior)",
+  "Halcott Stores: fictitious name for the filing's named largest customer Wal-Mart (about 20%; 22% prior)",
+  "second-largest customer about 9% (Kroger in the filing, not named)"
+ ],
+ "channels": [
+  "own sales force, brokers, distribution partners",
+  "independent contractor distributors (direct store delivery) for snacks"
+ ],
+ "locations": [
+  "Selvany: fictitious name for the home country (the filing's U.S.)",
+  "Kelland: fictitious name for the filing's Canada (main market abroad; about 8% of sales outside the home country)"
+ ],
+ "ownership": "independent listed company (not stated in the text)",
+ "competitors": [
+  "branded food and beverage makers; private label (none named in the filing)"
+ ],
+ "market_position": "established brands; customer concentration",
+ "strategy_items": [
+  "focus on two core segments",
+  "more focus on snacks",
+  "invest in Hearthpot soups",
+  "prioritise retailers",
+  "sale proceeds (about $2.27 billion international) to reduce debt",
+  "capex about $360.5 million",
+  "cost savings $731 million next year, $875.5 million within three years"
+ ],
+ "constraints": [
+  "borrowings due within one year $1.651 billion",
+  "operating cash flow $1.44 billion",
+  "dividends paid $435.7 million"
+ ],
+ "key_figures": [
+  {
+   "name": "net sales",
+   "value": 8.35,
+   "unit": "$bn",
+   "note": "filing 8.107, moved by 3%"
+  },
+  {
+   "name": "net sales prior year",
+   "value": 6.807,
+   "unit": "$bn",
+   "note": "DERIVED: filing gross profit 2019 = 8,107 x 33.2% = 2,691.5; less the stated increase 319 = 2,372.5; / 35.9% = 6,609; moved by 3% = 6,807 (the filing's text gives no prior-year sales total)"
+  },
+  {
+   "name": "net sales change",
+   "value": 23,
+   "unit": "%"
+  },
+  {
+   "name": "snacks growth",
+   "value": "64 (61 points from acquisition)",
+   "unit": "%"
+  },
+  {
+   "name": "gross margin",
+   "value": "33.2 (35.9 prior)",
+   "unit": "%"
+  },
+  {
+   "name": "marketing and selling",
+   "value": "10.4% of sales (11.0%), +16%",
+   "unit": "",
+   "note": "filing figures; check 10.4% x 8.35 / (11.0% x 6.807) = +16.0%"
+  },
+  {
+   "name": "administrative",
+   "value": "7.5% of sales (8.5%), +8%",
+   "unit": "",
+   "note": "filing figures; check 7.5% x 8.35 / (8.5% x 6.807) = +8.2%"
+  },
+  {
+   "name": "interest expense",
+   "value": "366.7 (188.5 prior)",
+   "unit": "$m"
+  },
+  {
+   "name": "earnings from continuing operations",
+   "value": "488.2 (745.7 prior)",
+   "unit": "$m",
+   "note": "filing 474 (724), moved by 3%"
+  },
+  {
+   "name": "effective tax rate",
+   "value": "24.2 (12.8 prior)",
+   "unit": "%"
+  },
+  {
+   "name": "operating cash flow",
+   "value": "1.44 (1.344 prior)",
+   "unit": "$bn"
+  },
+  {
+   "name": "borrowings due within one year",
+   "value": 1.651,
+   "unit": "$bn"
+  },
+  {
+   "name": "dividends paid",
+   "value": 435.7,
+   "unit": "$m"
+  },
+  {
+   "name": "capex plan",
+   "value": 360.5,
+   "unit": "$m",
+   "note": "filing about 350, moved by 3%"
+  },
+  {
+   "name": "international sale price",
+   "value": 2.27,
+   "unit": "$bn",
+   "note": "filing 2.2, moved by 3%"
+  },
+  {
+   "name": "savings next year",
+   "value": 731,
+   "unit": "$m",
+   "note": "filing 710, moved by 3%"
+  },
+  {
+   "name": "savings target",
+   "value": 875.5,
+   "unit": "$m",
+   "note": "filing 850 by end of 2022, moved by 3%"
+  },
+  {
+   "name": "cash cost of programmes",
+   "value": "556-608",
+   "unit": "$m",
+   "note": "filing 540-590, moved by 3%"
+  },
+  {
+   "name": "segment operating earnings",
+   "value": "Snacks +34, Meals and Beverages -9",
+   "unit": "%"
+  },
+  {
+   "name": "customer shares",
+   "value": "20 / 9; top five 43",
+   "unit": "%"
+  },
+  {
+   "name": "sales outside home country",
+   "value": 8,
+   "unit": "%"
+  },
+  {
+   "name": "employees",
+   "value": "19,570 incl. 4,330",
+   "unit": "people",
+   "note": "filing 19,000 incl. 4,200, moved by 3%"
+  },
+  {
+   "name": "trademarks",
+   "value": 3700,
+   "unit": "registrations",
+   "note": "filing over 3,600, moved by 3%"
+  },
+  {
+   "name": "history",
+   "value": 150,
+   "unit": "years",
+   "note": "filing heritage back to 1869"
+  }
+ ],
+ "names": [
+  {
+   "name": "Hearthpot",
+   "kind": "product"
+  },
+  {
+   "name": "Kelland",
+   "kind": "place"
+  },
+  {
+   "name": "Halcott Stores",
+   "kind": "customer"
+  }
+ ],
+ "source_changes": "money figures and counts moved by about 3% and kept consistent; shares, margins and rates kept; all names and places fictitious; no year-end cash in the filing's text"
+}

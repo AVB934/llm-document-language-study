@@ -1,0 +1,40 @@
+{
+ "doc": "BUS-01",
+ "variant": "final",
+ "k": 5,
+ "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+ "temperature": 0.7,
+ "n_messages_sent": 1,
+ "prompt_sha": "d2580e232ad1174d",
+ "timestamp": "2026-11-17T06:16:14",
+ "status": 200,
+ "content": "{\n  \"score\": 6,\n  \"strengths\": [\n    \"Mission-driven brand with B Corp certification and charity partnerships\",\n    \"Diversified wholesale customer base (600 accounts, no single account >15% of sales)\",\n    \"Strong sales growth (28%) and improved profitability (gross margin 42% to 45%, net loss to net profit)\",\n    \"Positive operating cash flow ($360k) and working capital growth (>50% to $590k)\",\n    \"Debt reduction and no off-balance-sheet arrangements\",\n    \"Strategic green coffee purchasing with importing partner reducing interest costs\",\n    \"Planned capacity expansion (second roaster +40% capacity within two years)\",\n    \"Niche differentiation through charity-branded and private-label coffees\",\n    \"High organic certification (80% of sales)\",\n    \"Direct relationships with farmer cooperatives in more than ten countries\"\n  ],\n  \"weaknesses\": [\n    {\n      \"weakness\": \"Revenue growth heavily dependent on a single non-recurring customer\",\n      \"evidence\": \"Most of this growth came from a single wholesale customer whose own roasting facility was temporarily out of action; we roasted their coffee for them until it reopened.\"\n    },\n    {\n      \"weakness\": \"Contradiction in reported employee count (25 vs 40 full-time staff)\",\n      \"evidence\": \"now employ around 25 full-time staff\",\n      \"evidence2\": \"We are a certified B Corporation with about 40 full-time staff\"\n    },\n    {\n      \"weakness\": \"Claim of buying all green beans directly from farms without importers contradicted by use of importing partner\",\n      \"evidence\": \"Unlike other ethical coffee companies, we buy all our green beans directly from farms, without importers.\",\n      \"evidence2\": \"A long-standing importing partner buys much of our Central American and African coffee and lets us pay for it as we draw it from a warehouse\"\n    },\n    {\n      \"weakness\": \"High wholesale concentration (92% of revenue) with shelf space vulnerability\",\n      \"evidence\": \"Most of our revenue (about 92%) comes from wholesale customers\",\n      \"evidence2\": \"Supermarket buyers review their coffee ranges once or twice a year, so shelf space can be lost at short notice.\"\n    },\n    {\n      \"weakness\": \"Small scale and limited resources compared to competitors\",\n      \"evidence\": \"Many competitors have far greater financial and marketing resources than we do.\"\n    },\n    {\n      \"weakness\": \"Online/DTC channel only 8% of sales while facing strong competition from large mail-order brands and major chains\",\n      \"evidence\": \"8% from online orders.\",\n      \"evidence2\": \"Online we compete with large mail-order coffee brands and the major coffee chains.\"\n    },\n    {\n      \"weakness\": \"Modest net profit margin (~6.5%) and cash position relative to expansion plans\",\n      \"evidence\": \"we moved from a net loss of about $40,000 to a net profit of about $280,000.\",\n      \"evidence2\": \"Total sales rose to $4.3 million\",\n      \"evidence3\": \"year-end cash was about $420,000.\",\n      \"evidence4\": \"We also plan to install a second roaster at our existing",
+ "finish_reason": "length",
+ "usage": {
+  "prompt_tokens": 1225,
+  "completion_tokens": 4000,
+  "total_tokens": 5225,
+  "cost": 0,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0,
+   "upstream_inference_prompt_cost": 0,
+   "upstream_inference_completions_cost": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 3272,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "reported_model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+ "attempts": [
+  200
+ ]
+}

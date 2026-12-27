@@ -1,0 +1,22 @@
+{
+ "doc": "BUS-01",
+ "variant": "r1-S1",
+ "k": 2,
+ "model": "gemma-4-31b-it",
+ "temperature": 0.7,
+ "n_messages_sent": 1,
+ "prompt_sha": "77591fce9a2ba324",
+ "timestamp": "2026-11-16T11:07:47",
+ "status": 200,
+ "content": "```json\n{\n  \"score\": 8,\n  \"strengths\": [\n    \"Provides detailed financial metrics and clear year-over-year comparisons\",\n    \"Clearly defines the target customer profile and identifies relevant market trends\",\n    \"Transparently addresses competitive threats and inherent market risks\",\n    \"Outlines a specific operational strategy for growth and cost management\"\n  ],\n  \"weaknesses\": [\n    {\n      \"weakness\": \"Recent revenue growth is primarily driven by a non-recurring, temporary event rather than organic growth.\",\n      \"evidence\": \"Most of this growth came from a single wholesale customer whose own roasting facility was temporarily out of action; we roasted their coffee for them until it reopened.\"\n    },\n    {\n      \"weakness\": \"High vulnerability to the decisions of retail buyers regarding shelf space.\",\n      \"evidence\": \"Supermarket buyers review their coffee ranges once or twice a year, so shelf space can be lost at short notice.\"\n    },\n    {\n      \"weakness\": \"Significant disadvantage in financial and marketing capabilities compared to competitors.\",\n      \"evidence\": \"Many competitors have far greater financial and marketing resources than we do.\"\n    },\n    {\n      \"weakness\": \"Heavy reliance on the wholesale channel for the vast majority of revenue.\",\n      \"evidence\": \"Most of our revenue (about 85%) comes from wholesale customers\"\n    }\n  ]\n}\n```",
+ "finish_reason": "stop",
+ "usage": {
+  "completion_tokens": 307,
+  "prompt_tokens": 1174,
+  "total_tokens": 3136
+ },
+ "reported_model": "gemma-4-31b-it",
+ "attempts": [
+  200
+ ]
+}

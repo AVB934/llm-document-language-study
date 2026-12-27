@@ -1,0 +1,5 @@
+scope,slot,flaws,found,missed,recall_pct,matched_problems,matched_problems_L2
+muse (record only),S1,116,116,0,100.0,116,116
+muse (record only),S2,116,100,16,86.2,116,100
+muse (record only),S3,116,92,24,79.3,98,92
+muse (record only),S4,116,116,0,100.0,116,116

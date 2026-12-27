@@ -1,0 +1,68 @@
+[
+ {
+  "type": "distant-conflict",
+  "fact": "sales channels",
+  "sentences": [
+   "Our hardware is sold partly through distributors, systems integrators and resellers, while Sentrix and our largest hardware accounts are served by our own sales team.",
+   "We will keep selling hardware through distributors and resellers alongside our own sales team, which also sells all Sentrix services."
+  ]
+ },
+ {
+  "type": "distant-conflict",
+  "fact": "contract manufacturing",
+  "sentences": [
+   "Contract manufacturers abroad build our hardware to our designs, using components that are mostly available from several suppliers.",
+   "Working capital improved because inventory built up during last year's move to new contract manufacturers was sold."
+  ]
+ },
+ {
+  "type": "distant-conflict",
+  "fact": "Sentrix customer markets",
+  "sentences": [
+   "Sentrix serves about 65,000 customer sites in food service, retail, pharmacies, transport and education.",
+   "Sentrix will stay focused on food service, retail, pharmacy, transport and education customers."
+  ]
+ },
+ {
+  "type": "local-contradiction",
+  "topic": "competition",
+  "sentences": [
+   "Our industry changes quickly, with rapid technical advances and evolving standards.",
+   "We compete for customers on product features, software and services, reputation, technical support, quality, price and availability.",
+   "Most companies serving the monitoring market are smaller firms without our experience of installing hardware at scale."
+  ]
+ },
+ {
+  "type": "local-contradiction",
+  "topic": "hardware and software range",
+  "sentences": [
+   "Our cellular routers and gateways connect remote sites and devices over mobile networks, either as the main link or as a backup to fixed lines.",
+   "Our embedded radio and wireless modules are built by equipment makers into their own products.",
+   "FleetLink, our device management platform, lets customers monitor and manage our hardware remotely."
+  ]
+ },
+ {
+  "type": "conclusion",
+  "claim": "We expect Sentrix to keep growing faster than our hardware business.",
+  "evidence": [
+   "Sentrix revenue rose 53% as new customers deployed it and existing customers bought more."
+  ]
+ },
+ {
+  "type": "conclusion",
+  "claim": "We expect the new platform to make it easier to add sensors and customers in the coming year.",
+  "evidence": [
+   "We launched a new Sentrix platform that brings together the systems of the businesses we acquired."
+  ]
+ },
+ {
+  "type": "plan-constraint",
+  "plan": "We plan to pay about $5.6 million of remaining acquisition payments to the former owners of acquired businesses in the coming year.",
+  "constraint": "Operating cash flow rose by $32.7 million, mainly because working capital improved."
+ },
+ {
+  "type": "plan-constraint",
+  "plan": "We plan to grow Sentrix beyond its current 65,000 customer sites through new customers and further acquisitions.",
+  "constraint": "We have about 560 employees."
+ }
+]

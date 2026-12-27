@@ -1,0 +1,22 @@
+{
+ "doc": "BUS-03",
+ "variant": "r3-S1",
+ "k": 3,
+ "model": "gemma-4-31b-it",
+ "temperature": 0.7,
+ "n_messages_sent": 1,
+ "prompt_sha": "d9997e0d95f122d9",
+ "timestamp": "2026-11-16T18:25:12",
+ "status": 200,
+ "content": "```json\n{\n  \"score\": 4,\n  \"strengths\": [\n    \"Clear value proposition regarding the technical advantages of the bi-directional switch (energy efficiency and size reduction).\",\n    \"Well-defined go-to-market strategy focusing on licensing and strategic partnerships to avoid high capital expenditure for manufacturing.\",\n    \"Transparent disclosure of the company's financial runway and the immediate need for additional funding.\"\n  ],\n  \"weaknesses\": [\n    {\n      \"weakness\": \"Contradictory information regarding company headcount.\",\n      \"evidence\": \"Voltaris Semiconductor is a small technology company of about 20 people based in the southern United States... We have 6 full-time employees.\"\n    },\n    {\n      \"weakness\": \"Inconsistent reporting of the total addressable market size.\",\n      \"evidence\": \"Power semiconductors are a global market worth about $12 billion a year... Asia, led by China, is most of this $20 billion market.\"\n    },\n    {\n      \"weakness\": \"Inconsistent data regarding the total number of issued patents.\",\n      \"evidence\": \"totaling 50 issued patents... Our technology, protected by 42 issued patents, has moved from simulation to working prototypes.\"\n    },\n    {\n      \"weakness\": \"Contradictory numbers regarding the quantity of foreign patents.\",\n      \"evidence\": \"14 issued foreign patents... Maintaining the portfolio, including our 24 issued foreign patents, costs us legal and filing fees each year.\"\n    }\n  ]\n}\n```",
+ "finish_reason": "stop",
+ "usage": {
+  "completion_tokens": 342,
+  "prompt_tokens": 1135,
+  "total_tokens": 2445
+ },
+ "reported_model": "gemma-4-31b-it",
+ "attempts": [
+  200
+ ]
+}

@@ -1,0 +1,198 @@
+{
+ "relations": [
+  {
+   "inputs": {
+    "r19": 300.0,
+    "r18": 384.9,
+    "chg": 22.1
+   },
+   "relation": "(r18 - r19) / r18 * 100 == chg",
+   "tolerance": 0.06,
+   "sentences": [
+    "Net sales fell 22.1% to $300.0 million from $384.9 million."
+   ]
+  },
+  {
+   "inputs": {
+    "d19": 116.1,
+    "d18": 179.5,
+    "dchg": 35.3
+   },
+   "relation": "(d18 - d19) / d18 * 100 == dchg",
+   "tolerance": 0.06,
+   "sentences": [
+    "Direct sales fell 35.3% to $116.1 million from $179.5 million, and Retail sales fell 10.3% to $181.6 million from $202.4 million."
+   ]
+  },
+  {
+   "inputs": {
+    "t19": 181.6,
+    "t18": 202.4,
+    "tchg": 10.3
+   },
+   "relation": "(t18 - t19) / t18 * 100 == tchg",
+   "tolerance": 0.06,
+   "sentences": [
+    "Direct sales fell 35.3% to $116.1 million from $179.5 million, and Retail sales fell 10.3% to $181.6 million from $202.4 million."
+   ]
+  },
+  {
+   "inputs": {
+    "t19": 181.6,
+    "r19": 300.0,
+    "ret": 60
+   },
+   "relation": "t19 / r19 * 100 == ret",
+   "tolerance": 0.6,
+   "sentences": [
+    "Direct sales fell 35.3% to $116.1 million from $179.5 million, and Retail sales fell 10.3% to $181.6 million from $202.4 million.",
+    "Net sales fell 22.1% to $300.0 million from $384.9 million.",
+    "In the year, Retail made up 60% of net sales, Direct 39% and royalties from licensing our brands 1%."
+   ]
+  },
+  {
+   "inputs": {
+    "d19": 116.1,
+    "r19": 300.0,
+    "dir": 39
+   },
+   "relation": "d19 / r19 * 100 == dir",
+   "tolerance": 0.6,
+   "sentences": [
+    "Direct sales fell 35.3% to $116.1 million from $179.5 million, and Retail sales fell 10.3% to $181.6 million from $202.4 million.",
+    "Net sales fell 22.1% to $300.0 million from $384.9 million.",
+    "In the year, Retail made up 60% of net sales, Direct 39% and royalties from licensing our brands 1%."
+   ]
+  },
+  {
+   "inputs": {
+    "ret": 60,
+    "dir": 39,
+    "roy": 1,
+    "total": 100
+   },
+   "relation": "ret + dir + roy == total",
+   "tolerance": 1,
+   "sentences": [
+    "In the year, Retail made up 60% of net sales, Direct 39% and royalties from licensing our brands 1%."
+   ]
+  },
+  {
+   "inputs": {
+    "gp19": 107.3,
+    "r19": 300.0,
+    "gm19": 35.8
+   },
+   "relation": "gp19 / r19 * 100 == gm19",
+   "tolerance": 0.06,
+   "sentences": [
+    "Gross profit was $107.3 million, a gross margin of 35.8% of net sales, compared with $176.2 million and 45.8% a year earlier.",
+    "Net sales fell 22.1% to $300.0 million from $384.9 million."
+   ]
+  },
+  {
+   "inputs": {
+    "gp18": 176.2,
+    "r18": 384.9,
+    "gm18": 45.8
+   },
+   "relation": "gp18 / r18 * 100 == gm18",
+   "tolerance": 0.06,
+   "sentences": [
+    "Gross profit was $107.3 million, a gross margin of 35.8% of net sales, compared with $176.2 million and 45.8% a year earlier.",
+    "Net sales fell 22.1% to $300.0 million from $384.9 million."
+   ]
+  },
+  {
+   "inputs": {
+    "o19": 204.8,
+    "o18": 156.2,
+    "ochg": 31.1
+   },
+   "relation": "(o19 - o18) / o18 * 100 == ochg",
+   "tolerance": 0.06,
+   "sentences": [
+    "Operating expenses rose 31.1% to $204.8 million from $156.2 million, because of a $69.8 million non-cash impairment of goodwill and the Glidepath brand name."
+   ]
+  },
+  {
+   "inputs": {
+    "o19": 204.8,
+    "gp19": 107.3,
+    "ol19": 97.5
+   },
+   "relation": "o19 - gp19 == ol19",
+   "tolerance": 0.06,
+   "sentences": [
+    "Operating expenses rose 31.1% to $204.8 million from $156.2 million, because of a $69.8 million non-cash impairment of goodwill and the Glidepath brand name.",
+    "Gross profit was $107.3 million, a gross margin of 35.8% of net sales, compared with $176.2 million and 45.8% a year earlier.",
+    "We made an operating loss of $97.5 million, compared with operating income of $20.0 million a year earlier."
+   ]
+  },
+  {
+   "inputs": {
+    "gp18": 176.2,
+    "o18": 156.2,
+    "oi18": 20.0
+   },
+   "relation": "gp18 - o18 == oi18",
+   "tolerance": 0.06,
+   "sentences": [
+    "Gross profit was $107.3 million, a gross margin of 35.8% of net sales, compared with $176.2 million and 45.8% a year earlier.",
+    "Operating expenses rose 31.1% to $204.8 million from $156.2 million, because of a $69.8 million non-cash impairment of goodwill and the Glidepath brand name.",
+    "We made an operating loss of $97.5 million, compared with operating income of $20.0 million a year earlier."
+   ]
+  }
+ ],
+ "real_issues": [
+  {
+   "sentence": "Direct sales fell 35.3% to $116.1 million from $179.5 million, and Retail sales fell 10.3% to $181.6 million from $202.4 million.",
+   "description": "Direct sales fell by more than a third and Retail by 10%."
+  },
+  {
+   "sentence": "Operating expenses rose 31.1% to $204.8 million from $156.2 million, because of a $69.8 million non-cash impairment of goodwill and the Glidepath brand name.",
+   "description": "A large impairment of goodwill and a brand name."
+  },
+  {
+   "sentence": "Cash used in operations was $21.9 million, compared with $20.7 million generated a year earlier.",
+   "description": "Operations now use cash; cash fell to $10.8 million."
+  }
+ ],
+ "removed_identifiers": [
+  "Nautilus",
+  "Bowflex",
+  "Octane",
+  "Schwinn",
+  "JRNY",
+  "Max Trainer",
+  "Max Total",
+  "TreadClimber",
+  "LateralX",
+  "PowerRod",
+  "Revolution",
+  "SelectTech",
+  "xRide",
+  "Zero Runner",
+  "Airdyne",
+  "Paofit",
+  "ICON",
+  "Johnson Health",
+  "Peloton",
+  "Beach Body",
+  "Beachbody",
+  "American Telecast",
+  "Life Fitness",
+  "Precor",
+  "Technogym",
+  "Zwift",
+  "Strava",
+  "Mirror",
+  "Amazon",
+  "Dick's",
+  "Chase",
+  "Vancouver",
+  "Washington",
+  "Oregon",
+  "Ohio"
+ ]
+}

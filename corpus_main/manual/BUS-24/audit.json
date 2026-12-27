@@ -1,0 +1,14 @@
+{
+ "text_sha": "c7779d5488ba3448",
+ "version": "v1 (batch BUS-23 to BUS-28; replacement filing cik 30305)",
+ "auditor": "claude-opus-5-5 (Claude Code research session), separate pass after drafting, AUDIT_PROMPT instructions",
+ "inconsistencies": [],
+ "checked": [
+  "net revenue +14.6% (742.7 vs 648.2, increase 94.5); end markets 47.6 + 46.4 + 0.5 = 94.5; segments 71.4 + 23.1 = 94.5; shares 48 + 45 = 93, + 7 = 100; tax 5.4 / 38.9 = 13.9% ('14.0%'); 38.9 - 5.4 = 33.5; credit facilities 103.0 + 144.2 + 247.2 = 494.4: consistent",
+  "pre-tax rise 28.3 vs gross profit rise about 30.3 - SG&A 12.4 + restructuring 15.2 - interest 5.5 = 27.6: consistent within other items (not stated as a sum)",
+  "fixed: 'lightning diversion systems' (also the acquired company's real name) -> 'lightning protection products'",
+  "fixed: purchase price $79.3 million (Company) vs '$79.6 million drawn' (Strategy) looked inconsistent (filing: price net of cash vs cash paid) -> Strategy now uses the $79.3 million purchase",
+  "fixed hook: the third distant pair used c1, which does not state the 'more complex assemblies' fact -> added a Company sentence on the growth plan; pair now Company/Competition",
+  "renamed 2026-11-28: place 'Westmark' -> 'Ostmere' (too close to BUS-12's 'Westmarch'); 2 sentences changed (Target t4, Strategy s4 = conclusion evidence); no other change"
+ ]
+}

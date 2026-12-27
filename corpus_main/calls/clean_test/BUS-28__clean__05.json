@@ -1,0 +1,27 @@
+{
+ "doc": "BUS-28",
+ "variant": "clean",
+ "k": 5,
+ "model": "gemma-4-31b-it",
+ "temperature": 0.7,
+ "n_messages_sent": 1,
+ "cost_usd": 0.0,
+ "prompt_sha": "14917b44c0db5adb",
+ "timestamp": "2026-11-28T19:35:47",
+ "status": 200,
+ "content": "```json\n{\n  \"score\": 8,\n  \"strengths\": [\n    \"Provides comprehensive quantitative data including revenue, store counts, and specific food cost percentages.\",\n    \"Clearly defines the target demographic and customer spending habits.\",\n    \"Outlines a detailed growth strategy with specific rollout targets for new products.\",\n    \"Transparently reports financial declines, including impairment charges and net losses.\"\n  ],\n  \"weaknesses\": [\n    {\n      \"weakness\": \"Lack of specific calendar years for the reporting period.\",\n      \"evidence\": \"Burgers made up 66% of our entree sales in the year.\"\n    },\n    {\n      \"weakness\": \"Vague geographic information regarding international operations.\",\n      \"evidence\": \"one province of a neighbouring country\"\n    },\n    {\n      \"weakness\": \"Failure to explain the source or nature of the tax benefit.\",\n      \"evidence\": \"Net loss widened to $8.1 million from $6.6 million, after a tax benefit of $14.7 million.\"\n    },\n    {\n      \"weakness\": \"Omits the principal amount of the term loan being discussed.\",\n      \"evidence\": \"we will repay the term loan at 7% of its original amount a year.\"\n    }\n  ]\n}\n```",
+ "finish_reason": "stop",
+ "usage": {
+  "completion_tokens": 287,
+  "prompt_tokens": 1231,
+  "total_tokens": 2704
+ },
+ "reported_model": "gemma-4-31b-it",
+ "attempts": [
+  503,
+  503,
+  503,
+  503,
+  200
+ ]
+}

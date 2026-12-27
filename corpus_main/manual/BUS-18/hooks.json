@@ -1,0 +1,68 @@
+[
+ {
+  "type": "distant-conflict",
+  "fact": "ShelfSync runs under retailer brands",
+  "sentences": [
+   "ShelfSync is usually co-branded or white-labelled through retailers' savings and loyalty programmes.",
+   "ShelfSync will continue to run under retailers' own savings and loyalty brands."
+  ]
+ },
+ {
+  "type": "distant-conflict",
+  "fact": "fee per activation or redemption",
+  "sentences": [
+   "We are generally paid a fee each time a shopper activates or, in some cases, redeems a promotion.",
+   "Promotion revenue is earned per activation or redemption, so it rises with the number of promotions shoppers use."
+  ]
+ },
+ {
+  "type": "distant-conflict",
+  "fact": "clients are packaged goods companies and retailers",
+  "sentences": [
+   "Our clients are about 720 consumer packaged goods companies, representing about 2,000 brands, along with retailers and advertising agencies.",
+   "Consumer packaged goods companies and retailers will remain our main clients as they move marketing budgets to digital channels."
+  ]
+ },
+ {
+  "type": "local-contradiction",
+  "topic": "competitors",
+  "sentences": [
+   "We compete with traditional coupon services and with newspapers, magazines and other media that carry printed coupons and discounts.",
+   "We also compete with other online promotion, advertising and data companies for the marketing budgets of brands and retailers.",
+   "Larger or more established companies may enter our market, and smaller companies may launch new products that gain acceptance."
+  ]
+ },
+ {
+  "type": "local-contradiction",
+  "topic": "products",
+  "sentences": [
+   "Our SaveSpot website and apps offer shoppers digital coupons from many brands.",
+   "For retailers, our ShelfSync platform delivers promotions to shoppers across their websites, apps and online stores.",
+   "We also distribute coupon codes for clothing, electronics, home improvement and other specialty stores, and earn a fee when a shopper uses one."
+  ]
+ },
+ {
+  "type": "conclusion",
+  "claim": "We expect consumer packaged goods companies to keep shifting promotion spending to digital channels.",
+  "evidence": [
+   "An industry report found that digital coupons made up only about 1.7% of coupons distributed but just over 20% of coupons redeemed."
+  ]
+ },
+ {
+  "type": "conclusion",
+  "claim": "We expect media to keep growing as a share of our revenue.",
+  "evidence": [
+   "Media revenue grew faster than promotion revenue this year, helped by our purchase of the Signalgrid media platform."
+  ]
+ },
+ {
+  "type": "plan-constraint",
+  "plan": "We plan to repurchase up to $51.5 million of our shares under the programme approved this year.",
+  "constraint": "We ended the year with $231.5 million in cash and cash equivalents."
+ },
+ {
+  "type": "plan-constraint",
+  "plan": "We plan to meet purchase commitments of about $38.6 million, mainly for distribution fees, software licences and marketing services, over the coming years.",
+  "constraint": "Operating activities generated $32.8 million of cash, compared with $22.8 million a year earlier."
+ }
+]

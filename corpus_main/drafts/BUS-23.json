@@ -1,0 +1,461 @@
+{
+ "doc_id": "BUS-23",
+ "attempts": [
+  {
+   "at": "2026-11-28T19:30:05",
+   "errors": [],
+   "manual_sha": "fefc96469f48ef78"
+  }
+ ],
+ "final": {
+  "relations": [
+   {
+    "inputs": {
+     "r19": 57.9,
+     "r18": 49.9,
+     "chg": 16
+    },
+    "relation": "(r19 - r18) / r18 * 100 == chg",
+    "tolerance": 0.6,
+    "sentences": [
+     "Revenue rose 16% to $57.9 million from $49.9 million."
+    ]
+   },
+   {
+    "inputs": {
+     "g": 35.3,
+     "w": 22.6,
+     "r19": 57.9
+    },
+    "relation": "g + w == r19",
+    "tolerance": 0.06,
+    "sentences": [
+     "Grid revenue, from utilities, industrial sites and renewable energy developers, was $35.3 million, or 61% of the total, compared with 70% a year earlier.",
+     "Wind revenue rose to $22.6 million, or 39% of the total, mainly because of higher shipments of electrical control systems to Corvanta Wind.",
+     "Revenue rose 16% to $57.9 million from $49.9 million."
+    ]
+   },
+   {
+    "inputs": {
+     "g": 35.3,
+     "r19": 57.9,
+     "gs": 61
+    },
+    "relation": "g / r19 * 100 == gs",
+    "tolerance": 0.6,
+    "sentences": [
+     "Grid revenue, from utilities, industrial sites and renewable energy developers, was $35.3 million, or 61% of the total, compared with 70% a year earlier.",
+     "Revenue rose 16% to $57.9 million from $49.9 million."
+    ]
+   },
+   {
+    "inputs": {
+     "w": 22.6,
+     "r19": 57.9,
+     "ws": 39
+    },
+    "relation": "w / r19 * 100 == ws",
+    "tolerance": 0.6,
+    "sentences": [
+     "Wind revenue rose to $22.6 million, or 39% of the total, mainly because of higher shipments of electrical control systems to Corvanta Wind.",
+     "Revenue rose 16% to $57.9 million from $49.9 million."
+    ]
+   },
+   {
+    "inputs": {
+     "rd19": 10.2,
+     "rd18": 12.0,
+     "rchg": 15
+    },
+    "relation": "(rd18 - rd19) / rd18 * 100 == rchg",
+    "tolerance": 0.6,
+    "sentences": [
+     "Research and development spending fell 15% to $10.2 million, or 18% of revenue, from $12.0 million, or 24%."
+    ]
+   },
+   {
+    "inputs": {
+     "rd19": 10.2,
+     "r19": 57.9,
+     "rp19": 18
+    },
+    "relation": "rd19 / r19 * 100 == rp19",
+    "tolerance": 0.6,
+    "sentences": [
+     "Research and development spending fell 15% to $10.2 million, or 18% of revenue, from $12.0 million, or 24%.",
+     "Revenue rose 16% to $57.9 million from $49.9 million."
+    ]
+   },
+   {
+    "inputs": {
+     "rd18": 12.0,
+     "r18": 49.9,
+     "rp18": 24
+    },
+    "relation": "rd18 / r18 * 100 == rp18",
+    "tolerance": 0.6,
+    "sentences": [
+     "Research and development spending fell 15% to $10.2 million, or 18% of revenue, from $12.0 million, or 24%.",
+     "Revenue rose 16% to $57.9 million from $49.9 million."
+    ]
+   },
+   {
+    "inputs": {
+     "a": 34,
+     "b": 15,
+     "x": 49
+    },
+    "relation": "a + b == x",
+    "tolerance": 0.6,
+    "sentences": [
+     "Corvanta Wind, our largest customer, provided 34% of revenue in the year, and another turbine maker provided 15%."
+    ]
+   }
+  ],
+  "real_issues": [
+   {
+    "sentence": "Corvanta Wind, our largest customer, provided 34% of revenue in the year, and another turbine maker provided 15%.",
+    "description": "Heavy dependence on two turbine-maker customers (49% of revenue)."
+   },
+   {
+    "sentence": "Net income was $27.6 million, but excluding the gain and other items we made a loss of $13.4 million, compared with $33.2 million.",
+    "description": "Profit came from a one-off settlement; the underlying business still lost money."
+   },
+   {
+    "sentence": "Our accumulated deficit was $990.3 million at year end, after many years of operating losses.",
+    "description": "Large accumulated deficit after years of operating losses."
+   },
+   {
+    "sentence": "Patents held by others cover some of our products and processes, and we may need licences or have to design around them.",
+    "description": "Third-party patents may require licences or design changes."
+   }
+  ],
+  "removed_identifiers": [
+   "American Superconductor",
+   "AMSC",
+   "Amperium",
+   "D-VAR",
+   "PowerModule",
+   "Windtec",
+   "SafetyLOCK",
+   "Sinovel",
+   "Inox",
+   "Vestas",
+   "Doosan",
+   "YMC",
+   "SSE",
+   "Consolidated Power",
+   "Fuji Bridex",
+   "Ergon",
+   "ComEd",
+   "Commonwealth Edison",
+   "Chicago",
+   "Illinois",
+   "Homeland Security",
+   "BASF",
+   "Northrop Grumman",
+   "Siemens Gamesa",
+   "General Electric",
+   "Suzlon",
+   "Aerodyn",
+   "Infinia",
+   "Blade Dynamics",
+   "Tres Amigas",
+   "India",
+   "China",
+   "Korea",
+   "Australia",
+   "South Africa",
+   "United Kingdom",
+   "Jordan",
+   "Mexico",
+   "Massachusetts",
+   "Ayer",
+   "Philadelphia",
+   "San Antonio",
+   "Maharashtra",
+   "Alcatel",
+   "Jackson Road",
+   "United States"
+  ],
+  "document": "Strand Grid Systems - Business Overview\n\nCompany and products\nStrand Grid Systems provides megawatt-scale power systems that strengthen electricity grids, protect naval ships and lower the cost of wind power. Varion systems use power electronics to control voltage and power flow on transmission networks. They connect wind farms and solar plants to the grid and protect industrial sites from voltage swings. Our transmission planners first study a customer's network, and this work often leads to Varion sales. We also make superconductor cable systems that link urban substations so that one can support another during an outage. For the navy, we supply ship protection systems that use our superconductor wire to reduce a ship's magnetic signature against mines. In wind, we design turbines, license the designs to turbine makers and sell them the electrical control systems that run the turbines. We sell mainly through our own direct sales force, with local sales and service staff in each of our main markets. We have about 240 employees.\n\nTarget market and customers\nOur grid customers include electric utilities, industrial sites and renewable energy developers, and we have served more than 100 of them. Grid operators face growing pressure from severe weather, more renewable generation and new loads such as electric vehicles. We expect this pressure to keep driving demand for grid upgrades such as ours. Wind customers are turbine makers that build turbines to our designs. Corvanta Wind, our largest customer, provided 34% of revenue in the year, and another turbine maker provided 15%. Corvanta holds more than 930 megawatts of orders from government power auctions in its home market. We expect these orders to support further sales of our electrical control systems to Corvanta. We are also working with a utility to install our superconductor cable system in the Dunmere grid, under a project partly funded by a government security agency. We help turbine makers set up plants, build local supply chains and train staff.\n\nCompetition\nWe compete on technical innovation, range of products and services, quality, reliability, customer service and technical support. Other companies offer power control systems similar to Varion. Our cable systems compete with traditional approaches such as new substations, overhead and underground lines, and transformers. In wind, we compete indirectly with large turbine makers that design their own turbines, and with engineering firms that offer turbine design services. In ship protection, our main competition comes from defence contractors that supply the copper-based systems our superconductor versions are designed to replace. Our electrical control systems for turbines built to our designs face limited competition. Patents held by others cover some of our products and processes, and we may need licences or have to design around them.\n\nStrategy and growth plans\nWe aim to grow revenue and improve results with systems from power generation to delivery. We will keep serving our main markets with local sales and field service staff, supported in our home market by manufacturers' representatives. Our ship protection system has been designed into a new class of amphibious warships. We expect ship protection systems to become a longer-term source of revenue as we seek to fit them across the surface fleet. After the Dunmere project agreement takes effect, we will supply our cable system and supervise its installation, and we expect revenue of about $9.3 million to $11.3 million over its term. We will also provide a $5.2 million letter of credit to secure our obligations on the project. We plan to keep investing in new products, after spending $10.2 million on research and development in the year.\n\nFinancial summary\nRevenue rose 16% to $57.9 million from $49.9 million. Grid revenue, from utilities, industrial sites and renewable energy developers, was $35.3 million, or 61% of the total, compared with 70% a year earlier. Wind revenue rose to $22.6 million, or 39% of the total, mainly because of higher shipments of electrical control systems to Corvanta Wind. Gross margin rose to 24.9% from 7.8%, mainly because of lower depreciation and factory overheads. Research and development spending fell 15% to $10.2 million, or 18% of revenue, from $12.0 million, or 24%. We recorded a gain of $54.3 million from a settlement with a former wind customer, which paid $59.3 million in two instalments to end a dispute over our technology. Net income was $27.6 million, but excluding the gain and other items we made a loss of $13.4 million, compared with $33.2 million. Operating cash flow was $44.0 million, compared with an outflow of $25.5 million, mainly because of the settlement payments. Cash was $79.8 million at year end, and we had no debt other than normal trade payables. Our accumulated deficit was $990.3 million at year end, after many years of operating losses.",
+  "facts": {
+   "company": "Strand Grid Systems: megawatt-scale grid, naval and wind power systems based on superconductor wire and power electronics",
+   "business_model": "b2b",
+   "products": [
+    "Varion: fictitious name for the filing's grid voltage-control system (power electronics)",
+    "superconductor cable systems for urban substations",
+    "ship protection (degaussing) systems for the navy",
+    "wind turbine designs, licences and electrical control systems"
+   ],
+   "customers": [
+    "utilities, industrial sites, renewable developers (100+ grid customers)",
+    "Corvanta Wind: fictitious name for the filing's named customer Inox (34% of revenue; 900+ MW of auction orders)",
+    "another turbine maker 15% (Vestas in the filing, not named here)",
+    "the navy",
+    "a utility for the Dunmere cable project"
+   ],
+   "channels": [
+    "own direct sales force with local staff",
+    "manufacturers' representatives in the home market"
+   ],
+   "locations": [
+    "Dunmere: fictitious name for the city grid (Chicago) where the filing's government-funded cable project is installed",
+    "main markets at home and abroad (country names removed)"
+   ],
+   "ownership": "independent listed company (not stated in the text)",
+   "competitors": [
+    "similar power control systems; traditional substations and lines; turbine makers and design firms; copper-based degaussing suppliers (names removed)"
+   ],
+   "market_position": "limited competition for control systems in turbines built to its designs",
+   "strategy_items": [
+    "systems from generation to delivery",
+    "local sales and service",
+    "fit ship protection across the surface fleet",
+    "Dunmere project revenue about $9.3-11.3 million",
+    "$5.2 million letter of credit",
+    "keep investing in products"
+   ],
+   "constraints": [
+    "about 240 employees",
+    "operating cash flow $44.0 million (settlement-driven)",
+    "cash $79.8 million, no debt"
+   ],
+   "key_figures": [
+    {
+     "name": "revenue",
+     "value": 57.9,
+     "unit": "$m",
+     "note": "filing 56.2, moved by 3%"
+    },
+    {
+     "name": "revenue prior year",
+     "value": 49.9,
+     "unit": "$m",
+     "note": "filing 48.4, moved by 3%"
+    },
+    {
+     "name": "revenue change",
+     "value": 16,
+     "unit": "%"
+    },
+    {
+     "name": "grid revenue",
+     "value": 35.3,
+     "unit": "$m",
+     "note": "filing 34.3, moved by 3%"
+    },
+    {
+     "name": "wind revenue",
+     "value": 22.6,
+     "unit": "$m",
+     "note": "filing 21.9, moved by 3%"
+    },
+    {
+     "name": "grid / wind share",
+     "value": "61 / 39 (70 / 30 prior)",
+     "unit": "%"
+    },
+    {
+     "name": "gross margin",
+     "value": "24.9 (7.8 prior)",
+     "unit": "%"
+    },
+    {
+     "name": "R&D",
+     "value": 10.2,
+     "unit": "$m",
+     "note": "filing 9.9, moved by 3%"
+    },
+    {
+     "name": "R&D prior year",
+     "value": 12.0,
+     "unit": "$m",
+     "note": "filing 11.6, moved by 3% = 11.95, rounded to 12.0 so that the stated 15% fall works out (10.2 vs 12.0)"
+    },
+    {
+     "name": "R&D share of revenue",
+     "value": "18 (24 prior)",
+     "unit": "%"
+    },
+    {
+     "name": "settlement gain",
+     "value": 54.3,
+     "unit": "$m",
+     "note": "filing 52.7 (net of costs), moved by 3%"
+    },
+    {
+     "name": "settlement paid",
+     "value": 59.3,
+     "unit": "$m",
+     "note": "filing 57.5 in two instalments (32.5 + 25.0), moved by 3% = 33.5 + 25.8 = 59.3 (57.5 x 1.03 = 59.2; the sum of the moved instalments is used)"
+    },
+    {
+     "name": "net income",
+     "value": 27.6,
+     "unit": "$m",
+     "note": "filing 26.8, moved by 3%"
+    },
+    {
+     "name": "loss excluding the gain and other items",
+     "value": "13.4 (33.2 prior)",
+     "unit": "$m",
+     "note": "filing non-GAAP net loss 13.0 (32.2 prior), moved by 3%; the filing's text gives no GAAP prior-year net result"
+    },
+    {
+     "name": "operating cash flow",
+     "value": "44.0 (-25.5 prior)",
+     "unit": "$m"
+    },
+    {
+     "name": "cash",
+     "value": 79.8,
+     "unit": "$m"
+    },
+    {
+     "name": "accumulated deficit",
+     "value": 990.3,
+     "unit": "$m"
+    },
+    {
+     "name": "customer shares",
+     "value": "34 / 15",
+     "unit": "% of revenue"
+    },
+    {
+     "name": "Corvanta auction orders",
+     "value": 930,
+     "unit": "MW",
+     "note": "filing over 900 MW, moved by 3%"
+    },
+    {
+     "name": "Dunmere project revenue",
+     "value": "9.3-11.3",
+     "unit": "$m",
+     "note": "filing 9.0-11.0, moved by 3%"
+    },
+    {
+     "name": "letter of credit",
+     "value": 5.2,
+     "unit": "$m",
+     "note": "filing 5.0, moved by 3%"
+    },
+    {
+     "name": "grid customers served",
+     "value": 100,
+     "unit": "count",
+     "note": "filing 'over 100', kept"
+    },
+    {
+     "name": "employees",
+     "value": 240,
+     "unit": "people",
+     "note": "filing 233, moved by 3%"
+    }
+   ],
+   "names": [
+    {
+     "name": "Varion",
+     "kind": "product"
+    },
+    {
+     "name": "Dunmere",
+     "kind": "site"
+    },
+    {
+     "name": "Corvanta Wind",
+     "kind": "customer"
+    }
+   ],
+   "source_changes": "money figures and counts moved by about 3% and kept consistent; shares, margins and growth rates kept; all names and places fictitious; SG&A left out for length"
+  },
+  "hooks": [
+   {
+    "type": "distant-conflict",
+    "fact": "local direct sales and service staff",
+    "sentences": [
+     "We sell mainly through our own direct sales force, with local sales and service staff in each of our main markets.",
+     "We will keep serving our main markets with local sales and field service staff, supported in our home market by manufacturers' representatives."
+    ]
+   },
+   {
+    "type": "distant-conflict",
+    "fact": "grid customers are utilities, industrial sites and renewable developers",
+    "sentences": [
+     "Our grid customers include electric utilities, industrial sites and renewable energy developers, and we have served more than 100 of them.",
+     "Grid revenue, from utilities, industrial sites and renewable energy developers, was $35.3 million, or 61% of the total, compared with 70% a year earlier."
+    ]
+   },
+   {
+    "type": "distant-conflict",
+    "fact": "superconductor ship protection replaces copper-based systems",
+    "sentences": [
+     "For the navy, we supply ship protection systems that use our superconductor wire to reduce a ship's magnetic signature against mines.",
+     "In ship protection, our main competition comes from defence contractors that supply the copper-based systems our superconductor versions are designed to replace."
+    ]
+   },
+   {
+    "type": "local-contradiction",
+    "topic": "competitors",
+    "sentences": [
+     "Other companies offer power control systems similar to Varion.",
+     "Our cable systems compete with traditional approaches such as new substations, overhead and underground lines, and transformers.",
+     "In wind, we compete indirectly with large turbine makers that design their own turbines, and with engineering firms that offer turbine design services."
+    ]
+   },
+   {
+    "type": "local-contradiction",
+    "topic": "Varion systems",
+    "sentences": [
+     "Varion systems use power electronics to control voltage and power flow on transmission networks.",
+     "They connect wind farms and solar plants to the grid and protect industrial sites from voltage swings.",
+     "Our transmission planners first study a customer's network, and this work often leads to Varion sales."
+    ]
+   },
+   {
+    "type": "conclusion",
+    "claim": "We expect this pressure to keep driving demand for grid upgrades such as ours.",
+    "evidence": [
+     "Grid operators face growing pressure from severe weather, more renewable generation and new loads such as electric vehicles."
+    ]
+   },
+   {
+    "type": "conclusion",
+    "claim": "We expect these orders to support further sales of our electrical control systems to Corvanta.",
+    "evidence": [
+     "Corvanta holds more than 930 megawatts of orders from government power auctions in its home market."
+    ]
+   },
+   {
+    "type": "conclusion",
+    "claim": "We expect ship protection systems to become a longer-term source of revenue as we seek to fit them across the surface fleet.",
+    "evidence": [
+     "Our ship protection system has been designed into a new class of amphibious warships."
+    ]
+   },
+   {
+    "type": "plan-constraint",
+    "plan": "After the Dunmere project agreement takes effect, we will supply our cable system and supervise its installation, and we expect revenue of about $9.3 million to $11.3 million over its term.",
+    "constraint": "We have about 240 employees."
+   },
+   {
+    "type": "plan-constraint",
+    "plan": "We plan to keep investing in new products, after spending $10.2 million on research and development in the year.",
+    "constraint": "Operating cash flow was $44.0 million, compared with an outflow of $25.5 million, mainly because of the settlement payments."
+   },
+   {
+    "type": "plan-constraint",
+    "plan": "We will also provide a $5.2 million letter of credit to secure our obligations on the project.",
+    "constraint": "Cash was $79.8 million at year end, and we had no debt other than normal trade payables."
+   }
+  ]
+ },
+ "errors": [],
+ "warnings": [
+  "capitalised words also in the filing: Wind"
+ ],
+ "writer": "claude-opus-5-5 (Claude Code research session)",
+ "origin": "EDGAR 2019",
+ "structure": "financial",
+ "manual_sha": "fefc96469f48ef78"
+}

@@ -1,0 +1,32 @@
+[
+ {
+  "sentence": "Gross profit fell 19% to $89.0 million, or 34.9% of revenue, from $110.2 million, or 39.0%, because of lower volumes, $2.6 million of costs to fix warping tiles and a $2.6 million provision for timber that may not meet fire specifications.",
+  "description": "Gross margin fell four points with tile warping costs and a timber fire-specification provision.",
+  "source": "writer: real issue, Gemma: clean reviews"
+ },
+ {
+  "sentence": "We made a net loss of $4.5 million, compared with net income of $5.8 million a year earlier.",
+  "description": "Swing from profit to a net loss.",
+  "source": "writer: real issue, Gemma: clean reviews"
+ },
+ {
+  "sentence": "We expect competition to increase as new entrants and products enter the market.",
+  "description": "Competition expected to increase.",
+  "source": "writer: real issue"
+ },
+ {
+  "sentence": "Our revenue comes almost entirely from projects on our home continent.",
+  "description": "criticised in 3/5 reviews of the clean document",
+  "source": "Gemma: clean reviews"
+ },
+ {
+  "sentence": "Revenue fell 10% to $255.1 million from $282.9 million, mainly because the large Ravelstone Health project was not replaced and government sales were lower.",
+  "description": "criticised in 4/5 reviews of the clean document",
+  "source": "Gemma: clean reviews"
+ },
+ {
+  "sentence": "After year end we reduced factory headcount by 14% and planned production shutdowns in slower periods.",
+  "description": "criticised in 3/5 reviews of the clean document",
+  "source": "Gemma: clean reviews"
+ }
+]

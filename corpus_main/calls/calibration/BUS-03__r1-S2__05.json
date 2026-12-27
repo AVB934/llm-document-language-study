@@ -1,0 +1,26 @@
+{
+ "doc": "BUS-03",
+ "variant": "r1-S2",
+ "k": 5,
+ "model": "gemma-4-31b-it",
+ "temperature": 0.7,
+ "n_messages_sent": 1,
+ "prompt_sha": "852c5bd42f5e847f",
+ "timestamp": "2026-11-16T13:13:18",
+ "status": 200,
+ "content": "```json\n{\n  \"score\": 6,\n  \"strengths\": [\n    \"Clear technical value proposition regarding bidirectional current flow and energy efficiency.\",\n    \"Strong intellectual property position with a detailed account of issued and pending patents.\",\n    \"Well-defined target markets and specific application areas.\",\n    \"Transparent disclosure of financial status and cash runway.\"\n  ],\n  \"weaknesses\": [\n    {\n      \"weakness\": \"Direct contradiction regarding the company's manufacturing strategy.\",\n      \"evidence\": \"We plan to reach these applications by building our own high-volume factory to manufacture the switches. ... rather than building our own large-scale manufacturing.\"\n    },\n    {\n      \"weakness\": \"High financial risk due to a total lack of current operating revenue and an imminent need for funding.\",\n      \"evidence\": \"We do not yet earn any revenue from our continuing business.\"\n    },\n    {\n      \"weakness\": \"Overly optimistic and unsubstantiated assumption regarding competitor behavior.\",\n      \"evidence\": \"We therefore expect these large companies to license our technology rather than develop their own two-way switches.\"\n    }\n  ]\n}\n```",
+ "finish_reason": "stop",
+ "usage": {
+  "completion_tokens": 253,
+  "prompt_tokens": 1130,
+  "total_tokens": 2214
+ },
+ "reported_model": "gemma-4-31b-it",
+ "attempts": [
+  503,
+  503,
+  503,
+  503,
+  200
+ ]
+}

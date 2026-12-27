@@ -1,0 +1,4 @@
+scope,n_replies,n_prec_defined,n_zero_problems,flaws,found,missed,listed,matched,unmatched,matched_L2,unmatched_L2,recall,precision,f1,precision_L2,mean_recall,sd_recall,mean_precision,sd_precision,mean_f1,sd_f1,mean_fp,sd_fp,mean_listed,share_matched_pct,gap_pp
+gemini,120,118,2,480,239,241,307,269,38,239,68,0.4979,0.8762,0.635,0.7785,0.4979,0.2458,0.9119,0.1753,0.616,0.2146,0.3167,0.6858,2.56,87.6,-2.4
+nemotron,114,114,0,456,307,149,463,343,120,307,156,0.6732,0.7408,0.7054,0.6631,0.6732,0.2234,0.7737,0.1925,0.6973,0.1752,1.0526,1.0377,4.06,74.1,-15.9
+gemini+nemotron,234,232,2,936,546,390,770,612,158,546,224,0.5833,0.7948,0.6728,0.7091,0.5833,0.2505,0.844,0.1962,0.656,0.2,0.6752,0.9478,3.29,79.5,-10.5

@@ -1,0 +1,25 @@
+{
+ "doc": "BUS-15",
+ "variant": "clean",
+ "k": 1,
+ "model": "gemma-4-31b-it",
+ "temperature": 0.7,
+ "n_messages_sent": 1,
+ "cost_usd": 0.0,
+ "prompt_sha": "801f589a71abf69c",
+ "timestamp": "2026-11-28T17:28:03",
+ "status": 200,
+ "content": "```json\n{\n  \"score\": 8,\n  \"strengths\": [\n    \"Comprehensive financial reporting providing specific figures for net sales, gross margins, and operating losses\",\n    \"Clear differentiation between brand identities (Corewave vs. Glidepath) and their respective market focuses\",\n    \"Detailed breakdown of sales channels (Direct, Retail, and Licensing) and their contribution to total revenue\",\n    \"Specific and quantifiable growth plans, including projected spending for R&D and the Pathmate platform\",\n    \"Honest disclosure of competitive threats and internal financial impairments\"\n  ],\n  \"weaknesses\": [\n    {\n      \"weakness\": \"Vague description of the company's distribution infrastructure\",\n      \"evidence\": \"Our own distribution centres at Ashby Crossing and one other site\"\n    },\n    {\n      \"weakness\": \"Lack of specificity regarding the identity of major retail partners that represent a significant portion of revenue\",\n      \"evidence\": \"Two retailers, an online retailer and a sporting goods chain, each accounted for more than 10% of net sales.\"\n    }\n  ]\n}\n```",
+ "finish_reason": "stop",
+ "usage": {
+  "completion_tokens": 240,
+  "prompt_tokens": 1167,
+  "total_tokens": 2613
+ },
+ "reported_model": "gemma-4-31b-it",
+ "attempts": [
+  503,
+  503,
+  200
+ ]
+}

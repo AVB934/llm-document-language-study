@@ -1,0 +1,49 @@
+PASS 1 both ok: exit 0, 2 requests, statuses ok/ok, order E K P K P K
+PASS 1 request body has ONLY model, messages, max_tokens, provider (no temperature/response_format/reasoning)
+PASS 1 pin: provider order ['recursive'], allow_fallbacks False; model flint free; max_tokens 235929
+PASS 1 prompts: EN sha f490187a, TE sha 5d5f8884 (the intellect test's), LF only, DOC-01
+PASS 1 per-call timeout = run_config request_timeout_seconds (1800) on every model request
+PASS 1 key sent only in the Authorization header of POST and /key; endpoints GET sent no headers
+PASS 1 files: EN/TE raw + reply, 2 attempts lines, 3 spend lines with numbers only (no label), prompt file
+PASS 1 model entry removed from the runner's settings afterwards (3 models)
+PASS 1 no key or label text on screen or in any file
+PASS 2 refuses no args: no request of any kind
+PASS 2 refuses --run only: no request of any kind
+PASS 2 refuses extra arg: no request of any kind
+PASS 2 refuses when calls_log.jsonl exists: no request
+PASS 2 refuses when FLINT_ALARM_STOP.json exists: no request
+PASS 2 refuses when ALARM_STOP.json exists: no request
+PASS 2 run_stdout.txt existing does NOT block run() (rev1 fix): exit 0, 2 requests
+PASS 2 refuses when a pinned file hash differs: no request
+PASS 2 refuses a model id without ':free': no request
+PASS 3 endpoints 2 endpoints: exit 2, only E, no key read, no files
+PASS 3 endpoints wrong provider: exit 2, only E, no key read, no files
+PASS 3 endpoints price above 0: exit 2, only E, no key read, no files
+PASS 3 endpoints status not 0: exit 2, only E, no key read, no files
+PASS 3 endpoints max tokens lower: exit 2, only E, no key read, no files
+PASS 4 991 earlier ':free' attempts (+10 > 1000): exit 2, no key read, no model request
+PASS 4 990 earlier (+10 = 1000): allowed, runs; older than 24 h and non-free lines not counted
+PASS 5 Retry-After 1 -> waits 20 s, then ok; TE still sent (3 requests)
+PASS 5 Retry-After 45 then missing -> waits [45, 20]; success on 3rd attempt; attempts 1,2,3 logged
+PASS 5 Retry-After 300 -> waits 300 (allowed)
+PASS 5 Retry-After 301 -> no wait, stop retry_after_too_long, exit 1, 1 request, TE not sent
+PASS 5 five 429s -> 5 requests, 4 waits of 20 s, stop rate_limited_after_5, exit 1, TE not sent
+PASS 5 worst case: EN ok + 5 TE 429s = 6 requests (cap 10 never reached), exit 1
+PASS 5 'rate limit' text under HTTP 503 is NOT a 429: stop not_a_429, no wait, 1 request
+PASS 5 code 429 inside a 200 body counts as a 429: waits 20 s then ok
+PASS 6 HTTP 500 -> stop, no retry, TE not sent, exit 1, spend after EN still read
+PASS 6 empty reply -> status empty, stop, TE not sent
+PASS 6 wrong provider -> provider_mismatch, stop, TE not sent, exit 1
+PASS 6 EN ok, TE HTTP 400 -> exit 1, statuses ok/failed
+PASS 7 spend 0.01 after EN -> FLINT_ALARM_STOP.json, exit 2, TE not sent, no ALARM_STOP.json
+PASS 7 spend above 0 before -> alarm, exit 2, no model request
+PASS 8 key in error bodies/headers/key info -> never on screen or in any file; label never saved
+PASS 8 key inside an ok response and reply text -> removed from raw, reply, log and screen
+PASS 8 load_openrouter_key keeps only OPENROUTER_API_KEY (fake .env in a temp folder)
+PASS 10 entry point main(--run --i-approve): exit 0, EN ok then TE ok, 2 requests, order E K P K P K, no sleeps
+PASS 10 run_stdout.txt written in the temp folder with [start] and [end] ... exit 0; no key text
+PASS 9 intellect_check_2026-12-20 unchanged (same files, same hashes)
+PASS 9 flint_check_2026-12-20 folder: no new file written by the test
+PASS 9 pinned files unchanged
+
+47/47 passed

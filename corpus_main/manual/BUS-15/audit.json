@@ -1,0 +1,13 @@
+{
+ "text_sha": "5caf50c5305f2e84",
+ "version": "v1.1 (hook-only fix after Gemma: R&D plan now pairs with the operating-loss sentence (the cash-use sentence is a real issue); text unchanged)",
+ "auditor": "claude-opus-5-5 (Claude Code research session), separate pass after drafting, AUDIT_PROMPT instructions",
+ "inconsistencies": [],
+ "checked": [
+  "sales -22.06%; Direct -35.32%; Retail -10.28%; mix 60 + 39 + 1 = 100 (royalties 300.0 - 116.1 - 181.6 = 2.3)",
+  "gross margin 107.3 / 300.0 = 35.8%, 176.2 / 384.9 = 45.8%; operating expenses +31.1% incl. $69.8 million impairment; operating result -97.5 and +20.0",
+  "plans: capital spending $7.8-9.7 million vs $10.8 million cash and $23.3 million available; R&D near $13.9 million while operations used $21.9 million (tension is a real weakness, stated as such)",
+  "Corewave Direct brand (Company, Strategy); Retail customer types (Target, Strategy); Pathmate investment (Company, Financial); Ashby Crossing shipping (Company, Strategy): consistent",
+  "hook-only fix after Gemma: R&D plan now pairs with the operating-loss sentence (the cash-use sentence is a real issue); text unchanged"
+ ]
+}

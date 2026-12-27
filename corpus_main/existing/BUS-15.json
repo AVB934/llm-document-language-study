@@ -1,0 +1,42 @@
+[
+ {
+  "sentence": "Direct sales fell 35.3% to $116.1 million from $179.5 million, and Retail sales fell 10.3% to $181.6 million from $202.4 million.",
+  "description": "Direct sales fell by more than a third and Retail by 10%.",
+  "source": "writer: real issue"
+ },
+ {
+  "sentence": "Operating expenses rose 31.1% to $204.8 million from $156.2 million, because of a $69.8 million non-cash impairment of goodwill and the Glidepath brand name.",
+  "description": "A large impairment of goodwill and a brand name.",
+  "source": "writer: real issue"
+ },
+ {
+  "sentence": "Cash used in operations was $21.9 million, compared with $20.7 million generated a year earlier.",
+  "description": "Operations now use cash; cash fell to $10.8 million.",
+  "source": "writer: real issue"
+ },
+ {
+  "sentence": "We believe our brands, product design and quality set our products apart.",
+  "description": "hedged or unsupported statement already in the text",
+  "source": "pattern: weak statement"
+ },
+ {
+  "sentence": "Two retailers, an online retailer and a sporting goods chain, each accounted for more than 10% of net sales.",
+  "description": "criticised in 2/5 reviews of the clean document",
+  "source": "Gemma: clean reviews"
+ },
+ {
+  "sentence": "Our own distribution centres at Ashby Crossing and one other site, together with outside warehouses, ship our products.",
+  "description": "criticised in 5/5 reviews of the clean document",
+  "source": "Gemma: clean reviews"
+ },
+ {
+  "sentence": "All of our products are made by outside manufacturers abroad, and we usually choose one factory as the main supplier of each product.",
+  "description": "criticised in 2/5 reviews of the clean document",
+  "source": "Gemma: clean reviews"
+ },
+ {
+  "sentence": "Many Direct customers buy with consumer financing, and about 54% of applications were approved this year, compared with 55%.",
+  "description": "criticised in 3/5 reviews of the clean document",
+  "source": "Gemma: clean reviews"
+ }
+]

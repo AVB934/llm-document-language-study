@@ -1,0 +1,22 @@
+[
+ {
+  "sentence": "Corvanta Wind, our largest customer, provided 34% of revenue in the year, and another turbine maker provided 15%.",
+  "description": "Heavy dependence on two turbine-maker customers (49% of revenue).",
+  "source": "writer: real issue, Gemma: clean reviews"
+ },
+ {
+  "sentence": "Net income was $27.6 million, but excluding the gain and other items we made a loss of $13.4 million, compared with $33.2 million.",
+  "description": "Profit came from a one-off settlement; the underlying business still lost money.",
+  "source": "writer: real issue, Gemma: clean reviews"
+ },
+ {
+  "sentence": "Our accumulated deficit was $990.3 million at year end, after many years of operating losses.",
+  "description": "Large accumulated deficit after years of operating losses.",
+  "source": "writer: real issue, Gemma: clean reviews"
+ },
+ {
+  "sentence": "Patents held by others cover some of our products and processes, and we may need licences or have to design around them.",
+  "description": "Third-party patents may require licences or design changes.",
+  "source": "writer: real issue, Gemma: clean reviews"
+ }
+]

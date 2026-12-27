@@ -1,0 +1,26 @@
+{
+ "doc": "BUS-25",
+ "variant": "clean",
+ "k": 1,
+ "model": "gemma-4-31b-it",
+ "temperature": 0.7,
+ "n_messages_sent": 1,
+ "cost_usd": 0.0,
+ "prompt_sha": "831682e69b9dc2a7",
+ "timestamp": "2026-11-28T20:14:17",
+ "status": 200,
+ "content": "```json\n{\n  \"score\": 8,\n  \"strengths\": [\n    \"Provides detailed financial metrics including net sales, gross margins, and operating cash flow.\",\n    \"Clearly defines business segments and the strategic rationale for divesting non-core assets.\",\n    \"Includes specific customer concentration data and identifies the largest customer by name.\",\n    \"Outlines concrete future spending and cost-saving targets with specific dollar amounts.\",\n    \"Clearly identifies geographic markets and the impact of seasonality on specific product lines.\"\n  ],\n  \"weaknesses\": [\n    {\n      \"weakness\": \"Fails to identify any specific competitors by name.\",\n      \"evidence\": \"We compete with many branded food and beverage makers of different sizes.\"\n    },\n    {\n      \"weakness\": \"Admits an inability to quantify the size of the competitive landscape.\",\n      \"evidence\": \"The number of competitors cannot be reliably estimated.\"\n    },\n    {\n      \"weakness\": \"Provides a vague description of the new marketing approach without explaining the actual changes.\",\n      \"evidence\": \"support our core brands with a revised marketing and innovation model.\"\n    }\n  ]\n}\n```",
+ "finish_reason": "stop",
+ "usage": {
+  "completion_tokens": 254,
+  "prompt_tokens": 1230,
+  "total_tokens": 2253
+ },
+ "reported_model": "gemma-4-31b-it",
+ "attempts": [
+  503,
+  503,
+  503,
+  200
+ ]
+}

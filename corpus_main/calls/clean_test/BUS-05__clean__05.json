@@ -1,0 +1,26 @@
+{
+ "doc": "BUS-05",
+ "variant": "clean",
+ "k": 5,
+ "model": "gemma-4-31b-it",
+ "temperature": 0.7,
+ "n_messages_sent": 1,
+ "cost_usd": 0.0,
+ "prompt_sha": "5a08e0019245fab8",
+ "timestamp": "2026-11-28T15:55:57",
+ "status": 200,
+ "content": "```json\n{\n  \"score\": 9,\n  \"strengths\": [\n    \"Provides comprehensive quantitative data for both revenue and growth targets.\",\n    \"Clearly segments the business by product line and target market.\",\n    \"Transparently addresses competitive threats and financial declines.\",\n    \"Strong alignment between strategic priorities (PrepMate growth) and financial decisions (stopping dividends).\"\n  ],\n  \"weaknesses\": [\n    {\n      \"weakness\": \"High risk of supply chain disruption due to lack of long-term contracts.\",\n      \"evidence\": \"Neither has a long-term supply agreement with us.\"\n    },\n    {\n      \"weakness\": \"Significant revenue concentration risk with a single customer.\",\n      \"evidence\": \"Tollgate Lottery Systems, our largest customer, bought about $6.6 million of lottery and casino printers, or 14% of sales, down from 18% a year earlier.\"\n    },\n    {\n      \"weakness\": \"Extreme dependency on external third-party manufacturing.\",\n      \"evidence\": \"About 99% of our printers and terminals are built by two outside contract manufacturers abroad.\"\n    },\n    {\n      \"weakness\": \"Severe decline in net profitability over the last year.\",\n      \"evidence\": \"Net income was $0.5 million, compared with $5.6 million in the prior year.\"\n    }\n  ]\n}\n```",
+ "finish_reason": "stop",
+ "usage": {
+  "completion_tokens": 307,
+  "prompt_tokens": 1194,
+  "total_tokens": 4051
+ },
+ "reported_model": "gemma-4-31b-it",
+ "attempts": [
+  503,
+  503,
+  503,
+  200
+ ]
+}

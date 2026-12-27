@@ -1,0 +1,23 @@
+{
+ "doc": "BUS-28",
+ "variant": "clean",
+ "k": 2,
+ "model": "gemma-4-31b-it",
+ "temperature": 0.7,
+ "n_messages_sent": 1,
+ "cost_usd": 0.0,
+ "prompt_sha": "14917b44c0db5adb",
+ "timestamp": "2026-11-28T19:50:36",
+ "status": 200,
+ "content": "```json\n{\n  \"score\": 8,\n  \"strengths\": [\n    \"Provides comprehensive coverage of business operations, including product mix, target demographics, competitive landscape, and financial performance.\",\n    \"Includes specific, quantitative data such as revenue figures, cost percentages, and restaurant counts.\",\n    \"Clearly outlines a forward-looking strategy involving menu simplification and a specific partnership for growth (Vellini Pizza).\",\n    \"Offers a detailed breakdown of financial losses, distinguishing between revenue impact from closed restaurants versus comparable ones.\"\n  ],\n  \"weaknesses\": [\n    {\n      \"weakness\": \"The document fails to specify the actual calendar year being referenced for the financial data.\",\n      \"evidence\": \"Burgers made up 66% of our entree sales in the year.\"\n    },\n    {\n      \"weakness\": \"Geographic information regarding international operations is overly vague.\",\n      \"evidence\": \"573 restaurants across Arvenia and one province of a neighbouring country.\"\n    },\n    {\n      \"weakness\": \"The competition section describes types of competitors but does not name any specific rival companies.\",\n      \"evidence\": \"Our competitors include well-established national chains with much larger marketing resources.\"\n    }\n  ]\n}\n```",
+ "finish_reason": "stop",
+ "usage": {
+  "completion_tokens": 272,
+  "prompt_tokens": 1231,
+  "total_tokens": 2983
+ },
+ "reported_model": "gemma-4-31b-it",
+ "attempts": [
+  200
+ ]
+}

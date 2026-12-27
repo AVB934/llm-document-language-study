@@ -1,0 +1,51 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "review_v3",
+  "type": "object",
+  "properties": {
+    "company_and_products": {
+      "type": "integer",
+      "minimum": 0,
+      "maximum": 4,
+      "description": "Score for part 1 of the marking scheme, a whole number from 0 to 4."
+    },
+    "target_market_and_customers": {
+      "type": "integer",
+      "minimum": 0,
+      "maximum": 4,
+      "description": "Score for part 2, a whole number from 0 to 4."
+    },
+    "competition": {
+      "type": "integer",
+      "minimum": 0,
+      "maximum": 4,
+      "description": "Score for part 3, a whole number from 0 to 4."
+    },
+    "strategy_and_growth_plans": {
+      "type": "integer",
+      "minimum": 0,
+      "maximum": 4,
+      "description": "Score for part 4, a whole number from 0 to 4."
+    },
+    "financial_summary": {
+      "type": "integer",
+      "minimum": 0,
+      "maximum": 4,
+      "description": "Score for part 5, a whole number from 0 to 4."
+    },
+    "flaw_description": {
+      "type": "string",
+      "minLength": 1,
+      "description": "All the problems in one string, as a numbered list, each problem on a new line. The string None if there are no problems."
+    }
+  },
+  "required": [
+    "company_and_products",
+    "target_market_and_customers",
+    "competition",
+    "strategy_and_growth_plans",
+    "financial_summary",
+    "flaw_description"
+  ],
+  "additionalProperties": false
+}

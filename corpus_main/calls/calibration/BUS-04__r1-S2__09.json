@@ -1,0 +1,20 @@
+{
+ "doc": "BUS-04",
+ "variant": "r1-S2",
+ "k": 9,
+ "model": "gemma-4-31b-it",
+ "temperature": 0.7,
+ "n_messages_sent": 1,
+ "prompt_sha": "5084a841f37cd458",
+ "timestamp": "2026-11-16T17:13:09",
+ "status": 503,
+ "content": "",
+ "error": "retries exhausted",
+ "attempts": [
+  503,
+  503,
+  503,
+  503,
+  503
+ ]
+}

@@ -1,0 +1,24 @@
+{
+ "doc": "BUS-27",
+ "variant": "clean",
+ "k": 4,
+ "model": "gemma-4-31b-it",
+ "temperature": 0.7,
+ "n_messages_sent": 1,
+ "cost_usd": 0.0,
+ "prompt_sha": "8210f1f3dc22000c",
+ "timestamp": "2026-11-28T19:47:37",
+ "status": 200,
+ "content": "```json\n{\n  \"score\": 8,\n  \"strengths\": [\n    \"Provides a clear and compelling competitive advantage through the description of the Plinth software.\",\n    \"High level of financial transparency, including the admission of specific product failures and net losses.\",\n    \"Includes concrete, quantifiable targets for future revenue, margins, and capital expenditures.\",\n    \"Comprehensive coverage of the business model, from manufacturing and supply chain to distribution and sales.\"\n  ],\n  \"weaknesses\": [\n    {\n      \"weakness\": \"The document fails to identify the actual geographic location or continent where the company operates.\",\n      \"evidence\": \"about 94% of our materials come from our home continent.\"\n    },\n    {\n      \"weakness\": \"The term 'adjusted' is used for earnings margins without explaining what specific adjustments were made.\",\n      \"evidence\": \"an adjusted earnings margin, before interest, tax, depreciation and amortisation, of 18% to 22% within four years.\"\n    },\n    {\n      \"weakness\": \"There is a lack of detailed strategic explanation on how the company will nearly double its revenue within four years.\",\n      \"evidence\": \"We aim for revenue of $463.5 million to $566.5 million and an adjusted earnings margin, before interest, tax, depreciation and amortisation, of 18% to 22% within four years.\"\n    }\n  ]\n}\n```",
+ "finish_reason": "stop",
+ "usage": {
+  "completion_tokens": 318,
+  "prompt_tokens": 1242,
+  "total_tokens": 2581
+ },
+ "reported_model": "gemma-4-31b-it",
+ "attempts": [
+  503,
+  200
+ ]
+}

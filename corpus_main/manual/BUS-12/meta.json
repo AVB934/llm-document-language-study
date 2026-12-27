@@ -1,0 +1,164 @@
+{
+ "relations": [
+  {
+   "inputs": {
+    "r19": 3735.4,
+    "r18": 3792.9,
+    "chg": 1.5
+   },
+   "relation": "(r18 - r19) / r18 * 100 == chg",
+   "tolerance": 0.06,
+   "sentences": [
+    "Net sales fell 1.5% to $3,735.4 million from $3,792.9 million."
+   ]
+  },
+  {
+   "inputs": {
+    "lum": 7.5,
+    "disp": 1.0,
+    "acq": 3.9,
+    "org": 3.1,
+    "chg": 1.5
+   },
+   "relation": "acq + org - lum - disp + chg == 0",
+   "tolerance": 0.06,
+   "sentences": [
+    "Lower lumber prices reduced sales by about 7.5% and the sale of a flooring business by 1.0%, while acquisitions added 3.9% and other growth 3.1%.",
+    "Net sales fell 1.5% to $3,735.4 million from $3,792.9 million."
+   ]
+  },
+  {
+   "inputs": {
+    "gp19": 979.8,
+    "r19": 3735.4,
+    "gm19": 26.2
+   },
+   "relation": "gp19 / r19 * 100 == gm19",
+   "tolerance": 0.06,
+   "sentences": [
+    "Gross profit rose to $979.8 million, a gross margin of 26.2% of sales, compared with $936.5 million and 24.7% a year earlier.",
+    "Net sales fell 1.5% to $3,735.4 million from $3,792.9 million."
+   ]
+  },
+  {
+   "inputs": {
+    "gp18": 936.5,
+    "r18": 3792.9,
+    "gm18": 24.7
+   },
+   "relation": "gp18 / r18 * 100 == gm18",
+   "tolerance": 0.06,
+   "sentences": [
+    "Gross profit rose to $979.8 million, a gross margin of 26.2% of sales, compared with $936.5 million and 24.7% a year earlier.",
+    "Net sales fell 1.5% to $3,735.4 million from $3,792.9 million."
+   ]
+  },
+  {
+   "inputs": {
+    "s19": 749.4,
+    "s18": 700.7,
+    "schg": 7.0
+   },
+   "relation": "(s19 - s18) / s18 * 100 == schg",
+   "tolerance": 0.06,
+   "sentences": [
+    "Selling, general and administrative expenses rose 7.0% to $749.4 million from $700.7 million, mainly because of acquisitions and wage increases."
+   ]
+  },
+  {
+   "inputs": {
+    "pt": 150.9,
+    "tax": 37.7,
+    "rate": 25.0
+   },
+   "relation": "tax / pt * 100 == rate",
+   "tolerance": 0.06,
+   "sentences": [
+    "Income before tax was about $150.9 million and income tax was $37.7 million, an effective rate of 25.0%, leaving net income of about $113.2 million, compared with about $123.3 million a year earlier."
+   ]
+  },
+  {
+   "inputs": {
+    "pt": 150.9,
+    "tax": 37.7,
+    "ni": 113.2
+   },
+   "relation": "pt - tax == ni",
+   "tolerance": 0.06,
+   "sentences": [
+    "Income before tax was about $150.9 million and income tax was $37.7 million, an effective rate of 25.0%, leaving net income of about $113.2 million, compared with about $123.3 million a year earlier."
+   ]
+  },
+  {
+   "inputs": {
+    "a": 75,
+    "b": 12,
+    "c": 13,
+    "total": 100
+   },
+   "relation": "a + b + c == total",
+   "tolerance": 1,
+   "sentences": [
+    "We estimate that new single-family construction made up 75% of our net sales, professional remodelling contractors 12% and multi-family, commercial and other contractors 13%."
+   ]
+  }
+ ],
+ "real_issues": [
+  {
+   "sentence": "Lower lumber prices reduced sales by about 7.5% and the sale of a flooring business by 1.0%, while acquisitions added 3.9% and other growth 3.1%.",
+   "description": "Sales depend on volatile lumber prices; price deflation cut sales by about 7.5%."
+  },
+  {
+   "sentence": "Selling, general and administrative expenses rose 7.0% to $749.4 million from $700.7 million, mainly because of acquisitions and wage increases.",
+   "description": "Overheads rose 7.0% while sales fell 1.5%."
+  },
+  {
+   "sentence": "Income from operations fell to $160.8 million from $175.4 million.",
+   "description": "Operating income fell despite a higher gross margin."
+  }
+ ],
+ "removed_identifiers": [
+  "BMC",
+  "BMCH",
+  "Ready-Frame",
+  "Coleman Floor",
+  "Shone",
+  "BMHC",
+  "SBS",
+  "D.R. Horton",
+  "Horton",
+  "Hovnanian",
+  "Lennar",
+  "PulteGroup",
+  "Pulte",
+  "Toll Brothers",
+  "TRI Pointe",
+  "84 Lumber",
+  "Builders FirstSource",
+  "Carter Lumber",
+  "US LBM",
+  "Home Depot",
+  "Lowe",
+  "Boise Cascade",
+  "Hampton Lumber",
+  "LP Building",
+  "Interfor",
+  "Norbord",
+  "West Fraser",
+  "Weyerhaeuser",
+  "James Hardie",
+  "JELD-WEN",
+  "Masonite",
+  "Metrie",
+  "MI Windows",
+  "Texas",
+  "California",
+  "Georgia",
+  "Arkansas",
+  "Delaware",
+  "Census Bureau",
+  "NAHB",
+  "Case-Shiller",
+  "Nasdaq"
+ ]
+}

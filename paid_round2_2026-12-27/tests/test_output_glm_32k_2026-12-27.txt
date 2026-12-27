@@ -1,0 +1,14 @@
+PASS 5 good replies: 5 calls, 5 different documents, exit 0 
+PASS request equals the earlier one except max_tokens 32,000 
+PASS a second start is refused 
+PASS two runaways: stops after the 2nd failure 
+PASS mixed failures: stops after the 2nd failure 
+PASS one failure: all 5 are sent 
+PASS other problem (429): stops at once 
+PASS other problem (400): stops at once 
+PASS other problem (401): stops at once 
+PASS other problem (500): stops at once 
+PASS other problem (timeout): stops at once 
+PASS worst case of everything stays under $1.50 
+PASS no piece of the key on screen or in files 
+13/13 passed

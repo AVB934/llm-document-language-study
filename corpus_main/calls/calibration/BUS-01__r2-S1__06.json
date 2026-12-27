@@ -1,0 +1,22 @@
+{
+ "doc": "BUS-01",
+ "variant": "r2-S1",
+ "k": 6,
+ "model": "gemma-4-31b-it",
+ "temperature": 0.7,
+ "n_messages_sent": 1,
+ "prompt_sha": "ead75c5d2403c308",
+ "timestamp": "2026-11-16T14:03:05",
+ "status": 200,
+ "content": "```json\n{\n  \"score\": 6,\n  \"strengths\": [\n    \"Provides comprehensive financial data, including sales growth, margins, and debt levels.\",\n    \"Clear articulation of the company's ethical positioning and B Corp certification.\",\n    \"Well-defined target market and customer demographics.\",\n    \"Specific operational growth plans, such as the installation of a second roaster to increase capacity.\"\n  ],\n  \"weaknesses\": [\n    {\n      \"weakness\": \"Mathematical inconsistency in the revenue breakdown (total exceeds 100%).\",\n      \"evidence\": \"Most of our revenue (about 92%) comes from wholesale customers... The rest, about 14% of sales, comes from online sales\"\n    },\n    {\n      \"weakness\": \"Direct contradiction regarding the company's online sales capabilities.\",\n      \"evidence\": \"The rest, about 14% of sales, comes from online sales directly to consumers across the country. ... We do not sell online\"\n    },\n    {\n      \"weakness\": \"Unrealistic claim that commodity price volatility will have no impact on margins.\",\n      \"evidence\": \"our quarterly purchasing review means bean costs will not affect our margins.\"\n    },\n    {\n      \"weakness\": \"Significant portion of recent revenue growth is non-recurring and unsustainable.\",\n      \"evidence\": \"Most of this growth came from a single wholesale customer whose own roasting facility was temporarily out of action\"\n    }\n  ]\n}\n```",
+ "finish_reason": "stop",
+ "usage": {
+  "completion_tokens": 326,
+  "prompt_tokens": 1196,
+  "total_tokens": 2703
+ },
+ "reported_model": "gemma-4-31b-it",
+ "attempts": [
+  200
+ ]
+}

@@ -1,0 +1,2 @@
+study_model,n_replies,n_prec_defined,n_zero_problems,flaws,found,missed,listed,matched,unmatched,matched_L2,unmatched_L2,recall,precision,f1,precision_L2,mean_recall,sd_recall,mean_precision,sd_precision,mean_f1,sd_f1,mean_fp,sd_fp,mean_listed,mean_score,sd_score,note
+mistral-5-flash,120,120,0,480,417,63,723,450,273,417,306,0.8688,0.6224,0.7252,0.5768,0.8688,0.1651,0.6967,0.2313,0.7536,0.1794,2.275,2.173,6.03,16.0583,1.1544,unmatched does not mean proven false

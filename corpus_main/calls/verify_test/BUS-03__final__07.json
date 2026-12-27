@@ -1,0 +1,22 @@
+{
+ "doc": "BUS-03",
+ "variant": "final",
+ "k": 7,
+ "model": "gemma-4-31b-it",
+ "temperature": 0.7,
+ "n_messages_sent": 1,
+ "prompt_sha": "e7e969b7c6de4e1f",
+ "timestamp": "2026-11-17T06:26:45",
+ "status": 200,
+ "content": "```json\n{\n  \"score\": 5,\n  \"strengths\": [\n    \"Strong intellectual property portfolio with a high number of issued domestic and foreign patents.\",\n    \"Clear technical value proposition regarding energy efficiency and bidirectional current flow.\",\n    \"Well-defined target markets and specific industry applications.\",\n    \"Low-capital expenditure strategy by utilizing established foundries instead of building dedicated plants.\"\n  ],\n  \"weaknesses\": [\n    {\n      \"weakness\": \"Contradictory reporting of current year research and development spending.\",\n      \"evidence\": \"Next year we expect research and development spending to rise modestly from this year's $1.4 million, and administrative costs to fall further as cost cutting continues.\"\n    },\n    {\n      \"weakness\": \"Contradictory reporting of current year research and development spending in the financial summary.\",\n      \"evidence\": \"Research and development spending rose by about 20% to $1.1 million, mainly because of higher staff costs.\"\n    },\n    {\n      \"weakness\": \"Inconsistent statements regarding the company's cash runway.\",\n      \"evidence\": \"our current cash covers about 2 years of operations.\"\n    },\n    {\n      \"weakness\": \"Inconsistent statements regarding the timing of the next funding requirement.\",\n      \"evidence\": \"we will need to raise more money within the next twelve to fifteen months to continue developing and commercialising the technology.\"\n    },\n    {\n      \"weakness\": \"Overly optimistic assumption that established competitors will choose to license rather than innovate.\",\n      \"evidence\": \"We therefore expect these large companies to license our technology rather than develop their own two-way switches.\"\n    },\n    {\n      \"weakness\": \"Complete lack of revenue from the company's primary continuing operations.\",\n      \"evidence\": \"We do not yet earn any revenue from our continuing business.\"\n    }\n  ]\n}\n```",
+ "finish_reason": "stop",
+ "usage": {
+  "completion_tokens": 420,
+  "prompt_tokens": 1136,
+  "total_tokens": 2801
+ },
+ "reported_model": "gemma-4-31b-it",
+ "attempts": [
+  200
+ ]
+}

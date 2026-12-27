@@ -1,0 +1,11 @@
+reply_code,call_id
+R-J3VJ,DOC-19|gemini-3.5-flash-lite|4
+R-M4AC,DOC-09|gemini-3.5-flash-lite|4
+R-AKHM,DOC-22|gemini-3.5-flash-lite|2
+R-PCJG,DOC-21|gemini-3.5-flash-lite|5
+R-E7WY,DOC-17|meta/muse-ember-1.1:free|2
+R-9XHW,DOC-23|meta/muse-ember-1.1:free|4
+R-MJ7C,DOC-06|meta/muse-ember-1.1:free|1
+R-VXFA,DOC-24|nvidia/nemotron-3-ultra-550b-a55b:free|5
+R-JHTH,DOC-11|nvidia/nemotron-3-ultra-550b-a55b:free|1
+R-9PVV,DOC-02|nvidia/nemotron-3-ultra-550b-a55b:free|4

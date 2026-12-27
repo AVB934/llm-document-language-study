@@ -1,0 +1,25 @@
+{
+ "doc": "BUS-01",
+ "variant": "final",
+ "k": 9,
+ "model": "gemma-4-31b-it",
+ "temperature": 0.7,
+ "n_messages_sent": 1,
+ "prompt_sha": "d2580e232ad1174d",
+ "timestamp": "2026-11-16T19:18:27",
+ "status": 200,
+ "content": "```json\n{\n  \"score\": 5,\n  \"strengths\": [\n    \"Provides detailed quantitative data on sales growth, margins, and production volume\",\n    \"Clearly defines the target customer profile and market segments\",\n    \"Outlines a specific strategy for capacity expansion and cost management\",\n    \"Transparently identifies competitive threats and the company's unique value proposition\"\n  ],\n  \"weaknesses\": [\n    {\n      \"weakness\": \"Contradictory information regarding the total number of full-time staff.\",\n      \"evidence\": \"now employ around 25 full-time staff... certified B Corporation with about 40 full-time staff\"\n    },\n    {\n      \"weakness\": \"Contradictory information regarding the year-end cash balance.\",\n      \"evidence\": \"helped us end the year with about $620,000 in cash... year-end cash was about $420,000\"\n    },\n    {\n      \"weakness\": \"Revenue growth is primarily driven by a temporary, non-recurring source.\",\n      \"evidence\": \"Most of this growth came from a single wholesale customer whose own roasting facility was temporarily out of action\"\n    }\n  ]\n}\n```",
+ "finish_reason": "stop",
+ "usage": {
+  "completion_tokens": 275,
+  "prompt_tokens": 1192,
+  "total_tokens": 2664
+ },
+ "reported_model": "gemma-4-31b-it",
+ "attempts": [
+  503,
+  503,
+  503,
+  200
+ ]
+}

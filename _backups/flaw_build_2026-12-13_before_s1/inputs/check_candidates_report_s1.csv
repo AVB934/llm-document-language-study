@@ -1,0 +1,626 @@
+﻿file,doc,id,check,result,detail
+candidate_flaws_batch1_BUS-05_to_BUS-10_v5.csv,BUS-05,05-D2,site_once,pass,found 1x
+candidate_flaws_batch1_BUS-05_to_BUS-10_v5.csv,BUS-05,05-D2,anchor_once,pass,found 1x as written
+candidate_flaws_batch1_BUS-05_to_BUS-10_v5.csv,BUS-05,05-D2,change_differs,pass,
+candidate_flaws_batch1_BUS-05_to_BUS-10_v5.csv,BUS-05,05-PC1,site_once,pass,found 1x
+candidate_flaws_batch1_BUS-05_to_BUS-10_v5.csv,BUS-05,05-PC1,anchor_once,pass,found 1x as written
+candidate_flaws_batch1_BUS-05_to_BUS-10_v5.csv,BUS-05,05-PC1,change_differs,pass,
+candidate_flaws_batch1_BUS-05_to_BUS-10_v5.csv,BUS-05,05-C1,site_once,pass,found 1x
+candidate_flaws_batch1_BUS-05_to_BUS-10_v5.csv,BUS-05,05-C1,anchor_once,pass,found 1x as written
+candidate_flaws_batch1_BUS-05_to_BUS-10_v5.csv,BUS-05,05-C1,change_differs,pass,
+candidate_flaws_batch1_BUS-05_to_BUS-10_v5.csv,BUS-05,05-D1,site_once,pass,found 1x
+candidate_flaws_batch1_BUS-05_to_BUS-10_v5.csv,BUS-05,05-D1,anchor_once,pass,found 1x as written
+candidate_flaws_batch1_BUS-05_to_BUS-10_v5.csv,BUS-05,05-D1,change_differs,pass,
+candidate_flaws_batch1_BUS-05_to_BUS-10_v5.csv,BUS-05,05-N1,site_once,pass,found 1x
+candidate_flaws_batch1_BUS-05_to_BUS-10_v5.csv,BUS-05,05-N1,anchor_once,pass,found 1x as written
+candidate_flaws_batch1_BUS-05_to_BUS-10_v5.csv,BUS-05,05-N1,change_differs,pass,
+candidate_flaws_batch1_BUS-05_to_BUS-10_v5.csv,BUS-05,05-P2,site_once,pass,found 1x
+candidate_flaws_batch1_BUS-05_to_BUS-10_v5.csv,BUS-05,05-P2,anchor_once,pass,found 1x as written
+candidate_flaws_batch1_BUS-05_to_BUS-10_v5.csv,BUS-05,05-P2,change_differs,pass,
+candidate_flaws_batch1_BUS-05_to_BUS-10_v5.csv,BUS-05,05-D3,site_once,pass,found 1x
+candidate_flaws_batch1_BUS-05_to_BUS-10_v5.csv,BUS-05,05-D3,anchor_once,pass,found 1x as written
+candidate_flaws_batch1_BUS-05_to_BUS-10_v5.csv,BUS-05,05-D3,change_differs,pass,
+candidate_flaws_batch1_BUS-05_to_BUS-10_v5.csv,BUS-05,05-L4,site_once,pass,found 1x
+candidate_flaws_batch1_BUS-05_to_BUS-10_v5.csv,BUS-05,05-L4,anchor_once,pass,found 1x as written
+candidate_flaws_batch1_BUS-05_to_BUS-10_v5.csv,BUS-05,05-L4,change_differs,pass,
+candidate_flaws_batch1_BUS-05_to_BUS-10_v5.csv,BUS-06,06-D1,site_once,pass,found 1x
+candidate_flaws_batch1_BUS-05_to_BUS-10_v5.csv,BUS-06,06-D1,anchor_once,pass,found 1x as written
+candidate_flaws_batch1_BUS-05_to_BUS-10_v5.csv,BUS-06,06-D1,change_differs,pass,
+candidate_flaws_batch1_BUS-05_to_BUS-10_v5.csv,BUS-06,06-L1,site_once,pass,found 1x
+candidate_flaws_batch1_BUS-05_to_BUS-10_v5.csv,BUS-06,06-L1,anchor_once,pass,found 1x as written
+candidate_flaws_batch1_BUS-05_to_BUS-10_v5.csv,BUS-06,06-L1,change_differs,pass,
+candidate_flaws_batch1_BUS-05_to_BUS-10_v5.csv,BUS-06,06-C1,site_once,pass,found 1x
+candidate_flaws_batch1_BUS-05_to_BUS-10_v5.csv,BUS-06,06-C1,anchor_once,pass,found 1x as written
+candidate_flaws_batch1_BUS-05_to_BUS-10_v5.csv,BUS-06,06-C1,change_differs,pass,
+candidate_flaws_batch1_BUS-05_to_BUS-10_v5.csv,BUS-06,06-D3,site_once,pass,found 1x
+candidate_flaws_batch1_BUS-05_to_BUS-10_v5.csv,BUS-06,06-D3,anchor_once,pass,found 1x as written
+candidate_flaws_batch1_BUS-05_to_BUS-10_v5.csv,BUS-06,06-D3,change_differs,pass,
+candidate_flaws_batch1_BUS-05_to_BUS-10_v5.csv,BUS-06,06-N1,site_once,pass,found 1x
+candidate_flaws_batch1_BUS-05_to_BUS-10_v5.csv,BUS-06,06-N1,anchor_once,pass,found 1x as written
+candidate_flaws_batch1_BUS-05_to_BUS-10_v5.csv,BUS-06,06-N1,change_differs,pass,
+candidate_flaws_batch1_BUS-05_to_BUS-10_v5.csv,BUS-06,06-D2,site_once,pass,found 1x
+candidate_flaws_batch1_BUS-05_to_BUS-10_v5.csv,BUS-06,06-D2,anchor_once,pass,found 1x as written
+candidate_flaws_batch1_BUS-05_to_BUS-10_v5.csv,BUS-06,06-D2,change_differs,pass,
+candidate_flaws_batch1_BUS-05_to_BUS-10_v5.csv,BUS-06,06-L2,site_once,pass,found 1x
+candidate_flaws_batch1_BUS-05_to_BUS-10_v5.csv,BUS-06,06-L2,anchor_once,pass,found 1x as written
+candidate_flaws_batch1_BUS-05_to_BUS-10_v5.csv,BUS-06,06-L2,change_differs,pass,
+candidate_flaws_batch1_BUS-05_to_BUS-10_v5.csv,BUS-06,06-P1,site_once,pass,found 1x
+candidate_flaws_batch1_BUS-05_to_BUS-10_v5.csv,BUS-06,06-P1,anchor_once,pass,found 1x as written
+candidate_flaws_batch1_BUS-05_to_BUS-10_v5.csv,BUS-06,06-P1,change_differs,pass,
+candidate_flaws_batch1_BUS-05_to_BUS-10_v5.csv,BUS-07,07-D1,site_once,pass,found 1x
+candidate_flaws_batch1_BUS-05_to_BUS-10_v5.csv,BUS-07,07-D1,anchor_once,pass,found 1x as written
+candidate_flaws_batch1_BUS-05_to_BUS-10_v5.csv,BUS-07,07-D1,change_differs,pass,
+candidate_flaws_batch1_BUS-05_to_BUS-10_v5.csv,BUS-07,07-L1,site_once,pass,found 1x
+candidate_flaws_batch1_BUS-05_to_BUS-10_v5.csv,BUS-07,07-L1,anchor_once,pass,found 1x as written
+candidate_flaws_batch1_BUS-05_to_BUS-10_v5.csv,BUS-07,07-L1,change_differs,pass,
+candidate_flaws_batch1_BUS-05_to_BUS-10_v5.csv,BUS-07,07-C1,site_once,pass,found 1x
+candidate_flaws_batch1_BUS-05_to_BUS-10_v5.csv,BUS-07,07-C1,anchor_once,pass,found 1x as written
+candidate_flaws_batch1_BUS-05_to_BUS-10_v5.csv,BUS-07,07-C1,change_differs,pass,
+candidate_flaws_batch1_BUS-05_to_BUS-10_v5.csv,BUS-07,07-D2,site_once,pass,found 1x
+candidate_flaws_batch1_BUS-05_to_BUS-10_v5.csv,BUS-07,07-D2,anchor_once,pass,found 1x as written
+candidate_flaws_batch1_BUS-05_to_BUS-10_v5.csv,BUS-07,07-D2,change_differs,pass,
+candidate_flaws_batch1_BUS-05_to_BUS-10_v5.csv,BUS-07,07-N1,site_once,pass,found 1x
+candidate_flaws_batch1_BUS-05_to_BUS-10_v5.csv,BUS-07,07-N1,anchor_once,pass,found 1x as written
+candidate_flaws_batch1_BUS-05_to_BUS-10_v5.csv,BUS-07,07-N1,change_differs,pass,
+candidate_flaws_batch1_BUS-05_to_BUS-10_v5.csv,BUS-07,07-C2,site_once,pass,found 1x
+candidate_flaws_batch1_BUS-05_to_BUS-10_v5.csv,BUS-07,07-C2,anchor_once,pass,found 1x as written
+candidate_flaws_batch1_BUS-05_to_BUS-10_v5.csv,BUS-07,07-C2,change_differs,pass,
+candidate_flaws_batch1_BUS-05_to_BUS-10_v5.csv,BUS-07,07-P1,site_once,pass,found 1x
+candidate_flaws_batch1_BUS-05_to_BUS-10_v5.csv,BUS-07,07-P1,anchor_once,pass,found 1x as written
+candidate_flaws_batch1_BUS-05_to_BUS-10_v5.csv,BUS-07,07-P1,change_differs,pass,
+candidate_flaws_batch1_BUS-05_to_BUS-10_v5.csv,BUS-08,08-D2,site_once,pass,found 1x
+candidate_flaws_batch1_BUS-05_to_BUS-10_v5.csv,BUS-08,08-D2,anchor_once,pass,found 1x as written
+candidate_flaws_batch1_BUS-05_to_BUS-10_v5.csv,BUS-08,08-D2,change_differs,pass,
+candidate_flaws_batch1_BUS-05_to_BUS-10_v5.csv,BUS-08,08-L1,site_once,pass,found 1x
+candidate_flaws_batch1_BUS-05_to_BUS-10_v5.csv,BUS-08,08-L1,anchor_once,pass,found 1x as written
+candidate_flaws_batch1_BUS-05_to_BUS-10_v5.csv,BUS-08,08-L1,change_differs,pass,
+candidate_flaws_batch1_BUS-05_to_BUS-10_v5.csv,BUS-08,08-C1,site_once,pass,found 1x
+candidate_flaws_batch1_BUS-05_to_BUS-10_v5.csv,BUS-08,08-C1,anchor_once,pass,found 1x as written
+candidate_flaws_batch1_BUS-05_to_BUS-10_v5.csv,BUS-08,08-C1,change_differs,pass,
+candidate_flaws_batch1_BUS-05_to_BUS-10_v5.csv,BUS-08,08-D1,site_once,pass,found 1x
+candidate_flaws_batch1_BUS-05_to_BUS-10_v5.csv,BUS-08,08-D1,anchor_once,pass,found 1x as written
+candidate_flaws_batch1_BUS-05_to_BUS-10_v5.csv,BUS-08,08-D1,change_differs,pass,
+candidate_flaws_batch1_BUS-05_to_BUS-10_v5.csv,BUS-08,08-C2,site_once,pass,found 1x
+candidate_flaws_batch1_BUS-05_to_BUS-10_v5.csv,BUS-08,08-C2,anchor_once,pass,found 1x as written
+candidate_flaws_batch1_BUS-05_to_BUS-10_v5.csv,BUS-08,08-C2,change_differs,pass,
+candidate_flaws_batch1_BUS-05_to_BUS-10_v5.csv,BUS-08,08-L2,site_once,pass,found 1x
+candidate_flaws_batch1_BUS-05_to_BUS-10_v5.csv,BUS-08,08-L2,anchor_once,pass,found 1x as written
+candidate_flaws_batch1_BUS-05_to_BUS-10_v5.csv,BUS-08,08-L2,change_differs,pass,
+candidate_flaws_batch1_BUS-05_to_BUS-10_v5.csv,BUS-08,08-P1,site_once,pass,found 1x
+candidate_flaws_batch1_BUS-05_to_BUS-10_v5.csv,BUS-08,08-P1,anchor_once,pass,found 1x as written
+candidate_flaws_batch1_BUS-05_to_BUS-10_v5.csv,BUS-08,08-P1,change_differs,pass,
+candidate_flaws_batch1_BUS-05_to_BUS-10_v5.csv,BUS-09,09-D1,site_once,pass,found 1x
+candidate_flaws_batch1_BUS-05_to_BUS-10_v5.csv,BUS-09,09-D1,anchor_once,pass,found 1x as written
+candidate_flaws_batch1_BUS-05_to_BUS-10_v5.csv,BUS-09,09-D1,change_differs,pass,
+candidate_flaws_batch1_BUS-05_to_BUS-10_v5.csv,BUS-09,09-D3,site_once,pass,found 1x
+candidate_flaws_batch1_BUS-05_to_BUS-10_v5.csv,BUS-09,09-D3,anchor_once,pass,found 1x as written
+candidate_flaws_batch1_BUS-05_to_BUS-10_v5.csv,BUS-09,09-D3,change_differs,pass,
+candidate_flaws_batch1_BUS-05_to_BUS-10_v5.csv,BUS-09,09-C2,site_once,pass,found 1x
+candidate_flaws_batch1_BUS-05_to_BUS-10_v5.csv,BUS-09,09-C2,anchor_once,pass,found 1x as written
+candidate_flaws_batch1_BUS-05_to_BUS-10_v5.csv,BUS-09,09-C2,change_differs,pass,
+candidate_flaws_batch1_BUS-05_to_BUS-10_v5.csv,BUS-09,09-D2,site_once,pass,found 1x
+candidate_flaws_batch1_BUS-05_to_BUS-10_v5.csv,BUS-09,09-D2,anchor_once,pass,found 1x as written
+candidate_flaws_batch1_BUS-05_to_BUS-10_v5.csv,BUS-09,09-D2,change_differs,pass,
+candidate_flaws_batch1_BUS-05_to_BUS-10_v5.csv,BUS-09,09-N1,site_once,pass,found 1x
+candidate_flaws_batch1_BUS-05_to_BUS-10_v5.csv,BUS-09,09-N1,anchor_once,pass,found 1x as written
+candidate_flaws_batch1_BUS-05_to_BUS-10_v5.csv,BUS-09,09-N1,change_differs,pass,
+candidate_flaws_batch1_BUS-05_to_BUS-10_v5.csv,BUS-09,09-P1,site_once,pass,found 1x
+candidate_flaws_batch1_BUS-05_to_BUS-10_v5.csv,BUS-09,09-P1,anchor_once,pass,found 1x as written
+candidate_flaws_batch1_BUS-05_to_BUS-10_v5.csv,BUS-09,09-P1,change_differs,pass,
+candidate_flaws_batch1_BUS-05_to_BUS-10_v5.csv,BUS-09,09-C1,site_once,pass,found 1x
+candidate_flaws_batch1_BUS-05_to_BUS-10_v5.csv,BUS-09,09-C1,anchor_once,pass,found 1x as written
+candidate_flaws_batch1_BUS-05_to_BUS-10_v5.csv,BUS-09,09-C1,change_differs,pass,
+candidate_flaws_batch1_BUS-05_to_BUS-10_v5.csv,BUS-10,10-D1,site_once,pass,found 1x
+candidate_flaws_batch1_BUS-05_to_BUS-10_v5.csv,BUS-10,10-D1,anchor_once,pass,found 1x as written
+candidate_flaws_batch1_BUS-05_to_BUS-10_v5.csv,BUS-10,10-D1,change_differs,pass,
+candidate_flaws_batch1_BUS-05_to_BUS-10_v5.csv,BUS-10,10-L1,site_once,pass,found 1x
+candidate_flaws_batch1_BUS-05_to_BUS-10_v5.csv,BUS-10,10-L1,anchor_once,pass,found 1x as written
+candidate_flaws_batch1_BUS-05_to_BUS-10_v5.csv,BUS-10,10-L1,change_differs,pass,
+candidate_flaws_batch1_BUS-05_to_BUS-10_v5.csv,BUS-10,10-C1,site_once,pass,found 1x
+candidate_flaws_batch1_BUS-05_to_BUS-10_v5.csv,BUS-10,10-C1,anchor_once,pass,found 1x as written
+candidate_flaws_batch1_BUS-05_to_BUS-10_v5.csv,BUS-10,10-C1,change_differs,pass,
+candidate_flaws_batch1_BUS-05_to_BUS-10_v5.csv,BUS-10,10-P1,site_once,pass,found 1x
+candidate_flaws_batch1_BUS-05_to_BUS-10_v5.csv,BUS-10,10-P1,anchor_once,pass,found 1x as written
+candidate_flaws_batch1_BUS-05_to_BUS-10_v5.csv,BUS-10,10-P1,change_differs,pass,
+candidate_flaws_batch1_BUS-05_to_BUS-10_v5.csv,BUS-10,10-N1,site_once,pass,found 1x
+candidate_flaws_batch1_BUS-05_to_BUS-10_v5.csv,BUS-10,10-N1,anchor_once,pass,found 1x as written
+candidate_flaws_batch1_BUS-05_to_BUS-10_v5.csv,BUS-10,10-N1,change_differs,pass,
+candidate_flaws_batch1_BUS-05_to_BUS-10_v5.csv,BUS-10,10-D3,site_once,pass,found 1x
+candidate_flaws_batch1_BUS-05_to_BUS-10_v5.csv,BUS-10,10-D3,anchor_once,pass,found 1x as written
+candidate_flaws_batch1_BUS-05_to_BUS-10_v5.csv,BUS-10,10-D3,change_differs,pass,
+candidate_flaws_batch1_BUS-05_to_BUS-10_v5.csv,BUS-10,10-L2,site_once,pass,found 1x
+candidate_flaws_batch1_BUS-05_to_BUS-10_v5.csv,BUS-10,10-L2,anchor_once,pass,found 1x as written
+candidate_flaws_batch1_BUS-05_to_BUS-10_v5.csv,BUS-10,10-L2,change_differs,pass,
+candidate_flaws_batch1_BUS-05_to_BUS-10_v5.csv,BUS-10,10-D2,site_once,pass,found 1x
+candidate_flaws_batch1_BUS-05_to_BUS-10_v5.csv,BUS-10,10-D2,anchor_once,pass,found 1x as written
+candidate_flaws_batch1_BUS-05_to_BUS-10_v5.csv,BUS-10,10-D2,change_differs,pass,
+candidate_flaws_batch1_BUS-05_to_BUS-10_v5.csv,BUS-10,10-N2,site_once,pass,found 1x
+candidate_flaws_batch1_BUS-05_to_BUS-10_v5.csv,BUS-10,10-N2,anchor_once,pass,found 1x as written
+candidate_flaws_batch1_BUS-05_to_BUS-10_v5.csv,BUS-10,10-N2,change_differs,pass,
+candidate_flaws_batch1_S4_additions_v1.csv,BUS-05,05-W1,site_once,pass,found 1x
+candidate_flaws_batch1_S4_additions_v1.csv,BUS-05,05-W1,anchor_once,n/a,anchor is the site sentence itself ('same sentence')
+candidate_flaws_batch1_S4_additions_v1.csv,BUS-05,05-W1,change_differs,pass,
+candidate_flaws_batch1_S4_additions_v1.csv,BUS-05,05-W1,direction_ok,pass,"'rose' to 21.3 from 19.7: actual change +8.1%, stated 8%"
+candidate_flaws_batch1_S4_additions_v1.csv,BUS-05,05-W1,stated_pct_ok,pass,"'rose' to 21.3 from 19.7: actual change +8.1%, stated 8%"
+candidate_flaws_batch1_S4_additions_v1.csv,BUS-05,05-W1,change_flips_direction,pass,change uses 'fell'
+candidate_flaws_batch1_S4_additions_v1.csv,BUS-06,06-W1,site_once,pass,found 1x
+candidate_flaws_batch1_S4_additions_v1.csv,BUS-06,06-W1,anchor_once,n/a,anchor is the site sentence itself ('same sentence')
+candidate_flaws_batch1_S4_additions_v1.csv,BUS-06,06-W1,change_differs,pass,
+candidate_flaws_batch1_S4_additions_v1.csv,BUS-06,06-W1,direction_ok,pass,"'rose' to 6842 from 6267: actual change +9.2%, stated 9.2%"
+candidate_flaws_batch1_S4_additions_v1.csv,BUS-06,06-W1,stated_pct_ok,pass,"'rose' to 6842 from 6267: actual change +9.2%, stated 9.2%"
+candidate_flaws_batch1_S4_additions_v1.csv,BUS-06,06-W1,change_flips_direction,pass,change uses 'fell'
+candidate_flaws_batch1_S4_additions_v1.csv,BUS-07,07-W1,site_once,pass,found 1x
+candidate_flaws_batch1_S4_additions_v1.csv,BUS-07,07-W1,anchor_once,n/a,anchor is the site sentence itself ('same sentence')
+candidate_flaws_batch1_S4_additions_v1.csv,BUS-07,07-W1,change_differs,pass,
+candidate_flaws_batch1_S4_additions_v1.csv,BUS-07,07-W1,direction_ok,pass,"'rose' to 32.2 from 29.2: actual change +10.3%, stated 10%"
+candidate_flaws_batch1_S4_additions_v1.csv,BUS-07,07-W1,stated_pct_ok,pass,"'rose' to 32.2 from 29.2: actual change +10.3%, stated 10%"
+candidate_flaws_batch1_S4_additions_v1.csv,BUS-07,07-W1,change_flips_direction,pass,change uses 'fell'
+candidate_flaws_batch1_S4_additions_v1.csv,BUS-08,08-W1,site_once,pass,found 1x
+candidate_flaws_batch1_S4_additions_v1.csv,BUS-08,08-W1,anchor_once,n/a,anchor is the site sentence itself ('same sentence')
+candidate_flaws_batch1_S4_additions_v1.csv,BUS-08,08-W1,change_differs,pass,
+candidate_flaws_batch1_S4_additions_v1.csv,BUS-08,08-W1,direction_ok,pass,"'rose' to 98.8 from 78.1: actual change +26.5%, stated 26.5%"
+candidate_flaws_batch1_S4_additions_v1.csv,BUS-08,08-W1,stated_pct_ok,pass,"'rose' to 98.8 from 78.1: actual change +26.5%, stated 26.5%"
+candidate_flaws_batch1_S4_additions_v1.csv,BUS-08,08-W1,change_flips_direction,pass,change uses 'fell'
+candidate_flaws_batch1_S4_additions_v1.csv,BUS-09,09-W1,site_once,pass,found 1x
+candidate_flaws_batch1_S4_additions_v1.csv,BUS-09,09-W1,anchor_once,n/a,anchor is the site sentence itself ('same sentence')
+candidate_flaws_batch1_S4_additions_v1.csv,BUS-09,09-W1,change_differs,pass,
+candidate_flaws_batch1_S4_additions_v1.csv,BUS-09,09-W1,direction_ok,pass,"'rose' to 38.9 from 29.7: actual change +31.0%, stated 31%"
+candidate_flaws_batch1_S4_additions_v1.csv,BUS-09,09-W1,stated_pct_ok,pass,"'rose' to 38.9 from 29.7: actual change +31.0%, stated 31%"
+candidate_flaws_batch1_S4_additions_v1.csv,BUS-09,09-W1,change_flips_direction,pass,change uses 'fell'
+candidate_flaws_batch1_S4_additions_v1.csv,BUS-10,10-W1,site_once,pass,found 1x
+candidate_flaws_batch1_S4_additions_v1.csv,BUS-10,10-W1,anchor_once,n/a,anchor is the site sentence itself ('same sentence')
+candidate_flaws_batch1_S4_additions_v1.csv,BUS-10,10-W1,change_differs,pass,
+candidate_flaws_batch1_S4_additions_v1.csv,BUS-10,10-W1,direction_ok,pass,"'rose' to 1.65 from 1.41: actual change +17.0%, stated 17%"
+candidate_flaws_batch1_S4_additions_v1.csv,BUS-10,10-W1,stated_pct_ok,pass,"'rose' to 1.65 from 1.41: actual change +17.0%, stated 17%"
+candidate_flaws_batch1_S4_additions_v1.csv,BUS-10,10-W1,change_flips_direction,pass,change uses 'fell'
+candidate_flaws_batch2_BUS-11_to_BUS-16_v1.csv,BUS-11,11-D1,site_once,pass,found 1x
+candidate_flaws_batch2_BUS-11_to_BUS-16_v1.csv,BUS-11,11-D1,anchor_once,pass,found 1x as written
+candidate_flaws_batch2_BUS-11_to_BUS-16_v1.csv,BUS-11,11-D1,change_differs,pass,
+candidate_flaws_batch2_BUS-11_to_BUS-16_v1.csv,BUS-11,11-L1,site_once,pass,found 1x
+candidate_flaws_batch2_BUS-11_to_BUS-16_v1.csv,BUS-11,11-L1,anchor_once,pass,found 1x as written
+candidate_flaws_batch2_BUS-11_to_BUS-16_v1.csv,BUS-11,11-L1,change_differs,pass,
+candidate_flaws_batch2_BUS-11_to_BUS-16_v1.csv,BUS-11,11-C1,site_once,pass,found 1x
+candidate_flaws_batch2_BUS-11_to_BUS-16_v1.csv,BUS-11,11-C1,anchor_once,pass,found 1x as written
+candidate_flaws_batch2_BUS-11_to_BUS-16_v1.csv,BUS-11,11-C1,change_differs,pass,
+candidate_flaws_batch2_BUS-11_to_BUS-16_v1.csv,BUS-11,11-W1,site_once,pass,found 1x
+candidate_flaws_batch2_BUS-11_to_BUS-16_v1.csv,BUS-11,11-W1,anchor_once,n/a,anchor is the site sentence itself ('same sentence')
+candidate_flaws_batch2_BUS-11_to_BUS-16_v1.csv,BUS-11,11-W1,change_differs,pass,
+candidate_flaws_batch2_BUS-11_to_BUS-16_v1.csv,BUS-11,11-W1,direction_ok,pass,"'fell' to 411.2 from 420.8: actual change -2.3%, stated 2.3%"
+candidate_flaws_batch2_BUS-11_to_BUS-16_v1.csv,BUS-11,11-W1,stated_pct_ok,pass,"'fell' to 411.2 from 420.8: actual change -2.3%, stated 2.3%"
+candidate_flaws_batch2_BUS-11_to_BUS-16_v1.csv,BUS-11,11-W1,change_flips_direction,pass,change uses 'rose'
+candidate_flaws_batch2_BUS-11_to_BUS-16_v1.csv,BUS-11,11-D2,site_once,pass,found 1x
+candidate_flaws_batch2_BUS-11_to_BUS-16_v1.csv,BUS-11,11-D2,anchor_once,pass,found 1x as written
+candidate_flaws_batch2_BUS-11_to_BUS-16_v1.csv,BUS-11,11-D2,change_differs,pass,
+candidate_flaws_batch2_BUS-11_to_BUS-16_v1.csv,BUS-11,11-C2,site_once,pass,found 1x
+candidate_flaws_batch2_BUS-11_to_BUS-16_v1.csv,BUS-11,11-C2,anchor_once,pass,found 1x as written
+candidate_flaws_batch2_BUS-11_to_BUS-16_v1.csv,BUS-11,11-C2,change_differs,pass,
+candidate_flaws_batch2_BUS-11_to_BUS-16_v1.csv,BUS-12,12-D1,site_once,pass,found 1x
+candidate_flaws_batch2_BUS-11_to_BUS-16_v1.csv,BUS-12,12-D1,anchor_once,pass,found 1x as written
+candidate_flaws_batch2_BUS-11_to_BUS-16_v1.csv,BUS-12,12-D1,change_differs,pass,
+candidate_flaws_batch2_BUS-11_to_BUS-16_v1.csv,BUS-12,12-L1,site_once,pass,found 1x
+candidate_flaws_batch2_BUS-11_to_BUS-16_v1.csv,BUS-12,12-L1,anchor_once,pass,found 1x as written
+candidate_flaws_batch2_BUS-11_to_BUS-16_v1.csv,BUS-12,12-L1,change_differs,pass,
+candidate_flaws_batch2_BUS-11_to_BUS-16_v1.csv,BUS-12,12-C1,site_once,pass,found 1x
+candidate_flaws_batch2_BUS-11_to_BUS-16_v1.csv,BUS-12,12-C1,anchor_once,pass,found 1x as written
+candidate_flaws_batch2_BUS-11_to_BUS-16_v1.csv,BUS-12,12-C1,change_differs,pass,
+candidate_flaws_batch2_BUS-11_to_BUS-16_v1.csv,BUS-12,12-W1,site_once,pass,found 1x
+candidate_flaws_batch2_BUS-11_to_BUS-16_v1.csv,BUS-12,12-W1,anchor_once,n/a,anchor is the site sentence itself ('same sentence')
+candidate_flaws_batch2_BUS-11_to_BUS-16_v1.csv,BUS-12,12-W1,change_differs,pass,
+candidate_flaws_batch2_BUS-11_to_BUS-16_v1.csv,BUS-12,12-W1,direction_ok,pass,'fell' to 160.8 from 175.4: actual change -8.3%
+candidate_flaws_batch2_BUS-11_to_BUS-16_v1.csv,BUS-12,12-W1,change_flips_direction,pass,change uses 'rose'
+candidate_flaws_batch2_BUS-11_to_BUS-16_v1.csv,BUS-12,12-D2,site_once,pass,found 1x
+candidate_flaws_batch2_BUS-11_to_BUS-16_v1.csv,BUS-12,12-D2,anchor_once,pass,found 1x as written
+candidate_flaws_batch2_BUS-11_to_BUS-16_v1.csv,BUS-12,12-D2,change_differs,pass,
+candidate_flaws_batch2_BUS-11_to_BUS-16_v1.csv,BUS-12,12-C2,site_once,pass,found 1x
+candidate_flaws_batch2_BUS-11_to_BUS-16_v1.csv,BUS-12,12-C2,anchor_once,pass,found 1x as written
+candidate_flaws_batch2_BUS-11_to_BUS-16_v1.csv,BUS-12,12-C2,change_differs,pass,
+candidate_flaws_batch2_BUS-11_to_BUS-16_v1.csv,BUS-13,13-D1,site_once,pass,found 1x
+candidate_flaws_batch2_BUS-11_to_BUS-16_v1.csv,BUS-13,13-D1,anchor_once,pass,found 1x as written
+candidate_flaws_batch2_BUS-11_to_BUS-16_v1.csv,BUS-13,13-D1,change_differs,pass,
+candidate_flaws_batch2_BUS-11_to_BUS-16_v1.csv,BUS-13,13-L1,site_once,pass,found 1x
+candidate_flaws_batch2_BUS-11_to_BUS-16_v1.csv,BUS-13,13-L1,anchor_once,pass,found 1x as written
+candidate_flaws_batch2_BUS-11_to_BUS-16_v1.csv,BUS-13,13-L1,change_differs,pass,
+candidate_flaws_batch2_BUS-11_to_BUS-16_v1.csv,BUS-13,13-C1,site_once,pass,found 1x
+candidate_flaws_batch2_BUS-11_to_BUS-16_v1.csv,BUS-13,13-C1,anchor_once,pass,found 1x as written
+candidate_flaws_batch2_BUS-11_to_BUS-16_v1.csv,BUS-13,13-C1,change_differs,pass,
+candidate_flaws_batch2_BUS-11_to_BUS-16_v1.csv,BUS-13,13-W1,site_once,pass,found 1x
+candidate_flaws_batch2_BUS-11_to_BUS-16_v1.csv,BUS-13,13-W1,anchor_once,pass,found 1x as written
+candidate_flaws_batch2_BUS-11_to_BUS-16_v1.csv,BUS-13,13-W1,change_differs,pass,
+candidate_flaws_batch2_BUS-11_to_BUS-16_v1.csv,BUS-13,13-W2,site_once,pass,found 1x
+candidate_flaws_batch2_BUS-11_to_BUS-16_v1.csv,BUS-13,13-W2,anchor_once,n/a,anchor is the site sentence itself ('same sentence')
+candidate_flaws_batch2_BUS-11_to_BUS-16_v1.csv,BUS-13,13-W2,change_differs,pass,
+candidate_flaws_batch2_BUS-11_to_BUS-16_v1.csv,BUS-13,13-W2,direction_ok,pass,"'fell' to 30.6 from 32: actual change -4.4%, stated 4%"
+candidate_flaws_batch2_BUS-11_to_BUS-16_v1.csv,BUS-13,13-W2,stated_pct_ok,pass,"'fell' to 30.6 from 32: actual change -4.4%, stated 4%"
+candidate_flaws_batch2_BUS-11_to_BUS-16_v1.csv,BUS-13,13-W2,change_flips_direction,pass,change uses 'rose'
+candidate_flaws_batch2_BUS-11_to_BUS-16_v1.csv,BUS-14,14-D2,site_once,pass,found 1x
+candidate_flaws_batch2_BUS-11_to_BUS-16_v1.csv,BUS-14,14-D2,anchor_once,pass,found 1x as written
+candidate_flaws_batch2_BUS-11_to_BUS-16_v1.csv,BUS-14,14-D2,change_differs,pass,
+candidate_flaws_batch2_BUS-11_to_BUS-16_v1.csv,BUS-14,14-L1,site_once,pass,found 1x
+candidate_flaws_batch2_BUS-11_to_BUS-16_v1.csv,BUS-14,14-L1,anchor_once,pass,found 1x as written
+candidate_flaws_batch2_BUS-11_to_BUS-16_v1.csv,BUS-14,14-L1,change_differs,pass,
+candidate_flaws_batch2_BUS-11_to_BUS-16_v1.csv,BUS-14,14-C1,site_once,pass,found 1x
+candidate_flaws_batch2_BUS-11_to_BUS-16_v1.csv,BUS-14,14-C1,anchor_once,pass,found 1x as written
+candidate_flaws_batch2_BUS-11_to_BUS-16_v1.csv,BUS-14,14-C1,change_differs,pass,
+candidate_flaws_batch2_BUS-11_to_BUS-16_v1.csv,BUS-14,14-W1,site_once,pass,found 1x
+candidate_flaws_batch2_BUS-11_to_BUS-16_v1.csv,BUS-14,14-W1,anchor_once,n/a,anchor is the site sentence itself ('same sentence')
+candidate_flaws_batch2_BUS-11_to_BUS-16_v1.csv,BUS-14,14-W1,change_differs,pass,
+candidate_flaws_batch2_BUS-11_to_BUS-16_v1.csv,BUS-14,14-W1,direction_ok,pass,"'rose' to 11155 from 10948: actual change +1.9%, stated 2%"
+candidate_flaws_batch2_BUS-11_to_BUS-16_v1.csv,BUS-14,14-W1,stated_pct_ok,pass,"'rose' to 11155 from 10948: actual change +1.9%, stated 2%"
+candidate_flaws_batch2_BUS-11_to_BUS-16_v1.csv,BUS-14,14-W1,change_flips_direction,pass,change uses 'fell'
+candidate_flaws_batch2_BUS-11_to_BUS-16_v1.csv,BUS-14,14-D1,site_once,pass,found 1x
+candidate_flaws_batch2_BUS-11_to_BUS-16_v1.csv,BUS-14,14-D1,anchor_once,pass,found 1x as written
+candidate_flaws_batch2_BUS-11_to_BUS-16_v1.csv,BUS-14,14-D1,change_differs,pass,
+candidate_flaws_batch2_BUS-11_to_BUS-16_v1.csv,BUS-14,14-C2,site_once,pass,found 1x
+candidate_flaws_batch2_BUS-11_to_BUS-16_v1.csv,BUS-14,14-C2,anchor_once,pass,found 1x as written
+candidate_flaws_batch2_BUS-11_to_BUS-16_v1.csv,BUS-14,14-C2,change_differs,pass,
+candidate_flaws_batch2_BUS-11_to_BUS-16_v1.csv,BUS-15,15-D1,site_once,pass,found 1x
+candidate_flaws_batch2_BUS-11_to_BUS-16_v1.csv,BUS-15,15-D1,anchor_once,pass,found 1x as written
+candidate_flaws_batch2_BUS-11_to_BUS-16_v1.csv,BUS-15,15-D1,change_differs,pass,
+candidate_flaws_batch2_BUS-11_to_BUS-16_v1.csv,BUS-15,15-L1,site_once,pass,found 1x
+candidate_flaws_batch2_BUS-11_to_BUS-16_v1.csv,BUS-15,15-L1,anchor_once,pass,found 1x as written
+candidate_flaws_batch2_BUS-11_to_BUS-16_v1.csv,BUS-15,15-L1,change_differs,pass,
+candidate_flaws_batch2_BUS-11_to_BUS-16_v1.csv,BUS-15,15-C1,site_once,pass,found 1x
+candidate_flaws_batch2_BUS-11_to_BUS-16_v1.csv,BUS-15,15-C1,anchor_once,pass,found 1x as written
+candidate_flaws_batch2_BUS-11_to_BUS-16_v1.csv,BUS-15,15-C1,change_differs,pass,
+candidate_flaws_batch2_BUS-11_to_BUS-16_v1.csv,BUS-15,15-W1,site_once,pass,found 1x
+candidate_flaws_batch2_BUS-11_to_BUS-16_v1.csv,BUS-15,15-W1,anchor_once,n/a,anchor is the site sentence itself ('same sentence')
+candidate_flaws_batch2_BUS-11_to_BUS-16_v1.csv,BUS-15,15-W1,change_differs,pass,
+candidate_flaws_batch2_BUS-11_to_BUS-16_v1.csv,BUS-15,15-W1,direction_ok,pass,"'fell' to 116.1 from 179.5: actual change -35.3%, stated 35.3%"
+candidate_flaws_batch2_BUS-11_to_BUS-16_v1.csv,BUS-15,15-W1,stated_pct_ok,pass,"'fell' to 116.1 from 179.5: actual change -35.3%, stated 35.3%"
+candidate_flaws_batch2_BUS-11_to_BUS-16_v1.csv,BUS-15,15-W1,change_flips_direction,pass,change uses 'rose'
+candidate_flaws_batch2_BUS-11_to_BUS-16_v1.csv,BUS-15,15-C2,site_once,pass,found 1x
+candidate_flaws_batch2_BUS-11_to_BUS-16_v1.csv,BUS-15,15-C2,anchor_once,pass,found 1x as written
+candidate_flaws_batch2_BUS-11_to_BUS-16_v1.csv,BUS-15,15-C2,change_differs,pass,
+candidate_flaws_batch2_BUS-11_to_BUS-16_v1.csv,BUS-15,15-C2,direction_ok,pass,'fell' to 53.2 from 66.4: actual change -19.9%
+candidate_flaws_batch2_BUS-11_to_BUS-16_v1.csv,BUS-15,15-C2,change_flips_direction,pass,change uses 'rose'
+candidate_flaws_batch2_BUS-11_to_BUS-16_v1.csv,BUS-16,16-D1,site_once,pass,found 1x
+candidate_flaws_batch2_BUS-11_to_BUS-16_v1.csv,BUS-16,16-D1,anchor_once,pass,found 1x as written
+candidate_flaws_batch2_BUS-11_to_BUS-16_v1.csv,BUS-16,16-D1,change_differs,pass,
+candidate_flaws_batch2_BUS-11_to_BUS-16_v1.csv,BUS-16,16-L1,site_once,pass,found 1x
+candidate_flaws_batch2_BUS-11_to_BUS-16_v1.csv,BUS-16,16-L1,anchor_once,pass,found 1x as written
+candidate_flaws_batch2_BUS-11_to_BUS-16_v1.csv,BUS-16,16-L1,change_differs,pass,
+candidate_flaws_batch2_BUS-11_to_BUS-16_v1.csv,BUS-16,16-C1,site_once,pass,found 1x
+candidate_flaws_batch2_BUS-11_to_BUS-16_v1.csv,BUS-16,16-C1,anchor_once,pass,found 1x as written
+candidate_flaws_batch2_BUS-11_to_BUS-16_v1.csv,BUS-16,16-C1,change_differs,pass,
+candidate_flaws_batch2_BUS-11_to_BUS-16_v1.csv,BUS-16,16-W1,site_once,pass,found 1x
+candidate_flaws_batch2_BUS-11_to_BUS-16_v1.csv,BUS-16,16-W1,anchor_once,n/a,anchor is the site sentence itself ('same sentence')
+candidate_flaws_batch2_BUS-11_to_BUS-16_v1.csv,BUS-16,16-W1,change_differs,pass,
+candidate_flaws_batch2_BUS-11_to_BUS-16_v1.csv,BUS-16,16-W1,direction_ok,pass,"'rose' to 261.8 from 233.8: actual change +12.0%, stated 12.0%"
+candidate_flaws_batch2_BUS-11_to_BUS-16_v1.csv,BUS-16,16-W1,stated_pct_ok,pass,"'rose' to 261.8 from 233.8: actual change +12.0%, stated 12.0%"
+candidate_flaws_batch2_BUS-11_to_BUS-16_v1.csv,BUS-16,16-W1,change_flips_direction,pass,change uses 'fell'
+candidate_flaws_batch3_BUS-17_to_BUS-22_v1.csv,BUS-17,17-D1,site_once,pass,found 1x
+candidate_flaws_batch3_BUS-17_to_BUS-22_v1.csv,BUS-17,17-D1,anchor_once,pass,found 1x as written
+candidate_flaws_batch3_BUS-17_to_BUS-22_v1.csv,BUS-17,17-D1,change_differs,pass,
+candidate_flaws_batch3_BUS-17_to_BUS-22_v1.csv,BUS-17,17-L1,site_once,pass,found 1x
+candidate_flaws_batch3_BUS-17_to_BUS-22_v1.csv,BUS-17,17-L1,anchor_once,pass,found 1x as written
+candidate_flaws_batch3_BUS-17_to_BUS-22_v1.csv,BUS-17,17-L1,change_differs,pass,
+candidate_flaws_batch3_BUS-17_to_BUS-22_v1.csv,BUS-17,17-C1,site_once,pass,found 1x
+candidate_flaws_batch3_BUS-17_to_BUS-22_v1.csv,BUS-17,17-C1,anchor_once,pass,found 1x as written
+candidate_flaws_batch3_BUS-17_to_BUS-22_v1.csv,BUS-17,17-C1,change_differs,pass,
+candidate_flaws_batch3_BUS-17_to_BUS-22_v1.csv,BUS-17,17-W1,site_once,pass,found 1x
+candidate_flaws_batch3_BUS-17_to_BUS-22_v1.csv,BUS-17,17-W1,anchor_once,n/a,anchor is the site sentence itself ('same sentence')
+candidate_flaws_batch3_BUS-17_to_BUS-22_v1.csv,BUS-17,17-W1,change_differs,pass,
+candidate_flaws_batch3_BUS-17_to_BUS-22_v1.csv,BUS-17,17-W1,direction_ok,pass,'fell' to 95.6 from 202.3: actual change -52.7%
+candidate_flaws_batch3_BUS-17_to_BUS-22_v1.csv,BUS-17,17-W1,change_flips_direction,pass,change uses 'rose'
+candidate_flaws_batch3_BUS-17_to_BUS-22_v1.csv,BUS-17,17-D2,site_once,pass,found 1x
+candidate_flaws_batch3_BUS-17_to_BUS-22_v1.csv,BUS-17,17-D2,anchor_once,pass,found 1x as written
+candidate_flaws_batch3_BUS-17_to_BUS-22_v1.csv,BUS-17,17-D2,change_differs,pass,
+candidate_flaws_batch3_BUS-17_to_BUS-22_v1.csv,BUS-17,17-W2,site_once,pass,found 1x
+candidate_flaws_batch3_BUS-17_to_BUS-22_v1.csv,BUS-17,17-W2,anchor_once,n/a,anchor is the site sentence itself ('same sentence')
+candidate_flaws_batch3_BUS-17_to_BUS-22_v1.csv,BUS-17,17-W2,change_differs,pass,
+candidate_flaws_batch3_BUS-17_to_BUS-22_v1.csv,BUS-17,17-W2,direction_ok,FAIL,could not find 'rose/fell ... to X from Y' in site sentence
+candidate_flaws_batch3_BUS-17_to_BUS-22_v1.csv,BUS-17,17-C2,site_once,pass,found 1x
+candidate_flaws_batch3_BUS-17_to_BUS-22_v1.csv,BUS-17,17-C2,anchor_once,pass,found 1x as written
+candidate_flaws_batch3_BUS-17_to_BUS-22_v1.csv,BUS-17,17-C2,change_differs,pass,
+candidate_flaws_batch3_BUS-17_to_BUS-22_v1.csv,BUS-18,18-D1,site_once,pass,found 1x
+candidate_flaws_batch3_BUS-17_to_BUS-22_v1.csv,BUS-18,18-D1,anchor_once,pass,found 1x as written
+candidate_flaws_batch3_BUS-17_to_BUS-22_v1.csv,BUS-18,18-D1,change_differs,pass,
+candidate_flaws_batch3_BUS-17_to_BUS-22_v1.csv,BUS-18,18-L1,site_once,pass,found 1x
+candidate_flaws_batch3_BUS-17_to_BUS-22_v1.csv,BUS-18,18-L1,anchor_once,pass,found 1x as written
+candidate_flaws_batch3_BUS-17_to_BUS-22_v1.csv,BUS-18,18-L1,change_differs,pass,
+candidate_flaws_batch3_BUS-17_to_BUS-22_v1.csv,BUS-18,18-C1,site_once,pass,found 1x
+candidate_flaws_batch3_BUS-17_to_BUS-22_v1.csv,BUS-18,18-C1,anchor_once,pass,found 1x as written
+candidate_flaws_batch3_BUS-17_to_BUS-22_v1.csv,BUS-18,18-C1,change_differs,pass,
+candidate_flaws_batch3_BUS-17_to_BUS-22_v1.csv,BUS-18,18-W1,site_once,pass,found 1x
+candidate_flaws_batch3_BUS-17_to_BUS-22_v1.csv,BUS-18,18-W1,anchor_once,pass,found 1x as written
+candidate_flaws_batch3_BUS-17_to_BUS-22_v1.csv,BUS-18,18-W1,change_differs,pass,
+candidate_flaws_batch3_BUS-17_to_BUS-22_v1.csv,BUS-18,18-W1,direction_ok,FAIL,could not find 'rose/fell ... to X from Y' in site sentence
+candidate_flaws_batch3_BUS-17_to_BUS-22_v1.csv,BUS-18,18-D2,site_once,pass,found 1x
+candidate_flaws_batch3_BUS-17_to_BUS-22_v1.csv,BUS-18,18-D2,anchor_once,pass,found 1x as written
+candidate_flaws_batch3_BUS-17_to_BUS-22_v1.csv,BUS-18,18-D2,change_differs,pass,
+candidate_flaws_batch3_BUS-17_to_BUS-22_v1.csv,BUS-18,18-W2,site_once,pass,found 1x
+candidate_flaws_batch3_BUS-17_to_BUS-22_v1.csv,BUS-18,18-W2,anchor_once,n/a,anchor is the site sentence itself ('same sentence')
+candidate_flaws_batch3_BUS-17_to_BUS-22_v1.csv,BUS-18,18-W2,change_differs,pass,
+candidate_flaws_batch3_BUS-17_to_BUS-22_v1.csv,BUS-18,18-W2,direction_ok,pass,"'rose' to 449.3 from 398.6: actual change +12.7%, stated 13%"
+candidate_flaws_batch3_BUS-17_to_BUS-22_v1.csv,BUS-18,18-W2,stated_pct_ok,pass,"'rose' to 449.3 from 398.6: actual change +12.7%, stated 13%"
+candidate_flaws_batch3_BUS-17_to_BUS-22_v1.csv,BUS-18,18-W2,change_flips_direction,pass,change uses 'fell'
+candidate_flaws_batch3_BUS-17_to_BUS-22_v1.csv,BUS-19,19-D1,site_once,pass,found 1x
+candidate_flaws_batch3_BUS-17_to_BUS-22_v1.csv,BUS-19,19-D1,anchor_once,pass,found 1x as written
+candidate_flaws_batch3_BUS-17_to_BUS-22_v1.csv,BUS-19,19-D1,change_differs,pass,
+candidate_flaws_batch3_BUS-17_to_BUS-22_v1.csv,BUS-19,19-L1,site_once,pass,found 1x
+candidate_flaws_batch3_BUS-17_to_BUS-22_v1.csv,BUS-19,19-L1,anchor_once,pass,found 1x as written
+candidate_flaws_batch3_BUS-17_to_BUS-22_v1.csv,BUS-19,19-L1,change_differs,pass,
+candidate_flaws_batch3_BUS-17_to_BUS-22_v1.csv,BUS-19,19-C1,site_once,pass,found 1x
+candidate_flaws_batch3_BUS-17_to_BUS-22_v1.csv,BUS-19,19-C1,anchor_once,pass,found 1x as written
+candidate_flaws_batch3_BUS-17_to_BUS-22_v1.csv,BUS-19,19-C1,change_differs,pass,
+candidate_flaws_batch3_BUS-17_to_BUS-22_v1.csv,BUS-19,19-W1,site_once,pass,found 1x
+candidate_flaws_batch3_BUS-17_to_BUS-22_v1.csv,BUS-19,19-W1,anchor_once,pass,found 1x as written
+candidate_flaws_batch3_BUS-17_to_BUS-22_v1.csv,BUS-19,19-W1,change_differs,pass,
+candidate_flaws_batch3_BUS-17_to_BUS-22_v1.csv,BUS-19,19-C2,site_once,pass,found 1x
+candidate_flaws_batch3_BUS-17_to_BUS-22_v1.csv,BUS-19,19-C2,anchor_once,pass,found 1x as written
+candidate_flaws_batch3_BUS-17_to_BUS-22_v1.csv,BUS-19,19-C2,change_differs,pass,
+candidate_flaws_batch3_BUS-17_to_BUS-22_v1.csv,BUS-19,19-W2,site_once,pass,found 1x
+candidate_flaws_batch3_BUS-17_to_BUS-22_v1.csv,BUS-19,19-W2,anchor_once,n/a,anchor is the site sentence itself ('same sentence')
+candidate_flaws_batch3_BUS-17_to_BUS-22_v1.csv,BUS-19,19-W2,change_differs,pass,
+candidate_flaws_batch3_BUS-17_to_BUS-22_v1.csv,BUS-19,19-W2,direction_ok,pass,'rose' to 7.8 from 5.9: actual change +32.2%
+candidate_flaws_batch3_BUS-17_to_BUS-22_v1.csv,BUS-19,19-W2,change_flips_direction,pass,change uses 'fell'
+candidate_flaws_batch3_BUS-17_to_BUS-22_v1.csv,BUS-20,20-D1,site_once,pass,found 1x
+candidate_flaws_batch3_BUS-17_to_BUS-22_v1.csv,BUS-20,20-D1,anchor_once,pass,found 1x as written
+candidate_flaws_batch3_BUS-17_to_BUS-22_v1.csv,BUS-20,20-D1,change_differs,pass,
+candidate_flaws_batch3_BUS-17_to_BUS-22_v1.csv,BUS-20,20-L1,site_once,pass,found 1x
+candidate_flaws_batch3_BUS-17_to_BUS-22_v1.csv,BUS-20,20-L1,anchor_once,pass,found 1x as written
+candidate_flaws_batch3_BUS-17_to_BUS-22_v1.csv,BUS-20,20-L1,change_differs,pass,
+candidate_flaws_batch3_BUS-17_to_BUS-22_v1.csv,BUS-20,20-C1,site_once,pass,found 1x
+candidate_flaws_batch3_BUS-17_to_BUS-22_v1.csv,BUS-20,20-C1,anchor_once,pass,found 1x as written
+candidate_flaws_batch3_BUS-17_to_BUS-22_v1.csv,BUS-20,20-C1,change_differs,pass,
+candidate_flaws_batch3_BUS-17_to_BUS-22_v1.csv,BUS-20,20-W1,site_once,pass,found 1x
+candidate_flaws_batch3_BUS-17_to_BUS-22_v1.csv,BUS-20,20-W1,anchor_once,n/a,anchor is the site sentence itself ('same sentence')
+candidate_flaws_batch3_BUS-17_to_BUS-22_v1.csv,BUS-20,20-W1,change_differs,pass,
+candidate_flaws_batch3_BUS-17_to_BUS-22_v1.csv,BUS-20,20-W1,direction_ok,pass,"'rose' to 888.1 from 711.3: actual change +24.9%, stated 25%"
+candidate_flaws_batch3_BUS-17_to_BUS-22_v1.csv,BUS-20,20-W1,stated_pct_ok,pass,"'rose' to 888.1 from 711.3: actual change +24.9%, stated 25%"
+candidate_flaws_batch3_BUS-17_to_BUS-22_v1.csv,BUS-20,20-W1,change_flips_direction,pass,change uses 'fell'
+candidate_flaws_batch3_BUS-17_to_BUS-22_v1.csv,BUS-20,20-D2,site_once,pass,found 1x
+candidate_flaws_batch3_BUS-17_to_BUS-22_v1.csv,BUS-20,20-D2,anchor_once,pass,found 1x as written
+candidate_flaws_batch3_BUS-17_to_BUS-22_v1.csv,BUS-20,20-D2,change_differs,pass,
+candidate_flaws_batch3_BUS-17_to_BUS-22_v1.csv,BUS-20,20-C2,site_once,pass,found 1x
+candidate_flaws_batch3_BUS-17_to_BUS-22_v1.csv,BUS-20,20-C2,anchor_once,pass,found 1x as written
+candidate_flaws_batch3_BUS-17_to_BUS-22_v1.csv,BUS-20,20-C2,change_differs,pass,
+candidate_flaws_batch3_BUS-17_to_BUS-22_v1.csv,BUS-20,20-W2,site_once,pass,found 1x
+candidate_flaws_batch3_BUS-17_to_BUS-22_v1.csv,BUS-20,20-W2,anchor_once,n/a,anchor is the site sentence itself ('same sentence')
+candidate_flaws_batch3_BUS-17_to_BUS-22_v1.csv,BUS-20,20-W2,change_differs,pass,
+candidate_flaws_batch3_BUS-17_to_BUS-22_v1.csv,BUS-20,20-W2,direction_ok,pass,"'rose' to 236.7 from 155.7: actual change +52.0%, stated 52%"
+candidate_flaws_batch3_BUS-17_to_BUS-22_v1.csv,BUS-20,20-W2,stated_pct_ok,pass,"'rose' to 236.7 from 155.7: actual change +52.0%, stated 52%"
+candidate_flaws_batch3_BUS-17_to_BUS-22_v1.csv,BUS-20,20-W2,change_flips_direction,pass,change uses 'fell'
+candidate_flaws_batch3_BUS-17_to_BUS-22_v1.csv,BUS-21,21-D1,site_once,pass,found 1x
+candidate_flaws_batch3_BUS-17_to_BUS-22_v1.csv,BUS-21,21-D1,anchor_once,pass,found 1x as written
+candidate_flaws_batch3_BUS-17_to_BUS-22_v1.csv,BUS-21,21-D1,change_differs,pass,
+candidate_flaws_batch3_BUS-17_to_BUS-22_v1.csv,BUS-21,21-L1,site_once,pass,found 1x
+candidate_flaws_batch3_BUS-17_to_BUS-22_v1.csv,BUS-21,21-L1,anchor_once,pass,found 1x as written
+candidate_flaws_batch3_BUS-17_to_BUS-22_v1.csv,BUS-21,21-L1,change_differs,pass,
+candidate_flaws_batch3_BUS-17_to_BUS-22_v1.csv,BUS-21,21-C1,site_once,pass,found 1x
+candidate_flaws_batch3_BUS-17_to_BUS-22_v1.csv,BUS-21,21-C1,anchor_once,pass,found 1x as written
+candidate_flaws_batch3_BUS-17_to_BUS-22_v1.csv,BUS-21,21-C1,change_differs,pass,
+candidate_flaws_batch3_BUS-17_to_BUS-22_v1.csv,BUS-21,21-W1,site_once,pass,found 1x
+candidate_flaws_batch3_BUS-17_to_BUS-22_v1.csv,BUS-21,21-W1,anchor_once,pass,found 1x as written
+candidate_flaws_batch3_BUS-17_to_BUS-22_v1.csv,BUS-21,21-W1,change_differs,pass,
+candidate_flaws_batch3_BUS-17_to_BUS-22_v1.csv,BUS-21,21-D2,site_once,pass,found 1x
+candidate_flaws_batch3_BUS-17_to_BUS-22_v1.csv,BUS-21,21-D2,anchor_once,pass,found 1x as written
+candidate_flaws_batch3_BUS-17_to_BUS-22_v1.csv,BUS-21,21-D2,change_differs,pass,
+candidate_flaws_batch3_BUS-17_to_BUS-22_v1.csv,BUS-21,21-C2,site_once,pass,found 1x
+candidate_flaws_batch3_BUS-17_to_BUS-22_v1.csv,BUS-21,21-C2,anchor_once,pass,found 1x as written
+candidate_flaws_batch3_BUS-17_to_BUS-22_v1.csv,BUS-21,21-C2,change_differs,pass,
+candidate_flaws_batch3_BUS-17_to_BUS-22_v1.csv,BUS-21,21-C2,direction_ok,pass,'rose' to 54 from 49.9: actual change +8.2%
+candidate_flaws_batch3_BUS-17_to_BUS-22_v1.csv,BUS-21,21-C2,change_flips_direction,pass,change uses 'fell'
+candidate_flaws_batch3_BUS-17_to_BUS-22_v1.csv,BUS-21,21-W2,site_once,pass,found 1x
+candidate_flaws_batch3_BUS-17_to_BUS-22_v1.csv,BUS-21,21-W2,anchor_once,n/a,anchor is the site sentence itself ('same sentence')
+candidate_flaws_batch3_BUS-17_to_BUS-22_v1.csv,BUS-21,21-W2,change_differs,pass,
+candidate_flaws_batch3_BUS-17_to_BUS-22_v1.csv,BUS-21,21-W2,direction_ok,pass,"'fell' to 614.5 from 667.6: actual change -8.0%, stated 8%"
+candidate_flaws_batch3_BUS-17_to_BUS-22_v1.csv,BUS-21,21-W2,stated_pct_ok,pass,"'fell' to 614.5 from 667.6: actual change -8.0%, stated 8%"
+candidate_flaws_batch3_BUS-17_to_BUS-22_v1.csv,BUS-21,21-W2,change_flips_direction,pass,change uses 'rose'
+candidate_flaws_batch3_BUS-17_to_BUS-22_v1.csv,BUS-22,22-D1,site_once,pass,found 1x
+candidate_flaws_batch3_BUS-17_to_BUS-22_v1.csv,BUS-22,22-D1,anchor_once,pass,found 1x as written
+candidate_flaws_batch3_BUS-17_to_BUS-22_v1.csv,BUS-22,22-D1,change_differs,pass,
+candidate_flaws_batch3_BUS-17_to_BUS-22_v1.csv,BUS-22,22-L1,site_once,pass,found 1x
+candidate_flaws_batch3_BUS-17_to_BUS-22_v1.csv,BUS-22,22-L1,anchor_once,pass,found 1x as written
+candidate_flaws_batch3_BUS-17_to_BUS-22_v1.csv,BUS-22,22-L1,change_differs,pass,
+candidate_flaws_batch3_BUS-17_to_BUS-22_v1.csv,BUS-22,22-C1,site_once,pass,found 1x
+candidate_flaws_batch3_BUS-17_to_BUS-22_v1.csv,BUS-22,22-C1,anchor_once,pass,found 1x as written
+candidate_flaws_batch3_BUS-17_to_BUS-22_v1.csv,BUS-22,22-C1,change_differs,pass,
+candidate_flaws_batch3_BUS-17_to_BUS-22_v1.csv,BUS-22,22-W1,site_once,pass,found 1x
+candidate_flaws_batch3_BUS-17_to_BUS-22_v1.csv,BUS-22,22-W1,anchor_once,n/a,anchor is the site sentence itself ('same sentence')
+candidate_flaws_batch3_BUS-17_to_BUS-22_v1.csv,BUS-22,22-W1,change_differs,pass,
+candidate_flaws_batch3_BUS-17_to_BUS-22_v1.csv,BUS-22,22-W1,direction_ok,pass,"'rose' to 1162.8 from 764.8: actual change +52.0%, stated 52%"
+candidate_flaws_batch3_BUS-17_to_BUS-22_v1.csv,BUS-22,22-W1,stated_pct_ok,pass,"'rose' to 1162.8 from 764.8: actual change +52.0%, stated 52%"
+candidate_flaws_batch3_BUS-17_to_BUS-22_v1.csv,BUS-22,22-W1,change_flips_direction,pass,change uses 'fell'
+candidate_flaws_batch3_BUS-17_to_BUS-22_v1.csv,BUS-22,22-D2,site_once,pass,found 1x
+candidate_flaws_batch3_BUS-17_to_BUS-22_v1.csv,BUS-22,22-D2,anchor_once,pass,found 1x as written
+candidate_flaws_batch3_BUS-17_to_BUS-22_v1.csv,BUS-22,22-D2,change_differs,pass,
+candidate_flaws_batch3_BUS-17_to_BUS-22_v1.csv,BUS-22,22-C2,site_once,pass,found 1x
+candidate_flaws_batch3_BUS-17_to_BUS-22_v1.csv,BUS-22,22-C2,anchor_once,pass,found 1x as written
+candidate_flaws_batch3_BUS-17_to_BUS-22_v1.csv,BUS-22,22-C2,change_differs,pass,
+candidate_flaws_batch4_BUS-23_to_BUS-28_v1.csv,BUS-23,23-D1,site_once,pass,found 1x
+candidate_flaws_batch4_BUS-23_to_BUS-28_v1.csv,BUS-23,23-D1,anchor_once,pass,found 1x as written
+candidate_flaws_batch4_BUS-23_to_BUS-28_v1.csv,BUS-23,23-D1,change_differs,pass,
+candidate_flaws_batch4_BUS-23_to_BUS-28_v1.csv,BUS-23,23-L1,site_once,pass,found 1x
+candidate_flaws_batch4_BUS-23_to_BUS-28_v1.csv,BUS-23,23-L1,anchor_once,pass,found 1x as written
+candidate_flaws_batch4_BUS-23_to_BUS-28_v1.csv,BUS-23,23-L1,change_differs,pass,
+candidate_flaws_batch4_BUS-23_to_BUS-28_v1.csv,BUS-23,23-C1,site_once,pass,found 1x
+candidate_flaws_batch4_BUS-23_to_BUS-28_v1.csv,BUS-23,23-C1,anchor_once,pass,found 1x as written
+candidate_flaws_batch4_BUS-23_to_BUS-28_v1.csv,BUS-23,23-C1,change_differs,pass,
+candidate_flaws_batch4_BUS-23_to_BUS-28_v1.csv,BUS-23,23-W1,site_once,pass,found 1x
+candidate_flaws_batch4_BUS-23_to_BUS-28_v1.csv,BUS-23,23-W1,anchor_once,n/a,anchor is the site sentence itself ('same sentence')
+candidate_flaws_batch4_BUS-23_to_BUS-28_v1.csv,BUS-23,23-W1,change_differs,pass,
+candidate_flaws_batch4_BUS-23_to_BUS-28_v1.csv,BUS-23,23-W1,direction_ok,pass,"'rose' to 57.9 from 49.9: actual change +16.0%, stated 16%"
+candidate_flaws_batch4_BUS-23_to_BUS-28_v1.csv,BUS-23,23-W1,stated_pct_ok,pass,"'rose' to 57.9 from 49.9: actual change +16.0%, stated 16%"
+candidate_flaws_batch4_BUS-23_to_BUS-28_v1.csv,BUS-23,23-W1,change_flips_direction,pass,change uses 'fell'
+candidate_flaws_batch4_BUS-23_to_BUS-28_v1.csv,BUS-23,23-D2,site_once,pass,found 1x
+candidate_flaws_batch4_BUS-23_to_BUS-28_v1.csv,BUS-23,23-D2,anchor_once,pass,found 1x as written
+candidate_flaws_batch4_BUS-23_to_BUS-28_v1.csv,BUS-23,23-D2,change_differs,pass,
+candidate_flaws_batch4_BUS-23_to_BUS-28_v1.csv,BUS-23,23-C2,site_once,pass,found 1x
+candidate_flaws_batch4_BUS-23_to_BUS-28_v1.csv,BUS-23,23-C2,anchor_once,pass,found 1x as written
+candidate_flaws_batch4_BUS-23_to_BUS-28_v1.csv,BUS-23,23-C2,change_differs,pass,
+candidate_flaws_batch4_BUS-23_to_BUS-28_v1.csv,BUS-23,23-W2,site_once,pass,found 1x
+candidate_flaws_batch4_BUS-23_to_BUS-28_v1.csv,BUS-23,23-W2,anchor_once,n/a,anchor is the site sentence itself ('same sentence')
+candidate_flaws_batch4_BUS-23_to_BUS-28_v1.csv,BUS-23,23-W2,change_differs,pass,
+candidate_flaws_batch4_BUS-23_to_BUS-28_v1.csv,BUS-23,23-W2,direction_ok,pass,"'fell' to 10.2 from 12: actual change -15.0%, stated 15%"
+candidate_flaws_batch4_BUS-23_to_BUS-28_v1.csv,BUS-23,23-W2,stated_pct_ok,pass,"'fell' to 10.2 from 12: actual change -15.0%, stated 15%"
+candidate_flaws_batch4_BUS-23_to_BUS-28_v1.csv,BUS-23,23-W2,change_flips_direction,pass,change uses 'rose'
+candidate_flaws_batch4_BUS-23_to_BUS-28_v1.csv,BUS-24,24-D1,site_once,pass,found 1x
+candidate_flaws_batch4_BUS-23_to_BUS-28_v1.csv,BUS-24,24-D1,anchor_once,pass,found 1x as written
+candidate_flaws_batch4_BUS-23_to_BUS-28_v1.csv,BUS-24,24-D1,change_differs,pass,
+candidate_flaws_batch4_BUS-23_to_BUS-28_v1.csv,BUS-24,24-L1,site_once,pass,found 1x
+candidate_flaws_batch4_BUS-23_to_BUS-28_v1.csv,BUS-24,24-L1,anchor_once,pass,found 1x as written
+candidate_flaws_batch4_BUS-23_to_BUS-28_v1.csv,BUS-24,24-L1,change_differs,pass,
+candidate_flaws_batch4_BUS-23_to_BUS-28_v1.csv,BUS-24,24-C1,site_once,pass,found 1x
+candidate_flaws_batch4_BUS-23_to_BUS-28_v1.csv,BUS-24,24-C1,anchor_once,pass,found 1x as written
+candidate_flaws_batch4_BUS-23_to_BUS-28_v1.csv,BUS-24,24-C1,change_differs,pass,
+candidate_flaws_batch4_BUS-23_to_BUS-28_v1.csv,BUS-24,24-W1,site_once,pass,found 1x
+candidate_flaws_batch4_BUS-23_to_BUS-28_v1.csv,BUS-24,24-W1,anchor_once,n/a,anchor is the site sentence itself ('same sentence')
+candidate_flaws_batch4_BUS-23_to_BUS-28_v1.csv,BUS-24,24-W1,change_differs,pass,
+candidate_flaws_batch4_BUS-23_to_BUS-28_v1.csv,BUS-24,24-W1,direction_ok,pass,"'rose' to 742.7 from 648.2: actual change +14.6%, stated 14.6%"
+candidate_flaws_batch4_BUS-23_to_BUS-28_v1.csv,BUS-24,24-W1,stated_pct_ok,pass,"'rose' to 742.7 from 648.2: actual change +14.6%, stated 14.6%"
+candidate_flaws_batch4_BUS-23_to_BUS-28_v1.csv,BUS-24,24-W1,change_flips_direction,pass,change uses 'fell'
+candidate_flaws_batch4_BUS-23_to_BUS-28_v1.csv,BUS-24,24-D2,site_once,pass,found 1x
+candidate_flaws_batch4_BUS-23_to_BUS-28_v1.csv,BUS-24,24-D2,anchor_once,pass,found 1x as written
+candidate_flaws_batch4_BUS-23_to_BUS-28_v1.csv,BUS-24,24-D2,change_differs,pass,
+candidate_flaws_batch4_BUS-23_to_BUS-28_v1.csv,BUS-24,24-C2,site_once,pass,found 1x
+candidate_flaws_batch4_BUS-23_to_BUS-28_v1.csv,BUS-24,24-C2,anchor_once,pass,found 1x as written
+candidate_flaws_batch4_BUS-23_to_BUS-28_v1.csv,BUS-24,24-C2,change_differs,pass,
+candidate_flaws_batch4_BUS-23_to_BUS-28_v1.csv,BUS-24,24-W2,site_once,pass,found 1x
+candidate_flaws_batch4_BUS-23_to_BUS-28_v1.csv,BUS-24,24-W2,anchor_once,n/a,anchor is the site sentence itself ('same sentence')
+candidate_flaws_batch4_BUS-23_to_BUS-28_v1.csv,BUS-24,24-W2,change_differs,pass,
+candidate_flaws_batch4_BUS-23_to_BUS-28_v1.csv,BUS-24,24-W2,direction_ok,pass,'rose' to 33.5 from 9.3: actual change +260.2%
+candidate_flaws_batch4_BUS-23_to_BUS-28_v1.csv,BUS-24,24-W2,change_flips_direction,pass,change uses 'fell'
+candidate_flaws_batch4_BUS-23_to_BUS-28_v1.csv,BUS-25,25-D1,site_once,pass,found 1x
+candidate_flaws_batch4_BUS-23_to_BUS-28_v1.csv,BUS-25,25-D1,anchor_once,pass,found 1x as written
+candidate_flaws_batch4_BUS-23_to_BUS-28_v1.csv,BUS-25,25-D1,change_differs,pass,
+candidate_flaws_batch4_BUS-23_to_BUS-28_v1.csv,BUS-25,25-L1,site_once,pass,found 1x
+candidate_flaws_batch4_BUS-23_to_BUS-28_v1.csv,BUS-25,25-L1,anchor_once,pass,found 1x as written
+candidate_flaws_batch4_BUS-23_to_BUS-28_v1.csv,BUS-25,25-L1,change_differs,pass,
+candidate_flaws_batch4_BUS-23_to_BUS-28_v1.csv,BUS-25,25-C1,site_once,pass,found 1x
+candidate_flaws_batch4_BUS-23_to_BUS-28_v1.csv,BUS-25,25-C1,anchor_once,pass,found 1x as written
+candidate_flaws_batch4_BUS-23_to_BUS-28_v1.csv,BUS-25,25-C1,change_differs,pass,
+candidate_flaws_batch4_BUS-23_to_BUS-28_v1.csv,BUS-25,25-W1,site_once,pass,found 1x
+candidate_flaws_batch4_BUS-23_to_BUS-28_v1.csv,BUS-25,25-W1,anchor_once,n/a,anchor is the site sentence itself ('same sentence')
+candidate_flaws_batch4_BUS-23_to_BUS-28_v1.csv,BUS-25,25-W1,change_differs,pass,
+candidate_flaws_batch4_BUS-23_to_BUS-28_v1.csv,BUS-25,25-W1,direction_ok,pass,"'rose' to 8.35 from 6.807: actual change +22.7%, stated 23%"
+candidate_flaws_batch4_BUS-23_to_BUS-28_v1.csv,BUS-25,25-W1,stated_pct_ok,pass,"'rose' to 8.35 from 6.807: actual change +22.7%, stated 23%"
+candidate_flaws_batch4_BUS-23_to_BUS-28_v1.csv,BUS-25,25-W1,change_flips_direction,pass,change uses 'fell'
+candidate_flaws_batch4_BUS-23_to_BUS-28_v1.csv,BUS-25,25-D2,site_once,pass,found 1x
+candidate_flaws_batch4_BUS-23_to_BUS-28_v1.csv,BUS-25,25-D2,anchor_once,pass,found 1x as written
+candidate_flaws_batch4_BUS-23_to_BUS-28_v1.csv,BUS-25,25-D2,change_differs,pass,
+candidate_flaws_batch4_BUS-23_to_BUS-28_v1.csv,BUS-25,25-W2,site_once,pass,found 1x
+candidate_flaws_batch4_BUS-23_to_BUS-28_v1.csv,BUS-25,25-W2,anchor_once,n/a,anchor is the site sentence itself ('same sentence')
+candidate_flaws_batch4_BUS-23_to_BUS-28_v1.csv,BUS-25,25-W2,change_differs,pass,
+candidate_flaws_batch4_BUS-23_to_BUS-28_v1.csv,BUS-25,25-W2,direction_ok,pass,'rose' to 366.7 from 188.5: actual change +94.5%
+candidate_flaws_batch4_BUS-23_to_BUS-28_v1.csv,BUS-25,25-W2,change_flips_direction,pass,change uses 'fell'
+candidate_flaws_batch4_BUS-23_to_BUS-28_v1.csv,BUS-26,26-D1,site_once,pass,found 1x
+candidate_flaws_batch4_BUS-23_to_BUS-28_v1.csv,BUS-26,26-D1,anchor_once,pass,found 1x as written
+candidate_flaws_batch4_BUS-23_to_BUS-28_v1.csv,BUS-26,26-D1,change_differs,pass,
+candidate_flaws_batch4_BUS-23_to_BUS-28_v1.csv,BUS-26,26-L1,site_once,pass,found 1x
+candidate_flaws_batch4_BUS-23_to_BUS-28_v1.csv,BUS-26,26-L1,anchor_once,pass,found 1x as written
+candidate_flaws_batch4_BUS-23_to_BUS-28_v1.csv,BUS-26,26-L1,change_differs,pass,
+candidate_flaws_batch4_BUS-23_to_BUS-28_v1.csv,BUS-26,26-C1,site_once,pass,found 1x
+candidate_flaws_batch4_BUS-23_to_BUS-28_v1.csv,BUS-26,26-C1,anchor_once,pass,found 1x as written
+candidate_flaws_batch4_BUS-23_to_BUS-28_v1.csv,BUS-26,26-C1,change_differs,pass,
+candidate_flaws_batch4_BUS-23_to_BUS-28_v1.csv,BUS-26,26-W1,site_once,pass,found 1x
+candidate_flaws_batch4_BUS-23_to_BUS-28_v1.csv,BUS-26,26-W1,anchor_once,n/a,anchor is the site sentence itself ('same sentence')
+candidate_flaws_batch4_BUS-23_to_BUS-28_v1.csv,BUS-26,26-W1,change_differs,pass,
+candidate_flaws_batch4_BUS-23_to_BUS-28_v1.csv,BUS-26,26-W1,direction_ok,pass,"'rose' to 35.05 from 22.68: actual change +54.5%, stated 55%"
+candidate_flaws_batch4_BUS-23_to_BUS-28_v1.csv,BUS-26,26-W1,stated_pct_ok,pass,"'rose' to 35.05 from 22.68: actual change +54.5%, stated 55%"
+candidate_flaws_batch4_BUS-23_to_BUS-28_v1.csv,BUS-26,26-W1,change_flips_direction,pass,change uses 'fell'
+candidate_flaws_batch4_BUS-23_to_BUS-28_v1.csv,BUS-26,26-W2,site_once,pass,found 1x
+candidate_flaws_batch4_BUS-23_to_BUS-28_v1.csv,BUS-26,26-W2,anchor_once,pass,found 1x as written
+candidate_flaws_batch4_BUS-23_to_BUS-28_v1.csv,BUS-26,26-W2,change_differs,pass,
+candidate_flaws_batch4_BUS-23_to_BUS-28_v1.csv,BUS-26,26-W2,direction_ok,FAIL,could not find 'rose/fell ... to X from Y' in site sentence
+candidate_flaws_batch4_BUS-23_to_BUS-28_v1.csv,BUS-26,26-D2,site_once,pass,found 1x
+candidate_flaws_batch4_BUS-23_to_BUS-28_v1.csv,BUS-26,26-D2,anchor_once,pass,found 1x as written
+candidate_flaws_batch4_BUS-23_to_BUS-28_v1.csv,BUS-26,26-D2,change_differs,pass,
+candidate_flaws_batch4_BUS-23_to_BUS-28_v1.csv,BUS-26,26-C2,site_once,pass,found 1x
+candidate_flaws_batch4_BUS-23_to_BUS-28_v1.csv,BUS-26,26-C2,anchor_once,pass,found 1x as written
+candidate_flaws_batch4_BUS-23_to_BUS-28_v1.csv,BUS-26,26-C2,change_differs,pass,
+candidate_flaws_batch4_BUS-23_to_BUS-28_v1.csv,BUS-27,27-D1,site_once,pass,found 1x
+candidate_flaws_batch4_BUS-23_to_BUS-28_v1.csv,BUS-27,27-D1,anchor_once,pass,found 1x as written
+candidate_flaws_batch4_BUS-23_to_BUS-28_v1.csv,BUS-27,27-D1,change_differs,pass,
+candidate_flaws_batch4_BUS-23_to_BUS-28_v1.csv,BUS-27,27-L1,site_once,pass,found 1x
+candidate_flaws_batch4_BUS-23_to_BUS-28_v1.csv,BUS-27,27-L1,anchor_once,pass,found 1x as written
+candidate_flaws_batch4_BUS-23_to_BUS-28_v1.csv,BUS-27,27-L1,change_differs,pass,
+candidate_flaws_batch4_BUS-23_to_BUS-28_v1.csv,BUS-27,27-C1,site_once,pass,found 1x
+candidate_flaws_batch4_BUS-23_to_BUS-28_v1.csv,BUS-27,27-C1,anchor_once,pass,found 1x as written
+candidate_flaws_batch4_BUS-23_to_BUS-28_v1.csv,BUS-27,27-C1,change_differs,pass,
+candidate_flaws_batch4_BUS-23_to_BUS-28_v1.csv,BUS-27,27-W1,site_once,pass,found 1x
+candidate_flaws_batch4_BUS-23_to_BUS-28_v1.csv,BUS-27,27-W1,anchor_once,n/a,anchor is the site sentence itself ('same sentence')
+candidate_flaws_batch4_BUS-23_to_BUS-28_v1.csv,BUS-27,27-W1,change_differs,pass,
+candidate_flaws_batch4_BUS-23_to_BUS-28_v1.csv,BUS-27,27-W1,direction_ok,pass,'rose' to 13.8 from 10.4: actual change +32.7%
+candidate_flaws_batch4_BUS-23_to_BUS-28_v1.csv,BUS-27,27-W1,change_flips_direction,pass,change uses 'fell'
+candidate_flaws_batch4_BUS-23_to_BUS-28_v1.csv,BUS-27,27-D2,site_once,pass,found 1x
+candidate_flaws_batch4_BUS-23_to_BUS-28_v1.csv,BUS-27,27-D2,anchor_once,pass,found 1x as written
+candidate_flaws_batch4_BUS-23_to_BUS-28_v1.csv,BUS-27,27-D2,change_differs,pass,
+candidate_flaws_batch4_BUS-23_to_BUS-28_v1.csv,BUS-27,27-W2,site_once,pass,found 1x
+candidate_flaws_batch4_BUS-23_to_BUS-28_v1.csv,BUS-27,27-W2,anchor_once,n/a,anchor is the site sentence itself ('same sentence')
+candidate_flaws_batch4_BUS-23_to_BUS-28_v1.csv,BUS-27,27-W2,change_differs,pass,
+candidate_flaws_batch4_BUS-23_to_BUS-28_v1.csv,BUS-27,27-W2,direction_ok,pass,'fell' to 34.9 from 41.8: actual change -16.5%
+candidate_flaws_batch4_BUS-23_to_BUS-28_v1.csv,BUS-27,27-W2,change_flips_direction,pass,change uses 'rose'
+candidate_flaws_batch4_BUS-23_to_BUS-28_v1.csv,BUS-28,28-D1,site_once,pass,found 1x
+candidate_flaws_batch4_BUS-23_to_BUS-28_v1.csv,BUS-28,28-D1,anchor_once,pass,found 1x as written
+candidate_flaws_batch4_BUS-23_to_BUS-28_v1.csv,BUS-28,28-D1,change_differs,pass,
+candidate_flaws_batch4_BUS-23_to_BUS-28_v1.csv,BUS-28,28-L1,site_once,pass,found 1x
+candidate_flaws_batch4_BUS-23_to_BUS-28_v1.csv,BUS-28,28-L1,anchor_once,pass,found 1x as written
+candidate_flaws_batch4_BUS-23_to_BUS-28_v1.csv,BUS-28,28-L1,change_differs,pass,
+candidate_flaws_batch4_BUS-23_to_BUS-28_v1.csv,BUS-28,28-C1,site_once,pass,found 1x
+candidate_flaws_batch4_BUS-23_to_BUS-28_v1.csv,BUS-28,28-C1,anchor_once,pass,found 1x as written
+candidate_flaws_batch4_BUS-23_to_BUS-28_v1.csv,BUS-28,28-C1,change_differs,pass,
+candidate_flaws_batch4_BUS-23_to_BUS-28_v1.csv,BUS-28,28-C1,direction_ok,pass,'rose' to 31 from 19.2: actual change +61.5%
+candidate_flaws_batch4_BUS-23_to_BUS-28_v1.csv,BUS-28,28-C1,change_flips_direction,pass,change uses 'fell'
+candidate_flaws_batch4_BUS-23_to_BUS-28_v1.csv,BUS-28,28-W1,site_once,pass,found 1x
+candidate_flaws_batch4_BUS-23_to_BUS-28_v1.csv,BUS-28,28-W1,anchor_once,n/a,anchor is the site sentence itself ('same sentence')
+candidate_flaws_batch4_BUS-23_to_BUS-28_v1.csv,BUS-28,28-W1,change_differs,pass,
+candidate_flaws_batch4_BUS-23_to_BUS-28_v1.csv,BUS-28,28-W1,direction_ok,pass,'rose' to 213.1 from 199.2: actual change +7.0%
+candidate_flaws_batch4_BUS-23_to_BUS-28_v1.csv,BUS-28,28-W1,change_flips_direction,pass,change uses 'fell'
+candidate_flaws_batch4_BUS-23_to_BUS-28_v1.csv,BUS-28,28-D2,site_once,pass,found 1x
+candidate_flaws_batch4_BUS-23_to_BUS-28_v1.csv,BUS-28,28-D2,anchor_once,pass,found 1x as written
+candidate_flaws_batch4_BUS-23_to_BUS-28_v1.csv,BUS-28,28-D2,change_differs,pass,
+candidate_flaws_batch4_BUS-23_to_BUS-28_v1.csv,BUS-28,28-C2,site_once,pass,found 1x
+candidate_flaws_batch4_BUS-23_to_BUS-28_v1.csv,BUS-28,28-C2,anchor_once,pass,found 1x as written
+candidate_flaws_batch4_BUS-23_to_BUS-28_v1.csv,BUS-28,28-C2,change_differs,pass,
+candidate_flaws_batch4_BUS-23_to_BUS-28_v1.csv,BUS-28,28-D3,site_once,pass,found 1x
+candidate_flaws_batch4_BUS-23_to_BUS-28_v1.csv,BUS-28,28-D3,anchor_once,pass,found 1x as written
+candidate_flaws_batch4_BUS-23_to_BUS-28_v1.csv,BUS-28,28-D3,change_differs,pass,
+candidate_flaws_batch4_BUS-23_to_BUS-28_v1.csv,BUS-28,28-W2,site_once,pass,found 1x
+candidate_flaws_batch4_BUS-23_to_BUS-28_v1.csv,BUS-28,28-W2,anchor_once,n/a,anchor is the site sentence itself ('same sentence')
+candidate_flaws_batch4_BUS-23_to_BUS-28_v1.csv,BUS-28,28-W2,change_differs,pass,
+candidate_flaws_batch4_BUS-23_to_BUS-28_v1.csv,BUS-28,28-W2,direction_ok,pass,'fell' to 59.6 from 130.1: actual change -54.2%
+candidate_flaws_batch4_BUS-23_to_BUS-28_v1.csv,BUS-28,28-W2,change_flips_direction,pass,change uses 'rose'
+candidate_flaws_s1_rewrites_v1.csv,BUS-07,07-D1r,site_once,pass,found 1x
+candidate_flaws_s1_rewrites_v1.csv,BUS-07,07-D1r,anchor_once,pass,found 1x as written
+candidate_flaws_s1_rewrites_v1.csv,BUS-07,07-D1r,change_differs,pass,
+candidate_flaws_s1_rewrites_v1.csv,BUS-12,12-D1r,site_once,pass,found 1x
+candidate_flaws_s1_rewrites_v1.csv,BUS-12,12-D1r,anchor_once,pass,found 1x as written
+candidate_flaws_s1_rewrites_v1.csv,BUS-12,12-D1r,change_differs,pass,
+candidate_flaws_s1_rewrites_v1.csv,BUS-13,13-D1r,site_once,pass,found 1x
+candidate_flaws_s1_rewrites_v1.csv,BUS-13,13-D1r,anchor_once,pass,found 1x as written
+candidate_flaws_s1_rewrites_v1.csv,BUS-13,13-D1r,change_differs,pass,
+candidate_flaws_s1_rewrites_v1.csv,BUS-14,14-D2r,site_once,pass,found 1x
+candidate_flaws_s1_rewrites_v1.csv,BUS-14,14-D2r,anchor_once,pass,found 1x as written
+candidate_flaws_s1_rewrites_v1.csv,BUS-14,14-D2r,change_differs,pass,
+candidate_flaws_s1_rewrites_v1.csv,BUS-15,15-D1r,site_once,pass,found 1x
+candidate_flaws_s1_rewrites_v1.csv,BUS-15,15-D1r,anchor_once,pass,found 1x as written
+candidate_flaws_s1_rewrites_v1.csv,BUS-15,15-D1r,change_differs,pass,
+candidate_flaws_s1_rewrites_v1.csv,BUS-16,16-D1r,site_once,pass,found 1x
+candidate_flaws_s1_rewrites_v1.csv,BUS-16,16-D1r,anchor_once,pass,found 1x as written
+candidate_flaws_s1_rewrites_v1.csv,BUS-16,16-D1r,change_differs,pass,
+candidate_flaws_s1_rewrites_v1.csv,BUS-22,22-D1r,site_once,pass,found 1x
+candidate_flaws_s1_rewrites_v1.csv,BUS-22,22-D1r,anchor_once,pass,found 1x as written
+candidate_flaws_s1_rewrites_v1.csv,BUS-22,22-D1r,change_differs,pass,
+candidate_flaws_s1_rewrites_v1.csv,BUS-23,23-D1r,site_once,pass,found 1x
+candidate_flaws_s1_rewrites_v1.csv,BUS-23,23-D1r,anchor_once,pass,found 1x as written
+candidate_flaws_s1_rewrites_v1.csv,BUS-23,23-D1r,change_differs,pass,
+candidate_flaws_s1_rewrites_v1.csv,BUS-25,25-D1r,site_once,pass,found 1x
+candidate_flaws_s1_rewrites_v1.csv,BUS-25,25-D1r,anchor_once,pass,found 1x as written
+candidate_flaws_s1_rewrites_v1.csv,BUS-25,25-D1r,change_differs,pass,
+candidate_flaws_s1_rewrites_v1.csv,BUS-26,26-D1r,site_once,pass,found 1x
+candidate_flaws_s1_rewrites_v1.csv,BUS-26,26-D1r,anchor_once,pass,found 1x as written
+candidate_flaws_s1_rewrites_v1.csv,BUS-26,26-D1r,change_differs,pass,
+(all),BUS-07,07-D1 + 07-D1r,same_site_sentence,FAIL,"Our own sales force will remain the main channel for home care sales, while two equipment dealers, one national and one regional, began selling the Tidewell system in selected regions after the year end."
+(all),BUS-09,09-N1 + 09-P1,same_site_sentence,FAIL,"We plan to fund the rest of the plant's cost, beyond incentives of about $420,000, through new share sales, bank loans and support from our largest shareholder."
+(all),BUS-12,12-D1 + 12-D1r,same_site_sentence,FAIL,We will keep placing yards and plants close to our main builder customers and delivering directly to their job sites.
+(all),BUS-13,13-D1 + 13-D1r,same_site_sentence,FAIL,"New stores will continue to be placed in busy locations such as shopping centres, tourist areas and airports."
+(all),BUS-14,14-D2 + 14-D2r,same_site_sentence,FAIL,We will keep supplying display glass directly to panel makers from our overseas plants.
+(all),BUS-15,15-D1 + 15-D1r,same_site_sentence,FAIL,"Corewave will remain the main brand of our Direct business, sold through our websites, call centres and advertising."
+(all),BUS-16,16-D1 + 16-D1r,same_site_sentence,FAIL,"We will keep selling hardware through distributors and resellers alongside our own sales team, which also sells all Sentrix services."
+(all),BUS-22,22-D1 + 22-D1r,same_site_sentence,FAIL,"We will keep growing accounts through co-branded TVs made by licensing partners, alongside sales of our own players."
+(all),BUS-23,23-D1 + 23-D1r,same_site_sentence,FAIL,"We will keep serving our main markets with local sales and field service staff, supported in our home market by manufacturers' representatives."
+(all),BUS-25,25-D1 + 25-D1r,same_site_sentence,FAIL,Independent distributors will keep delivering our snacks directly to stores.
+(all),BUS-26,26-D1 + 26-D1r,same_site_sentence,FAIL,"We have no plans to use lead generation firms and will keep generating our own leads, adding local radio advertising near the Sallow Creek campus."
+(all),BUS-07,07-C2 site = 07-C1 anchor,site_is_other_anchor,info,We expect home care revenue to keep growing in the coming year as these trends continue.
+(all),BUS-07,07-C1 site = 07-C2 anchor,site_is_other_anchor,info,"The number of referrals per salesperson rose during the year, and a higher share of referrals was approved for payment."

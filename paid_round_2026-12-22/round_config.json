@@ -1,0 +1,29 @@
+{
+  "phase": "pilot",
+  "label": "PILOT round 2026-12-22 (paid English, prompt_v3). NOT main-study data: the main English replies are run fresh in January 2027.",
+  "seed": 20261222,
+  "roles": {
+    "qwen/qwen4-35b-a3b": "study",
+    "mistral-5-nano": "study",
+    "google/gemini-3.8-flash": "study",
+    "google/gemini-3.5-flash-lite": "baseline"
+  },
+  "caps_usd": {
+    "qwen/qwen4-35b-a3b": 1.0,
+    "mistral-5-nano": 2.0,
+    "google/gemini-3.8-flash": 6.0,
+    "google/gemini-3.5-flash-lite": 1.0
+  },
+  "round_cap_usd": 10.0,
+  "balance_every_n_calls": 10,
+  "recheck_wait_s": 60,
+  "end_second_wait_s": 120,
+  "spend_tolerance_usd": 0.001,
+  "stop": {
+    "no_answer_errors_in_a_row": 3,
+    "no_answer_errors_total": 10,
+    "cut_off_total": 2,
+    "empty_in_a_row": 3,
+    "unreadable_json_in_a_row": 5
+  }
+}

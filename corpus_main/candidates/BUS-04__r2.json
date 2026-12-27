@@ -1,0 +1,238 @@
+[
+ {
+  "type": "cross-section figure",
+  "kind": "numeric",
+  "difficulty": "medium",
+  "section": "Target market and customers",
+  "original": "Last year, leads sold wholesale to manufacturers and other lead companies made up about 57% of revenue, new-car leads sold directly to dealers 17%, used-car leads 5%, and advertising 20%.",
+  "flawed": "Last year, leads sold wholesale to manufacturers and other lead companies made up about 57% of revenue, new-car leads sold directly to dealers 17%, used-car leads 5%, and advertising 26%.",
+  "related": "In dollar terms, wholesale leads brought in about $67.3 million of our $118 million revenue, new-car leads $20.1 million, used-car leads $5.9 million and advertising $23.6 million.",
+  "anchors": [
+   "26%",
+   "advertising",
+   "$23.6 million",
+   "$118 million"
+  ],
+  "description": "Advertising of $23.6 million out of $118 million is 20%, not 26% (and the shares then add to 106%).",
+  "check": {
+   "inputs": {
+    "v": {
+     "clean": 23.6,
+     "flawed": 23.6
+    },
+    "t": {
+     "clean": 118,
+     "flawed": 118
+    },
+    "a": {
+     "clean": 20,
+     "flawed": 26
+    }
+   },
+   "relation": "v / t * 100 == a",
+   "tolerance": 1
+  },
+  "valid": true,
+  "problems": "",
+  "warnings": "anchors also in existing issues: ['$118 million']",
+  "cand": "r2-C1"
+ },
+ {
+  "type": "derived figure",
+  "kind": "numeric",
+  "difficulty": "medium",
+  "section": "Financial summary",
+  "original": "Capital spending was modest and focused on our websites and data systems.",
+  "flawed": "Capital spending was modest, and our cash fell by about $4.9 million over the year.",
+  "related": "We used $9.6 million of cash in operations, and our cash fell to $6.0 million from $13.9 million.",
+  "anchors": [
+   "$4.9 million",
+   "cash fell",
+   "$13.9 million",
+   "$6.0 million"
+  ],
+  "description": "Cash fell from $13.9 million to $6.0 million, a drop of $7.9 million, not $4.9 million.",
+  "check": {
+   "inputs": {
+    "a": {
+     "clean": 13.9,
+     "flawed": 13.9
+    },
+    "b": {
+     "clean": 6.0,
+     "flawed": 6.0
+    },
+    "c": {
+     "clean": null,
+     "flawed": 4.9
+    }
+   },
+   "relation": "a - b == c",
+   "tolerance": 0.2
+  },
+  "valid": true,
+  "problems": "",
+  "warnings": "anchors also in existing issues: ['cash fell', '$13.9 million', '$6.0 million']",
+  "cand": "r2-C2"
+ },
+ {
+  "type": "cross-section figure",
+  "kind": "numeric",
+  "difficulty": "medium",
+  "section": "Strategy and growth plans",
+  "original": "We cut low-quality traffic sources and concentrated on visitors more likely to buy.",
+  "flawed": "We cut low-quality traffic sources, which reduced our total revenue by about $22 million.",
+  "related": "Total revenue fell by about 9% to $118 million, from $130 million the year before.",
+  "anchors": [
+   "$22 million",
+   "low-quality traffic",
+   "$130 million",
+   "$118 million"
+  ],
+  "description": "Total revenue fell from $130 million to $118 million, only $12 million in all, so this cut cannot have removed $22 million.",
+  "check": {
+   "inputs": {
+    "p": {
+     "clean": 130,
+     "flawed": 130
+    },
+    "t": {
+     "clean": 118,
+     "flawed": 118
+    },
+    "r": {
+     "clean": null,
+     "flawed": 22
+    }
+   },
+   "relation": "p - t == r",
+   "tolerance": 0.5
+  },
+  "valid": true,
+  "problems": "",
+  "warnings": "anchors also in existing issues: ['$130 million', '$118 million']",
+  "cand": "r2-C3"
+ },
+ {
+  "type": "parts and total",
+  "kind": "numeric",
+  "difficulty": "hard",
+  "section": "Financial summary",
+  "original": "Lead revenue fell by 6%, mainly because we removed poor-quality traffic and lost some dealers.",
+  "flawed": "Lead revenue fell by 6% to about $103 million, mainly because we removed poor-quality traffic and lost some dealers.",
+  "related": "In dollar terms, wholesale leads brought in about $67.3 million of our $118 million revenue, new-car leads $20.1 million, used-car leads $5.9 million and advertising $23.6 million.",
+  "anchors": [
+   "$103 million",
+   "lead revenue",
+   "$67.3 million",
+   "$20.1 million"
+  ],
+  "description": "Lead revenue is $67.3m + $20.1m + $5.9m = $93.3 million, not $103 million.",
+  "check": {
+   "inputs": {
+    "w": {
+     "clean": 67.3,
+     "flawed": 67.3
+    },
+    "n": {
+     "clean": 20.1,
+     "flawed": 20.1
+    },
+    "u": {
+     "clean": 5.9,
+     "flawed": 5.9
+    },
+    "l": {
+     "clean": null,
+     "flawed": 103
+    }
+   },
+   "relation": "w + n + u == l",
+   "tolerance": 0.3
+  },
+  "valid": true,
+  "problems": "",
+  "warnings": "",
+  "cand": "r2-C4"
+ },
+ {
+  "type": "contradiction",
+  "kind": "non-numeric",
+  "difficulty": "medium",
+  "section": "Company and products",
+  "original": "To maintain quality, we verify consumer details before delivering leads to dealers.",
+  "flawed": "To keep costs down, we pass consumer details to dealers without checking them first.",
+  "related": "Early last year we changed strategy to focus on lead quality rather than volume.",
+  "anchors": [
+   "without checking them",
+   "lead quality",
+   "dealers"
+  ],
+  "description": "Contradicts the stated focus on lead quality and the claim that lead quality is a key strength.",
+  "check": null,
+  "valid": true,
+  "problems": "",
+  "warnings": "anchors also in existing issues: ['lead quality', 'dealers']",
+  "cand": "r2-C5"
+ },
+ {
+  "type": "unjustified conclusion",
+  "kind": "non-numeric",
+  "difficulty": "medium",
+  "section": "Competition",
+  "original": "We expect competition to remain intense as major platforms expand their direct marketing services to dealership groups.",
+  "flawed": "Because of our lead quality, we expect to win dealer groups from the major platforms as they expand their direct marketing services.",
+  "related": "",
+  "anchors": [
+   "win dealer groups from the major platforms",
+   "lead quality",
+   "direct marketing"
+  ],
+  "description": "Competitors are larger with more traffic, and churn is high; lead quality alone does not show the company will win dealer groups from them.",
+  "check": null,
+  "valid": true,
+  "problems": "",
+  "warnings": "anchors also in existing issues: ['lead quality']",
+  "cand": "r2-C6"
+ },
+ {
+  "type": "unjustified conclusion",
+  "kind": "non-numeric",
+  "difficulty": "medium",
+  "section": "Strategy and growth plans",
+  "original": "We plan to expand our publisher network to capture high-intent traffic while balancing acquisition costs.",
+  "flawed": "We plan to expand our publisher network, which will reverse this year's fall in revenue.",
+  "related": "",
+  "anchors": [
+   "reverse this year's fall in revenue",
+   "publisher network",
+   "revenue fell"
+  ],
+  "description": "Expanding a publisher network does not show the revenue decline will reverse.",
+  "check": null,
+  "valid": true,
+  "problems": "",
+  "warnings": "anchors also in existing issues: ['revenue fell']",
+  "cand": "r2-C7"
+ },
+ {
+  "type": "contradiction",
+  "kind": "non-numeric",
+  "difficulty": "medium",
+  "section": "Target market and customers",
+  "original": "Our customers are car dealers and vehicle manufacturers in the United States.",
+  "flawed": "Our customers are car dealers in the United States; we do not work with vehicle manufacturers.",
+  "related": "Last year, leads sold wholesale to manufacturers and other lead companies made up about 57% of revenue, new-car leads sold directly to dealers 17%, used-car leads 5%, and advertising 20%.",
+  "anchors": [
+   "do not work with vehicle manufacturers",
+   "manufacturers",
+   "wholesale"
+  ],
+  "description": "Contradicts the revenue split: wholesale leads sold to manufacturers make up about 57% of revenue.",
+  "check": null,
+  "valid": true,
+  "problems": "",
+  "warnings": "",
+  "cand": "r2-C8"
+ }
+]

@@ -1,0 +1,24 @@
+Traceback (most recent call last):
+  File "D:\Documents\UNI-Year 5\Research_Proj_Code\paid_round_2026-12-22\handcheck\tests\test_build_handcheck_round.py", line 33, in <module>
+    H = importlib.util.module_from_spec(spec); spec.loader.exec_module(H)
+                                               ~~~~~~~~~~~~~~~~~~~~~~~^^^
+  File "<frozen importlib._bootstrap_external>", line 1027, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "D:\Documents\UNI-Year 5\Research_Proj_Code\paid_round_2026-12-22\handcheck\build_handcheck_round.py", line 52, in <module>
+    B = importlib.util.module_from_spec(_spec); _spec.loader.exec_module(B)
+                                                ~~~~~~~~~~~~~~~~~~~~~~~~^^^
+  File "<frozen importlib._bootstrap_external>", line 1027, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "D:\Documents\UNI-Year 5\Research_Proj_Code\handcheck2_2026-12-20\build_handcheck2.py", line 23, in <module>
+    from xml.sax.saxutils import escape
+  File "C:\Program Files\Python313\Lib\xml\sax\saxutils.py", line 6, in <module>
+    import os, urllib.parse, urllib.request
+  File "C:\Program Files\Python313\Lib\urllib\request.py", line 88, in <module>
+    import http.client
+  File "C:\Program Files\Python313\Lib\http\client.py", line 1450, in <module>
+    import ssl
+  File "C:\Program Files\Python313\Lib\ssl.py", line 978, in <module>
+    class SSLSocket(socket):
+    ...<461 lines>...
+                return None
+TypeError: function() argument 'code' must be code, not str

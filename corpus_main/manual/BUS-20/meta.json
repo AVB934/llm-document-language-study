@@ -1,0 +1,187 @@
+{
+ "relations": [
+  {
+   "inputs": {
+    "r19": 888.1,
+    "r18": 711.3,
+    "chg": 25
+   },
+   "relation": "(r19 - r18) / r18 * 100 == chg",
+   "tolerance": 0.6,
+   "sentences": [
+    "Total revenue rose 25% to $888.1 million from $711.3 million."
+   ]
+  },
+  {
+   "inputs": {
+    "s19": 715.3,
+    "s18": 576.2,
+    "schg": 24
+   },
+   "relation": "(s19 - s18) / s18 * 100 == schg",
+   "tolerance": 0.6,
+   "sentences": [
+    "Subscription revenue rose 24% to $715.3 million from $576.2 million and made up 81% of total revenue."
+   ]
+  },
+  {
+   "inputs": {
+    "s19": 715.3,
+    "r19": 888.1,
+    "sh": 81
+   },
+   "relation": "s19 / r19 * 100 == sh",
+   "tolerance": 0.6,
+   "sentences": [
+    "Subscription revenue rose 24% to $715.3 million from $576.2 million and made up 81% of total revenue.",
+    "Total revenue rose 25% to $888.1 million from $711.3 million."
+   ]
+  },
+  {
+   "inputs": {
+    "s19": 715.3,
+    "s18": 576.2,
+    "inc": 139.1
+   },
+   "relation": "s19 - s18 == inc",
+   "tolerance": 0.06,
+   "sentences": [
+    "Subscription revenue rose 24% to $715.3 million from $576.2 million and made up 81% of total revenue.",
+    "Of the $139.1 million rise in subscription revenue, $99.3 million came from Tessera and $39.8 million from Reachline."
+   ]
+  },
+  {
+   "inputs": {
+    "tv": 99.3,
+    "rl": 39.8,
+    "inc": 139.1
+   },
+   "relation": "tv + rl == inc",
+   "tolerance": 0.06,
+   "sentences": [
+    "Of the $139.1 million rise in subscription revenue, $99.3 million came from Tessera and $39.8 million from Reachline."
+   ]
+  },
+  {
+   "inputs": {
+    "rd": 27.6,
+    "sm": 20.7,
+    "ga": 26.8,
+    "tot": 75.1
+   },
+   "relation": "rd + sm + ga == tot",
+   "tolerance": 0.06,
+   "sentences": [
+    "Operating expenses rose by $75.1 million, of which sales and marketing accounted for $20.7 million.",
+    "Research and development spending rose by $27.6 million, mainly because headcount in that team grew 15%.",
+    "General and administrative spending rose by $26.8 million, including $12.1 million of share-based pay for a large grant to our chief executive and $4.9 million of legal fees."
+   ]
+  },
+  {
+   "inputs": {
+    "n19": 236.7,
+    "n18": 155.7,
+    "nchg": 52
+   },
+   "relation": "(n19 - n18) / n18 * 100 == nchg",
+   "tolerance": 0.6,
+   "sentences": [
+    "Net income rose 52% to $236.7 million from $155.7 million, helped by an effective tax rate of 3.7%, compared with 8.8%."
+   ]
+  },
+  {
+   "inputs": {
+    "t": 47,
+    "r": 53,
+    "total": 100
+   },
+   "relation": "t + r == total",
+   "tolerance": 1,
+   "sentences": [
+    "Tessera provided 47% of total revenue in the year and Reachline 53%."
+   ]
+  },
+  {
+   "inputs": {
+    "h": 54,
+    "o": 46,
+    "total": 100
+   },
+   "relation": "h + o == total",
+   "tolerance": 1,
+   "sentences": [
+    "About 54% of subscription revenue comes from our home market and 46% from other regions."
+   ]
+  }
+ ],
+ "real_issues": [
+  {
+   "sentence": "Some competitors have longer histories, much greater resources and stronger brand recognition than we have.",
+   "description": "Competitors with longer histories and much greater resources."
+  },
+  {
+   "sentence": "We are in legal disputes with competitors who claim we misused their trade secrets.",
+   "description": "Trade secret litigation with competitors."
+  },
+  {
+   "sentence": "General and administrative spending rose by $26.8 million, including $12.1 million of share-based pay for a large grant to our chief executive and $4.9 million of legal fees.",
+   "description": "Administrative costs jumped on a large CEO option grant and legal fees."
+  },
+  {
+   "sentence": "We expect the growth rate of our revenue to decline in the future.",
+   "description": "Revenue growth is expected to slow."
+  }
+ ],
+ "removed_identifiers": [
+  "Veeva",
+  "Veeva Systems",
+  "Veeva Vault",
+  "Vault",
+  "Commercial Cloud",
+  "Veeva CRM",
+  "Nitro",
+  "OpenData",
+  "Oncology Link",
+  "PromoMats",
+  "MedComms",
+  "QualityOne",
+  "RegulatoryOne",
+  "Salesforce",
+  "salesforce.com",
+  "Salesforce1",
+  "Amazon Web Services",
+  "Amazon",
+  "IQVIA",
+  "Medidata",
+  "OpenText",
+  "Oracle",
+  "Microsoft",
+  "Sparta Systems",
+  "EtQ",
+  "Accenture",
+  "Cognizant",
+  "Deloitte",
+  "Bayer",
+  "Boehringer Ingelheim",
+  "Eli Lilly",
+  "Gilead",
+  "Merck",
+  "Novartis",
+  "Alkermes",
+  "Grupo Ferrer",
+  "Ironwood",
+  "LEO Pharma",
+  "Zinc Ahead",
+  "Pleasanton",
+  "California",
+  "Delaware",
+  "Japan",
+  "United Kingdom",
+  "European Union",
+  "North America",
+  "Europe",
+  "Asia",
+  "Hacienda",
+  "Verticals onDemand"
+ ]
+}

@@ -1,0 +1,229 @@
+[
+ {
+  "type": "growth rate",
+  "kind": "numeric",
+  "difficulty": "medium",
+  "section": "Target market and customers",
+  "original": "This product revenue growth of $1.9 million reflects expanding demand across our dealer network.",
+  "flawed": "This product revenue growth of $2.4 million reflects expanding demand across our dealer network.",
+  "related": "Product sales of converted cars, supercars and accessories contributed $3.1 million to our top line, compared with $1.2 million in the prior year.",
+  "anchors": [
+   "$2.4 million",
+   "product revenue growth",
+   "$3.1 million",
+   "$1.2 million"
+  ],
+  "description": "Product sales rose from $1.2m to $3.1m, a growth of $1.9m, not $2.4m.",
+  "check": {
+   "inputs": {
+    "p1": {
+     "clean": 1.2,
+     "flawed": 1.2
+    },
+    "p2": {
+     "clean": 3.1,
+     "flawed": 3.1
+    },
+    "d": {
+     "clean": 1.9,
+     "flawed": 2.4
+    }
+   },
+   "relation": "p2 - p1 == d",
+   "tolerance": 0.06
+  },
+  "valid": true,
+  "problems": "",
+  "warnings": "",
+  "cand": "r1-C1"
+ },
+ {
+  "type": "cross-section figure",
+  "kind": "numeric",
+  "difficulty": "hard",
+  "section": "Target market and customers",
+  "original": "Product sales of converted cars, supercars and accessories contributed $3.1 million to our top line, compared with $1.2 million in the prior year.",
+  "flawed": "Product sales of converted cars, supercars and accessories contributed $2.3 million to our top line, compared with $1.2 million in the prior year.",
+  "related": "Revenue more than doubled to $14.1 million from $6.2 million, an increase of about 127%.",
+  "anchors": [
+   "$2.3 million",
+   "product sales",
+   "$14.1 million",
+   "$11 million"
+  ],
+  "description": "Product sales of $2.3m plus $11m engineering revenue is $13.3m, not the $14.1m total in the Financial summary.",
+  "check": {
+   "inputs": {
+    "p": {
+     "clean": 3.1,
+     "flawed": 2.3
+    },
+    "e": {
+     "clean": 11,
+     "flawed": 11
+    },
+    "t": {
+     "clean": 14.1,
+     "flawed": 14.1
+    }
+   },
+   "relation": "p + e == t",
+   "tolerance": 0.06
+  },
+  "valid": true,
+  "problems": "",
+  "warnings": "anchors also in existing issues: ['$11 million']",
+  "cand": "r1-C2"
+ },
+ {
+  "type": "parts and total",
+  "kind": "numeric",
+  "difficulty": "medium",
+  "section": "Competition",
+  "original": "This decline of 0.3 million vehicles across the broader industry intensifies competition for buyer attention among specialty luxury manufacturers.",
+  "flawed": "This decline of 0.6 million vehicles across the broader industry intensifies competition for buyer attention among specialty luxury manufacturers.",
+  "related": "The overall domestic auto market contracted slightly to 17.3 million vehicles last year from a peak of 17.6 million units two years earlier.",
+  "anchors": [
+   "0.6 million",
+   "decline",
+   "17.6 million",
+   "17.3 million"
+  ],
+  "description": "A fall from 17.6 to 17.3 million vehicles is 0.3 million, not 0.6 million.",
+  "check": {
+   "inputs": {
+    "m1": {
+     "clean": 17.6,
+     "flawed": 17.6
+    },
+    "m2": {
+     "clean": 17.3,
+     "flawed": 17.3
+    },
+    "d": {
+     "clean": 0.3,
+     "flawed": 0.6
+    }
+   },
+   "relation": "m1 - m2 == d",
+   "tolerance": 0.06
+  },
+  "valid": true,
+  "problems": "",
+  "warnings": "",
+  "cand": "r1-C3"
+ },
+ {
+  "type": "derived figure",
+  "kind": "numeric",
+  "difficulty": "hard",
+  "section": "Financial summary",
+  "original": "Cash provided by operations of $3.2 million allowed us to fund $0.5 million in capital expenditures for property and equipment.",
+  "flawed": "Cash provided by operations of $4.2 million allowed us to fund $0.5 million in capital expenditures for property and equipment.",
+  "related": "Operations generated $3.2 million in cash, and our working capital deficit fell from $3.3 million to about $0.8 million.",
+  "anchors": [
+   "$4.2 million",
+   "cash provided by operations",
+   "$3.2 million"
+  ],
+  "description": "Operating cash is stated as $3.2m earlier in the Financial summary, not $4.2m.",
+  "check": {
+   "inputs": {
+    "a": {
+     "clean": 3.2,
+     "flawed": 4.2
+    },
+    "b": {
+     "clean": 3.2,
+     "flawed": 3.2
+    }
+   },
+   "relation": "a == b",
+   "tolerance": 0.06
+  },
+  "valid": true,
+  "problems": "",
+  "warnings": "",
+  "cand": "r1-C4"
+ },
+ {
+  "type": "unsupported claim",
+  "kind": "non-numeric",
+  "difficulty": "medium",
+  "section": "Competition",
+  "original": "We compete primarily on technical design capabilities, vehicle responsiveness and the distinct visual appeal of our customized model lines.",
+  "flawed": "We compete primarily on technical design capabilities and vehicle responsiveness, and our converted models handle better than the factory versions they are based on.",
+  "related": "",
+  "anchors": [
+   "handle better",
+   "factory versions",
+   "converted models"
+  ],
+  "description": "Claims better handling than factory models with no tests or data.",
+  "check": null,
+  "valid": true,
+  "problems": "",
+  "warnings": "",
+  "cand": "r1-C5"
+ },
+ {
+  "type": "unjustified conclusion",
+  "kind": "non-numeric",
+  "difficulty": "medium",
+  "section": "Strategy and growth plans",
+  "original": "To reduce seasonal swings, we introduced a performance pickup truck, as trucks sell well in autumn and winter when sports car sales slow.",
+  "flawed": "To reduce seasonal swings, we introduced a performance pickup truck, so our sales will now be steady in every season.",
+  "related": "",
+  "anchors": [
+   "steady in every season",
+   "performance pickup truck",
+   "seasonal swings"
+  ],
+  "description": "One new truck model does not show that seasonality has gone.",
+  "check": null,
+  "valid": true,
+  "problems": "",
+  "warnings": "",
+  "cand": "r1-C6"
+ },
+ {
+  "type": "contradiction",
+  "kind": "non-numeric",
+  "difficulty": "medium",
+  "section": "Target market and customers",
+  "original": "Our engineering services customers are vehicle manufacturers.",
+  "flawed": "Our engineering services customers are private collectors rather than manufacturers.",
+  "related": "Third, we sell our engineering and design expertise to other vehicle makers on a project basis.",
+  "anchors": [
+   "private collectors",
+   "engineering services",
+   "other vehicle makers"
+  ],
+  "description": "Contradicts the Company section (engineering expertise sold to other vehicle makers) and the Asian automotive group client.",
+  "check": null,
+  "valid": true,
+  "problems": "",
+  "warnings": "anchors also in existing issues: ['engineering services']",
+  "cand": "r1-C7"
+ },
+ {
+  "type": "unsupported claim",
+  "kind": "non-numeric",
+  "difficulty": "easy",
+  "section": "Competition",
+  "original": "Brand recognition matters a great deal in this market, and buyers expect a high level of service and quick turnaround.",
+  "flawed": "Brand recognition matters a great deal in this market, and our brand is already recognised by most performance car buyers.",
+  "related": "",
+  "anchors": [
+   "recognised by most",
+   "brand recognition",
+   "performance car buyers"
+  ],
+  "description": "Claims most buyers recognise the brand, with no survey or data.",
+  "check": null,
+  "valid": true,
+  "problems": "",
+  "warnings": "",
+  "cand": "r1-C8"
+ }
+]

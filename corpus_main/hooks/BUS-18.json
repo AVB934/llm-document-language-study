@@ -1,0 +1,290 @@
+{
+ "doc_id": "BUS-18",
+ "writer": "claude-opus-5-5 (Claude Code research session)",
+ "saved_at": "2026-11-28T20:17:46",
+ "problems": [],
+ "below_minimum_after_audit": [],
+ "hooks": [
+  {
+   "type": "distant-conflict",
+   "detail": "ShelfSync runs under retailer brands",
+   "sentences": [
+    {
+     "text": "ShelfSync is usually co-branded or white-labelled through retailers' savings and loyalty programmes.",
+     "section": "Company and products",
+     "section_no": 1,
+     "found": true
+    },
+    {
+     "text": "ShelfSync will continue to run under retailers' own savings and loyalty brands.",
+     "section": "Strategy and growth plans",
+     "section_no": 4,
+     "found": true
+    }
+   ],
+   "valid": true,
+   "problems": "",
+   "gap": 3,
+   "valid_after_audit": true,
+   "flagged_sentences": []
+  },
+  {
+   "type": "distant-conflict",
+   "detail": "fee per activation or redemption",
+   "sentences": [
+    {
+     "text": "We are generally paid a fee each time a shopper activates or, in some cases, redeems a promotion.",
+     "section": "Company and products",
+     "section_no": 1,
+     "found": true
+    },
+    {
+     "text": "Promotion revenue is earned per activation or redemption, so it rises with the number of promotions shoppers use.",
+     "section": "Financial summary",
+     "section_no": 5,
+     "found": true
+    }
+   ],
+   "valid": true,
+   "problems": "",
+   "gap": 4,
+   "valid_after_audit": true,
+   "flagged_sentences": []
+  },
+  {
+   "type": "distant-conflict",
+   "detail": "clients are packaged goods companies and retailers",
+   "sentences": [
+    {
+     "text": "Our clients are about 720 consumer packaged goods companies, representing about 2,000 brands, along with retailers and advertising agencies.",
+     "section": "Target market and customers",
+     "section_no": 2,
+     "found": true
+    },
+    {
+     "text": "Consumer packaged goods companies and retailers will remain our main clients as they move marketing budgets to digital channels.",
+     "section": "Strategy and growth plans",
+     "section_no": 4,
+     "found": true
+    }
+   ],
+   "valid": true,
+   "problems": "",
+   "gap": 2,
+   "valid_after_audit": true,
+   "flagged_sentences": []
+  },
+  {
+   "type": "local-contradiction",
+   "detail": "competitors",
+   "sentences": [
+    {
+     "text": "We compete with traditional coupon services and with newspapers, magazines and other media that carry printed coupons and discounts.",
+     "section": "Competition",
+     "section_no": 3,
+     "found": true
+    },
+    {
+     "text": "We also compete with other online promotion, advertising and data companies for the marketing budgets of brands and retailers.",
+     "section": "Competition",
+     "section_no": 3,
+     "found": true
+    },
+    {
+     "text": "Larger or more established companies may enter our market, and smaller companies may launch new products that gain acceptance.",
+     "section": "Competition",
+     "section_no": 3,
+     "found": true
+    }
+   ],
+   "valid": true,
+   "problems": "",
+   "valid_after_audit": true,
+   "flagged_sentences": []
+  },
+  {
+   "type": "local-contradiction",
+   "detail": "products",
+   "sentences": [
+    {
+     "text": "Our SaveSpot website and apps offer shoppers digital coupons from many brands.",
+     "section": "Company and products",
+     "section_no": 1,
+     "found": true
+    },
+    {
+     "text": "For retailers, our ShelfSync platform delivers promotions to shoppers across their websites, apps and online stores.",
+     "section": "Company and products",
+     "section_no": 1,
+     "found": true
+    },
+    {
+     "text": "We also distribute coupon codes for clothing, electronics, home improvement and other specialty stores, and earn a fee when a shopper uses one.",
+     "section": "Company and products",
+     "section_no": 1,
+     "found": true
+    }
+   ],
+   "valid": true,
+   "problems": "",
+   "valid_after_audit": true,
+   "flagged_sentences": []
+  },
+  {
+   "type": "conclusion",
+   "detail": "",
+   "sentences": [
+    {
+     "text": "We expect consumer packaged goods companies to keep shifting promotion spending to digital channels.",
+     "section": "Target market and customers",
+     "section_no": 2,
+     "found": true,
+     "role": "claim"
+    },
+    {
+     "text": "An industry report found that digital coupons made up only about 1.7% of coupons distributed but just over 20% of coupons redeemed.",
+     "section": "Target market and customers",
+     "section_no": 2,
+     "found": true,
+     "role": "evidence"
+    }
+   ],
+   "valid": true,
+   "problems": "",
+   "valid_after_audit": true,
+   "flagged_sentences": []
+  },
+  {
+   "type": "conclusion",
+   "detail": "",
+   "sentences": [
+    {
+     "text": "We expect media to keep growing as a share of our revenue.",
+     "section": "Strategy and growth plans",
+     "section_no": 4,
+     "found": true,
+     "role": "claim"
+    },
+    {
+     "text": "Media revenue grew faster than promotion revenue this year, helped by our purchase of the Signalgrid media platform.",
+     "section": "Strategy and growth plans",
+     "section_no": 4,
+     "found": true,
+     "role": "evidence"
+    }
+   ],
+   "valid": true,
+   "problems": "",
+   "valid_after_audit": true,
+   "flagged_sentences": []
+  },
+  {
+   "type": "plan-constraint",
+   "detail": "",
+   "sentences": [
+    {
+     "text": "We plan to repurchase up to $51.5 million of our shares under the programme approved this year.",
+     "section": "Strategy and growth plans",
+     "section_no": 4,
+     "found": true,
+     "role": "plan"
+    },
+    {
+     "text": "We ended the year with $231.5 million in cash and cash equivalents.",
+     "section": "Financial summary",
+     "section_no": 5,
+     "found": true,
+     "role": "constraint"
+    }
+   ],
+   "valid": true,
+   "problems": "",
+   "valid_after_audit": true,
+   "flagged_sentences": []
+  },
+  {
+   "type": "plan-constraint",
+   "detail": "",
+   "sentences": [
+    {
+     "text": "We plan to meet purchase commitments of about $38.6 million, mainly for distribution fees, software licences and marketing services, over the coming years.",
+     "section": "Strategy and growth plans",
+     "section_no": 4,
+     "found": true,
+     "role": "plan"
+    },
+    {
+     "text": "Operating activities generated $32.8 million of cash, compared with $22.8 million a year earlier.",
+     "section": "Financial summary",
+     "section_no": 5,
+     "found": true,
+     "role": "constraint"
+    }
+   ],
+   "valid": true,
+   "problems": "",
+   "valid_after_audit": true,
+   "flagged_sentences": []
+  },
+  {
+   "type": "recurring-name",
+   "detail": "product: ShelfSync",
+   "sentences": [
+    {
+     "text": "ShelfSync",
+     "section": "Company and products",
+     "found": true
+    },
+    {
+     "text": "ShelfSync",
+     "section": "Strategy and growth plans",
+     "found": true
+    }
+   ],
+   "valid": true,
+   "problems": "",
+   "valid_after_audit": true,
+   "flagged_sentences": []
+  },
+  {
+   "type": "recurring-name",
+   "detail": "place: Kestrow",
+   "sentences": [
+    {
+     "text": "Kestrow",
+     "section": "Company and products",
+     "found": true
+    },
+    {
+     "text": "Kestrow",
+     "section": "Strategy and growth plans",
+     "found": true
+    }
+   ],
+   "valid": true,
+   "problems": "",
+   "valid_after_audit": true,
+   "flagged_sentences": []
+  },
+  {
+   "type": "recurring-name",
+   "detail": "customer: Harrowfield Brands",
+   "sentences": [
+    {
+     "text": "Harrowfield Brands",
+     "section": "Target market and customers",
+     "found": true
+    },
+    {
+     "text": "Harrowfield Brands",
+     "section": "Financial summary",
+     "found": true
+    }
+   ],
+   "valid": true,
+   "problems": "",
+   "valid_after_audit": true,
+   "flagged_sentences": []
+  }
+ ]
+}

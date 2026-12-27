@@ -1,0 +1,55 @@
+== step 3: parsed OK per model (frozen -> new copy)
+   gemini-3.5-flash-lite         75/120 -> 120/120  (100.0%)
+   muse-ember-1.1               120/120 -> 120/120  (100.0%)
+   nemotron-3-ultra-550b-a55b   120/120 -> 120/120  (100.0%)
+   ALL                          315/360 -> 360/360
+
+== regression on the 315 replies the frozen parser already accepted
+   compared: status, total, stated total, 5 scores, problems list, n_problems, names_used, issues, notes
+   differences: 0
+   problem lists differ (all 360, frozen vs new): 0 
+
+== still not parsed by the new copy: 0 
+== stated total differs from the sum of the 5 scores: 2
+     DOC-09|gemini-3.5-flash-lite|5: sum 17, stated 16
+     DOC-06|gemini-3.5-flash-lite|4: sum 18, stated 16
+== replies with bracketed scores (new note): 43 Counter({'gemini-3.5-flash-lite': 43})
+== Gemini scores with the new copy (n=120): min 12 | median 16 | max 20 | mean 16.32 | 18+: 21
+
+== step 4: copied sentences that were not exact (new copy's problem lists)
+
+-- gemini-3.5-flash-lite: 22 not exact of 307 items
+   a) partial, inside one sentence: 12
+      ids: DOC-03|3, DOC-03|4 x2, DOC-03|5, DOC-06|2, DOC-11|1, DOC-11|2, DOC-11|5, DOC-15|1, DOC-24|1, DOC-24|4, DOC-24|5
+   b1) not found; found after normalising quotes/dashes/spaces/case/end stop: 2
+      ids: DOC-11|4, DOC-24|3
+   b2) not found, even after normalising: 6
+      ids: DOC-03|1, DOC-13|2, DOC-13|5, DOC-16|3, DOC-20|3, DOC-20|5
+   c) not split by the line rule: 2
+      ids: DOC-15|5 x2
+   (c) separator actually used: {'quoted, other separator': 2}
+   (c) frozen parser item split: {'one numbered line, kept whole': 2}
+   (c) result if cut at that separator: {'no copied part found': 2}
+
+-- nemotron-3-ultra-550b-a55b: 124 not exact of 483 items
+   a) partial, inside one sentence: 74
+      ids: DOC-01|2, DOC-03|1, DOC-03|2, DOC-03|3, DOC-03|5 x2, DOC-04|3, DOC-05|1, DOC-05|3, DOC-05|5, DOC-06|1, DOC-07|4, DOC-07|5, DOC-08|2, DOC-08|4, DOC-09|1 x2, DOC-09|3 x4, DOC-09|4, DOC-09|5 x2, DOC-10|1, DOC-10|2, DOC-10|4 x2, DOC-10|5, DOC-11|1, DOC-11|2, DOC-11|3 x3, DOC-11|4, DOC-11|5, DOC-12|1, DOC-12|3, DOC-13|3, DOC-14|1, DOC-14|4, DOC-14|5, DOC-15|1, DOC-15|3, DOC-15|4, DOC-15|5, DOC-17|3, DOC-18|1, DOC-18|2, DOC-18|3, DOC-18|4, DOC-18|5, DOC-19|4, DOC-20|1, DOC-20|2 x2, DOC-20|3, DOC-20|4 x2, DOC-20|5, DOC-21|2 x4, DOC-21|5, DOC-22|2, DOC-24|1 x2, DOC-24|2, DOC-24|4 x2, DOC-24|5 x3
+   b1) not found; found after normalising quotes/dashes/spaces/case/end stop: 4
+      ids: DOC-03|1, DOC-03|4, DOC-07|2, DOC-21|5
+   b2) not found, even after normalising: 24
+      ids: DOC-01|1 x2, DOC-01|2, DOC-01|4, DOC-08|4 x2, DOC-09|1, DOC-11|3, DOC-11|4, DOC-11|5, DOC-12|1, DOC-13|3, DOC-16|4 x2, DOC-20|1, DOC-20|2, DOC-20|4, DOC-20|5, DOC-21|4, DOC-23|1 x2, DOC-23|3, DOC-23|4, DOC-24|1
+   c) not split by the line rule: 22
+      ids: DOC-01|3, DOC-05|4, DOC-08|1 x4, DOC-08|3, DOC-08|5 x3, DOC-12|1, DOC-13|2, DOC-14|1 x2, DOC-16|3, DOC-16|5, DOC-19|2, DOC-21|5, DOC-22|4, DOC-22|5, DOC-23|3, DOC-23|5
+   (c) separator actually used: {'quoted, other separator': 18, 'unquoted, no separator': 3, "colon ':'": 1}
+   (c) frozen parser item split: {'one numbered line, kept whole': 22}
+   (c) result if cut at that separator: {'no copied part found': 21, 'b2) not found, even after normalising': 1}
+
+-- muse-ember-1.1: 32 not exact of 897 items
+   a) partial, inside one sentence: 10
+      ids: DOC-15|2 x3, DOC-19|3 x2, DOC-22|1 x2, DOC-22|5 x3
+   b1) not found; found after normalising quotes/dashes/spaces/case/end stop: 7
+      ids: DOC-12|3, DOC-22|1 x3, DOC-22|2 x3
+   b2) not found, even after normalising: 15
+      ids: DOC-15|2 x2, DOC-19|3 x4, DOC-22|1 x4, DOC-22|5 x5
+
+no check failures

@@ -1,0 +1,40 @@
+{
+ "doc": "BUS-04",
+ "variant": "clean",
+ "k": 3,
+ "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+ "temperature": 0.7,
+ "n_messages_sent": 1,
+ "prompt_sha": "d4a4ef0e44a2ef93",
+ "timestamp": "2026-11-16T13:42:19",
+ "status": 200,
+ "content": "{\n  \"score\": 4,\n  \"strengths\": [\n    \"Clear business model with multiple revenue streams (lead generation, advertising, website tools)\",\n    \"Focus on lead quality with verification processes and conversion tracking\",\n    \"Flexible pay-per-click advertising program with no long-term commitments for advertisers\",\n    \"Gross margin improvement from 12% to 20%\",\n    \"Cost reductions across sales, technology, and administrative functions\",\n    \"Net loss narrowing from $39M to $15.5M\",\n    \"Strategic shift toward quality over volume with measurable metrics\",\n    \"Plans for SEO, mobile optimization, and publisher network expansion\",\n    \"Development of new data products from buying intent information\",\n    \"Fraud checks on purchased leads before resale\",\n    \"Revolving credit facility available\"\n  ],\n  \"weaknesses\": [\n    {\n      \"weakness\": \"Revenue declining significantly year-over-year\",\n      \"evidence\": \"Total revenue fell by about 9% to $118 million, from $130 million the year before.\"\n    },\n    {\n      \"weakness\": \"Lead revenue declining\",\n      \"evidence\": \"Lead revenue fell by 6%, mainly because we removed poor-quality traffic and lost some dealers.\"\n    },\n    {\n      \"weakness\": \"Advertising revenue declining sharply\",\n      \"evidence\": \"Advertising revenue fell by 18% because of fewer clicks and lower prices per click.\"\n    },\n    {\n      \"weakness\": \"High customer churn due to short contract commitments\",\n      \"evidence\": \"Dealers sign non-exclusive contracts that either side can end with 30 days' notice, and they pay a monthly subscription or a fee per lead. We work with major dealer groups across the country, though customer churn remains high due to short contract commitments.\"\n    },\n    {\n      \"weakness\": \"Competitors have significantly larger resources and brand recognition\",\n      \"evidence\": \"Many of our competitors have significantly larger financial resources, higher traffic volumes, and greater brand recognition among online shoppers.\"\n    },\n    {\n      \"weakness\": \"Cash burn and critically low cash position\",\n      \"evidence\": \"We used $9.6 million of cash in operations, and our cash fell to $6.0 million from $13.9 million.\"\n    },\n    {\n      \"weakness\": \"Ongoing substantial net loss\",\n      \"evidence\": \"Our net loss narrowed to $15.5 million, from $39 million the year before, when we also wrote down goodwill and other assets.\"\n    },\n    {\n      \"weakness\": \"High revenue concentration in wholesale leads (57%)\",\n      \"evidence\": \"Last year, leads sold wholesale to manufacturers and other lead companies made up about 57% of revenue\"\n    },\n    {\n      \"weakness\": \"Non-exclusive dealer contracts with easy termination\",\n      \"evidence\": \"Dealers sign non-exclusive contracts that either side can end with 30 days' notice\"\n    },\n    {\n      \"weakness\": \"Pricing pressure from advertiser flexibility\",\n      \"evidence\": \"Advertisers can reallocate their spend quickly across different campaign types, which puts pressure on our pricing during downturns.\"\n    },\n    {\n      \"weakness\": \"Expected continued cash usage in near term\",\n      \"evidence\": \"We expect cash usage to continue in the first half of the year before operational changes improve profitability in the second half.\"\n    },\n    {\n      \"weakness\": \"Mobile adaptation still incomplete\",\n      \"evidence\": \"finish adapting our websites and click programme for mobile phones\"\n    },\n    {\n      \"weakness\": \"Strategy shift is recent and unproven\",\n      \"evidence\": \"Early last year we changed strategy to focus on lead quality rather than volume.\"\n    },\n    {\n      \"weakness\": \"Previous year margin improvement driven by one-off write-off, not operational improvement\",\n      \"evidence\": \"Gross margin improved from 12% to 20% of revenue, mainly because the previous year included a one-off write-off of a licensed marketing platform.\"\n    }\n  ]\n}",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 1197,
+  "completion_tokens": 2071,
+  "total_tokens": 3268,
+  "cost": 0,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0,
+   "upstream_inference_prompt_cost": 0,
+   "upstream_inference_completions_cost": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 1186,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "reported_model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+ "attempts": [
+  200
+ ]
+}

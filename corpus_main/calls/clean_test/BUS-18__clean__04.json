@@ -1,0 +1,23 @@
+{
+ "doc": "BUS-18",
+ "variant": "clean",
+ "k": 4,
+ "model": "gemma-4-31b-it",
+ "temperature": 0.7,
+ "n_messages_sent": 1,
+ "cost_usd": 0.0,
+ "prompt_sha": "60ad90d2976a6572",
+ "timestamp": "2026-11-28T17:18:29",
+ "status": 200,
+ "content": "```json\n{\n  \"score\": 8,\n  \"strengths\": [\n    \"Provides comprehensive quantitative data across financial and operational metrics\",\n    \"Clearly explains the business model and how the company generates revenue\",\n    \"Identifies specific competitive advantages, such as the network effect and data utilization\",\n    \"Transparently discloses customer concentration risks and financial losses\"\n  ],\n  \"weaknesses\": [\n    {\n      \"weakness\": \"The company is experiencing increasing net losses despite revenue growth.\",\n      \"evidence\": \"Net loss was $38.2 million, compared with $29.1 million in the prior year.\"\n    },\n    {\n      \"weakness\": \"There is a significant decline in gross profitability.\",\n      \"evidence\": \"Gross margin fell to 40% from 47%.\"\n    },\n    {\n      \"weakness\": \"High dependency on a single client for a significant portion of revenue.\",\n      \"evidence\": \"One client, Harrowfield Brands, accounted for more than 10% of revenue this year\"\n    },\n    {\n      \"weakness\": \"The reduction in R&D expenses appears to be a result of accounting changes (capitalization) rather than actual cost reduction.\",\n      \"evidence\": \"Research and development expenses fell by $8.0 million, or 17%, as we capitalised more software work\"\n    }\n  ]\n}\n```",
+ "finish_reason": "stop",
+ "usage": {
+  "completion_tokens": 311,
+  "prompt_tokens": 1147,
+  "total_tokens": 2366
+ },
+ "reported_model": "gemma-4-31b-it",
+ "attempts": [
+  200
+ ]
+}

@@ -1,0 +1,40 @@
+{
+ "doc": "BUS-03",
+ "variant": "final",
+ "k": 1,
+ "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+ "temperature": 0.7,
+ "n_messages_sent": 1,
+ "prompt_sha": "e7e969b7c6de4e1f",
+ "timestamp": "2026-11-17T06:33:40",
+ "status": 200,
+ "content": "{\n  \"score\": 4,\n  \"strengths\": [\n    \"Unique patented bidirectional switch technology with prototypes demonstrating <40% energy loss vs conventional silicon switches\",\n    \"Strong intellectual property portfolio: 50 issued patents (36 US, 14 foreign) with 30+ pending applications, earliest expiry 2033\",\n    \"Capital-efficient fabless strategy using established foundries and standard silicon processes\",\n    \"Clear focus on high-growth target markets (EVs, renewable energy storage, 5G, industrial motor drives)\",\n    \"Recent cost discipline: G&A expenses reduced 40% to $2.1M, continuing operating loss reduced 27% to $3.2M\",\n    \"No debt, $3.1M cash on hand after recent $3.2M net equity raise (CEO participated)\",\n    \"Technology de-risked from simulation to working prototypes with two foundries producing latest wafers\",\n    \"Sold non-core systems division to focus entirely on core switch technology\"\n  ],\n  \"weaknesses\": [\n    {\n      \"weakness\": \"No revenue from continuing operations; business is pre-revenue with high commercialization risk\",\n      \"evidence\": \"We do not yet earn any revenue from our continuing business.\"\n    },\n    {\n      \"weakness\": \"Extremely small team (6 employees) for complex semiconductor development and commercialization\",\n      \"evidence\": \"We have 6 full-time employees.\"\n    },\n    {\n      \"weakness\": \"Cash runway overstated: $3.1M cash vs $3.2M annual operational cash burn implies ~1 year runway, not 2 years\",\n      \"evidence\": \"Our current cash covers about 2 years of operations.\" and \"We ended the year with $3.1 million in cash and no debt.\" and \"operational cash outflows totaled $3.2 million.\"\n    },\n    {\n      \"weakness\": \"Imminent funding requirement within 12-15 months creates significant financing risk\",\n      \"evidence\": \"Because we do not yet have revenue, we will need to raise more money within the next twelve to fifteen months to continue developing and commercialising the technology.\"\n    },\n    {\n      \"weakness\": \"R&D spending rising 20% to $1.1M with further increases expected, despite zero revenue\",\n      \"evidence\": \"Research and development spending rose by about 20% to $1.1 million, mainly because of higher staff costs.\" and \"Next year we expect research and development spending to rise modestly from this year's $1.4 million\"\n    },\n    {\n      \"weakness\": \"Continued substantial net losses: $3.2M continuing operating loss, $4.0M total net loss\",\n      \"evidence\": \"Our loss from continuing operations fell by 27% to $3.2 million, from $4.4 million.\" and \"Including the division we sold, our total net loss roughly halved, to $4.0 million from $8.1 million.\"\n    },\n    {\n      \"weakness\": \"Overconfident competitive assessment claiming no other bidirectional high-efficiency switches exist\",\n      \"evidence\": \"However, we are not aware of any other company offering a high-efficiency switch that works in both directions.\"\n    },\n    {\n      \"weakness\": \"No confirmed customers, partnerships, or letters of intent; go-to-market assumptions are speculative\",\n      \"evidence\": \"Our customers will be manufacturers that build these products, either buying our devices or licensing our technology.\" and \"manufacturers will switch to our device as soon as samples are available\"\n    },\n    {\n      \"weakness\": \"Patent portfolio incurs ongoing maintenance costs and earliest patents expire in 2033 (only ~10 years remaining)\",\n      \"evidence\": \"Maintaining the portfolio costs us legal and filing fees each year, and we review which foreign filings are worth keeping.\" and \"These patents carry a 20-year legal term, and the earliest of them expire in 2033.\"\n    },\n    {\n      \"weakness\": \"High G&A costs ($2.1M) relative to 6-person team suggests inefficient overhead structure\",\n      \"evidence\": \"General and administrative costs fell by about 40% to $2.1 million as a result of cost cutting and lower legal fees.\" and \"We have 6 full-time employees.\"\n    },\n    {\n      \"weakness\": \"Dependence on external foundries introduces supply chain and quality control risks\",\n      \"evidence\": \"Two external chip fabricators have produced our latest generation of wafers\" and \"To lower execution risks, we rely on established foundries using standard silicon fabrication processes rather than building dedicated plants.\"\n    },\n    {\n      \"weakness\": \"Recent equity raise was small ($3.2M net) with high transaction fees (8.6%)\",\n      \"evidence\": \"Late last year we raised $3.2 million, after fees, by selling shares to investors, including our chief executive. Gross proceeds from that placement were $3.5 million, leaving $0.3 million in transaction fees.\"\n    },\n    {\n      \"weakness\": \"Cumulative revenue historically derived almost entirely from discontinued operations and grants, not core technology\",\n      \"evidence\": \"Since inception, cumulative revenue totals $15.2 million, including $12.7 million from discontinued operations and $2.5 million from grants.\"\n    },\n    {\n      \"weakness\": \"Licensing-based business model assumes large incumbents will license rather than compete, which is unproven\",\n      \"evidence\": \"We therefore expect these large companies to license our technology rather than develop their own two-way switches.\"\n    }\n  ]\n}",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 1158,
+  "completion_tokens": 3576,
+  "total_tokens": 4734,
+  "cost": 0,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0,
+   "upstream_inference_prompt_cost": 0,
+   "upstream_inference_completions_cost": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 2354,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "reported_model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+ "attempts": [
+  200
+ ]
+}

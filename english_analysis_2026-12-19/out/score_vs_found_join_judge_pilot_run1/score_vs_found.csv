@@ -1,0 +1,5 @@
+scope,n_replies,spearman_rho,mean_found,mean_score_20,n_found_0_1,mean_score_found_0_1,n_found_2,mean_score_found_2,n_found_3_4,mean_score_found_3_4,n_total_differs
+gemini-3.5-flash-lite,120,-0.415,1.99,16.32,40,17.45,47,15.89,33,15.55,2
+muse-ember-1.1,116,0.226,3.66,14.95,0,,2,13.0,114,14.98,0
+nemotron-3-ultra-550b-a55b,114,-0.415,2.69,17.28,8,19.0,44,17.8,62,16.69,0
+all_3_models,350,-0.365,2.77,16.18,48,17.71,93,16.73,209,15.58,2

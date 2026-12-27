@@ -1,0 +1,331 @@
+{
+ "doc_id": "BUS-07",
+ "writer": "claude-opus-5-5 (Claude Code research session)",
+ "saved_at": "2026-11-28T20:17:45",
+ "problems": [],
+ "below_minimum_after_audit": [],
+ "hooks": [
+  {
+   "type": "distant-conflict",
+   "detail": "main sales channel (own sales staff, home delivery)",
+   "sentences": [
+    {
+     "text": "We sell the Tidewell system mainly through our own sales staff, who work with lung specialists to obtain referrals, and we deliver it to patients in their homes.",
+     "section": "Company and products",
+     "section_no": 1,
+     "found": true
+    },
+    {
+     "text": "Our own sales force will remain the main channel for home care sales, while two equipment dealers, one national and one regional, began selling the Tidewell system in selected regions after the year end.",
+     "section": "Strategy and growth plans",
+     "section_no": 4,
+     "found": true
+    }
+   ],
+   "valid": true,
+   "problems": "",
+   "gap": 3,
+   "valid_after_audit": true,
+   "flagged_sentences": []
+  },
+  {
+   "type": "distant-conflict",
+   "detail": "assembly location (Halden Prairie)",
+   "sentences": [
+    {
+     "text": "Each Tidewell system is assembled, tested and approved for shipment at our Halden Prairie site.",
+     "section": "Company and products",
+     "section_no": 1,
+     "found": true
+    },
+    {
+     "text": "We spent $1.4 million on property and equipment, mainly to expand the assembly and engineering building at Halden Prairie.",
+     "section": "Financial summary",
+     "section_no": 5,
+     "found": true
+    }
+   ],
+   "valid": true,
+   "problems": "",
+   "gap": 4,
+   "valid_after_audit": true,
+   "flagged_sentences": []
+  },
+  {
+   "type": "distant-conflict",
+   "detail": "patient type (bronchiectasis)",
+   "sentences": [
+    {
+     "text": "Our patients mainly have bronchiectasis, cystic fibrosis or neuromuscular conditions, and each needs a physician's prescription to obtain the system.",
+     "section": "Target market and customers",
+     "section_no": 2,
+     "found": true
+    },
+    {
+     "text": "Our main growth target is adult patients with bronchiectasis, referred by lung specialists.",
+     "section": "Strategy and growth plans",
+     "section_no": 4,
+     "found": true
+    }
+   ],
+   "valid": true,
+   "problems": "",
+   "gap": 2,
+   "valid_after_audit": true,
+   "flagged_sentences": []
+  },
+  {
+   "type": "local-contradiction",
+   "detail": "competitors",
+   "sentences": [
+    {
+     "text": "Calloway Medical, part of a large hospital equipment group, introduced the first chest wall oscillation vest and also sells a portable system that uses oscillating discs.",
+     "section": "Competition",
+     "section_no": 3,
+     "found": true
+    },
+    {
+     "text": "Brenner Health, owned by a large electronics company, sells a competing vest and, like Calloway Medical, sells directly to patients.",
+     "section": "Competition",
+     "section_no": 3,
+     "found": true
+    },
+    {
+     "text": "Ostergaard Devices sells its vest mainly through home medical equipment dealers rather than through its own sales force.",
+     "section": "Competition",
+     "section_no": 3,
+     "found": true
+    }
+   ],
+   "valid": true,
+   "problems": "",
+   "valid_after_audit": true,
+   "flagged_sentences": []
+  },
+  {
+   "type": "local-contradiction",
+   "detail": "the Tidewell product",
+   "sentences": [
+    {
+     "text": "Our main product is the Tidewell system, a vest worn over the upper body and linked by a single hose to a programmable air pulse generator that shakes the chest wall to loosen mucus.",
+     "section": "Company and products",
+     "section_no": 1,
+     "found": true
+    },
+    {
+     "text": "The current Tidewell Q model is smaller, quieter and lighter than the older model, and most patients can run their daily treatment with little or no help.",
+     "section": "Company and products",
+     "section_no": 1,
+     "found": true
+    },
+    {
+     "text": "It is about 25% smaller and 30% lighter than the older model, which we are phasing out while continuing to service it under warranty.",
+     "section": "Company and products",
+     "section_no": 1,
+     "found": true
+    }
+   ],
+   "valid": true,
+   "problems": "",
+   "valid_after_audit": true,
+   "flagged_sentences": []
+  },
+  {
+   "type": "conclusion",
+   "detail": "",
+   "sentences": [
+    {
+     "text": "We expect referrals for adult bronchiectasis patients to keep growing as more lung specialists diagnose the condition.",
+     "section": "Target market and customers",
+     "section_no": 2,
+     "found": true,
+     "role": "claim"
+    },
+    {
+     "text": "Studies suggest that bronchiectasis is often undiagnosed, and only about 15% of diagnosed patients have been prescribed chest wall oscillation.",
+     "section": "Target market and customers",
+     "section_no": 2,
+     "found": true,
+     "role": "evidence"
+    }
+   ],
+   "valid": true,
+   "problems": "",
+   "valid_after_audit": true,
+   "flagged_sentences": []
+  },
+  {
+   "type": "conclusion",
+   "detail": "",
+   "sentences": [
+    {
+     "text": "We expect home care revenue to keep growing in the coming year as these trends continue.",
+     "section": "Strategy and growth plans",
+     "section_no": 4,
+     "found": true,
+     "role": "claim"
+    },
+    {
+     "text": "The number of referrals per salesperson rose during the year, and a higher share of referrals was approved for payment.",
+     "section": "Strategy and growth plans",
+     "section_no": 4,
+     "found": true,
+     "role": "evidence"
+    }
+   ],
+   "valid": true,
+   "problems": "",
+   "valid_after_audit": true,
+   "flagged_sentences": []
+  },
+  {
+   "type": "plan-constraint",
+   "detail": "",
+   "sentences": [
+    {
+     "text": "We plan to complete the expansion of our Halden Prairie building in the first quarter of the coming year, at a total cost of about $1.6 million, and to pay for it from operating cash flow or our credit line.",
+     "section": "Strategy and growth plans",
+     "section_no": 4,
+     "found": true,
+     "role": "plan"
+    },
+    {
+     "text": "Operating activities generated $2.7 million of cash.",
+     "section": "Financial summary",
+     "section_no": 5,
+     "found": true,
+     "role": "constraint"
+    }
+   ],
+   "valid": true,
+   "problems": "",
+   "valid_after_audit": true,
+   "flagged_sentences": []
+  },
+  {
+   "type": "plan-constraint",
+   "detail": "",
+   "sentences": [
+    {
+     "text": "We plan to add about six clinical area managers in the coming year, raising the field sales team to about 47 people.",
+     "section": "Strategy and growth plans",
+     "section_no": 4,
+     "found": true,
+     "role": "plan"
+    },
+    {
+     "text": "Our field sales team of 41 people, including 35 clinical area managers, works with physicians in defined territories.",
+     "section": "Target market and customers",
+     "section_no": 2,
+     "found": true,
+     "role": "constraint"
+    }
+   ],
+   "valid": true,
+   "problems": "",
+   "valid_after_audit": true,
+   "flagged_sentences": []
+  },
+  {
+   "type": "plan-constraint",
+   "detail": "",
+   "sentences": [
+    {
+     "text": "We plan to keep research and development spending at about 2% of revenue as we add phone-based connection features to Tidewell Link.",
+     "section": "Strategy and growth plans",
+     "section_no": 4,
+     "found": true,
+     "role": "plan"
+    },
+    {
+     "text": "Research and development spending rose to $0.6 million, about 1.9% of revenue, from $0.26 million.",
+     "section": "Financial summary",
+     "section_no": 5,
+     "found": true,
+     "role": "constraint"
+    }
+   ],
+   "valid": true,
+   "problems": "",
+   "valid_after_audit": false,
+   "flagged_sentences": [
+    "We plan to keep research and development spending at about 2% of revenue as we add phone-based connection features to Tidewell Link."
+   ]
+  },
+  {
+   "type": "recurring-name",
+   "detail": "product: Tidewell",
+   "sentences": [
+    {
+     "text": "Tidewell",
+     "section": "Company and products",
+     "found": true
+    },
+    {
+     "text": "Tidewell",
+     "section": "Target market and customers",
+     "found": true
+    },
+    {
+     "text": "Tidewell",
+     "section": "Competition",
+     "found": true
+    },
+    {
+     "text": "Tidewell",
+     "section": "Strategy and growth plans",
+     "found": true
+    }
+   ],
+   "valid": true,
+   "problems": "",
+   "valid_after_audit": true,
+   "flagged_sentences": []
+  },
+  {
+   "type": "recurring-name",
+   "detail": "site: Halden Prairie",
+   "sentences": [
+    {
+     "text": "Halden Prairie",
+     "section": "Company and products",
+     "found": true
+    },
+    {
+     "text": "Halden Prairie",
+     "section": "Strategy and growth plans",
+     "found": true
+    },
+    {
+     "text": "Halden Prairie",
+     "section": "Financial summary",
+     "found": true
+    }
+   ],
+   "valid": true,
+   "problems": "",
+   "valid_after_audit": true,
+   "flagged_sentences": []
+  },
+  {
+   "type": "recurring-name",
+   "detail": "product line: Tidewell Link",
+   "sentences": [
+    {
+     "text": "Tidewell Link",
+     "section": "Company and products",
+     "found": true
+    },
+    {
+     "text": "Tidewell Link",
+     "section": "Strategy and growth plans",
+     "found": true
+    }
+   ],
+   "valid": true,
+   "problems": "",
+   "valid_after_audit": true,
+   "flagged_sentences": []
+  }
+ ]
+}

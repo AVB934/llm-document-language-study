@@ -1,0 +1,14 @@
+{
+ "text_sha": "9f88235bba9a6fab",
+ "version": "v1 (batch BUS-07 to BUS-10)",
+ "auditor": "claude-opus-5-5 (Claude Code research session), separate pass after drafting, AUDIT_PROMPT instructions",
+ "inconsistencies": [],
+ "checked": [
+  "revenue (12.2 - 11.2) / 12.2 = -8.2%; promotions (1.65 - 1.41) / 1.41 = +17.0%; gross margin 2.3 / 11.2 = 20.5%, 2.7 / 12.2 = 22.1%",
+  "operating expenses (4.6 - 4.4) / 4.4 = +4.5%; operating loss 4.6 - 2.3 = 2.3 and 4.4 - 2.7 = 1.7; deficit 65.0 - 62.3 = 2.7 = net loss",
+  "markets 74 + 25 + 1 = 100; Brisette 25% = whole northern market; three largest 42% >= 25 + 11",
+  "contract bottlers (Company, Strategy): consistent; 'own-brand sodas we make' corrected to 'we supply' to match",
+  "cash $5.8 million vs $3.2 million operating outflow: the earlier 'not enough for 12 months' clashed with these figures; now 'we will need new financing' (corrected)",
+  "plans: about 40 fountain locations, about 1,500 Citrella stores via Brisette (exclusive, 90 days' notice), operating expenses held near $4.6 million: consistent"
+ ]
+}

@@ -1,0 +1,42 @@
+[
+ {
+  "sentence": "Restructuring, impairment and other charges were $131.2 million, including a $95.5 million non-cash impairment of goodwill in our logistics business.",
+  "description": "Large goodwill impairment in logistics and restructuring charges.",
+  "source": "writer: real issue"
+ },
+ {
+  "sentence": "Net loss was $89.9 million, compared with $9.3 million in the prior year.",
+  "description": "Net loss widened to $89.9 million.",
+  "source": "writer: real issue"
+ },
+ {
+  "sentence": "The print and related services industry has excess capacity and remains highly competitive and fragmented.",
+  "description": "Industry overcapacity and price pressure.",
+  "source": "writer: real issue"
+ },
+ {
+  "sentence": "We believe our long-standing client relationships help us keep their work.",
+  "description": "hedged or unsupported statement already in the text",
+  "source": "pattern: weak statement"
+ },
+ {
+  "sentence": "Net sales fell 7.7% to $6,087.9 million from $6,596.2 million, mainly because of business sales and lower volumes, while census work lifted direct marketing.",
+  "description": "criticised in 4/5 reviews of the clean document",
+  "source": "Gemma: clean reviews"
+ },
+ {
+  "sentence": "We also intend to make targeted acquisitions that extend our capabilities.",
+  "description": "criticised in 2/5 reviews of the clean document",
+  "source": "Gemma: clean reviews"
+ },
+ {
+  "sentence": "Production at Lianport will move to the new plant once the sale of the existing plant is completed.",
+  "description": "criticised in 2/5 reviews of the clean document",
+  "source": "Gemma: clean reviews"
+ },
+ {
+  "sentence": "In the year, commercial print made up 34% of Business Services sales, logistics 16%, packaging 13% and our other services 37%.",
+  "description": "criticised in 3/5 reviews of the clean document",
+  "source": "Gemma: clean reviews"
+ }
+]

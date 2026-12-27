@@ -1,0 +1,22 @@
+{
+ "doc": "BUS-01",
+ "variant": "r2-S2",
+ "k": 2,
+ "model": "gemma-4-31b-it",
+ "temperature": 0.7,
+ "n_messages_sent": 1,
+ "prompt_sha": "c619ff234357c116",
+ "timestamp": "2026-11-16T14:12:20",
+ "status": 200,
+ "content": "```json\n{\n  \"score\": 8,\n  \"strengths\": [\n    \"Comprehensive financial disclosure including revenue, gross margins, net profit, and debt levels.\",\n    \"Clear market segmentation by customer type (wholesale vs. online) and geographic location.\",\n    \"Strong brand positioning through certifications (B Corp, organic) and social mission.\",\n    \"Concrete growth plan with a specific capacity increase target (40% within two years).\",\n    \"Transparent assessment of the competitive landscape and threats from private equity.\"\n  ],\n  \"weaknesses\": [\n    {\n      \"weakness\": \"Recent revenue growth is largely driven by a non-recurring, temporary event rather than organic growth.\",\n      \"evidence\": \"Most of this growth came from a single wholesale customer whose own roasting facility was temporarily out of action; we roasted their coffee for them until it reopened.\"\n    },\n    {\n      \"weakness\": \"The description of competitive strategy focuses on value propositions but lacks specific marketing execution tactics.\",\n      \"evidence\": \"We compete on product quality, packaging and our social and environmental values, and our charity partnerships give us a distinctive niche.\"\n    },\n    {\n      \"weakness\": \"The plan to reduce logistics costs is vague regarding the selection or management of new partners.\",\n      \"evidence\": \"use outside distributors instead of our own delivery trucks where that is cheaper\"\n    }\n  ]\n}\n```",
+ "finish_reason": "stop",
+ "usage": {
+  "completion_tokens": 305,
+  "prompt_tokens": 1190,
+  "total_tokens": 2879
+ },
+ "reported_model": "gemma-4-31b-it",
+ "attempts": [
+  200
+ ]
+}

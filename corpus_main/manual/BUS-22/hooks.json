@@ -1,0 +1,80 @@
+[
+ {
+  "type": "distant-conflict",
+  "fact": "TV brand partners license the operating system",
+  "sentences": [
+   "Television brand partners license Ostrel OS and our reference designs to make and sell co-branded smart TVs.",
+   "We will keep growing accounts through co-branded TVs made by licensing partners, alongside sales of our own players."
+  ]
+ },
+ {
+  "type": "distant-conflict",
+  "fact": "three large retailers sell most players",
+  "sentences": [
+   "Calloway Electronics is one of three retailers that each account for more than 10% of our player revenue.",
+   "Calloway Electronics and the other two large retailers together made up 72% of player revenue, compared with 68% a year earlier."
+  ]
+ },
+ {
+  "type": "distant-conflict",
+  "fact": "Fernway Channel is free and ad-supported",
+  "sentences": [
+   "Our own Fernway Channel offers free, ad-supported films and shows, mostly licensed from other content owners.",
+   "We will keep building the Fernway Channel as a free, ad-supported service and a growing source of advertising space."
+  ]
+ },
+ {
+  "type": "local-contradiction",
+  "topic": "competitors",
+  "sentences": [
+   "We compete with traditional and pay television services for viewers.",
+   "We also compete with makers of other streaming devices and with companies that license operating systems for smart TVs.",
+   "Television brands with their own streaming systems, game consoles and set-top boxes compete with us too."
+  ]
+ },
+ {
+  "type": "local-contradiction",
+  "topic": "publishers and advertisers",
+  "sentences": [
+   "Content publishers use our platform to reach viewers who no longer watch traditional or pay television.",
+   "Publishers can earn money through rentals, subscriptions or advertising, and we can handle their billing.",
+   "Advertisers, including brands, agencies and publishers, use our data to target their ads and measure the results."
+  ]
+ },
+ {
+  "type": "conclusion",
+  "claim": "We expect advertisers to move more of their budgets to streaming as viewers follow.",
+  "evidence": [
+   "Many large media companies launched new streaming services during the year and invested more in content made for streaming."
+  ]
+ },
+ {
+  "type": "conclusion",
+  "claim": "We expect streaming hours to keep growing, although probably more slowly than in this year.",
+  "evidence": [
+   "Streaming hours on our platform rose 68% to 41.5 billion."
+  ]
+ },
+ {
+  "type": "conclusion",
+  "claim": "We expect co-branded TVs to remain our fastest-growing source of new accounts.",
+  "evidence": [
+   "Licensing partners and service operators provided 56% of new accounts in the year, up from 50%."
+  ]
+ },
+ {
+  "type": "plan-constraint",
+  "plan": "We plan to integrate the advertising software company we bought for $152.9 million, which lets advertisers plan and buy television and streaming campaigns in one place.",
+  "constraint": "Cash and cash equivalents were $531.0 million at year end, after we raised $340.4 million from share sales."
+ },
+ {
+  "type": "plan-constraint",
+  "plan": "We will start repaying our $103.0 million term loan in quarterly instalments in the coming year.",
+  "constraint": "Operating cash flow was $14.1 million, compared with $14.3 million."
+ },
+ {
+  "type": "plan-constraint",
+  "plan": "We plan to keep expanding our offices and facilities, after spending $79.5 million on property and equipment in the year.",
+  "constraint": "We have about 1,700 full-time employees, about 875 of them in research and development."
+ }
+]

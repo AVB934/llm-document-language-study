@@ -1,0 +1,465 @@
+{
+ "doc_id": "BUS-22",
+ "attempts": [
+  {
+   "at": "2026-11-28T18:28:55",
+   "errors": [],
+   "manual_sha": "98bc342d4bd3c830"
+  }
+ ],
+ "final": {
+  "relations": [
+   {
+    "inputs": {
+     "r19": 1162.8,
+     "r18": 764.8,
+     "chg": 52
+    },
+    "relation": "(r19 - r18) / r18 * 100 == chg",
+    "tolerance": 0.6,
+    "sentences": [
+     "Revenue rose 52% to $1,162.8 million from $764.8 million."
+    ]
+   },
+   {
+    "inputs": {
+     "p19": 761.4,
+     "q19": 401.4,
+     "r19": 1162.8
+    },
+    "relation": "p19 + q19 == r19",
+    "tolerance": 0.06,
+    "sentences": [
+     "Platform revenue, mainly from advertising and content distribution, rose 78% to $761.4 million, and player revenue rose 19% to $401.4 million.",
+     "Revenue rose 52% to $1,162.8 million from $764.8 million."
+    ]
+   },
+   {
+    "inputs": {
+     "p19": 761.4,
+     "pg": 78,
+     "q19": 401.4,
+     "qg": 19,
+     "r18": 764.8
+    },
+    "relation": "p19 / (1 + pg / 100) + q19 / (1 + qg / 100) == r18",
+    "tolerance": 0.6,
+    "sentences": [
+     "Platform revenue, mainly from advertising and content distribution, rose 78% to $761.4 million, and player revenue rose 19% to $401.4 million.",
+     "Revenue rose 52% to $1,162.8 million from $764.8 million."
+    ]
+   },
+   {
+    "inputs": {
+     "g19": 510.1,
+     "g18": 342.1,
+     "gchg": 49
+    },
+    "relation": "(g19 - g18) / g18 * 100 == gchg",
+    "tolerance": 0.6,
+    "sentences": [
+     "Gross profit rose 49% to $510.1 million from $342.1 million, a gross margin of 43.9% compared with 44.7%."
+    ]
+   },
+   {
+    "inputs": {
+     "g19": 510.1,
+     "r19": 1162.8,
+     "gm19": 43.9
+    },
+    "relation": "g19 / r19 * 100 == gm19",
+    "tolerance": 0.06,
+    "sentences": [
+     "Gross profit rose 49% to $510.1 million from $342.1 million, a gross margin of 43.9% compared with 44.7%.",
+     "Revenue rose 52% to $1,162.8 million from $764.8 million."
+    ]
+   },
+   {
+    "inputs": {
+     "g18": 342.1,
+     "r18": 764.8,
+     "gm18": 44.7
+    },
+    "relation": "g18 / r18 * 100 == gm18",
+    "tolerance": 0.06,
+    "sentences": [
+     "Gross profit rose 49% to $510.1 million from $342.1 million, a gross margin of 43.9% compared with 44.7%.",
+     "Revenue rose 52% to $1,162.8 million from $764.8 million."
+    ]
+   },
+   {
+    "inputs": {
+     "rd": 97.1,
+     "sm": 78.4,
+     "ga": 45.7,
+     "tot": 221.2
+    },
+    "relation": "rd + sm + ga == tot",
+    "tolerance": 0.06,
+    "sentences": [
+     "Operating expenses rose by $221.2 million: research and development by $97.1 million, sales and marketing by $78.4 million, and general and administrative by $45.7 million."
+    ]
+   }
+  ],
+  "real_issues": [
+   {
+    "sentence": "We compete with much larger companies whose resources and brand recognition pose significant challenges.",
+    "description": "Much larger competitors with greater resources and brand recognition."
+   },
+   {
+    "sentence": "Gross profit from players fell 52%, mainly because of royalty accruals for intellectual property claims, lower selling prices and higher costs.",
+    "description": "Player gross profit halved on royalty accruals for IP claims and lower prices."
+   },
+   {
+    "sentence": "Our net loss widened to $61.7 million from $9.2 million.",
+    "description": "Net loss widened sharply despite 52% revenue growth."
+   }
+  ],
+  "removed_identifiers": [
+   "Roku",
+   "Roku OS",
+   "Roku TV",
+   "Roku Channel",
+   "The Roku Channel",
+   "Roku Powered",
+   "dataxu",
+   "HBO",
+   "Showtime",
+   "Starz",
+   "Epix",
+   "Amazon",
+   "Best Buy",
+   "Walmart",
+   "Citigroup",
+   "Morgan Stanley",
+   "Delaware",
+   "California",
+   "England",
+   "United Kingdom",
+   "Canada",
+   "France",
+   "Ireland",
+   "Mexico",
+   "Brazil",
+   "China",
+   "South East Asia",
+   "Hollywood",
+   "United States"
+  ],
+  "document": "Ostrel Media - Business Overview\n\nCompany and products\nOstrel Media runs a television streaming platform that connects viewers, content publishers and advertisers. At year end we had about 38.0 million active accounts, 36% more than a year earlier. Our operating system, Ostrel OS, runs on low-cost hardware, which lets us sell affordable streaming players. Television brand partners license Ostrel OS and our reference designs to make and sell co-branded smart TVs. We also license Ostrel OS and our player designs to service operators abroad that supply players to their subscribers. Our own Fernway Channel offers free, ad-supported films and shows, mostly licensed from other content owners. Many large media companies launched new streaming services during the year and invested more in content made for streaming. We expect advertisers to move more of their budgets to streaming as viewers follow. Contract manufacturers abroad build our players to our designs. They ship to third-party warehouses at Tolland Bay and in one other country, which supply retailers, distributors and consumers. We have about 1,700 full-time employees, about 875 of them in research and development.\n\nTarget market and customers\nOur platform serves viewers, content publishers, advertisers, television brands and service operators. Content publishers use our platform to reach viewers who no longer watch traditional or pay television. Publishers can earn money through rentals, subscriptions or advertising, and we can handle their billing. Advertisers, including brands, agencies and publishers, use our data to target their ads and measure the results. Most of our players are sold through large electronics stores, general retailers and online retailers, supplied from Tolland Bay and our other warehouse. Calloway Electronics is one of three retailers that each account for more than 10% of our player revenue. Streaming hours on our platform rose 68% to 41.5 billion. We expect streaming hours to keep growing, although probably more slowly than in this year. Nearly one in three smart TVs sold in our home market in the year ran Ostrel OS.\n\nCompetition\nThe television streaming industry is highly competitive and still changing. We compete with much larger companies whose resources and brand recognition pose significant challenges. We compete with traditional and pay television services for viewers. We also compete with makers of other streaming devices and with companies that license operating systems for smart TVs. Television brands with their own streaming systems, game consoles and set-top boxes compete with us too. Phones and tablets offer viewers another way to stream. Other media may offer advertisers formats they prefer to ours. We also compete for engineering and sales staff with companies near our offices. Our success depends on offering good devices at competitive prices, working with television brands and earning money from content and advertising on our platform.\n\nStrategy and growth plans\nOur aim is to be the streaming platform that connects the whole television industry. We will keep growing accounts through co-branded TVs made by licensing partners, alongside sales of our own players. Licensing partners and service operators provided 56% of new accounts in the year, up from 50%. We expect co-branded TVs to remain our fastest-growing source of new accounts. We will keep building the Fernway Channel as a free, ad-supported service and a growing source of advertising space. We plan to integrate the advertising software company we bought for $152.9 million, which lets advertisers plan and buy television and streaming campaigns in one place. We will start repaying our $103.0 million term loan in quarterly instalments in the coming year. We plan to keep expanding our offices and facilities, after spending $79.5 million on property and equipment in the year.\n\nFinancial summary\nRevenue rose 52% to $1,162.8 million from $764.8 million. Platform revenue, mainly from advertising and content distribution, rose 78% to $761.4 million, and player revenue rose 19% to $401.4 million. Calloway Electronics and the other two large retailers together made up 72% of player revenue, compared with 68% a year earlier. Gross profit rose 49% to $510.1 million from $342.1 million, a gross margin of 43.9% compared with 44.7%. Gross profit from players fell 52%, mainly because of royalty accruals for intellectual property claims, lower selling prices and higher costs. Operating expenses rose by $221.2 million: research and development by $97.1 million, sales and marketing by $78.4 million, and general and administrative by $45.7 million. Average revenue per user rose 29% to $23.83. Our net loss widened to $61.7 million from $9.2 million. Operating cash flow was $14.1 million, compared with $14.3 million. Cash and cash equivalents were $531.0 million at year end, after we raised $340.4 million from share sales.",
+  "facts": {
+   "company": "Ostrel Media: television streaming platform (operating system, own channel, advertising) and streaming players",
+   "business_model": "b2b",
+   "products": [
+    "Ostrel OS: fictitious name for the filing's streaming operating system, licensed to TV brands and service operators",
+    "Fernway Channel: fictitious name for the filing's own free ad-supported channel",
+    "streaming players and audio products; advertising software from an acquisition"
+   ],
+   "customers": [
+    "advertisers, agencies and content publishers (platform revenue)",
+    "retailers, distributors and consumers (players)",
+    "Calloway Electronics: fictitious name for one of the three retailers the filing names as each above 10% of player revenue (e.g. Best Buy)"
+   ],
+   "channels": [
+    "large electronics stores, general and online retailers (three retailers 72% of player revenue)",
+    "TV brand licensing partners",
+    "service operators abroad",
+    "own website"
+   ],
+   "locations": [
+    "Tolland Bay: fictitious name for one of the filing's two third-party warehouses (the filing's other is in another country)",
+    "home market"
+   ],
+   "ownership": "independent listed company; raised equity in the year (not stated as ownership in the text)",
+   "competitors": [
+    "traditional and pay TV; other streaming devices and TV operating systems; TV brands' own systems; mobile streaming (no names in the filing)"
+   ],
+   "market_position": "nearly one in three smart TVs sold in the home market ran its OS; much larger competitors",
+   "strategy_items": [
+    "connect the whole TV industry",
+    "grow accounts through co-branded TVs and own players",
+    "build the Fernway Channel",
+    "integrate the $152.9 million advertising software acquisition",
+    "repay $103.0 million term loan quarterly",
+    "expand offices and facilities"
+   ],
+   "constraints": [
+    "cash $531.0 million",
+    "operating cash flow $14.1 million",
+    "about 1,700 employees, 875 in R&D"
+   ],
+   "key_figures": [
+    {
+     "name": "revenue",
+     "value": 1162.8,
+     "unit": "$m",
+     "note": "filing 1,128.9, moved by 3%"
+    },
+    {
+     "name": "revenue prior year",
+     "value": 764.8,
+     "unit": "$m",
+     "note": "DERIVED: filing 1,128.9 - platform increase 323.9 - player increase 62.5 = 742.5, moved by 3%"
+    },
+    {
+     "name": "revenue change",
+     "value": 52,
+     "unit": "%"
+    },
+    {
+     "name": "platform revenue",
+     "value": 761.4,
+     "unit": "$m",
+     "note": "DERIVED: filing platform increase 323.9 / 0.78 = 415.3 prior; 415.3 + 323.9 = 739.2, moved by 3%"
+    },
+    {
+     "name": "player revenue",
+     "value": 401.4,
+     "unit": "$m",
+     "note": "DERIVED: prior total 742.5 - prior platform 415.3 = 327.2 prior player; 327.2 + 62.5 = 389.7, moved by 3%; check 62.5 / 327.2 = 19.1%"
+    },
+    {
+     "name": "platform / player growth",
+     "value": "78 / 19",
+     "unit": "%"
+    },
+    {
+     "name": "three retailers' share of player revenue",
+     "value": "72 (68 prior)",
+     "unit": "%"
+    },
+    {
+     "name": "gross profit",
+     "value": 510.1,
+     "unit": "$m",
+     "note": "filing 495.2, moved by 3%"
+    },
+    {
+     "name": "gross profit prior year",
+     "value": 342.1,
+     "unit": "$m",
+     "note": "filing 332.1, moved by 3%"
+    },
+    {
+     "name": "gross margin",
+     "value": 43.9,
+     "unit": "%",
+     "note": "DERIVED: 510.1 / 1,162.8 (filing 495.2 / 1,128.9 = 43.9%)"
+    },
+    {
+     "name": "gross margin prior year",
+     "value": 44.7,
+     "unit": "%",
+     "note": "DERIVED: 342.1 / 764.8 (filing 332.1 / 742.5 = 44.7%)"
+    },
+    {
+     "name": "player gross profit change",
+     "value": -52,
+     "unit": "%"
+    },
+    {
+     "name": "operating expense increase",
+     "value": 221.2,
+     "unit": "$m",
+     "note": "DERIVED: filing R&D 94.3 + S&M 76.1 + G&A 44.4 = 214.8, moved by 3% (no opex total or operating result in the filing's text)"
+    },
+    {
+     "name": "R&D / S&M / G&A increases",
+     "value": "97.1 / 78.4 / 45.7",
+     "unit": "$m"
+    },
+    {
+     "name": "ARPU",
+     "value": 23.83,
+     "unit": "$",
+     "note": "filing 23.14, moved by 3%"
+    },
+    {
+     "name": "ARPU change",
+     "value": 29,
+     "unit": "%"
+    },
+    {
+     "name": "net loss",
+     "value": 61.7,
+     "unit": "$m",
+     "note": "filing 59.9, moved by 3%"
+    },
+    {
+     "name": "net loss prior year",
+     "value": 9.2,
+     "unit": "$m",
+     "note": "filing 8.9, moved by 3%"
+    },
+    {
+     "name": "operating cash flow",
+     "value": "14.1 (14.3 prior)",
+     "unit": "$m"
+    },
+    {
+     "name": "cash and equivalents",
+     "value": 531.0,
+     "unit": "$m"
+    },
+    {
+     "name": "share sale proceeds",
+     "value": 340.4,
+     "unit": "$m"
+    },
+    {
+     "name": "acquisition price",
+     "value": 152.9,
+     "unit": "$m"
+    },
+    {
+     "name": "term loan",
+     "value": 103.0,
+     "unit": "$m"
+    },
+    {
+     "name": "capex",
+     "value": 79.5,
+     "unit": "$m"
+    },
+    {
+     "name": "active accounts",
+     "value": 38.0,
+     "unit": "million"
+    },
+    {
+     "name": "account growth",
+     "value": 36,
+     "unit": "%"
+    },
+    {
+     "name": "streaming hours",
+     "value": 41.5,
+     "unit": "billion"
+    },
+    {
+     "name": "hours growth",
+     "value": 68,
+     "unit": "%"
+    },
+    {
+     "name": "new accounts from licensing",
+     "value": "56 (50 prior)",
+     "unit": "%"
+    },
+    {
+     "name": "employees",
+     "value": 1700,
+     "unit": "people"
+    },
+    {
+     "name": "R&D employees",
+     "value": 875,
+     "unit": "people"
+    }
+   ],
+   "names": [
+    {
+     "name": "Fernway Channel",
+     "kind": "product"
+    },
+    {
+     "name": "Tolland Bay",
+     "kind": "site"
+    },
+    {
+     "name": "Calloway Electronics",
+     "kind": "customer"
+    }
+   ],
+   "source_changes": "money figures and counts moved by about 3% and kept consistent; shares, margins and growth rates kept; all names and places fictitious; segment revenue levels and the prior-year total are DERIVED from the filing's stated increases"
+  },
+  "hooks": [
+   {
+    "type": "distant-conflict",
+    "fact": "TV brand partners license the operating system",
+    "sentences": [
+     "Television brand partners license Ostrel OS and our reference designs to make and sell co-branded smart TVs.",
+     "We will keep growing accounts through co-branded TVs made by licensing partners, alongside sales of our own players."
+    ]
+   },
+   {
+    "type": "distant-conflict",
+    "fact": "three large retailers sell most players",
+    "sentences": [
+     "Calloway Electronics is one of three retailers that each account for more than 10% of our player revenue.",
+     "Calloway Electronics and the other two large retailers together made up 72% of player revenue, compared with 68% a year earlier."
+    ]
+   },
+   {
+    "type": "distant-conflict",
+    "fact": "Fernway Channel is free and ad-supported",
+    "sentences": [
+     "Our own Fernway Channel offers free, ad-supported films and shows, mostly licensed from other content owners.",
+     "We will keep building the Fernway Channel as a free, ad-supported service and a growing source of advertising space."
+    ]
+   },
+   {
+    "type": "local-contradiction",
+    "topic": "competitors",
+    "sentences": [
+     "We compete with traditional and pay television services for viewers.",
+     "We also compete with makers of other streaming devices and with companies that license operating systems for smart TVs.",
+     "Television brands with their own streaming systems, game consoles and set-top boxes compete with us too."
+    ]
+   },
+   {
+    "type": "local-contradiction",
+    "topic": "publishers and advertisers",
+    "sentences": [
+     "Content publishers use our platform to reach viewers who no longer watch traditional or pay television.",
+     "Publishers can earn money through rentals, subscriptions or advertising, and we can handle their billing.",
+     "Advertisers, including brands, agencies and publishers, use our data to target their ads and measure the results."
+    ]
+   },
+   {
+    "type": "conclusion",
+    "claim": "We expect advertisers to move more of their budgets to streaming as viewers follow.",
+    "evidence": [
+     "Many large media companies launched new streaming services during the year and invested more in content made for streaming."
+    ]
+   },
+   {
+    "type": "conclusion",
+    "claim": "We expect streaming hours to keep growing, although probably more slowly than in this year.",
+    "evidence": [
+     "Streaming hours on our platform rose 68% to 41.5 billion."
+    ]
+   },
+   {
+    "type": "conclusion",
+    "claim": "We expect co-branded TVs to remain our fastest-growing source of new accounts.",
+    "evidence": [
+     "Licensing partners and service operators provided 56% of new accounts in the year, up from 50%."
+    ]
+   },
+   {
+    "type": "plan-constraint",
+    "plan": "We plan to integrate the advertising software company we bought for $152.9 million, which lets advertisers plan and buy television and streaming campaigns in one place.",
+    "constraint": "Cash and cash equivalents were $531.0 million at year end, after we raised $340.4 million from share sales."
+   },
+   {
+    "type": "plan-constraint",
+    "plan": "We will start repaying our $103.0 million term loan in quarterly instalments in the coming year.",
+    "constraint": "Operating cash flow was $14.1 million, compared with $14.3 million."
+   },
+   {
+    "type": "plan-constraint",
+    "plan": "We plan to keep expanding our offices and facilities, after spending $79.5 million on property and equipment in the year.",
+    "constraint": "We have about 1,700 full-time employees, about 875 of them in research and development."
+   }
+  ]
+ },
+ "errors": [],
+ "warnings": [
+  "capitalised words also in the filing: Channel"
+ ],
+ "writer": "claude-opus-5-5 (Claude Code research session)",
+ "origin": "EDGAR 2019",
+ "structure": "financial",
+ "manual_sha": "98bc342d4bd3c830"
+}

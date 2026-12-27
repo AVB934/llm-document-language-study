@@ -1,0 +1,13 @@
+{
+ "text_sha": "ed26ce1037bb2f23",
+ "version": "v1 (batch BUS-07 to BUS-10)",
+ "auditor": "claude-opus-5-5 (Claude Code research session), separate pass after drafting, AUDIT_PROMPT instructions",
+ "inconsistencies": [],
+ "checked": [
+  "revenue (98.8 - 78.1) / 78.1 = +26.5%; gross margin 32.3 / 98.8 = 32.7%, 11.3 / 78.1 = 14.5%; operating expenses (38.5 - 32.7) / 32.7 = +17.7%",
+  "operating loss 38.5 - 32.3 = 6.2 and 32.7 - 11.3 = 21.4; gain 7.2 more than covers 6.2 before tax; net loss 0.1 after tax (corrected from 'offset most of this loss')",
+  "mix 70 + 15 + 15 = 100; Kestrel and sister about 26%, another contractor about 20%; receivable $8.8 million from Kestrel: consistent",
+  "fleet plan $6.2 million and property up to $5.2 million vs $19.5 million cash and short-term investments, $5.8 million operating cash flow, $27.8 million of $31 million credit available: consistent",
+  "about 31% of about 810 staff abroad; SeaNode made at Bramfield (Company, Strategy); rental model (Company, Financial): consistent"
+ ]
+}

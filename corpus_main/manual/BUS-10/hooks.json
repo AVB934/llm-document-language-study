@@ -1,0 +1,73 @@
+[
+ {
+  "type": "distant-conflict",
+  "fact": "production by contract bottlers",
+  "sentences": [
+   "We do not make our drinks ourselves; independent bottlers in our two main markets produce them under contract.",
+   "New flavours and higher Citrella volumes will also be made by contract bottlers, so growth does not require a plant of our own."
+  ]
+ },
+ {
+  "type": "distant-conflict",
+  "fact": "sales channels (distributors plus direct to chains)",
+  "sentences": [
+   "We sell through independent distributors, which deliver to stores and restaurants, and directly to national and regional retail chains.",
+   "We will keep combining distributor delivery with direct sales to retail chains, choosing whichever works best for each customer."
+  ]
+ },
+ {
+  "type": "distant-conflict",
+  "fact": "target consumers (younger buyers)",
+  "sentences": [
+   "Our drinks are aimed mainly at younger consumers who want an alternative to the large soft drink brands.",
+   "Our marketing will stay aimed at younger consumers, through sponsorship of action sports athletes and new musicians."
+  ]
+ },
+ {
+  "type": "local-contradiction",
+  "topic": "competitors",
+  "sentences": [
+   "We compete with the large soft drink makers, with regional premium soda companies and with private-label sodas.",
+   "We also compete for shelf space in stores and for the attention of distributors, who all carry other brands.",
+   "Our direct rivals include the national cola brands, Hollin Craft Sodas and several smaller regional bottlers."
+  ]
+ },
+ {
+  "type": "local-contradiction",
+  "topic": "the Marlowe Soda brand",
+  "sentences": [
+   "Our core brand is Marlowe Soda, a carbonated soft drink sold in glass bottles and cans, with every label carrying a photo sent in by a consumer.",
+   "More than a million photos have been sent to us, and we choose new label photos throughout the year.",
+   "Marlowe Soda is made with cane sugar and, where possible, natural colours and flavours."
+  ]
+ },
+ {
+  "type": "conclusion",
+  "claim": "We expect demand for craft sodas to keep growing with this market.",
+  "evidence": [
+   "Industry estimates suggest the craft soda market will grow about 3.5% a year, reaching about $750 million within six years."
+  ]
+ },
+ {
+  "type": "conclusion",
+  "claim": "We expect fountain sales to grow in the coming year as more chains add our cane sugar drinks.",
+  "evidence": [
+   "Interest in our fountain programme from restaurant chains rose during the year, and we signed a regional pizza chain with about 18 restaurants."
+  ]
+ },
+ {
+  "type": "plan-constraint",
+  "plan": "We plan to add about 40 restaurant locations to the fountain programme in the coming year through our fountain distributors.",
+  "constraint": "We have 30 employees, 19 of whom work in sales and marketing."
+ },
+ {
+  "type": "plan-constraint",
+  "plan": "We plan to bring Citrella to about 1,500 more stores in the northern market in the coming year through Brisette Foods.",
+  "constraint": "All of our sales in the northern market go through Brisette Foods, which holds exclusive rights there under an agreement that renews each year unless either side gives 90 days' notice."
+ },
+ {
+  "type": "plan-constraint",
+  "plan": "We plan to keep total operating expenses close to this year's $4.6 million while shifting more of the marketing budget to Marlowe Soda.",
+  "constraint": "Net cash used in operations was $3.2 million, compared with $1.65 million a year earlier."
+ }
+]

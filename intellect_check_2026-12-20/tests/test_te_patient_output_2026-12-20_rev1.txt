@@ -1,0 +1,39 @@
+PASS 1 429,429,ok: exit 0, exactly 3 requests, statuses rate_limited,rate_limited,ok
+PASS 1 waits = [45, 20] (max(20, Retry-After 45); max(20, none)); no other sleep
+PASS 1 one at a time, spend before first and after last: order E K P P P K
+PASS 1 every attempt logged: attempt 1..3, start, end, seconds, status, Retry-After ('45', None, -), full body
+PASS 1 three identical request bodies (same prompt sha 5d5f8884, pin, max_tokens 131072, nothing else)
+PASS 1 files: 3 attempts lines, 2 spend lines (0, 0), raw files for attempts 1 and 2, reply saved
+PASS 1 only new-named files written
+PASS 1 fake key in no file; runner settings back to 3 models
+PASS 2 five 429s: exit 1, exactly 5 requests (10 were queued), 5 log lines all rate_limited
+PASS 2 4 waits of 20 s (Retry-After 5 < 20), none after the 5th
+PASS 2 last line says stop after 5 attempts; spend before and after (E K PPPPP K)
+PASS 2 every attempt logged with full body and Retry-After '5'
+PASS 3a HTTP 500 first: exit 1, 1 request, no wait, status failed, 'stop: not a 429', spend after
+PASS 3b 429 then 502: exit 1, 2 requests, one wait of 30 s, then stop
+PASS 3c HTTP 402 with 'quota' text (runner calls it rate-limited) counts as NOT a 429: 1 request, no wait
+PASS 3d 429 inside a 200 body counts as a 429: wait 20, then ok on attempt 2
+PASS 3e empty reply: not a 429, stop after 1 request
+PASS 3f provider mismatch: exit 1, 1 request, stop
+PASS 3g Retry-After 301 (> 300): exit 1, 1 request, no wait, stop_reason retry_after_too_long, value '301' logged, spend after
+PASS 4a spend rises (0 -> 0.002) after 429,ok: exit 2, TE_PATIENT_ALARM_STOP.json, ALARM_STOP.json not
+PASS 4b spend 0.01 before: exit 2, 0 requests, alarm file written
+PASS 4c spend rises after five 429s: exit 2, alarm
+PASS 5 argv [] refused, no network, no files
+PASS 5 argv ['--run'] refused, no network, no files
+PASS 5 argv ['--i-approve'] refused, no network, no files
+PASS 5 argv ['--i-approve', '--run'] refused, no network, no files
+PASS 5 argv ['--run', '--i-approve', '--x'] refused, no network, no files
+PASS 5 te_patient_calls_log.jsonl present: refused, no network call
+PASS 5 TE_PATIENT_ALARM_STOP.json present: refused, no network call
+PASS 5 TE_RETRY_ALARM_STOP.json present: refused, no network call
+PASS 5 ALARM_STOP.json present: refused, no network call
+PASS 5 the earlier te_retry_calls_log.jsonl does NOT block this script; that file unchanged
+PASS 5 endpoint not as expected: exit 2, 0 requests, no spend read
+PASS 5 MAX_ATTEMPTS 5, MIN_WAIT 20; pins = intellect_te_retry pins + intellect_te_retry.py
+PASS 5 default other-attempts include attempts.jsonl, te_retry_attempts.jsonl and the pilot files
+PASS 6 every file in intellect_check_2026-12-20/ unchanged, none added
+PASS 6 pinned files unchanged; no __pycache__ anywhere checked
+
+37/37 passed

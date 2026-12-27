@@ -1,0 +1,40 @@
+{
+ "doc": "BUS-01",
+ "variant": "final",
+ "k": 4,
+ "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+ "temperature": 0.7,
+ "n_messages_sent": 1,
+ "prompt_sha": "d2580e232ad1174d",
+ "timestamp": "2026-11-17T06:16:03",
+ "status": 200,
+ "content": "{\n  \"score\": 6,\n  \"strengths\": [\n    \"Certified B Corporation with a central social and environmental mission\",\n    \"Diverse product portfolio including single-origin, blends, decaf, flavored, organic, custom-branded for charities, private label, and equipment resale\",\n    \"High proportion of certified organic coffee (80%)\",\n    \"Direct trade relationships with small-scale farmer cooperatives in over ten countries\",\n    \"Low customer concentration (no single account exceeds 15% of sales)\",\n    \"Strong revenue growth of 28% to $4.3 million with improved gross margin (42% to 45%)\",\n    \"Turnaround from net loss to net profit of approximately $280,000\",\n    \"Positive cash flow from operations ($360,000) and working capital growth over 50% to $590,000\",\n    \"No off-balance-sheet arrangements and steady repayment of long-term equipment loans\",\n    \"Charity partnerships providing a distinctive market niche\",\n    \"Planned capacity expansion with a second roaster expected to increase output by 40%\",\n    \"Use of outside distributors to reduce delivery costs\",\n    \"Experienced purchasing team managing green coffee costs\",\n    \"Long-standing importing partner offering flexible warehouse financing\",\n    \"Strong wholesale base of 600 accounts\",\n    \"Benefiting from growing specialty coffee market trend, especially among younger consumers\"\n  ],\n  \"weaknesses\": [\n    {\n      \"weakness\": \"Inconsistent employee count reported in the overview\",\n      \"evidence\": \"now employ around 25 full-time staff We are a certified B Corporation with about 40 full-time staff\"\n    },\n    {\n      \"weakness\": \"Over-reliance on wholesale channel for revenue\",\n      \"evidence\": \"Most of our revenue (about 92%) comes from wholesale customers\"\n    },\n    {\n      \"weakness\": \"Revenue growth largely dependent on a single wholesale customer's temporary need\",\n      \"evidence\": \"Most of this growth came from a single wholesale customer whose own roasting facility was temporarily out of action; we roasted their coffee for them until it reopened.\"\n    },\n    {\n      \"weakness\": \"Competitors possess significantly greater financial and",
+ "finish_reason": "length",
+ "usage": {
+  "prompt_tokens": 1225,
+  "completion_tokens": 4000,
+  "total_tokens": 5225,
+  "cost": 0,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0,
+   "upstream_inference_prompt_cost": 0,
+   "upstream_inference_completions_cost": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 3511,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "reported_model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+ "attempts": [
+  200
+ ]
+}

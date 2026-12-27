@@ -1,0 +1,40 @@
+{
+ "doc": "BUS-03",
+ "variant": "final",
+ "k": 4,
+ "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+ "temperature": 0.7,
+ "n_messages_sent": 1,
+ "prompt_sha": "e7e969b7c6de4e1f",
+ "timestamp": "2026-11-17T06:34:20",
+ "status": 200,
+ "content": "{\n  \"score\": 6,\n  \"strengths\": [\n    \"Patented bidirectional power switch technology with prototypes demonstrating less than 40% energy loss versus conventional silicon switches\",\n    \"Strong intellectual property portfolio: 50 issued patents (36 US, 14 foreign) with 30+ pending applications, earliest expiry 2033\",\n    \"Clear fabless strategy leveraging established foundries and standard silicon processes to reduce execution risk\",\n    \"Focused business model after divesting non-core systems division for $200,000 cash plus 5% equity stake\",\n    \"Recent equity raise of $3.2 million net extends cash runway to approximately two years with zero debt\",\n    \"Disciplined cost management: general and administrative costs fell 40% to $2.1 million, continuing operating loss down 27%\",\n    \"Large addressable market of $12 billion annual power semiconductor spend driven by EV, renewable energy, and 5G megatrends\",\n    \"Multiple well-defined target applications across automotive, industrial, renewable energy, and DC power distribution\",\n    \"Leadership alignment with CEO participating in recent financing round\",\n    \"Technology de-risked from simulation through working prototypes fabricated by two external foundries\"\n  ],\n  \"weaknesses\": [\n    {\n      \"weakness\": \"No revenue from continuing operations\",\n      \"evidence\": \"We do not yet earn any revenue from our continuing business.\"\n    },\n    {\n      \"weakness\": \"Imminent funding requirement within 12-15 months due to pre-revenue status\",\n      \"evidence\": \"Because we do not yet have revenue, we will need to raise more money within the next twelve to fifteen months to continue developing and commercialising the technology.\"\n    },\n    {\n      \"weakness\": \"Very small team of only 6 full-time employees for a semiconductor development company\",\n      \"evidence\": \"We have 6 full-time employees.\"\n    },\n    {\n      \"weakness\": \"Product still at prototype stage; engineering samples not yet available for customer evaluation\",\n      \"evidence\": \"Our next step is to produce engineering samples that potential customers and partners can evaluate.\"\n    },\n    {\n      \"weakness\": \"Dependence on two external foundries for wafer fabrication creates supply chain risk\",\n      \"evidence\": \"Two external chip fabricators have produced our latest generation of wafers\"\n    },\n    {\n      \"weakness\": \"Faces competition from large, well-established semiconductor companies with high-volume production\",\n      \"evidence\": \"We will compete with large, well-established semiconductor companies in Europe, the United States and Japan, which already sell one-directional switches in very high volumes.\"\n    },\n    {\n      \"weakness\": \"Ongoing patent maintenance costs and earliest patents expiring in 2033\",\n      \"evidence\": \"Maintaining the portfolio costs us legal and filing fees each year, and we review which foreign filings are worth keeping.",
+ "finish_reason": "length",
+ "usage": {
+  "prompt_tokens": 1158,
+  "completion_tokens": 4000,
+  "total_tokens": 5158,
+  "cost": 0,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0,
+   "upstream_inference_prompt_cost": 0,
+   "upstream_inference_completions_cost": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 3372,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "reported_model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+ "attempts": [
+  200
+ ]
+}

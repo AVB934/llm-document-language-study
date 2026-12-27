@@ -1,0 +1,25 @@
+{
+ "doc": "BUS-19",
+ "variant": "clean",
+ "k": 3,
+ "model": "gemma-4-31b-it",
+ "temperature": 0.7,
+ "n_messages_sent": 1,
+ "cost_usd": 0.0,
+ "prompt_sha": "5c6b9fcb4a8311b5",
+ "timestamp": "2026-11-28T18:17:01",
+ "status": 200,
+ "content": "```json\n{\n  \"score\": 8,\n  \"strengths\": [\n    \"Comprehensive coverage of key business areas including products, target markets, competition, strategy, and financials.\",\n    \"Strong use of specific quantitative data for financial performance and capital expenditure plans.\",\n    \"Clear articulation of the company's vertical integration strategy regarding fabric and sewing.\",\n    \"Transparent analysis of competitive disadvantages and market pressures.\",\n    \"Detailed breakdown of revenue streams and customer concentration risks.\"\n  ],\n  \"weaknesses\": [\n    {\n      \"weakness\": \"Lack of detail regarding the specific acquisition that contributed to sales growth.\",\n      \"evidence\": \"Activewear sales rose 9.3% to $400.8 million, mainly from growth at Inkrun and an acquisition\"\n    },\n    {\n      \"weakness\": \"Vague description of the geographic location of production facilities.\",\n      \"evidence\": \"Our six sewing plants are in our home market and in nearby countries.\"\n    },\n    {\n      \"weakness\": \"Insufficient explanation for the significant drop in operating cash flow beyond a superficial mention of assets.\",\n      \"evidence\": \"Operating cash flow was $9.7 million, compared with $21.8 million, as receivables and inventory rose.\"\n    }\n  ]\n}\n```",
+ "finish_reason": "stop",
+ "usage": {
+  "completion_tokens": 283,
+  "prompt_tokens": 1226,
+  "total_tokens": 2494
+ },
+ "reported_model": "gemma-4-31b-it",
+ "attempts": [
+  503,
+  503,
+  200
+ ]
+}

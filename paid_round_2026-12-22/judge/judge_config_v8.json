@@ -1,0 +1,28 @@
+{
+  "_about": "Settings for run_judge_v8.py (judge of the paid English PILOT round, 480 blind replies). Written 2026-12-24. Model, provider, request settings, limits per minute, timeout and pauses copied from judge_2026-12-17/judge_config_2026-12-17_v3.json (unchanged).",
+  "inputs": {
+    "instructions": {"path": "../../judge_2026-12-16/judge_instructions_v1.txt", "sha256": "d022b766b202ea6ddd2900d9ba324fd1519172cd2aee341deb01c1254b216969"},
+    "scoring_rule": {"path": "../../judge_2026-12-16/scoring_rule_v1_2026-12-16_rev2.md", "sha256": "a453519b7dd9ff5aae9717f692cd1828ea6c6a1685cb0312284b6e1affb2086f"},
+    "clash": {"path": "../../judge_2026-12-16/clash_sentences_v1_APPROVED.json", "sha256": "f80117f41ba974d5bc4113bcb8fced3f837ea63af40dd463484f03a4f32c23f8"},
+    "flaws": {"path": "../../judge_2026-12-16/judge_inputs_2026-12-16.jsonl", "sha256": "0e67d3cf76db53a50d8f0b3f50c7b0e628f8873dc93587abbd1f2f7afdc7664c"},
+    "answer_key": {"path": "../../corpus_main/flaw_build/answer_key_study.json", "sha256": "f20201b521c315b147d5b0509a962798627cc901802ae56c17faca8b4ec3d19a"},
+    "validator": {"path": "../../judge_2026-12-16/validate_judge_output.py", "sha256": "5773aca974820088854f6a3c58ad0dfd656bee8d195d41a33d0d235f15973cf6"},
+    "message_builder": {"path": "../../prompt_v3_2026-12-21/judge_input_v3.py", "sha256": "8240ce4649a1f0fccf58a0d229eeb518da796ac516ce919f0d663e7ed25c907e"},
+    "replies": {"path": "../judge_inputs/judge_inputs_round.jsonl", "sha256": "e7f232a015397e136232d5127b127872f4e6eaa1d1792d0cc8f57284c0924160"},
+    "practice_messages": {"path": "../../judge_2026-12-17/dryrun/messages.jsonl", "sha256": "8d45ec2733dfbd4d217a08e747058332093b8049026f53bde0a1a535e202ec5c"},
+    "practice_code_key": {"path": "../../judge_2026-12-16/handmark_code_key_2026-12-16.csv", "sha256": "42b5e308266f91dd52edf8e650d9e6adf2f2c22aa617bca9b9dcb1429aaa5273"},
+    "practice_replies": {"path": "../../pilot5_results_2026-12-16/parsed_pilot_2026-12-16.jsonl", "sha256": "561ca541f5a3424c78cace5f35ff0fb49029f2669fcfb4eb02eb0b57d764d50f"}
+  },
+  "n_replies": 480,
+  "model": "z-ai/glm-5.3:free",
+  "provider_slug": "decart",
+  "provider_name": "Decart",
+  "max_output_tokens": 65536,
+  "request": {"temperature": 0, "response_format": {"type": "json_object"}, "require_parameters": true, "seed": null},
+  "per_minute": 18,
+  "daily_stop_at": 900,
+  "spend_check_every_n_calls": 10,
+  "request_timeout_seconds": 1800,
+  "retry_pause_seconds": 20,
+  "stop_model_after_failed_calls_in_a_row": 3
+}

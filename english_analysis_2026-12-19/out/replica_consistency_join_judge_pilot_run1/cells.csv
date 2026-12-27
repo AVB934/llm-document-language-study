@@ -1,0 +1,73 @@
+model,doc,n_replies,complete,found_per_reply_by_replica,sd
+gemini-3.5-flash-lite,DOC-01,5,True,0 1 0 1 1,0.548
+gemini-3.5-flash-lite,DOC-02,5,True,3 3 3 4 3,0.447
+gemini-3.5-flash-lite,DOC-03,5,True,3 1 3 4 3,1.095
+gemini-3.5-flash-lite,DOC-04,5,True,1 2 2 1 1,0.548
+gemini-3.5-flash-lite,DOC-05,5,True,1 1 2 2 2,0.548
+gemini-3.5-flash-lite,DOC-06,5,True,2 3 3 2 2,0.548
+gemini-3.5-flash-lite,DOC-07,5,True,1 1 1 1 2,0.447
+gemini-3.5-flash-lite,DOC-08,5,True,2 2 2 3 3,0.548
+gemini-3.5-flash-lite,DOC-09,5,True,3 4 4 4 4,0.447
+gemini-3.5-flash-lite,DOC-10,5,True,1 3 3 2 1,1.0
+gemini-3.5-flash-lite,DOC-11,5,True,2 2 1 2 2,0.447
+gemini-3.5-flash-lite,DOC-12,5,True,2 2 2 2 2,0.0
+gemini-3.5-flash-lite,DOC-13,5,True,1 1 1 1 1,0.0
+gemini-3.5-flash-lite,DOC-14,5,True,1 1 1 1 2,0.447
+gemini-3.5-flash-lite,DOC-15,5,True,2 2 2 2 2,0.0
+gemini-3.5-flash-lite,DOC-16,5,True,2 3 3 2 2,0.548
+gemini-3.5-flash-lite,DOC-17,5,True,0 2 1 1 0,0.837
+gemini-3.5-flash-lite,DOC-18,5,True,2 3 4 3 1,1.14
+gemini-3.5-flash-lite,DOC-19,5,True,4 4 4 3 3,0.548
+gemini-3.5-flash-lite,DOC-20,5,True,1 1 2 1 2,0.548
+gemini-3.5-flash-lite,DOC-21,5,True,2 3 2 2 2,0.447
+gemini-3.5-flash-lite,DOC-22,5,True,2 2 2 2 2,0.0
+gemini-3.5-flash-lite,DOC-23,5,True,2 2 2 3 1,0.707
+gemini-3.5-flash-lite,DOC-24,5,True,1 1 3 1 1,0.894
+muse-ember-1.1,DOC-01,5,True,3 3 3 3 3,0.0
+muse-ember-1.1,DOC-02,5,True,4 4 4 4 4,0.0
+muse-ember-1.1,DOC-03,5,True,4 4 4 4 4,0.0
+muse-ember-1.1,DOC-04,5,True,4 4 4 4 4,0.0
+muse-ember-1.1,DOC-05,5,True,4 4 4 4 4,0.0
+muse-ember-1.1,DOC-06,5,True,4 4 4 3 4,0.447
+muse-ember-1.1,DOC-07,5,True,4 4 4 4 4,0.0
+muse-ember-1.1,DOC-08,5,True,4 4 4 4 4,0.0
+muse-ember-1.1,DOC-09,4,False,4 4 4 4,
+muse-ember-1.1,DOC-10,5,True,3 4 4 4 4,0.447
+muse-ember-1.1,DOC-11,5,True,3 3 3 4 3,0.447
+muse-ember-1.1,DOC-12,5,True,4 4 4 4 4,0.0
+muse-ember-1.1,DOC-13,5,True,4 4 4 4 4,0.0
+muse-ember-1.1,DOC-14,5,True,3 3 3 3 4,0.447
+muse-ember-1.1,DOC-15,4,False,3 3 3 3,
+muse-ember-1.1,DOC-16,5,True,4 3 3 3 3,0.447
+muse-ember-1.1,DOC-17,5,True,4 4 3 4 3,0.548
+muse-ember-1.1,DOC-18,4,False,4 4 4 4,
+muse-ember-1.1,DOC-19,5,True,4 4 4 4 4,0.0
+muse-ember-1.1,DOC-20,5,True,4 4 4 4 4,0.0
+muse-ember-1.1,DOC-21,4,False,3 3 3 3,
+muse-ember-1.1,DOC-22,5,True,3 3 4 3 3,0.447
+muse-ember-1.1,DOC-23,5,True,4 4 4 4 4,0.0
+muse-ember-1.1,DOC-24,5,True,3 3 3 2 2,0.548
+nemotron-3-ultra-550b-a55b,DOC-01,5,True,3 2 2 2 2,0.447
+nemotron-3-ultra-550b-a55b,DOC-02,4,False,3 3 3 4,
+nemotron-3-ultra-550b-a55b,DOC-03,4,False,4 3 4 4,
+nemotron-3-ultra-550b-a55b,DOC-04,5,True,2 1 2 1 1,0.548
+nemotron-3-ultra-550b-a55b,DOC-05,5,True,4 3 4 4 4,0.447
+nemotron-3-ultra-550b-a55b,DOC-06,5,True,4 2 3 3 2,0.837
+nemotron-3-ultra-550b-a55b,DOC-07,5,True,2 3 4 4 4,0.894
+nemotron-3-ultra-550b-a55b,DOC-08,5,True,3 3 2 3 2,0.548
+nemotron-3-ultra-550b-a55b,DOC-09,5,True,4 4 4 4 4,0.0
+nemotron-3-ultra-550b-a55b,DOC-10,4,False,3 4 2 2,
+nemotron-3-ultra-550b-a55b,DOC-11,4,False,2 2 2 2,
+nemotron-3-ultra-550b-a55b,DOC-12,5,True,3 2 4 2 2,0.894
+nemotron-3-ultra-550b-a55b,DOC-13,5,True,2 2 2 1 2,0.447
+nemotron-3-ultra-550b-a55b,DOC-14,5,True,2 1 2 2 2,0.447
+nemotron-3-ultra-550b-a55b,DOC-15,3,False,3 1 3,
+nemotron-3-ultra-550b-a55b,DOC-16,5,True,2 2 3 3 3,0.548
+nemotron-3-ultra-550b-a55b,DOC-17,5,True,1 3 2 2 1,0.837
+nemotron-3-ultra-550b-a55b,DOC-18,5,True,3 4 3 3 4,0.548
+nemotron-3-ultra-550b-a55b,DOC-19,5,True,4 4 3 3 3,0.548
+nemotron-3-ultra-550b-a55b,DOC-20,5,True,3 4 3 4 2,0.837
+nemotron-3-ultra-550b-a55b,DOC-21,5,True,2 2 2 2 2,0.0
+nemotron-3-ultra-550b-a55b,DOC-22,5,True,2 2 3 3 2,0.548
+nemotron-3-ultra-550b-a55b,DOC-23,5,True,2 3 3 3 3,0.447
+nemotron-3-ultra-550b-a55b,DOC-24,5,True,3 3 2 3 2,0.548

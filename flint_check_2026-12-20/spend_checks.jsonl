@@ -1,0 +1,3 @@
+{"at": "2026-12-20T17:19:30+00:00", "when": "before", "usage": 0, "usage_daily": 0, "usage_weekly": 0, "usage_monthly": 0, "limit": 15, "limit_remaining": 15, "is_free_tier": false, "free_model_daily_requests": {"used": 3, "limit": 1000, "remaining": 997}}
+{"at": "2026-12-20T17:40:18+00:00", "when": "after EN", "usage": 0, "usage_daily": 0, "usage_weekly": 0, "usage_monthly": 0, "limit": 15, "limit_remaining": 15, "is_free_tier": false, "free_model_daily_requests": {"used": 3, "limit": 1000, "remaining": 997}}
+{"at": "2026-12-20T18:10:20+00:00", "when": "after TE", "usage": 0, "usage_daily": 0, "usage_weekly": 0, "usage_monthly": 0, "limit": 15, "limit_remaining": 15, "is_free_tier": false, "free_model_daily_requests": {"used": 4, "limit": 1000, "remaining": 996}}

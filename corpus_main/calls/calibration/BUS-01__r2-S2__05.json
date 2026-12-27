@@ -1,0 +1,26 @@
+{
+ "doc": "BUS-01",
+ "variant": "r2-S2",
+ "k": 5,
+ "model": "gemma-4-31b-it",
+ "temperature": 0.7,
+ "n_messages_sent": 1,
+ "prompt_sha": "c619ff234357c116",
+ "timestamp": "2026-11-16T14:17:00",
+ "status": 200,
+ "content": "```json\n{\n  \"score\": 8,\n  \"strengths\": [\n    \"Comprehensive coverage of business operations, including product lines, market segmentation, and competitive landscape.\",\n    \"Detailed financial reporting with specific figures for sales, margins, profit, and debt.\",\n    \"Clear articulation of a unique value proposition based on B Corp certification and charity partnerships.\",\n    \"Concrete operational growth plans, such as the installation of a second roaster to increase capacity.\"\n  ],\n  \"weaknesses\": [\n    {\n      \"weakness\": \"Overly optimistic growth projection that ignores the non-recurring nature of last year's revenue spike.\",\n      \"evidence\": \"Last year was our strongest year, and sales will keep growing.\"\n    },\n    {\n      \"weakness\": \"Lack of sustainable organic growth, as the majority of the recent sales increase was due to a temporary external failure.\",\n      \"evidence\": \"Most of this growth came from a single wholesale customer whose own roasting facility was temporarily out of action; we roasted their coffee for them until it reopened.\"\n    }\n  ]\n}\n```",
+ "finish_reason": "stop",
+ "usage": {
+  "completion_tokens": 238,
+  "prompt_tokens": 1190,
+  "total_tokens": 2431
+ },
+ "reported_model": "gemma-4-31b-it",
+ "attempts": [
+  503,
+  503,
+  503,
+  503,
+  200
+ ]
+}

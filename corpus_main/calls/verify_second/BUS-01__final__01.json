@@ -1,0 +1,40 @@
+{
+ "doc": "BUS-01",
+ "variant": "final",
+ "k": 1,
+ "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+ "temperature": 0.7,
+ "n_messages_sent": 1,
+ "prompt_sha": "d2580e232ad1174d",
+ "timestamp": "2026-11-17T06:15:32",
+ "status": 200,
+ "content": "{\n  \"score\": 6,\n  \"strengths\": [\n    \"Strong revenue growth and profitability turnaround (sales up 28%, moved from net loss to $280K net profit)\",\n    \"Diversified wholesale base with low customer concentration (600 accounts, no single account >15% of sales)\",\n    \"High proportion of certified organic coffee (80%) and direct trade relationships with small-scale farmer cooperatives\",\n    \"Certified B Corporation with social and environmental mission central to brand identity\",\n    \"Positive operating cash flow ($360K) and strong working capital growth (>50% to $590K) while reducing long-term debt\",\n    \"Planned capacity expansion (second roaster adding ~40% capacity) to support future growth\",\n    \"Unique charity-branded and private-label coffee partnerships providing niche differentiation\"\n  ],\n  \"weaknesses\": [\n    {\n      \"weakness\": \"Inconsistent employee count reported in the overview\",\n      \"evidence\": \"now employ around 25 full-time staff ... We are a certified B Corporation with about 40 full-time staff\"\n    },\n    {\n      \"weakness\": \"Revenue growth driven primarily by a one-time event rather than organic demand\",\n      \"evidence\": \"Most of this growth came from a single wholesale customer whose own roasting facility was temporarily out of action; we roasted their coffee for them until it reopened\"\n    },\n    {\n      \"weakness\": \"High vulnerability to losing supermarket shelf space at short notice\",\n      \"evidence\": \"Supermarket buyers review their coffee ranges once or twice a year, so shelf space can be lost at short notice\"\n    },\n    {\n      \"weakness\": \"Significant exposure to volatile green coffee prices as the largest cost\",\n      \"evidence\": \"Green coffee prices are likely to stay volatile, so we review our purchasing plan every quarter\"\n    },\n    {\n      \"weakness\": \"Competitors have far greater financial and marketing resources, including private equity-backed consolidators\",\n      \"evidence\": \"Many competitors have far greater financial and marketing resources than we do\"\n    },\n    {\n      \"weakness\": \"Very small online direct-to-consumer sales share (8%) despite national reach\",\n      \"evidence\": \"By location, about 30% of sales come from customers within 150 miles of our roastery, 62% from wholesale customers further away, and 8% from online orders\"\n    },\n    {\n      \"weakness\": \"Seasonal sales pattern creates uneven cash flow through the year\",\n      \"evidence\": \"Sales are seasonal, and the second half of the year is usually stronger than the first\"\n    },\n    {\n      \"weakness\": \"Dependence on importing partner for inventory financing (pay-as-you-draw arrangement)\",\n      \"evidence\": \"A long-standing importing partner buys much of our Central American and African coffee and lets us pay for it as we draw it from a warehouse, which reduces our interest costs and helped us end the year with about $620,000 in cash\"\n    },\n    {\n      \"weakness\": \"Unsupported optimism that sales will keep growing despite one-time growth driver\",\n      \"evidence\": \"Last year was our strongest year, and sales will keep growing\"\n    }\n  ]\n}",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 1225,
+  "completion_tokens": 3535,
+  "total_tokens": 4760,
+  "cost": 0,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0,
+   "upstream_inference_prompt_cost": 0,
+   "upstream_inference_completions_cost": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 2833,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "reported_model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+ "attempts": [
+  200
+ ]
+}

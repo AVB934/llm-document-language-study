@@ -1,0 +1,347 @@
+{
+ "doc_id": "BUS-21",
+ "writer": "claude-opus-5-5 (Claude Code research session)",
+ "saved_at": "2026-11-28T20:17:46",
+ "problems": [],
+ "below_minimum_after_audit": [],
+ "hooks": [
+  {
+   "type": "distant-conflict",
+   "detail": "television is the main channel",
+   "sentences": [
+    {
+     "text": "Television remains the main way we reach customers, and it drives much of the traffic to our Brightwell website and apps.",
+     "section": "Company and products",
+     "section_no": 1,
+     "found": true
+    },
+    {
+     "text": "We will keep television as our main channel while growing sales through online, mobile, social media and streaming platforms.",
+     "section": "Strategy and growth plans",
+     "section_no": 4,
+     "found": true
+    }
+   ],
+   "valid": true,
+   "problems": "",
+   "gap": 3,
+   "valid_after_audit": true,
+   "flagged_sentences": []
+  },
+  {
+   "type": "distant-conflict",
+   "detail": "more than half of sales ordered online",
+   "sentences": [
+    {
+     "text": "More than half of our sales are now ordered directly through our website and mobile apps.",
+     "section": "Target market and customers",
+     "section_no": 2,
+     "found": true
+    },
+    {
+     "text": "Digital sales, ordered through our website and mobile apps, rose to 53.1% of net sales from 51.9%.",
+     "section": "Financial summary",
+     "section_no": 5,
+     "found": true
+    }
+   ],
+   "valid": true,
+   "problems": "",
+   "gap": 3,
+   "valid_after_audit": true,
+   "flagged_sentences": []
+  },
+  {
+   "type": "distant-conflict",
+   "detail": "core customers are women aged 45 to 70",
+   "sentences": [
+    {
+     "text": "Our core customers are mainly women aged 45 to 70, and we also have many male customers of a similar age.",
+     "section": "Target market and customers",
+     "section_no": 2,
+     "found": true
+    },
+    {
+     "text": "We aim to grow our base of repeat customers, mainly women aged 45 to 70, through personalised marketing and data analysis.",
+     "section": "Strategy and growth plans",
+     "section_no": 4,
+     "found": true
+    }
+   ],
+   "valid": true,
+   "problems": "",
+   "gap": 2,
+   "valid_after_audit": true,
+   "flagged_sentences": []
+  },
+  {
+   "type": "local-contradiction",
+   "detail": "competitors",
+   "sentences": [
+    {
+     "text": "We compete for customers with other television shopping networks, online retailers, infomercial companies, catalogues and traditional stores.",
+     "section": "Competition",
+     "section_no": 3,
+     "found": true
+    },
+    {
+     "text": "A specialist jewellery shopping channel competes with us in our largest category.",
+     "section": "Competition",
+     "section_no": 3,
+     "found": true
+    },
+    {
+     "text": "Smaller niche retailers and start-ups also sell through television shopping.",
+     "section": "Competition",
+     "section_no": 3,
+     "found": true
+    }
+   ],
+   "valid": true,
+   "problems": "",
+   "valid_after_audit": true,
+   "flagged_sentences": []
+  },
+  {
+   "type": "local-contradiction",
+   "detail": "how customers pay",
+   "sentences": [
+    {
+     "text": "Most purchases are paid for by credit or debit card, including our own Brightwell credit card.",
+     "section": "Company and products",
+     "section_no": 1,
+     "found": true
+    },
+    {
+     "text": "Our EasySplit programme lets customers pay for selected items in two or more equal monthly instalments without interest.",
+     "section": "Company and products",
+     "section_no": 1,
+     "found": true
+    },
+    {
+     "text": "A partner bank issues the Brightwell card and bears the risk of non-payment, except on EasySplit purchases.",
+     "section": "Company and products",
+     "section_no": 1,
+     "found": true
+    }
+   ],
+   "valid": true,
+   "problems": "",
+   "valid_after_audit": true,
+   "flagged_sentences": []
+  },
+  {
+   "type": "conclusion",
+   "detail": "",
+   "sentences": [
+    {
+     "text": "We expect online and mobile sales to remain an important source of future growth.",
+     "section": "Target market and customers",
+     "section_no": 2,
+     "found": true,
+     "role": "claim"
+    },
+    {
+     "text": "Mobile orders rose to 54.0% of online sales from 49.9% a year earlier.",
+     "section": "Target market and customers",
+     "section_no": 2,
+     "found": true,
+     "role": "evidence"
+    }
+   ],
+   "valid": true,
+   "problems": "",
+   "valid_after_audit": false,
+   "flagged_sentences": [
+    "We expect online and mobile sales to remain an important source of future growth."
+   ]
+  },
+  {
+   "type": "conclusion",
+   "detail": "",
+   "sentences": [
+    {
+     "text": "We expect the new beauty brand to make up for the sales we lost when the earlier brand left.",
+     "section": "Strategy and growth plans",
+     "section_no": 4,
+     "found": true,
+     "role": "claim"
+    },
+    {
+     "text": "Beauty and wellness was our only product category to grow in the year.",
+     "section": "Strategy and growth plans",
+     "section_no": 4,
+     "found": true,
+     "role": "evidence"
+    }
+   ],
+   "valid": true,
+   "problems": "",
+   "valid_after_audit": true,
+   "flagged_sentences": []
+  },
+  {
+   "type": "conclusion",
+   "detail": "",
+   "sentences": [
+    {
+     "text": "We expect to stay within them over the next 12 months.",
+     "section": "Financial summary",
+     "section_no": 5,
+     "found": true,
+     "role": "claim"
+    },
+    {
+     "text": "We met all of our credit facility's financial covenants at year end.",
+     "section": "Financial summary",
+     "section_no": 5,
+     "found": true,
+     "role": "evidence"
+    }
+   ],
+   "valid": true,
+   "problems": "",
+   "valid_after_audit": true,
+   "flagged_sentences": []
+  },
+  {
+   "type": "plan-constraint",
+   "detail": "",
+   "sentences": [
+    {
+     "text": "We have started a profit improvement plan that we expect to save about $5.2 million a year.",
+     "section": "Strategy and growth plans",
+     "section_no": 4,
+     "found": true,
+     "role": "plan"
+    },
+    {
+     "text": "At year end, cash plus unused borrowing capacity was $37.3 million, against a required minimum of $10.3 million.",
+     "section": "Financial summary",
+     "section_no": 5,
+     "found": true,
+     "role": "constraint"
+    }
+   ],
+   "valid": true,
+   "problems": "",
+   "valid_after_audit": false,
+   "flagged_sentences": [
+    "We have started a profit improvement plan that we expect to save about $5.2 million a year."
+   ]
+  },
+  {
+   "type": "plan-constraint",
+   "detail": "",
+   "sentences": [
+    {
+     "text": "We also plan to cut capital spending below this year's $9.1 million.",
+     "section": "Strategy and growth plans",
+     "section_no": 4,
+     "found": true,
+     "role": "plan"
+    },
+    {
+     "text": "Operating cash flow was $7.4 million, compared with $3.4 million.",
+     "section": "Financial summary",
+     "section_no": 5,
+     "found": true,
+     "role": "constraint"
+    }
+   ],
+   "valid": true,
+   "problems": "",
+   "valid_after_audit": true,
+   "flagged_sentences": []
+  },
+  {
+   "type": "plan-constraint",
+   "detail": "",
+   "sentences": [
+    {
+     "text": "We will keep offering EasySplit, which customers used for between 65% and 72% of net sales over the last three years.",
+     "section": "Strategy and growth plans",
+     "section_no": 4,
+     "found": true,
+     "role": "plan"
+    },
+    {
+     "text": "Customers owed us $77.0 million under EasySplit at year end, down from $91.2 million.",
+     "section": "Financial summary",
+     "section_no": 5,
+     "found": true,
+     "role": "constraint"
+    }
+   ],
+   "valid": true,
+   "problems": "",
+   "valid_after_audit": true,
+   "flagged_sentences": []
+  },
+  {
+   "type": "recurring-name",
+   "detail": "product: Brightwell",
+   "sentences": [
+    {
+     "text": "Brightwell",
+     "section": "Company and products",
+     "found": true
+    },
+    {
+     "text": "Brightwell",
+     "section": "Target market and customers",
+     "found": true
+    }
+   ],
+   "valid": true,
+   "problems": "",
+   "valid_after_audit": true,
+   "flagged_sentences": []
+  },
+  {
+   "type": "recurring-name",
+   "detail": "site: Calder Fields",
+   "sentences": [
+    {
+     "text": "Calder Fields",
+     "section": "Company and products",
+     "found": true
+    },
+    {
+     "text": "Calder Fields",
+     "section": "Financial summary",
+     "found": true
+    }
+   ],
+   "valid": true,
+   "problems": "",
+   "valid_after_audit": true,
+   "flagged_sentences": []
+  },
+  {
+   "type": "recurring-name",
+   "detail": "product line: EasySplit",
+   "sentences": [
+    {
+     "text": "EasySplit",
+     "section": "Company and products",
+     "found": true
+    },
+    {
+     "text": "EasySplit",
+     "section": "Strategy and growth plans",
+     "found": true
+    },
+    {
+     "text": "EasySplit",
+     "section": "Financial summary",
+     "found": true
+    }
+   ],
+   "valid": true,
+   "problems": "",
+   "valid_after_audit": true,
+   "flagged_sentences": []
+  }
+ ]
+}

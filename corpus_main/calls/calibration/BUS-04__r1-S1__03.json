@@ -1,0 +1,25 @@
+{
+ "doc": "BUS-04",
+ "variant": "r1-S1",
+ "k": 3,
+ "model": "gemma-4-31b-it",
+ "temperature": 0.7,
+ "n_messages_sent": 1,
+ "prompt_sha": "02dd8e353db918c4",
+ "timestamp": "2026-11-16T12:22:22",
+ "status": 200,
+ "content": "```json\n{\n  \"score\": 8,\n  \"strengths\": [\n    \"Provides a detailed and transparent breakdown of revenue streams by product and service\",\n    \"Clear articulation of the value proposition and how lead quality is measured\",\n    \"Honest assessment of competitive disadvantages regarding brand recognition and resources\",\n    \"Comprehensive financial summary including gross margin, net loss, and cash runway\"\n  ],\n  \"weaknesses\": [\n    {\n      \"weakness\": \"High customer attrition rate due to unstable contract terms\",\n      \"evidence\": \"customer churn remains high due to short contract commitments.\"\n    },\n    {\n      \"weakness\": \"Negative revenue growth trend\",\n      \"evidence\": \"Total revenue fell by about 9% to $118 million, from $130 million the year before.\"\n    },\n    {\n      \"weakness\": \"Ongoing lack of profitability\",\n      \"evidence\": \"Our net loss narrowed to $15.5 million, from $39 million the year before\"\n    },\n    {\n      \"weakness\": \"Pricing vulnerability caused by the flexibility of the advertising program\",\n      \"evidence\": \"Advertisers can reallocate their spend quickly across different campaign types, which puts pressure on our pricing during downturns.\"\n    },\n    {\n      \"weakness\": \"Significant decline in available cash reserves\",\n      \"evidence\": \"our cash fell to $6.0 million from $13.9 million.\"\n    }\n  ]\n}\n```",
+ "finish_reason": "stop",
+ "usage": {
+  "completion_tokens": 330,
+  "prompt_tokens": 1192,
+  "total_tokens": 2502
+ },
+ "reported_model": "gemma-4-31b-it",
+ "attempts": [
+  503,
+  503,
+  503,
+  200
+ ]
+}

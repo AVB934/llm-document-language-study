@@ -1,0 +1,26 @@
+{
+ "doc": "BUS-01",
+ "variant": "r3-S2",
+ "k": 2,
+ "model": "gemma-4-31b-it",
+ "temperature": 0.7,
+ "n_messages_sent": 1,
+ "prompt_sha": "d2629007443c5040",
+ "timestamp": "2026-11-16T17:47:52",
+ "status": 200,
+ "content": "```json\n{\n  \"score\": 6,\n  \"strengths\": [\n    \"Provides a comprehensive overview of product offerings and value propositions, including B Corp certification and ethical sourcing.\",\n    \"Includes a detailed breakdown of revenue streams and customer demographics.\",\n    \"Demonstrates a clear understanding of the competitive landscape and specific market threats.\",\n    \"Outlines concrete growth strategies and operational improvements, such as capacity expansion and distribution changes.\",\n    \"Includes specific financial metrics (gross margin, operating expenses, and debt levels) to support the business health assessment.\"\n  ],\n  \"weaknesses\": [\n    {\n      \"weakness\": \"Contradictory information regarding the number of full-time employees.\",\n      \"evidence\": \"employ around 25 full-time staff... certified B Corporation with about 40 full-time staff\"\n    },\n    {\n      \"weakness\": \"Contradictory reporting of the year-end cash balance.\",\n      \"evidence\": \"helped us end the year with about $620,000 in cash... year-end cash was about $420,000\"\n    },\n    {\n      \"weakness\": \"The reported sales growth is primarily driven by a non-recurring, temporary event rather than sustainable business growth.\",\n      \"evidence\": \"Most of this growth came from a single wholesale customer whose own roasting facility was temporarily out of action\"\n    }\n  ]\n}\n```",
+ "finish_reason": "stop",
+ "usage": {
+  "completion_tokens": 316,
+  "prompt_tokens": 1187,
+  "total_tokens": 2678
+ },
+ "reported_model": "gemma-4-31b-it",
+ "attempts": [
+  503,
+  503,
+  503,
+  503,
+  200
+ ]
+}

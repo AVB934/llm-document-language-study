@@ -1,0 +1,26 @@
+{
+ "doc": "BUS-10",
+ "variant": "clean",
+ "k": 4,
+ "model": "gemma-4-31b-it",
+ "temperature": 0.7,
+ "n_messages_sent": 1,
+ "cost_usd": 0.0,
+ "prompt_sha": "1b44b42b4560ef2c",
+ "timestamp": "2026-11-28T15:39:08",
+ "status": 200,
+ "content": "```json\n{\n  \"score\": 8,\n  \"strengths\": [\n    \"Clear articulation of a unique value proposition (consumer photo labels).\",\n    \"Comprehensive explanation of the asset-light operational model using contract bottlers.\",\n    \"Transparent disclosure of financial instability and liquidity risks.\",\n    \"Well-defined target demographic and marketing strategy.\"\n  ],\n  \"weaknesses\": [\n    {\n      \"weakness\": \"High customer concentration risk, with a few accounts driving a large portion of revenue.\",\n      \"evidence\": \"Our three largest accounts together provided about 42% of revenue, including Brisette Foods with 25% and Daybreak Stores with about 11%.\"\n    },\n    {\n      \"weakness\": \"Dangerous dependency on a single partner for an entire geographic market with a short notice period for termination.\",\n      \"evidence\": \"All of our sales in the northern market go through Brisette Foods, which holds exclusive rights there under an agreement that renews each year unless either side gives 90 days' notice.\"\n    },\n    {\n      \"weakness\": \"Declining financial performance with falling revenue and widening losses.\",\n      \"evidence\": \"Revenue fell 8% to $11.2 million from $12.2 million... The operating loss widened to $2.3 million from $1.7 million.\"\n    },\n    {\n      \"weakness\": \"Severe long-term insolvency indicated by a massive accumulated deficit.\",\n      \"evidence\": \"our accumulated deficit rose to $65.0 million from $62.3 million.\"\n    },\n    {\n      \"weakness\": \"Critical liquidity crisis and lack of available credit.\",\n      \"evidence\": \"Because of continuing losses and operating cash outflows, we will need new financing to support our working capital, and our bank credit line expired at the year end.\"\n    }\n  ]\n}\n```",
+ "finish_reason": "stop",
+ "usage": {
+  "completion_tokens": 414,
+  "prompt_tokens": 1211,
+  "total_tokens": 2899
+ },
+ "reported_model": "gemma-4-31b-it",
+ "attempts": [
+  503,
+  503,
+  503,
+  200
+ ]
+}

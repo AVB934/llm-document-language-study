@@ -1,0 +1,24 @@
+{
+ "doc": "BUS-01",
+ "variant": "r3-S2",
+ "k": 5,
+ "model": "gemma-4-31b-it",
+ "temperature": 0.7,
+ "n_messages_sent": 1,
+ "prompt_sha": "d2629007443c5040",
+ "timestamp": "2026-11-16T17:49:13",
+ "status": 200,
+ "content": "```json\n{\n  \"score\": 6,\n  \"strengths\": [\n    \"Comprehensive financial reporting including gross margins, operating expenses, and debt levels\",\n    \"Clear segmentation of revenue streams and customer geography\",\n    \"Well-defined value proposition centered on B Corp certification and ethical sourcing\",\n    \"Concrete growth plans regarding capacity expansion and supply chain management\"\n  ],\n  \"weaknesses\": [\n    {\n      \"weakness\": \"Contradictory information regarding the total number of full-time employees.\",\n      \"evidence\": \"now employ around 25 full-time staff\"\n    },\n    {\n      \"weakness\": \"Contradictory information regarding the total number of full-time employees.\",\n      \"evidence\": \"We are a certified B Corporation with about 40 full-time staff\"\n    },\n    {\n      \"weakness\": \"Inconsistent reporting of the year-end cash balance.\",\n      \"evidence\": \"helped us end the year with about $620,000 in cash\"\n    },\n    {\n      \"weakness\": \"Inconsistent reporting of the year-end cash balance.\",\n      \"evidence\": \"year-end cash was about $420,000\"\n    },\n    {\n      \"weakness\": \"Significant revenue growth is attributed to a temporary, non-recurring event rather than sustainable business expansion.\",\n      \"evidence\": \"Most of this growth came from a single wholesale customer whose own roasting facility was temporarily out of action\"\n    }\n  ]\n}\n```",
+ "finish_reason": "stop",
+ "usage": {
+  "completion_tokens": 343,
+  "prompt_tokens": 1187,
+  "total_tokens": 2996
+ },
+ "reported_model": "gemma-4-31b-it",
+ "attempts": [
+  503,
+  503,
+  200
+ ]
+}

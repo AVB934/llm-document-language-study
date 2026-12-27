@@ -1,0 +1,24 @@
+{
+ "doc": "BUS-03",
+ "variant": "r2-S1",
+ "k": 1,
+ "model": "gemma-4-31b-it",
+ "temperature": 0.7,
+ "n_messages_sent": 1,
+ "prompt_sha": "27a5f3e056d0bec8",
+ "timestamp": "2026-11-16T14:47:00",
+ "status": 200,
+ "content": "```json\n{\n  \"score\": 5,\n  \"strengths\": [\n    \"Clear technical value proposition regarding energy efficiency and component reduction\",\n    \"Strong intellectual property portfolio with 50 issued patents\",\n    \"Prudent manufacturing strategy using a fabless/licensing model to minimize execution risk\",\n    \"Well-defined target market and identification of global growth drivers\"\n  ],\n  \"weaknesses\": [\n    {\n      \"weakness\": \"Highly unrealistic distribution strategy; semiconductor components are not sold directly to end-consumers like vehicle owners.\",\n      \"evidence\": \"Our customers will be end users such as utilities and vehicle owners, who will buy our switches directly from us.\"\n    },\n    {\n      \"weakness\": \"Critical financial instability with annual cash outflows exceeding total cash on hand.\",\n      \"evidence\": \"We ended the year with $3.1 million in cash and no debt... operational cash outflows totaled $3.2 million.\"\n    },\n    {\n      \"weakness\": \"Complete absence of revenue from the company's core current operations.\",\n      \"evidence\": \"We do not yet earn any revenue from our continuing business.\"\n    }\n  ]\n}\n```",
+ "finish_reason": "stop",
+ "usage": {
+  "completion_tokens": 261,
+  "prompt_tokens": 1142,
+  "total_tokens": 2457
+ },
+ "reported_model": "gemma-4-31b-it",
+ "attempts": [
+  503,
+  503,
+  200
+ ]
+}

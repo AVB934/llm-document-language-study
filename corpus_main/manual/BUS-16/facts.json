@@ -1,0 +1,188 @@
+{
+ "company": "Kelvane Connect: IoT connectivity hardware, device management software and the Sentrix monitoring service",
+ "business_model": "b2b",
+ "products": [
+  "cellular routers and gateways",
+  "embedded radio and wireless modules",
+  "FleetLink device management platform",
+  "Sentrix wireless temperature and task monitoring (new platform launched)"
+ ],
+ "customers": [
+  "equipment makers, large enterprises, government bodies (hardware)",
+  "about 65,000 Sentrix customer sites (food service, retail, pharmacies, transport, education)",
+  "Corbel Networks: fictitious name for the 'significant customer' whose terminal server purchases fell (unnamed in the filing)"
+ ],
+ "channels": [
+  "distributors, integrators and resellers 46% of revenue (51% prior year)",
+  "own sales team 54% (49%), incl. all Sentrix"
+ ],
+ "locations": [
+  "Hollins Ford: fictitious name for the head office location; headquarters building sold during the year",
+  "contract manufacturers abroad"
+ ],
+ "ownership": "independent listed company (not stated in the text)",
+ "competitors": [
+  "no full-range competitor; many on single products; focused rivals can outspend; smaller monitoring firms (no names in the filing)"
+ ],
+ "market_position": "broad range; older hardware in mature phase",
+ "strategy_items": [
+  "hardware for modest growth, Sentrix for fast growth",
+  "keep channel mix",
+  "Sentrix focus markets",
+  "pay about $5.6 million of acquisition payments",
+  "grow Sentrix sites through customers and acquisitions",
+  "agreed acquisition of a network management products maker"
+ ],
+ "constraints": [
+  "operating cash flow up $32.7 million",
+  "about 560 employees"
+ ],
+ "key_figures": [
+  {
+   "name": "revenue",
+   "value": 261.8,
+   "unit": "$m"
+  },
+  {
+   "name": "revenue prior year",
+   "value": 233.8,
+   "unit": "$m",
+   "note": "DERIVED: filing 254.2 / 1.12 = 227.0, moved by 3%"
+  },
+  {
+   "name": "revenue change",
+   "value": 12.0,
+   "unit": "%"
+  },
+  {
+   "name": "gross profit",
+   "value": 122.6,
+   "unit": "$m"
+  },
+  {
+   "name": "gross profit prior year",
+   "value": 112.3,
+   "unit": "$m",
+   "note": "DERIVED: filing 119.0 / 1.092 = 109.0, moved by 3%"
+  },
+  {
+   "name": "gross margin",
+   "value": 46.8,
+   "unit": "%"
+  },
+  {
+   "name": "gross margin prior year",
+   "value": 48.0,
+   "unit": "%"
+  },
+  {
+   "name": "operating expenses",
+   "value": 112.2,
+   "unit": "$m",
+   "note": "DERIVED: gross profit minus operating income (filing 119.0 - 10.1 = 108.9)"
+  },
+  {
+   "name": "operating expenses prior year",
+   "value": 109.4,
+   "unit": "$m",
+   "note": "DERIVED: filing 108.9 - 2.7 stated increase = 106.2"
+  },
+  {
+   "name": "operating income",
+   "value": 10.4,
+   "unit": "$m"
+  },
+  {
+   "name": "operating income prior year",
+   "value": 2.9,
+   "unit": "$m",
+   "note": "DERIVED: filing 10.1 / 3.62 (stated +262.0%) = 2.8"
+  },
+  {
+   "name": "gain on headquarters sale",
+   "value": 4.5,
+   "unit": "$m"
+  },
+  {
+   "name": "net income",
+   "value": 10.3,
+   "unit": "$m"
+  },
+  {
+   "name": "net income prior year",
+   "value": 1.6,
+   "unit": "$m"
+  },
+  {
+   "name": "operating cash flow increase",
+   "value": 32.7,
+   "unit": "$m"
+  },
+  {
+   "name": "channel mix",
+   "value": "46 / 54 (prior 51 / 49)",
+   "unit": "%"
+  },
+  {
+   "name": "foreign revenue",
+   "value": 72.3,
+   "unit": "$m"
+  },
+  {
+   "name": "foreign share",
+   "value": 28,
+   "unit": "%",
+   "note": "DERIVED: 72.3 / 261.8"
+  },
+  {
+   "name": "acquisition payments due",
+   "value": 5.6,
+   "unit": "$m"
+  },
+  {
+   "name": "Sentrix sites",
+   "value": 65000,
+   "unit": "sites"
+  },
+  {
+   "name": "Sentrix revenue growth",
+   "value": 53,
+   "unit": "%"
+  },
+  {
+   "name": "employees",
+   "value": 560,
+   "unit": "people"
+  },
+  {
+   "name": "acquired router revenue",
+   "value": 5.6,
+   "unit": "$m"
+  },
+  {
+   "name": "other income increase",
+   "value": 0.6,
+   "unit": "$m"
+  },
+  {
+   "name": "effective tax rate",
+   "value": "10.7 (49.8 prior)",
+   "unit": "%"
+  }
+ ],
+ "names": [
+  {
+   "name": "Sentrix",
+   "kind": "product"
+  },
+  {
+   "name": "Hollins Ford",
+   "kind": "site"
+  },
+  {
+   "name": "Corbel Networks",
+   "kind": "customer"
+  }
+ ],
+ "source_changes": "figures moved by about 3% from the filing and kept consistent; all names and places are fictitious; the filing's text gives no year-end cash or operating cash flow level, so none is stated"
+}

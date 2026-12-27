@@ -1,0 +1,178 @@
+{
+ "relations": [
+  {
+   "inputs": {
+    "rev19": 32.2,
+    "rev18": 29.2,
+    "chg": 10
+   },
+   "relation": "(rev19 - rev18) / rev18 * 100 == chg",
+   "tolerance": 0.6,
+   "sentences": [
+    "Revenue rose 10% to $32.2 million from $29.2 million."
+   ]
+  },
+  {
+   "inputs": {
+    "hc19": 29.7,
+    "hc18": 26.9,
+    "hchg": 10
+   },
+   "relation": "(hc19 - hc18) / hc18 * 100 == hchg",
+   "tolerance": 0.6,
+   "sentences": [
+    "Home care revenue rose 10% to $29.7 million from $26.9 million, as we had more sales staff and each produced more referrals."
+   ]
+  },
+  {
+   "inputs": {
+    "hc19": 29.7,
+    "rev19": 32.2,
+    "home": 92
+   },
+   "relation": "hc19 / rev19 * 100 == home",
+   "tolerance": 0.6,
+   "sentences": [
+    "Home care revenue rose 10% to $29.7 million from $26.9 million, as we had more sales staff and each produced more referrals.",
+    "Revenue rose 10% to $32.2 million from $29.2 million.",
+    "In the year, home care made up 92% of our revenue, sales to hospitals and other institutions 5% and international sales 3%."
+   ]
+  },
+  {
+   "inputs": {
+    "home": 92,
+    "inst": 5,
+    "intl": 3,
+    "total": 100
+   },
+   "relation": "home + inst + intl == total",
+   "tolerance": 1,
+   "sentences": [
+    "In the year, home care made up 92% of our revenue, sales to hospitals and other institutions 5% and international sales 3%."
+   ]
+  },
+  {
+   "inputs": {
+    "gp19": 24.5,
+    "rev19": 32.2,
+    "gm19": 76.1
+   },
+   "relation": "gp19 / rev19 * 100 == gm19",
+   "tolerance": 0.06,
+   "sentences": [
+    "Gross profit was $24.5 million, a gross margin of 76.1% of revenue, compared with $22.4 million and 76.7% a year earlier.",
+    "Revenue rose 10% to $32.2 million from $29.2 million."
+   ]
+  },
+  {
+   "inputs": {
+    "gp18": 22.4,
+    "rev18": 29.2,
+    "gm18": 76.7
+   },
+   "relation": "gp18 / rev18 * 100 == gm18",
+   "tolerance": 0.06,
+   "sentences": [
+    "Gross profit was $24.5 million, a gross margin of 76.1% of revenue, compared with $22.4 million and 76.7% a year earlier.",
+    "Revenue rose 10% to $32.2 million from $29.2 million."
+   ]
+  },
+  {
+   "inputs": {
+    "opex19": 21.7,
+    "opex18": 19.7,
+    "ochg": 10
+   },
+   "relation": "(opex19 - opex18) / opex18 * 100 == ochg",
+   "tolerance": 0.6,
+   "sentences": [
+    "Operating expenses, including research and development, rose 10% to $21.7 million from $19.7 million, mainly because of more sales and administrative staff."
+   ]
+  },
+  {
+   "inputs": {
+    "gp19": 24.5,
+    "opex19": 21.7,
+    "oi19": 2.8
+   },
+   "relation": "gp19 - opex19 == oi19",
+   "tolerance": 0.06,
+   "sentences": [
+    "Gross profit was $24.5 million, a gross margin of 76.1% of revenue, compared with $22.4 million and 76.7% a year earlier.",
+    "Operating expenses, including research and development, rose 10% to $21.7 million from $19.7 million, mainly because of more sales and administrative staff.",
+    "Operating income was $2.8 million, compared with $2.7 million a year earlier, and net income was $2.0 million, compared with $1.9 million."
+   ]
+  },
+  {
+   "inputs": {
+    "gp18": 22.4,
+    "opex18": 19.7,
+    "oi18": 2.7
+   },
+   "relation": "gp18 - opex18 == oi18",
+   "tolerance": 0.06,
+   "sentences": [
+    "Gross profit was $24.5 million, a gross margin of 76.1% of revenue, compared with $22.4 million and 76.7% a year earlier.",
+    "Operating expenses, including research and development, rose 10% to $21.7 million from $19.7 million, mainly because of more sales and administrative staff.",
+    "Operating income was $2.8 million, compared with $2.7 million a year earlier, and net income was $2.0 million, compared with $1.9 million."
+   ]
+  },
+  {
+   "inputs": {
+    "rd19": 0.6,
+    "rev19": 32.2,
+    "rdp": 1.9
+   },
+   "relation": "rd19 / rev19 * 100 == rdp",
+   "tolerance": 0.06,
+   "sentences": [
+    "Research and development spending rose to $0.6 million, about 1.9% of revenue, from $0.26 million.",
+    "Revenue rose 10% to $32.2 million from $29.2 million."
+   ]
+  }
+ ],
+ "real_issues": [
+  {
+   "sentence": "Actual payments can be well below the allowed amount because of co-payments, deductibles and coverage limits.",
+   "description": "Revenue depends on insurers, and actual payments can fall well short of the allowed amount."
+  },
+  {
+   "sentence": "Both Calloway Medical and Brenner Health have much greater financial resources than we do.",
+   "description": "The two main rivals belong to much larger groups with far greater resources."
+  },
+  {
+   "sentence": "The margin was slightly lower because our selling prices to hospitals fell.",
+   "description": "Gross margin slipped because hospital selling prices fell."
+  }
+ ],
+ "removed_identifiers": [
+  "Electromed",
+  "SmartVest",
+  "SmartVest Connect",
+  "SmartVest Wrap",
+  "SV2100",
+  "New Prague",
+  "Minnesota",
+  "Hill-Rom",
+  "Advanced Respiratory",
+  "American Biosystems",
+  "RespirTech",
+  "inCourage",
+  "Philips",
+  "Phillips",
+  "AffloVest",
+  "International Biophysics",
+  "Monarch",
+  "Aerobika",
+  "Monaghan",
+  "MedPulse",
+  "Medicare",
+  "Medicaid",
+  "NYSE",
+  "ELMD",
+  "Cystic Fibrosis Foundation",
+  "Soft Start",
+  "Bluetooth",
+  "Wrap"
+ ]
+}

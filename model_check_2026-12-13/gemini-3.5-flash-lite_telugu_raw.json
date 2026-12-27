@@ -1,0 +1,31 @@
+{
+ "candidates": [
+  {
+   "content": {
+    "parts": [
+     {
+      "text": "**English Translation:**\n\"This company achieved a 12% growth last year. Revenue increased, but profit decreased.\"\n\n**List of Numbers in the Text:**\n* 12",
+      "thoughtSignature": "EqQBCqEBAVjVB3v26UVrNvWc09hg1VDFUGHCsjn1e1fHAVzeOnHK7IpGFzMACa4OQMNB2GU5uQue2g8dFsx6HoXFHvR49Bi6A92ZZve5GVvUKpMyjfBw3GJrBCtMHbdhON64e5rBCEpVKGeWIdx8QYSuhCy6KAZvVnPs/5p0xeUSXJl8RPiDNqOf+myTsBM4yyN/YbLBXK+67Oq+14QtgecouYVTUXM="
+     }
+    ],
+    "role": "model"
+   },
+   "finishReason": "STOP",
+   "index": 0
+  }
+ ],
+ "usageMetadata": {
+  "promptTokenCount": 53,
+  "candidatesTokenCount": 39,
+  "totalTokenCount": 92,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 53
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "modelVersion": "gemini-3.5-flash-lite",
+ "responseId": "7OEea4rBOpfKkdUPn8Hm4Ao"
+}

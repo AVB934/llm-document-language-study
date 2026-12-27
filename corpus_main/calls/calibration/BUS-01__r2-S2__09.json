@@ -1,0 +1,23 @@
+{
+ "doc": "BUS-01",
+ "variant": "r2-S2",
+ "k": 9,
+ "model": "gemma-4-31b-it",
+ "temperature": 0.7,
+ "n_messages_sent": 1,
+ "prompt_sha": "c619ff234357c116",
+ "timestamp": "2026-11-16T14:15:23",
+ "status": 200,
+ "content": "```json\n{\n  \"score\": 8,\n  \"strengths\": [\n    \"Comprehensive coverage of business operations, market positioning, and financial health.\",\n    \"Low customer concentration risk, with no single account exceeding 15% of sales.\",\n    \"Strong alignment between company values (B Corp certification) and target market preferences.\",\n    \"Detailed financial transparency, including gross margins, operating expenses, and debt repayment status.\"\n  ],\n  \"weaknesses\": [\n    {\n      \"weakness\": \"Recent revenue growth is largely unsustainable as it was driven by a one-time temporary contract.\",\n      \"evidence\": \"Most of this growth came from a single wholesale customer whose own roasting facility was temporarily out of action; we roasted their coffee for them until it reopened.\"\n    },\n    {\n      \"weakness\": \"Growth plans lack specific, quantifiable targets or timelines.\",\n      \"evidence\": \"we plan to keep adding wholesale accounts outside our home region\"\n    },\n    {\n      \"weakness\": \"The company faces a significant resource disadvantage compared to larger, private equity-backed competitors.\",\n      \"evidence\": \"Many competitors have far greater financial and marketing resources than we do.\"\n    }\n  ]\n}\n```",
+ "finish_reason": "stop",
+ "usage": {
+  "completion_tokens": 266,
+  "prompt_tokens": 1190,
+  "total_tokens": 2464
+ },
+ "reported_model": "gemma-4-31b-it",
+ "attempts": [
+  503,
+  200
+ ]
+}

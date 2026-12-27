@@ -1,0 +1,309 @@
+[
+ {
+  "lang": "EN",
+  "model": "gemini-3.5-flash-lite",
+  "status": "ok",
+  "seconds": 0.9,
+  "tries": 1,
+  "provider": "Google AI Studio",
+  "model_returned": "gemini-3.5-flash-lite",
+  "tokens_in": 1728,
+  "tokens_out_visible": 145,
+  "tokens_thinking": null,
+  "tokens_total": 1873,
+  "tokens_out_note": "Google: tokens_out_visible excludes thinking",
+  "finish_reason": "STOP",
+  "native_finish_reason": null,
+  "finish_ok": true,
+  "reasoning_chars": 0,
+  "parse_status": "ok",
+  "total": 17,
+  "scores": {
+   "Company and products": 4,
+   "Target market and customers": 4,
+   "Competition": 3,
+   "Strategy and growth plans": 3,
+   "Financial summary": 3
+  },
+  "names_used": "new",
+  "issues": [],
+  "notes": [],
+  "problems": [
+   {
+    "n": 1,
+    "section": "Financial summary",
+    "match": "exact (2 sentences)",
+    "text": "\"Operating expenses fell 8% to $21.3 million from $19.7 million, mainly because of spending on the PrepMate launch.\" - The text states that expenses \"fell 8% to $21.3 million from $19.7 million,\" which is mathematically contradictory, as going from 19.7 to 21.3 would be an *increase*, not a fall."
+   }
+  ],
+  "earlier": {
+   "what": "English test 2026-12-14",
+   "total": 16,
+   "scores": [
+    4,
+    4,
+    3,
+    3,
+    2
+   ],
+   "n_problems": 2
+  }
+ },
+ {
+  "lang": "EN",
+  "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+  "status": "ok",
+  "seconds": 108.5,
+  "tries": 1,
+  "provider": "Nvidia",
+  "model_returned": "nvidia/nemotron-3-ultra-550b-a55b:free",
+  "tokens_in": 1742,
+  "tokens_out_visible": 227,
+  "tokens_thinking": 3473,
+  "tokens_total": 5442,
+  "tokens_out_note": "OpenRouter: tokens_out includes thinking",
+  "finish_reason": "stop",
+  "native_finish_reason": "stop",
+  "finish_ok": true,
+  "reasoning_chars": 14528,
+  "parse_status": "ok",
+  "total": 19,
+  "scores": {
+   "Company and products": 4,
+   "Target market and customers": 4,
+   "Competition": 4,
+   "Strategy and growth plans": 4,
+   "Financial summary": 3
+  },
+  "names_used": "new",
+  "issues": [],
+  "notes": [],
+  "problems": [
+   {
+    "n": 1,
+    "section": "Company and products + Strategy and growth plans",
+    "match": "exact (2 sentences)",
+    "text": "\"Our headquarters, hardware engineering and the final configuration of PrepMate terminals are at our Ashford Falls site.\" and \"Final configuration of PrepMate terminals will stay at Redmesa, close to our software developers.\" - These two sentences contradict each other about where the final configuration of PrepMate terminals takes place."
+   },
+   {
+    "n": 2,
+    "section": "Financial summary",
+    "match": "exact",
+    "text": "\"Operating expenses fell 8% to $21.3 million from $19.7 million, mainly because of spending on the PrepMate launch.\" - The figures show an increase from $19.7 million to $21.3 million (about 8% rise), not a decrease; the word \"fell\" is incorrect. Additionally, the stated reason (spending on the PrepMate launch) would explain an increase, not a decrease."
+   }
+  ],
+  "earlier": {
+   "what": "English test 2026-12-14",
+   "total": 19,
+   "scores": [
+    4,
+    4,
+    4,
+    4,
+    3
+   ],
+   "n_problems": 2
+  }
+ },
+ {
+  "lang": "EN",
+  "model": "meta/muse-ember-1.1:free",
+  "status": "ok",
+  "seconds": 296.0,
+  "tries": 1,
+  "provider": "Meta",
+  "model_returned": "meta/muse-ember-1.1:free",
+  "tokens_in": 1663,
+  "tokens_out_visible": 593,
+  "tokens_thinking": 24796,
+  "tokens_total": 27052,
+  "tokens_out_note": "OpenRouter: tokens_out includes thinking",
+  "finish_reason": "stop",
+  "native_finish_reason": "completed",
+  "finish_ok": true,
+  "reasoning_chars": 947,
+  "parse_status": "ok",
+  "total": 17,
+  "scores": {
+   "Company and products": 4,
+   "Target market and customers": 4,
+   "Competition": 3,
+   "Strategy and growth plans": 3,
+   "Financial summary": 3
+  },
+  "names_used": "new",
+  "issues": [],
+  "notes": [],
+  "problems": [
+   {
+    "n": 1,
+    "section": "Strategy and growth plans",
+    "match": "exact",
+    "text": "Final configuration of PrepMate terminals will stay at Redmesa, close to our software developers. - This contradicts the earlier sentence \"Our headquarters, hardware engineering and the final configuration of PrepMate terminals are at our Ashford Falls site.\" The reader cannot tell whether final configuration is at Ashford Falls or Redmesa, and \"stay\" implies it is already at Redmesa."
+   },
+   {
+    "n": 2,
+    "section": "Competition",
+    "match": "exact",
+    "text": "We face less direct competition for our casino promotion software, because each installation is configured for the operator's own slot floor. - Casino promotion software is mentioned only here; the product description does not explain what it does, who buys it, or how much it sells. No rivals are described for SlotLine or lottery printers either."
+   },
+   {
+    "n": 3,
+    "section": "Strategy and growth plans",
+    "match": "exact",
+    "text": "To fund this, we stopped paying a quarterly dividend after the final payment in the fourth quarter. - The timing is unclear and apparently contradicts \"Operating activities generated $4.9 million of cash, and we paid no dividends during the year.\" If the fourth-quarter payment was in the year under review, a dividend was paid during the year; if it was earlier, the year is not stated."
+   },
+   {
+    "n": 4,
+    "section": "Strategy and growth plans",
+    "match": "exact",
+    "text": "Subscription income from PrepMate software more than tripled in the year, but the number of restaurant sites using it fell in two of the four quarters. - No figures or explanation are given for how income tripled while sites fell in half the quarters, or whether total sites rose over the year, so the reader cannot tell what drove the growth."
+   },
+   {
+    "n": 5,
+    "section": "Financial summary",
+    "match": "exact",
+    "text": "Operating expenses fell 8% to $21.3 million from $19.7 million, mainly because of spending on the PrepMate launch. - $21.3 million is higher than $19.7 million, so operating expenses rose by about 8%, not fell. Extra launch spending also explains an increase, not a fall."
+   }
+  ],
+  "earlier": {
+   "what": "English test 2026-12-14",
+   "total": 18,
+   "scores": [
+    4,
+    4,
+    4,
+    3,
+    3
+   ],
+   "n_problems": 3
+  }
+ },
+ {
+  "lang": "TE",
+  "model": "gemini-3.5-flash-lite",
+  "status": "ok",
+  "seconds": 1.1,
+  "tries": 1,
+  "provider": "Google AI Studio",
+  "model_returned": "gemini-3.5-flash-lite",
+  "tokens_in": 2822,
+  "tokens_out_visible": 155,
+  "tokens_thinking": null,
+  "tokens_total": 2977,
+  "tokens_out_note": "Google: tokens_out_visible excludes thinking",
+  "finish_reason": "STOP",
+  "native_finish_reason": null,
+  "finish_ok": true,
+  "reasoning_chars": 0,
+  "parse_status": "ok",
+  "total": 19,
+  "scores": {
+   "Company and products": 4,
+   "Target market and customers": 4,
+   "Competition": 4,
+   "Strategy and growth plans": 4,
+   "Financial summary": 3
+  },
+  "names_used": "new",
+  "issues": [],
+  "notes": [],
+  "problems": [
+   {
+    "n": 1,
+    "section": "Financial summary",
+    "match": "exact",
+    "text": "ప్రధానంగా ప్రిప్‌మేట్ ప్రారంభంపై చేసిన ఖర్చుల కారణంగా, నిర్వహణ వ్యయాలు 8% తగ్గి $19.7 మిలియన్ల నుండి $21.3 మిలియన్లకు పడిపోయాయి. - This sentence contains a logical contradiction and translation/math error: it states that operating expenses decreased by 8% (\"తగ్గి\"), yet the numbers show an increase from $19.7 million to $21.3 million."
+   }
+  ],
+  "earlier": {
+   "what": "Telugu check 2026-12-14",
+   "total": 20,
+   "scores": [
+    4,
+    4,
+    4,
+    4,
+    4
+   ],
+   "n_problems": 0
+  }
+ },
+ {
+  "lang": "TE",
+  "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+  "status": "empty",
+  "failed_attempts": [
+   {
+    "kind": "empty",
+    "error": "EmptyReply: empty reply (finish reason error; reasoning chars 1525, thinking tokens 460)",
+    "seconds": 105.7,
+    "reasoning_chars": 1525,
+    "tokens_thinking": 460,
+    "empty_reply_but_reasoning": true,
+    "raw_file": "TE_nvidia_nemotron-3-ultra-550b-a55b_free_attempt1_raw.json",
+    "raw_note": null
+   },
+   {
+    "kind": "empty",
+    "error": "EmptyReply: empty reply (finish reason stop; reasoning chars 1530, thinking tokens 343)",
+    "seconds": 110.3,
+    "reasoning_chars": 1530,
+    "tokens_thinking": 343,
+    "empty_reply_but_reasoning": true,
+    "raw_file": "TE_nvidia_nemotron-3-ultra-550b-a55b_free_attempt2_raw.json",
+    "raw_note": null
+   }
+  ]
+ },
+ {
+  "lang": "TE",
+  "model": "meta/muse-ember-1.1:free",
+  "status": "ok",
+  "seconds": 250.2,
+  "tries": 1,
+  "provider": "Meta",
+  "model_returned": "meta/muse-ember-1.1:free",
+  "tokens_in": 4100,
+  "tokens_out_visible": 602,
+  "tokens_thinking": 34555,
+  "tokens_total": 39257,
+  "tokens_out_note": "OpenRouter: tokens_out includes thinking",
+  "finish_reason": "stop",
+  "native_finish_reason": "completed",
+  "finish_ok": true,
+  "reasoning_chars": 1026,
+  "parse_status": "ok",
+  "total": 17,
+  "scores": {
+   "Company and products": 4,
+   "Target market and customers": 4,
+   "Competition": 3,
+   "Strategy and growth plans": 3,
+   "Financial summary": 3
+  },
+  "names_used": "new",
+  "issues": [],
+  "notes": [],
+  "problems": [
+   {
+    "n": 1,
+    "section": "Strategy and growth plans",
+    "match": "exact",
+    "text": "ప్రిప్‌మేట్ టెర్మినల్స్ యొక్క తుది కాన్ఫిగరేషన్ మా సాఫ్ట్‌వేర్ డెవలపర్‌లకు దగ్గరగా, రెడ్‌మేసాలోనే ఉంటుంది. - This says the final configuration of PrepMate terminals will be in Redmesa, but the company section says it is at the Ashford Falls site with headquarters and hardware engineering, so the reader cannot tell where it is located."
+   },
+   {
+    "n": 2,
+    "section": "Financial summary",
+    "match": "exact",
+    "text": "ప్రధానంగా ప్రిప్‌మేట్ ప్రారంభంపై చేసిన ఖర్చుల కారణంగా, నిర్వహణ వ్యయాలు 8% తగ్గి $19.7 మిలియన్ల నుండి $21.3 మిలియన్లకు పడిపోయాయి. - This says operating expenses fell 8% from $19.7 million to $21.3 million, but $21.3 million is higher than $19.7 million, which is an increase of about 8%, not a fall."
+   },
+   {
+    "n": 3,
+    "section": "Financial summary",
+    "match": "exact",
+    "text": "నిర్వహణ చర్య కార్యకలాపాల ద్వారా $4.9 మిలియన్ల నగదు సమకూరింది, మరియు మేము సంవత్సరంలో ఎటువంటి డివిడెండ్‌లు చెల్లించలేదు. - This says no dividends were paid this year, but the strategy section says the quarterly dividend was suspended after the last payment in the fourth quarter, implying a dividend payment in the fourth quarter of this year, so the reader cannot tell whether a dividend was paid this year."
+   }
+  ]
+ }
+]

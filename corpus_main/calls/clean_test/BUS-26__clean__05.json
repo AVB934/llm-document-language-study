@@ -1,0 +1,25 @@
+{
+ "doc": "BUS-26",
+ "variant": "clean",
+ "k": 5,
+ "model": "gemma-4-31b-it",
+ "temperature": 0.7,
+ "n_messages_sent": 1,
+ "cost_usd": 0.0,
+ "prompt_sha": "90783f1bb54e6bfc",
+ "timestamp": "2026-11-28T19:35:16",
+ "status": 200,
+ "content": "```json\n{\n  \"score\": 8,\n  \"strengths\": [\n    \"Provides precise financial data, including revenue growth, gross margins, and net losses.\",\n    \"Includes specific operational KPIs such as student retention rates and cost per credit hour.\",\n    \"Clearly defines the target market and the specific demand drivers within the nursing sector.\",\n    \"Outlines a concrete growth strategy, including a specific partnership and staffing plan.\"\n  ],\n  \"weaknesses\": [\n    {\n      \"weakness\": \"The document uses vague temporal references instead of specific dates or fiscal years.\",\n      \"evidence\": \"Brennor University's national accreditation was renewed for five years during the year.\"\n    },\n    {\n      \"weakness\": \"The second university mentioned is never named, leaving a gap in the company's brand identity.\",\n      \"evidence\": \"runs two universities, Brennor University and a smaller second university\"\n    },\n    {\n      \"weakness\": \"Market trend data is provided without a specific date range.\",\n      \"evidence\": \"Total enrolments in Norland fell 4% over a recent four-year period\"\n    }\n  ]\n}\n```",
+ "finish_reason": "stop",
+ "usage": {
+  "completion_tokens": 257,
+  "prompt_tokens": 1258,
+  "total_tokens": 2883
+ },
+ "reported_model": "gemma-4-31b-it",
+ "attempts": [
+  503,
+  503,
+  200
+ ]
+}

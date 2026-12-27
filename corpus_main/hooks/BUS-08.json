@@ -1,0 +1,368 @@
+{
+ "doc_id": "BUS-08",
+ "writer": "claude-opus-5-5 (Claude Code research session)",
+ "saved_at": "2026-11-28T20:17:45",
+ "problems": [],
+ "below_minimum_after_audit": [],
+ "hooks": [
+  {
+   "type": "distant-conflict",
+   "detail": "SeaNode production location (Bramfield)",
+   "sentences": [
+    {
+     "text": "We make SeaNode recorders and most of our other seismic products at our Bramfield plant, which also houses most of our engineers.",
+     "section": "Company and products",
+     "section_no": 1,
+     "found": true
+    },
+    {
+     "text": "Production of new SeaNode stations for the rental fleet will continue at our Bramfield plant.",
+     "section": "Strategy and growth plans",
+     "section_no": 4,
+     "found": true
+    }
+   ],
+   "valid": true,
+   "problems": "",
+   "gap": 3,
+   "valid_after_audit": true,
+   "flagged_sentences": []
+  },
+  {
+   "type": "distant-conflict",
+   "detail": "business model: rental from own fleet",
+   "sentences": [
+    {
+     "text": "We both sell our wireless recorders and rent them out from our own fleet, which held about 32,000 SeaNode stations and about 86,000 land channels at the year end.",
+     "section": "Company and products",
+     "section_no": 1,
+     "found": true
+    },
+    {
+     "text": "Most of the revenue increase came from renting SeaNode stations from our own fleet to marine contractors.",
+     "section": "Financial summary",
+     "section_no": 5,
+     "found": true
+    }
+   ],
+   "valid": true,
+   "problems": "",
+   "gap": 4,
+   "valid_after_audit": true,
+   "flagged_sentences": []
+  },
+  {
+   "type": "distant-conflict",
+   "detail": "industrial product customers (manufacturers and distributors)",
+   "sentences": [
+    {
+     "text": "Our industrial products are sold to specialty manufacturers, research institutes and distributors, and our security products mainly to government agencies.",
+     "section": "Target market and customers",
+     "section_no": 2,
+     "found": true
+    },
+    {
+     "text": "Most of the growth we expect outside oil and gas should come from industrial products sold to manufacturers and distributors.",
+     "section": "Strategy and growth plans",
+     "section_no": 4,
+     "found": true
+    }
+   ],
+   "valid": true,
+   "problems": "",
+   "gap": 2,
+   "valid_after_audit": true,
+   "flagged_sentences": []
+  },
+  {
+   "type": "local-contradiction",
+   "detail": "competitors",
+   "sentences": [
+    {
+     "text": "Valdane Instruments and Torvik Sensing, a joint venture, are our main competitors for traditional seismic products and land wireless systems.",
+     "section": "Competition",
+     "section_no": 3,
+     "found": true
+    },
+    {
+     "text": "Several low-cost manufacturers abroad also make traditional seismic products, and smaller firms have launched their own land wireless systems.",
+     "section": "Competition",
+     "section_no": 3,
+     "found": true
+    },
+    {
+     "text": "In ocean-bottom recording, our main competitors are Halcyon Subsea and Nordvik Nodes, each of which uses its own node design.",
+     "section": "Competition",
+     "section_no": 3,
+     "found": true
+    }
+   ],
+   "valid": true,
+   "problems": "",
+   "valid_after_audit": true,
+   "flagged_sentences": []
+  },
+  {
+   "type": "local-contradiction",
+   "detail": "seismic product range",
+   "sentences": [
+    {
+     "text": "Our traditional products include geophones, hydrophones, cables and connectors, many of which wear out in field use and must be replaced.",
+     "section": "Company and products",
+     "section_no": 1,
+     "found": true
+    },
+    {
+     "text": "Our TerraNode land recorders work without connecting cables, so each station records data on its own.",
+     "section": "Company and products",
+     "section_no": 1,
+     "found": true
+    },
+    {
+     "text": "Our SeaNode recorders bring the same cable-free design to the ocean floor.",
+     "section": "Company and products",
+     "section_no": 1,
+     "found": true
+    }
+   ],
+   "valid": true,
+   "problems": "",
+   "valid_after_audit": true,
+   "flagged_sentences": []
+  },
+  {
+   "type": "conclusion",
+   "detail": "",
+   "sentences": [
+    {
+     "text": "We expect demand for ocean-bottom surveys to keep improving in the coming year as oil producers raise exploration budgets.",
+     "section": "Target market and customers",
+     "section_no": 2,
+     "found": true,
+     "role": "claim"
+    },
+    {
+     "text": "Crude oil prices have recovered from their low point, and marine contractors are again gathering more seismic data on the ocean floor.",
+     "section": "Target market and customers",
+     "section_no": 2,
+     "found": true,
+     "role": "evidence"
+    }
+   ],
+   "valid": true,
+   "problems": "",
+   "valid_after_audit": true,
+   "flagged_sentences": []
+  },
+  {
+   "type": "conclusion",
+   "detail": "",
+   "sentences": [
+    {
+     "text": "We expect SeaNode rental revenue to rise further in the coming year.",
+     "section": "Strategy and growth plans",
+     "section_no": 4,
+     "found": true,
+     "role": "claim"
+    },
+    {
+     "text": "Rental contracts signed during the year already cover much of the SeaNode fleet for the coming year.",
+     "section": "Strategy and growth plans",
+     "section_no": 4,
+     "found": true,
+     "role": "evidence"
+    }
+   ],
+   "valid": true,
+   "problems": "",
+   "valid_after_audit": true,
+   "flagged_sentences": []
+  },
+  {
+   "type": "conclusion",
+   "detail": "",
+   "sentences": [
+    {
+     "text": "We expect land wireless revenue in the coming year to exceed this year's level.",
+     "section": "Strategy and growth plans",
+     "section_no": 4,
+     "found": true,
+     "role": "claim"
+    },
+    {
+     "text": "We recently received an order for about 31,000 stations of TerraNode C, our new land model, after selling about 5,000 to another customer.",
+     "section": "Strategy and growth plans",
+     "section_no": 4,
+     "found": true,
+     "role": "evidence"
+    }
+   ],
+   "valid": true,
+   "problems": "",
+   "valid_after_audit": true,
+   "flagged_sentences": []
+  },
+  {
+   "type": "plan-constraint",
+   "detail": "",
+   "sentences": [
+    {
+     "text": "We plan to invest about $6.2 million in the rental fleet in the coming year, mostly in new SeaNode stations.",
+     "section": "Strategy and growth plans",
+     "section_no": 4,
+     "found": true,
+     "role": "plan"
+    },
+    {
+     "text": "We ended the year with $19.5 million in cash and short-term investments.",
+     "section": "Financial summary",
+     "section_no": 5,
+     "found": true,
+     "role": "constraint"
+    }
+   ],
+   "valid": true,
+   "problems": "",
+   "valid_after_audit": true,
+   "flagged_sentences": []
+  },
+  {
+   "type": "plan-constraint",
+   "detail": "",
+   "sentences": [
+    {
+     "text": "We plan to spend up to $5.2 million on property, plant and equipment in the coming year.",
+     "section": "Strategy and growth plans",
+     "section_no": 4,
+     "found": true,
+     "role": "plan"
+    },
+    {
+     "text": "Operating activities generated $5.8 million of cash, compared with $10.7 million used a year earlier.",
+     "section": "Financial summary",
+     "section_no": 5,
+     "found": true,
+     "role": "constraint"
+    }
+   ],
+   "valid": true,
+   "problems": "",
+   "valid_after_audit": true,
+   "flagged_sentences": []
+  },
+  {
+   "type": "plan-constraint",
+   "detail": "",
+   "sentences": [
+    {
+     "text": "We plan to avoid long-term debt and to use our credit agreement, which allows borrowing of up to $31 million, only for short-term needs.",
+     "section": "Strategy and growth plans",
+     "section_no": 4,
+     "found": true,
+     "role": "plan"
+    },
+    {
+     "text": "At the year end, $27.8 million of the credit agreement was available, and nothing was drawn.",
+     "section": "Financial summary",
+     "section_no": 5,
+     "found": true,
+     "role": "constraint"
+    }
+   ],
+   "valid": true,
+   "problems": "",
+   "valid_after_audit": true,
+   "flagged_sentences": []
+  },
+  {
+   "type": "recurring-name",
+   "detail": "product: SeaNode",
+   "sentences": [
+    {
+     "text": "SeaNode",
+     "section": "Company and products",
+     "found": true
+    },
+    {
+     "text": "SeaNode",
+     "section": "Target market and customers",
+     "found": true
+    },
+    {
+     "text": "SeaNode",
+     "section": "Strategy and growth plans",
+     "found": true
+    },
+    {
+     "text": "SeaNode",
+     "section": "Financial summary",
+     "found": true
+    }
+   ],
+   "valid": true,
+   "problems": "",
+   "valid_after_audit": true,
+   "flagged_sentences": []
+  },
+  {
+   "type": "recurring-name",
+   "detail": "product: TerraNode",
+   "sentences": [
+    {
+     "text": "TerraNode",
+     "section": "Company and products",
+     "found": true
+    },
+    {
+     "text": "TerraNode",
+     "section": "Strategy and growth plans",
+     "found": true
+    }
+   ],
+   "valid": true,
+   "problems": "",
+   "valid_after_audit": true,
+   "flagged_sentences": []
+  },
+  {
+   "type": "recurring-name",
+   "detail": "site: Bramfield",
+   "sentences": [
+    {
+     "text": "Bramfield",
+     "section": "Company and products",
+     "found": true
+    },
+    {
+     "text": "Bramfield",
+     "section": "Strategy and growth plans",
+     "found": true
+    }
+   ],
+   "valid": true,
+   "problems": "",
+   "valid_after_audit": true,
+   "flagged_sentences": []
+  },
+  {
+   "type": "recurring-name",
+   "detail": "customer: Kestrel Marine Surveys",
+   "sentences": [
+    {
+     "text": "Kestrel Marine Surveys",
+     "section": "Target market and customers",
+     "found": true
+    },
+    {
+     "text": "Kestrel Marine Surveys",
+     "section": "Financial summary",
+     "found": true
+    }
+   ],
+   "valid": true,
+   "problems": "",
+   "valid_after_audit": true,
+   "flagged_sentences": []
+  }
+ ]
+}

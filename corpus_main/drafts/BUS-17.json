@@ -1,0 +1,450 @@
+{
+ "doc_id": "BUS-17",
+ "attempts": [
+  {
+   "at": "2026-11-28T17:11:19",
+   "errors": [],
+   "manual_sha": "e0a6169e16bcb856"
+  },
+  {
+   "at": "2026-11-28T17:34:57",
+   "errors": [],
+   "manual_sha": "0ad2e58c829c38a4"
+  },
+  {
+   "at": "2026-11-28T18:07:37",
+   "errors": [],
+   "manual_sha": "37445aa61abc13d9"
+  }
+ ],
+ "final": {
+  "relations": [
+   {
+    "inputs": {
+     "r19": 6087.9,
+     "r18": 6596.2,
+     "chg": 7.7
+    },
+    "relation": "(r18 - r19) / r18 * 100 == chg",
+    "tolerance": 0.06,
+    "sentences": [
+     "Net sales fell 7.7% to $6,087.9 million from $6,596.2 million, mainly because of business sales and lower volumes, while census work lifted direct marketing."
+    ]
+   },
+   {
+    "inputs": {
+     "p": 4964.1,
+     "s": 1123.8,
+     "r19": 6087.9
+    },
+    "relation": "p + s == r19",
+    "tolerance": 0.06,
+    "sentences": [
+     "Product sales were $4,964.1 million and service sales $1,123.8 million.",
+     "Net sales fell 7.7% to $6,087.9 million from $6,596.2 million, mainly because of business sales and lower volumes, while census work lifted direct marketing."
+    ]
+   },
+   {
+    "inputs": {
+     "gp19": 1155.2,
+     "r19": 6087.9,
+     "gm19": 19.0
+    },
+    "relation": "gp19 / r19 * 100 == gm19",
+    "tolerance": 0.06,
+    "sentences": [
+     "Gross profit was $1,155.2 million, a gross margin of 19.0% of net sales, compared with $1,217.7 million and 18.5% a year earlier.",
+     "Net sales fell 7.7% to $6,087.9 million from $6,596.2 million, mainly because of business sales and lower volumes, while census work lifted direct marketing."
+    ]
+   },
+   {
+    "inputs": {
+     "gp18": 1217.7,
+     "r18": 6596.2,
+     "gm18": 18.5
+    },
+    "relation": "gp18 / r18 * 100 == gm18",
+    "tolerance": 0.06,
+    "sentences": [
+     "Gross profit was $1,155.2 million, a gross margin of 19.0% of net sales, compared with $1,217.7 million and 18.5% a year earlier.",
+     "Net sales fell 7.7% to $6,087.9 million from $6,596.2 million, mainly because of business sales and lower volumes, while census work lifted direct marketing."
+    ]
+   },
+   {
+    "inputs": {
+     "s19": 752.9,
+     "s18": 805.5,
+     "schg": 6.5
+    },
+    "relation": "(s18 - s19) / s18 * 100 == schg",
+    "tolerance": 0.06,
+    "sentences": [
+     "Selling, general and administrative expenses fell 6.5% to $752.9 million, or 12.4% of net sales, from $805.5 million, or 12.2%."
+    ]
+   },
+   {
+    "inputs": {
+     "s19": 752.9,
+     "r19": 6087.9,
+     "sp19": 12.4
+    },
+    "relation": "s19 / r19 * 100 == sp19",
+    "tolerance": 0.06,
+    "sentences": [
+     "Selling, general and administrative expenses fell 6.5% to $752.9 million, or 12.4% of net sales, from $805.5 million, or 12.2%.",
+     "Net sales fell 7.7% to $6,087.9 million from $6,596.2 million, mainly because of business sales and lower volumes, while census work lifted direct marketing."
+    ]
+   },
+   {
+    "inputs": {
+     "s18": 805.5,
+     "r18": 6596.2,
+     "sp18": 12.2
+    },
+    "relation": "s18 / r18 * 100 == sp18",
+    "tolerance": 0.06,
+    "sentences": [
+     "Selling, general and administrative expenses fell 6.5% to $752.9 million, or 12.4% of net sales, from $805.5 million, or 12.2%.",
+     "Net sales fell 7.7% to $6,087.9 million from $6,596.2 million, mainly because of business sales and lower volumes, while census work lifted direct marketing."
+    ]
+   },
+   {
+    "inputs": {
+     "a": 34,
+     "b": 16,
+     "c": 13,
+     "d": 37,
+     "total": 100
+    },
+    "relation": "a + b + c + d == total",
+    "tolerance": 1,
+    "sentences": [
+     "In the year, commercial print made up 34% of Business Services sales, logistics 16%, packaging 13% and our other services 37%."
+    ]
+   }
+  ],
+  "real_issues": [
+   {
+    "sentence": "Restructuring, impairment and other charges were $131.2 million, including a $95.5 million non-cash impairment of goodwill in our logistics business.",
+    "description": "Large goodwill impairment in logistics and restructuring charges."
+   },
+   {
+    "sentence": "Net loss was $89.9 million, compared with $9.3 million in the prior year.",
+    "description": "Net loss widened to $89.9 million."
+   },
+   {
+    "sentence": "The print and related services industry has excess capacity and remains highly competitive and fragmented.",
+    "description": "Industry overcapacity and price pressure."
+   }
+  ],
+  "removed_identifiers": [
+   "Donnelley",
+   "RRD",
+   "RRDigital",
+   "Motif",
+   "GDS",
+   "Global Document Solutions",
+   "Editora",
+   "Grafica",
+   "Print Logistics",
+   "Shenzhen",
+   "China",
+   "Brazil",
+   "Census Bureau",
+   "Asia",
+   "Canada",
+   "Europe",
+   "Latin America",
+   "Mexico",
+   "Chile",
+   "Delaware",
+   "LIBOR"
+  ],
+  "document": "Castell Communications - Business Overview\n\nCompany and products\nCastell Communications helps organisations create, produce and deliver printed and digital communications, and it provides logistics and supply chain services. Our commercial print business produces manuals, brochures, business cards, posters and other branded materials. Our packaging and label businesses supply boxes, in-box materials and labels to makers of electronics, medicines, cosmetics and consumer goods. Our statement business produces bills, financial statements and insurance documents in print and digital form. Our logistics business uses outside carriers to provide freight, international mail and parcel, and courier services. Our supply chain business handles assembly, kitting and fulfilment for electronics, telecommunications and other clients. Our Marketing Solutions segment provides direct mail, in-store marketing materials, digital and creative services and Keepsake custom photobooks. We are building a new printing plant near Lianport to replace the one we have agreed to sell there. We employ about 35,300 people.\n\nTarget market and customers\nOur clients range from large companies in almost every industry to public bodies, and no single client accounted for 10% or more of net sales. Many of our clients are among the largest companies in their industries. Business Services provided about 80% of net sales and Marketing Solutions about 20%. In the year, commercial print made up 34% of Business Services sales, logistics 16%, packaging 13% and our other services 37%. Our direct marketing business holds a contract with the National Statistics Office for the coming national census. Keepsake photobooks are sold directly to consumers. Clients are changing how they create, deliver and measure their communications, moving more of them to digital channels. We expect demand for our combined print, digital and data services to keep growing as clients make this shift.\n\nCompetition\nThe print and related services industry has excess capacity and remains highly competitive and fragmented. We compete with many printers, marketing service firms and logistics providers, most of them smaller and focused on fewer services. Digital channels such as email and online statements also replace some printed products each year. Price pressure continues in many of our markets, while costs for labour, paper and freight keep rising. We believe our long-standing client relationships help us keep their work. Clients choose suppliers mainly on price, quality, service, the range of capabilities and the ability to deliver across many locations. Our scale and our mix of print, digital and logistics services let us offer clients integrated programmes that smaller competitors cannot easily match.\n\nStrategy and growth plans\nWe aim to grow our core businesses, move our mix toward faster-growing services, cut costs and reduce our debt. Production at Lianport will move to the new plant once the sale of the existing plant is completed. Logistics will continue to rely on outside carriers rather than a fleet of our own. We will keep developing Keepsake and our other digital print products. Capital spending this year included the new plant near Lianport and equipment for the census work, neither of which will recur. We expect capital spending to be significantly lower in the coming year. We plan to use the remaining deposit of about $23 million from the Lianport plant sale, and proceeds from selling other facilities, to reduce debt. We plan to keep paying a quarterly dividend of $0.03 per share. We also intend to make targeted acquisitions that extend our capabilities.\n\nFinancial summary\nNet sales fell 7.7% to $6,087.9 million from $6,596.2 million, mainly because of business sales and lower volumes, while census work lifted direct marketing. Product sales were $4,964.1 million and service sales $1,123.8 million. Gross profit was $1,155.2 million, a gross margin of 19.0% of net sales, compared with $1,217.7 million and 18.5% a year earlier. Selling, general and administrative expenses fell 6.5% to $752.9 million, or 12.4% of net sales, from $805.5 million, or 12.2%. Restructuring, impairment and other charges were $131.2 million, including a $95.5 million non-cash impairment of goodwill in our logistics business. Income from operations fell to $95.6 million from $202.3 million. Net loss was $89.9 million, compared with $9.3 million in the prior year. Operating activities generated $135.1 million of cash, compared with $197.4 million a year earlier. During the year we moved about $317 million of cash from abroad to repay debt. Our borrowings include a term loan of $533.5 million, and we also have an asset-based credit facility of up to $776 million. We ended the year with $185.1 million in cash, down from $359.5 million. Direct marketing sales rose, mainly because of work for the National Statistics Office.",
+  "facts": {
+   "company": "Castell Communications: commercial print, packaging, labels, statements, logistics and marketing services",
+   "business_model": "b2b",
+   "products": [
+    "commercial print",
+    "packaging and labels",
+    "statements (print and digital)",
+    "logistics via outside carriers",
+    "Marketing Solutions: direct mail, in-store materials, digital and creative services",
+    "Keepsake custom photobooks (fictitious name for the filing's photobook trade name)"
+   ],
+   "customers": [
+    "large companies across industries and public bodies; no client 10% or more",
+    "National Statistics Office: fictitious name for the government census client of the filing's '2020 Census contract'",
+    "consumers (photobooks)"
+   ],
+   "channels": [
+    "direct to clients; outside carriers for logistics"
+   ],
+   "locations": [
+    "Lianport: fictitious name for the overseas city where a printing plant is being sold and a new plant built",
+    "about 35,300 employees"
+   ],
+   "ownership": "independent listed company (not stated in the text)",
+   "competitors": [
+    "many printers, marketing service firms and logistics providers (none named in the filing)",
+    "digital channels"
+   ],
+   "market_position": "large, broad provider in an overcapacity, fragmented industry",
+   "strategy_items": [
+    "grow core businesses, shift mix, cut costs, reduce debt",
+    "move Lianport production to the new plant",
+    "outside carriers for logistics",
+    "lower capital spending next year",
+    "use about $23 million remaining deposit and other asset sales to reduce debt",
+    "quarterly dividend $0.03"
+   ],
+   "constraints": [
+    "operating cash flow $135.1 million",
+    "term loan $533.5 million; asset-based facility up to $776 million",
+    "cash $185.1 million"
+   ],
+   "key_figures": [
+    {
+     "name": "net sales",
+     "value": 6087.9,
+     "unit": "$m"
+    },
+    {
+     "name": "net sales prior year",
+     "value": 6596.2,
+     "unit": "$m",
+     "note": "DERIVED: filing 6,276.2 + stated decrease 524.0 = 6,800.2, moved by 3%"
+    },
+    {
+     "name": "sales change",
+     "value": -7.7,
+     "unit": "%"
+    },
+    {
+     "name": "product sales",
+     "value": 4964.1,
+     "unit": "$m"
+    },
+    {
+     "name": "service sales",
+     "value": 1123.8,
+     "unit": "$m"
+    },
+    {
+     "name": "gross profit",
+     "value": 1155.2,
+     "unit": "$m",
+     "note": "DERIVED: filing product gross profit 967.0 + services gross profit 223.9 = 1,190.9, moved by 3%"
+    },
+    {
+     "name": "gross profit prior year",
+     "value": 1217.7,
+     "unit": "$m",
+     "note": "DERIVED: filing (967.0 + 34.9) + (223.9 + 29.6) = 1,255.4, moved by 3%"
+    },
+    {
+     "name": "gross margin",
+     "value": 19.0,
+     "unit": "%",
+     "note": "DERIVED from the two figures above"
+    },
+    {
+     "name": "gross margin prior year",
+     "value": 18.5,
+     "unit": "%",
+     "note": "DERIVED"
+    },
+    {
+     "name": "SG&A",
+     "value": 752.9,
+     "unit": "$m"
+    },
+    {
+     "name": "SG&A prior year",
+     "value": 805.5,
+     "unit": "$m",
+     "note": "DERIVED: filing 776.2 + stated decrease 54.2 = 830.4, moved by 3%"
+    },
+    {
+     "name": "restructuring and impairment",
+     "value": 131.2,
+     "unit": "$m"
+    },
+    {
+     "name": "goodwill impairment",
+     "value": 95.5,
+     "unit": "$m"
+    },
+    {
+     "name": "income from operations",
+     "value": 95.6,
+     "unit": "$m"
+    },
+    {
+     "name": "income from operations prior year",
+     "value": 202.3,
+     "unit": "$m",
+     "note": "DERIVED: filing 98.6 + stated decrease 110.0 = 208.6, moved by 3%"
+    },
+    {
+     "name": "net loss",
+     "value": 89.9,
+     "unit": "$m"
+    },
+    {
+     "name": "net loss prior year",
+     "value": 9.3,
+     "unit": "$m"
+    },
+    {
+     "name": "operating cash flow",
+     "value": 135.1,
+     "unit": "$m"
+    },
+    {
+     "name": "operating cash flow prior year",
+     "value": 197.4,
+     "unit": "$m"
+    },
+    {
+     "name": "cash",
+     "value": 185.1,
+     "unit": "$m"
+    },
+    {
+     "name": "cash prior year",
+     "value": 359.5,
+     "unit": "$m",
+     "note": "DERIVED: filing 190.8 + stated decrease 179.8 = 370.6, moved by 3%"
+    },
+    {
+     "name": "segment mix Business Services / Marketing Solutions",
+     "value": "80 / 20",
+     "unit": "%"
+    },
+    {
+     "name": "Business Services mix",
+     "value": "34 / 16 / 13 / 37",
+     "unit": "%",
+     "note": "shares not moved by 3%; filing 33.9 / 16.3 / 13.4 rounded to 34 / 16 / 13; 37% is the remainder 100 - 34 - 16 - 13, so the four parts add to 100; the filing's other five lines add to 36.4 (10.9 + 10.0 + 6.0 + 4.9 + 4.6), which rounds to 36"
+    },
+    {
+     "name": "cash moved from abroad",
+     "value": 317,
+     "unit": "$m"
+    },
+    {
+     "name": "remaining plant-sale deposit",
+     "value": 23,
+     "unit": "$m"
+    },
+    {
+     "name": "term loan",
+     "value": 533.5,
+     "unit": "$m"
+    },
+    {
+     "name": "asset-based facility",
+     "value": 776,
+     "unit": "$m"
+    },
+    {
+     "name": "dividend",
+     "value": 0.03,
+     "unit": "$ per share per quarter"
+    }
+   ],
+   "names": [
+    {
+     "name": "Keepsake",
+     "kind": "product"
+    },
+    {
+     "name": "Lianport",
+     "kind": "site"
+    },
+    {
+     "name": "National Statistics Office",
+     "kind": "customer"
+    }
+   ],
+   "source_changes": "figures moved by about 3% from the filing and kept consistent (shares, dividend kept); all names and places are fictitious"
+  },
+  "hooks": [
+   {
+    "type": "distant-conflict",
+    "fact": "Lianport plant replacement",
+    "sentences": [
+     "We are building a new printing plant near Lianport to replace the one we have agreed to sell there.",
+     "Production at Lianport will move to the new plant once the sale of the existing plant is completed."
+    ]
+   },
+   {
+    "type": "distant-conflict",
+    "fact": "census client in direct marketing",
+    "sentences": [
+     "Our direct marketing business holds a contract with the National Statistics Office for the coming national census.",
+     "Direct marketing sales rose, mainly because of work for the National Statistics Office."
+    ]
+   },
+   {
+    "type": "distant-conflict",
+    "fact": "logistics uses outside carriers",
+    "sentences": [
+     "Our logistics business uses outside carriers to provide freight, international mail and parcel, and courier services.",
+     "Logistics will continue to rely on outside carriers rather than a fleet of our own."
+    ]
+   },
+   {
+    "type": "local-contradiction",
+    "topic": "competition",
+    "sentences": [
+     "We compete with many printers, marketing service firms and logistics providers, most of them smaller and focused on fewer services.",
+     "Digital channels such as email and online statements also replace some printed products each year.",
+     "Price pressure continues in many of our markets, while costs for labour, paper and freight keep rising."
+    ]
+   },
+   {
+    "type": "local-contradiction",
+    "topic": "Business Services products",
+    "sentences": [
+     "Our commercial print business produces manuals, brochures, business cards, posters and other branded materials.",
+     "Our packaging and label businesses supply boxes, in-box materials and labels to makers of electronics, medicines, cosmetics and consumer goods.",
+     "Our statement business produces bills, financial statements and insurance documents in print and digital form."
+    ]
+   },
+   {
+    "type": "conclusion",
+    "claim": "We expect demand for our combined print, digital and data services to keep growing as clients make this shift.",
+    "evidence": [
+     "Clients are changing how they create, deliver and measure their communications, moving more of them to digital channels."
+    ]
+   },
+   {
+    "type": "conclusion",
+    "claim": "We expect capital spending to be significantly lower in the coming year.",
+    "evidence": [
+     "Capital spending this year included the new plant near Lianport and equipment for the census work, neither of which will recur."
+    ]
+   },
+   {
+    "type": "plan-constraint",
+    "plan": "We plan to use the remaining deposit of about $23 million from the Lianport plant sale, and proceeds from selling other facilities, to reduce debt.",
+    "constraint": "Our borrowings include a term loan of $533.5 million, and we also have an asset-based credit facility of up to $776 million."
+   },
+   {
+    "type": "plan-constraint",
+    "plan": "We plan to keep paying a quarterly dividend of $0.03 per share.",
+    "constraint": "Operating activities generated $135.1 million of cash, compared with $197.4 million a year earlier."
+   }
+  ]
+ },
+ "errors": [],
+ "warnings": [
+  "capitalised words also in the filing: Marketing, Services, Solutions"
+ ],
+ "writer": "claude-opus-5-5 (Claude Code research session)",
+ "origin": "EDGAR 2019",
+ "structure": "financial",
+ "manual_sha": "37445aa61abc13d9"
+}

@@ -1,0 +1,310 @@
+{
+ "doc_id": "BUS-13",
+ "writer": "claude-opus-5-5 (Claude Code research session)",
+ "saved_at": "2026-11-28T20:17:45",
+ "problems": [],
+ "below_minimum_after_audit": [],
+ "hooks": [
+  {
+   "type": "distant-conflict",
+   "detail": "factory location (Larkspur Mesa)",
+   "sentences": [
+    {
+     "text": "We make our chocolates and other candies at our factory in Larkspur Mesa, which supplies all of our stores.",
+     "section": "Company and products",
+     "section_no": 1,
+     "found": true
+    },
+    {
+     "text": "Factory production for all stores will stay at Larkspur Mesa, where we have added automated equipment and a new production scheduling system.",
+     "section": "Strategy and growth plans",
+     "section_no": 4,
+     "found": true
+    }
+   ],
+   "valid": true,
+   "problems": "",
+   "gap": 3,
+   "valid_after_audit": true,
+   "flagged_sentences": []
+  },
+  {
+   "type": "distant-conflict",
+   "detail": "franchise model: franchisees buy from the factory",
+   "sentences": [
+    {
+     "text": "Nearly all of our stores are owned by franchisees or licensees, who buy their chocolates from our factory.",
+     "section": "Company and products",
+     "section_no": 1,
+     "found": true
+    },
+    {
+     "text": "Sales of chocolates to franchisees, licensees and other buyers make up most of our revenue, and the fall came mainly from lower purchases by Pinemont Markets.",
+     "section": "Financial summary",
+     "section_no": 5,
+     "found": true
+    }
+   ],
+   "valid": true,
+   "problems": "",
+   "gap": 4,
+   "valid_after_audit": true,
+   "flagged_sentences": []
+  },
+  {
+   "type": "distant-conflict",
+   "detail": "store locations (busy retail sites)",
+   "sentences": [
+    {
+     "text": "Our stores are mainly in shopping centres, outlet centres, tourist areas, airports and busy streets with heavy foot traffic.",
+     "section": "Target market and customers",
+     "section_no": 2,
+     "found": true
+    },
+    {
+     "text": "New stores will continue to be placed in busy locations such as shopping centres, tourist areas and airports.",
+     "section": "Strategy and growth plans",
+     "section_no": 4,
+     "found": true
+    }
+   ],
+   "valid": true,
+   "problems": "",
+   "gap": 2,
+   "valid_after_audit": true,
+   "flagged_sentences": []
+  },
+  {
+   "type": "local-contradiction",
+   "detail": "competitors",
+   "sentences": [
+    {
+     "text": "Our chocolate stores compete with other chocolate and candy shops, including national chains such as Ellery Chocolatiers.",
+     "section": "Competition",
+     "section_no": 3,
+     "found": true
+    },
+    {
+     "text": "Packaged chocolates sold in department stores, supermarkets and gift shops also compete for the same customers.",
+     "section": "Competition",
+     "section_no": 3,
+     "found": true
+    },
+    {
+     "text": "Our Swirlberry cafés compete with other frozen yogurt chains, ice cream shops and dessert cafés.",
+     "section": "Competition",
+     "section_no": 3,
+     "found": true
+    }
+   ],
+   "valid": true,
+   "problems": "",
+   "valid_after_audit": true,
+   "flagged_sentences": []
+  },
+  {
+   "type": "local-contradiction",
+   "detail": "the Copper Kettle store",
+   "sentences": [
+    {
+     "text": "Each Copper Kettle store makes fudge, caramel apples and other treats in front of customers.",
+     "section": "Company and products",
+     "section_no": 1,
+     "found": true
+    },
+    {
+     "text": "In the year, about 52% of the products sold in our chocolate stores were made on the premises.",
+     "section": "Company and products",
+     "section_no": 1,
+     "found": true
+    },
+    {
+     "text": "A typical store is about 1,000 square feet and offers up to 100 of our chocolates, and as many as 200 during the holiday seasons.",
+     "section": "Company and products",
+     "section_no": 1,
+     "found": true
+    }
+   ],
+   "valid": true,
+   "problems": "",
+   "valid_after_audit": true,
+   "flagged_sentences": []
+  },
+  {
+   "type": "conclusion",
+   "detail": "",
+   "sentences": [
+    {
+     "text": "We expect these systems to keep lowering our cost of delivering to stores in the coming year.",
+     "section": "Strategy and growth plans",
+     "section_no": 4,
+     "found": true,
+     "role": "claim"
+    },
+    {
+     "text": "New warehouse and tracking systems have also made deliveries to stores faster and cheaper.",
+     "section": "Strategy and growth plans",
+     "section_no": 4,
+     "found": true,
+     "role": "evidence"
+    }
+   ],
+   "valid": true,
+   "problems": "",
+   "valid_after_audit": true,
+   "flagged_sentences": []
+  },
+  {
+   "type": "conclusion",
+   "detail": "",
+   "sentences": [
+    {
+     "text": "We expect co-branding to remain a low-cost way to add locations in the coming year.",
+     "section": "Strategy and growth plans",
+     "section_no": 4,
+     "found": true,
+     "role": "claim"
+    },
+    {
+     "text": "Our co-branded counters inside about 90 Frostline Ices shops let us sell where a full chocolate store would not pay its way.",
+     "section": "Strategy and growth plans",
+     "section_no": 4,
+     "found": true,
+     "role": "evidence"
+    }
+   ],
+   "valid": true,
+   "problems": "",
+   "valid_after_audit": true,
+   "flagged_sentences": []
+  },
+  {
+   "type": "plan-constraint",
+   "detail": "",
+   "sentences": [
+    {
+     "text": "We plan to spend about $0.9 million on factory and office improvements in the coming year.",
+     "section": "Strategy and growth plans",
+     "section_no": 4,
+     "found": true,
+     "role": "plan"
+    },
+    {
+     "text": "Operating activities generated $3.9 million of cash, compared with $4.7 million a year earlier.",
+     "section": "Financial summary",
+     "section_no": 5,
+     "found": true,
+     "role": "constraint"
+    }
+   ],
+   "valid": true,
+   "problems": "",
+   "valid_after_audit": true,
+   "flagged_sentences": []
+  },
+  {
+   "type": "plan-constraint",
+   "detail": "",
+   "sentences": [
+    {
+     "text": "We plan to keep paying a quarterly dividend, which cost $2.7 million this year, from operating cash flow.",
+     "section": "Strategy and growth plans",
+     "section_no": 4,
+     "found": true,
+     "role": "plan"
+    },
+    {
+     "text": "We ended the year with $5.2 million in cash and an unused $4.9 million credit line.",
+     "section": "Financial summary",
+     "section_no": 5,
+     "found": true,
+     "role": "constraint"
+    }
+   ],
+   "valid": true,
+   "problems": "",
+   "valid_after_audit": true,
+   "flagged_sentences": []
+  },
+  {
+   "type": "recurring-name",
+   "detail": "product: Copper Kettle",
+   "sentences": [
+    {
+     "text": "Copper Kettle",
+     "section": "Company and products",
+     "found": true
+    },
+    {
+     "text": "Copper Kettle",
+     "section": "Strategy and growth plans",
+     "found": true
+    }
+   ],
+   "valid": true,
+   "problems": "",
+   "valid_after_audit": true,
+   "flagged_sentences": []
+  },
+  {
+   "type": "recurring-name",
+   "detail": "product: Swirlberry",
+   "sentences": [
+    {
+     "text": "Swirlberry",
+     "section": "Company and products",
+     "found": true
+    },
+    {
+     "text": "Swirlberry",
+     "section": "Competition",
+     "found": true
+    }
+   ],
+   "valid": true,
+   "problems": "",
+   "valid_after_audit": true,
+   "flagged_sentences": []
+  },
+  {
+   "type": "recurring-name",
+   "detail": "site: Larkspur Mesa",
+   "sentences": [
+    {
+     "text": "Larkspur Mesa",
+     "section": "Company and products",
+     "found": true
+    },
+    {
+     "text": "Larkspur Mesa",
+     "section": "Strategy and growth plans",
+     "found": true
+    }
+   ],
+   "valid": true,
+   "problems": "",
+   "valid_after_audit": true,
+   "flagged_sentences": []
+  },
+  {
+   "type": "recurring-name",
+   "detail": "customer: Pinemont Markets",
+   "sentences": [
+    {
+     "text": "Pinemont Markets",
+     "section": "Target market and customers",
+     "found": true
+    },
+    {
+     "text": "Pinemont Markets",
+     "section": "Financial summary",
+     "found": true
+    }
+   ],
+   "valid": true,
+   "problems": "",
+   "valid_after_audit": true,
+   "flagged_sentences": []
+  }
+ ]
+}

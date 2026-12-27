@@ -1,0 +1,219 @@
+[
+ {
+  "type": "cross-section figure",
+  "kind": "numeric",
+  "difficulty": "medium",
+  "section": "Financial summary",
+  "original": "Sales of converted cars also grew strongly.",
+  "flawed": "Sales of converted cars also grew strongly, to about $5.1 million.",
+  "related": "Product sales of converted cars, supercars and accessories contributed $3.1 million to our top line, compared with $1.2 million in the prior year.",
+  "anchors": [
+   "$5.1 million",
+   "converted cars",
+   "$3.1 million"
+  ],
+  "description": "All product sales (converted cars, supercars and accessories) were $3.1 million, so converted cars cannot be $5.1 million.",
+  "check": {
+   "inputs": {
+    "a": {
+     "clean": null,
+     "flawed": 5.1
+    },
+    "b": {
+     "clean": 3.1,
+     "flawed": 3.1
+    }
+   },
+   "relation": "a == b",
+   "tolerance": 0.2
+  },
+  "valid": true,
+  "problems": "",
+  "warnings": "",
+  "cand": "r2-C1"
+ },
+ {
+  "type": "cross-section figure",
+  "kind": "numeric",
+  "difficulty": "medium",
+  "section": "Target market and customers",
+  "original": "Our largest current client is an automotive group in Asia, for which we are engineering and designing a new mid-priced sports car, with an expected base price of $100,000.",
+  "flawed": "Our largest current client is an automotive group in Asia, which paid us about $8 million last year for engineering and designing a new mid-priced sports car.",
+  "related": "Most of the growth came from engineering services for our Asian partner, which accounted for about $11 million, or roughly 78% of total revenue.",
+  "anchors": [
+   "$8 million",
+   "automotive group in Asia",
+   "$11 million"
+  ],
+  "description": "The Financial summary says engineering services for the Asian partner brought in about $11 million, not $8 million.",
+  "check": {
+   "inputs": {
+    "a": {
+     "clean": null,
+     "flawed": 8
+    },
+    "b": {
+     "clean": 11,
+     "flawed": 11
+    }
+   },
+   "relation": "a == b",
+   "tolerance": 0.3
+  },
+  "valid": true,
+  "problems": "",
+  "warnings": "anchors also in existing issues: ['$11 million']",
+  "cand": "r2-C2"
+ },
+ {
+  "type": "derived figure",
+  "kind": "numeric",
+  "difficulty": "hard",
+  "section": "Financial summary",
+  "original": "Gross margin rose from 40% to 66%, mainly because engineering work earns higher margins than car building.",
+  "flawed": "Gross margin rose from 40% to 66%, giving gross profit of about $11.5 million, mainly because engineering work earns higher margins.",
+  "related": "Revenue more than doubled to $14.1 million from $6.2 million, an increase of about 127%.",
+  "anchors": [
+   "$11.5 million",
+   "gross profit",
+   "66%",
+   "$14.1 million"
+  ],
+  "description": "66% of $14.1 million is about $9.3 million, not $11.5 million.",
+  "check": {
+   "inputs": {
+    "g": {
+     "clean": 66,
+     "flawed": 66
+    },
+    "r": {
+     "clean": 14.1,
+     "flawed": 14.1
+    },
+    "p": {
+     "clean": null,
+     "flawed": 11.5
+    }
+   },
+   "relation": "g * r / 100 == p",
+   "tolerance": 0.2
+  },
+  "valid": true,
+  "problems": "",
+  "warnings": "",
+  "cand": "r2-C3"
+ },
+ {
+  "type": "cross-section figure",
+  "kind": "numeric",
+  "difficulty": "medium",
+  "section": "Financial summary",
+  "original": "Last year was a turning point for us.",
+  "flawed": "Last year was a turning point, with net profit of $4.5 million.",
+  "related": "We moved from an operating loss of $2.9 million to operating income of about $3.1 million, and from a net loss of $5.5 million to a net profit of $2.5 million.",
+  "anchors": [
+   "$4.5 million",
+   "turning point",
+   "$2.5 million"
+  ],
+  "description": "Later in the same section the net profit is $2.5 million, not $4.5 million.",
+  "check": {
+   "inputs": {
+    "a": {
+     "clean": null,
+     "flawed": 4.5
+    },
+    "b": {
+     "clean": 2.5,
+     "flawed": 2.5
+    }
+   },
+   "relation": "a == b",
+   "tolerance": 0.2
+  },
+  "valid": true,
+  "problems": "",
+  "warnings": "",
+  "cand": "r2-C4"
+ },
+ {
+  "type": "contradiction",
+  "kind": "non-numeric",
+  "difficulty": "medium",
+  "section": "Strategy and growth plans",
+  "original": "Our plans are to grow our dealer network, open our own stand-alone showrooms, and in time sell vehicles online, once we have worked through state rules on direct vehicle sales.",
+  "flawed": "Our plans are to grow our dealer network and open our own stand-alone showrooms, and we already sell most of our cars directly to buyers online.",
+  "related": "Our converted sports cars and trucks are sold through more than 40 franchised and exotic car dealers across the United States.",
+  "anchors": [
+   "already sell most of our cars directly",
+   "online",
+   "dealers"
+  ],
+  "description": "Contradicts the Target market section: converted cars are sold through more than 40 dealers, and online sales are only planned.",
+  "check": null,
+  "valid": true,
+  "problems": "",
+  "warnings": "",
+  "cand": "r2-C5"
+ },
+ {
+  "type": "unjustified conclusion",
+  "kind": "non-numeric",
+  "difficulty": "medium",
+  "section": "Strategy and growth plans",
+  "original": "We are building our brand through social media, a new paid online members' club for enthusiasts, and appearances at major international auto shows.",
+  "flawed": "We are building our brand through social media, a paid members' club and international auto shows, so we will be a leading global brand within two years.",
+  "related": "",
+  "anchors": [
+   "leading global brand within two years",
+   "members' club",
+   "auto shows"
+  ],
+  "description": "Marketing activities do not show the company will become a leading global brand in two years; it has 35 staff.",
+  "check": null,
+  "valid": true,
+  "problems": "",
+  "warnings": "",
+  "cand": "r2-C6"
+ },
+ {
+  "type": "unjustified conclusion",
+  "kind": "non-numeric",
+  "difficulty": "medium",
+  "section": "Competition",
+  "original": "Many established competitors possess far greater financial resources, broader distribution channels and larger marketing budgets than we do.",
+  "flawed": "Many established competitors possess far greater financial resources than we do, but our engineering income means we no longer face any real funding risk.",
+  "related": "",
+  "anchors": [
+   "no longer face any real funding risk",
+   "financial resources",
+   "engineering"
+  ],
+  "description": "One client provides about 78% of revenue and the next phase's terms are not agreed, so funding risk remains.",
+  "check": null,
+  "valid": true,
+  "problems": "",
+  "warnings": "anchors also in existing issues: ['engineering']",
+  "cand": "r2-C7"
+ },
+ {
+  "type": "unjustified conclusion",
+  "kind": "non-numeric",
+  "difficulty": "medium",
+  "section": "Financial summary",
+  "original": "Revenue more than doubled to $14.1 million from $6.2 million, an increase of about 127%.",
+  "flawed": "Revenue more than doubled to $14.1 million from $6.2 million, and this level of revenue is now secure for future years.",
+  "related": "",
+  "anchors": [
+   "now secure for future years",
+   "more than doubled",
+   "Asian partner"
+  ],
+  "description": "Most revenue came from one engineering project whose next phase has no agreed terms, so revenue is not secure.",
+  "check": null,
+  "valid": true,
+  "problems": "",
+  "warnings": "anchors also in existing issues: ['Asian partner']",
+  "cand": "r2-C8"
+ }
+]

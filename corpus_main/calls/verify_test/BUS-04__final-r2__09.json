@@ -1,0 +1,22 @@
+{
+ "doc": "BUS-04",
+ "variant": "final-r2",
+ "k": 9,
+ "model": "gemma-4-31b-it",
+ "temperature": 0.7,
+ "n_messages_sent": 1,
+ "prompt_sha": "e36a05a383585344",
+ "timestamp": "2026-11-17T07:50:35",
+ "status": 200,
+ "content": "```json\n{\n  \"score\": 6,\n  \"strengths\": [\n    \"Detailed breakdown of revenue streams and percentages\",\n    \"Clear explanation of the strategic pivot from volume to quality\",\n    \"Transparent acknowledgement of competitive disadvantages\",\n    \"Comprehensive financial summary covering revenue, gross margin, and net loss\"\n  ],\n  \"weaknesses\": [\n    {\n      \"weakness\": \"Inconsistent reporting of total revenue figures within the document\",\n      \"evidence\": \"wholesale leads brought in about $67.3 million of our $128 million revenue\"\n    },\n    {\n      \"weakness\": \"Lack of quality control for leads passed directly to dealers\",\n      \"evidence\": \"To keep costs down, we pass consumer details to dealers without checking them first.\"\n    },\n    {\n      \"weakness\": \"High customer attrition rate\",\n      \"evidence\": \"customer churn remains high due to short contract commitments.\"\n    },\n    {\n      \"weakness\": \"Significant resource and brand disadvantage compared to competitors\",\n      \"evidence\": \"Many of our competitors have significantly larger financial resources, higher traffic volumes, and greater brand recognition among online shoppers.\"\n    },\n    {\n      \"weakness\": \"Ongoing financial instability and net losses\",\n      \"evidence\": \"Our net loss narrowed to $15.5 million, from $39 million the year before\"\n    }\n  ]\n}\n```",
+ "finish_reason": "stop",
+ "usage": {
+  "completion_tokens": 313,
+  "prompt_tokens": 1176,
+  "total_tokens": 2610
+ },
+ "reported_model": "gemma-4-31b-it",
+ "attempts": [
+  200
+ ]
+}

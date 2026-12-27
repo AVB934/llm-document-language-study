@@ -1,0 +1,14 @@
+{
+ "seed": 20261227,
+ "method": "ids sorted by sha256('<seed>|<model>|<DOC-xx|rN>')",
+ "orders": {
+  "mistral-5-flash": [
+   "DOC-14|r1",
+   "DOC-08|r1"
+  ],
+  "zai-glm-5-4": [
+   "DOC-14|r1",
+   "DOC-08|r1"
+  ]
+ }
+}

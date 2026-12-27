@@ -1,0 +1,26 @@
+{
+ "doc": "BUS-02",
+ "variant": "clean",
+ "k": 3,
+ "model": "gemma-4-31b-it",
+ "temperature": 0.7,
+ "n_messages_sent": 1,
+ "prompt_sha": "402c742366b12688",
+ "timestamp": "2026-11-16T10:52:12",
+ "status": 200,
+ "content": "```json\n{\n  \"score\": 8,\n  \"strengths\": [\n    \"Provides detailed and specific financial data, including revenue growth, margins, and net profit.\",\n    \"Clearly delineates three distinct revenue streams and their respective roles in the business.\",\n    \"Includes a realistic assessment of the competitive landscape and the company's relative disadvantages.\",\n    \"Outlines proactive risk management strategies regarding seasonality and supply chain dependencies.\"\n  ],\n  \"weaknesses\": [\n    {\n      \"weakness\": \"Vague description of the founder's specific expertise or credentials.\",\n      \"evidence\": \"Our founder is experienced in performance vehicles.\"\n    },\n    {\n      \"weakness\": \"High dependency on a single client for the vast majority of total revenue.\",\n      \"evidence\": \"Most of the growth came from engineering services for our Asian partner, which accounted for about $11 million, or roughly 78% of total revenue.\"\n    },\n    {\n      \"weakness\": \"Lack of concrete agreements for a critical future phase of a major partnership.\",\n      \"evidence\": \"Once the sports car engineering project is finished, we expect to move to a manufacturing phase with our Asian partner, although the terms for that phase have not yet been agreed.\"\n    },\n    {\n      \"weakness\": \"Imprecise terminology regarding the production volume of the flagship product.\",\n      \"evidence\": \"only a handful will be built\"\n    }\n  ]\n}\n```",
+ "finish_reason": "stop",
+ "usage": {
+  "completion_tokens": 319,
+  "prompt_tokens": 1178,
+  "total_tokens": 2467
+ },
+ "reported_model": "gemma-4-31b-it",
+ "attempts": [
+  500,
+  500,
+  503,
+  500,
+  200
+ ]
+}

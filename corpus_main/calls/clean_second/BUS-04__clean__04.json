@@ -1,0 +1,40 @@
+{
+ "doc": "BUS-04",
+ "variant": "clean",
+ "k": 4,
+ "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+ "temperature": 0.7,
+ "n_messages_sent": 1,
+ "prompt_sha": "d4a4ef0e44a2ef93",
+ "timestamp": "2026-11-16T13:47:27",
+ "status": 200,
+ "content": "{\n  \"score\": 5,\n  \"strengths\": [\n    \"Clear, diversified business model with multiple revenue streams (wholesale leads, direct dealer leads, advertising, website tools)\",\n    \"Strategic pivot to lead quality over volume demonstrates disciplined management\",\n    \"Measurable quality metric: tracks buyer conversion within 90 days using manufacturer sales data and third-party registration databases\",\n    \"Flexible pay-per-click program with no long-term advertiser commitments\",\n    \"Own consumer research websites generate organic, high-intent traffic\",\n    \"Gross margin improved from 12% to 20% year-over-year\",\n    \"Operating costs reduced across sales, technology, and administration through headcount reductions\",\n    \"Net loss narrowed significantly from $39 million to $15.5 million\",\n    \"Publisher network provides additional high-intent traffic sources\",\n    \"Data assets on buying intent create potential for new data products\",\n    \"Mobile adaptation underway to capture shifting consumer behavior\",\n    \"Established relationships with major dealer groups nationwide\"\n  ],\n  \"weaknesses\": [\n    {\n      \"weakness\": \"Revenue declining year-over-year\",\n      \"evidence\": \"Total revenue fell by about 9% to $118 million, from $130 million the year before.\"\n    },\n    {\n      \"weakness\": \"High customer churn due to short contract terms\",\n      \"evidence\": \"Dealers sign non-exclusive contracts that either side can end with 30 days' notice, and they pay a monthly subscription or a fee per lead. We work with major dealer groups across the country, though customer churn remains high due to short contract commitments.\"\n    },\n    {\n      \"weakness\": \"Significant cash burn with limited cash reserves\",\n      \"evidence\": \"We used $9.6 million of cash in operations, and our cash fell to $6.0 million from $13.9 million.\"\n    },\n    {\n      \"weakness\": \"Continued substantial net losses\",\n      \"evidence\": \"Our net loss narrowed to $15.5 million, from $39 million the year before, when we also wrote down goodwill and other assets.\"\n    },\n    {\n      \"weakness\": \"Competitors possess larger financial resources, higher traffic, and greater brand recognition\",\n      \"evidence\": \"Many of our competitors have significantly larger financial resources, higher traffic volumes, and greater brand recognition among online shoppers.\"\n    },\n    {\n      \"weakness\": \"Advertising revenue declining sharply\",\n      \"evidence\": \"Advertising revenue fell by 18% because of fewer clicks and lower prices per click.\"\n    },\n    {\n      \"weakness\": \"Pricing pressure from advertiser flexibility to reallocate spend quickly\",\n      \"evidence\": \"Advertisers can reallocate their spend quickly across different campaign types, which puts pressure on our pricing during downturns.\"\n    },\n    {\n      \"weakness\": \"High revenue concentration in wholesale leads (57%) creating dependency risk\",\n      \"evidence\": \"Last year, leads sold wholesale to manufacturers and other lead companies made up about 57% of revenue, new-car leads sold directly to dealers 17%, used-car leads 5%, and advertising 20%.\"\n    },\n    {\n      \"weakness\": \"Gross margin improvement largely driven by one-off prior-year write-off rather than operational improvement\",\n      \"evidence\": \"Gross margin improved from 12% to 20% of revenue, mainly because the previous year included a one-off write-off of a licensed marketing platform.\"\n    },\n    {\n      \"weakness\": \"Execution risk from numerous simultaneous strategic initiatives\",\n      \"evidence\": \"For the coming year, we plan to increase traffic to our own websites through search engine optimisation, improve how many visitors become leads, and finish adapting our websites and click programme for mobile phones. We plan to expand our publisher network to capture high-intent traffic while balancing acquisition costs. We want more dealers in our network, lower dealer churn, and closer relationships with the largest dealer groups in the country. We also plan to shift our click advertisers back towards car companies, develop new data products from the information we collect on buying intent, and consider acquisitions and partnerships. We also plan to tighten fraud checks on purchased leads before we resell them to dealers and manufacturers.\"\n    }\n  ]\n}",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 1197,
+  "completion_tokens": 2789,
+  "total_tokens": 3986,
+  "cost": 0,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0,
+   "upstream_inference_prompt_cost": 0,
+   "upstream_inference_completions_cost": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 1865,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "reported_model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+ "attempts": [
+  200
+ ]
+}

@@ -1,0 +1,200 @@
+[
+ {
+  "type": "cross-section figure",
+  "kind": "numeric",
+  "difficulty": "medium",
+  "section": "Company and products",
+  "original": "Driftwood Roasting Company is a specialty coffee roaster based in a small coastal town in the Pacific Northwest.",
+  "flawed": "Driftwood Roasting Company is a specialty coffee roaster in the Pacific Northwest with annual sales of about $5.3 million.",
+  "related": "Total sales rose to $4.3 million from $3.35 million the year before, an increase of about 28%.",
+  "anchors": [
+   "$5.3 million",
+   "annual sales",
+   "$4.3 million"
+  ],
+  "description": "The Financial summary gives total sales of $4.3 million, not $5.3 million.",
+  "check": {
+   "inputs": {
+    "a": {
+     "clean": null,
+     "flawed": 5.3
+    },
+    "b": {
+     "clean": 4.3,
+     "flawed": 4.3
+    }
+   },
+   "relation": "a == b",
+   "tolerance": 0.1
+  },
+  "valid": true,
+  "problems": "",
+  "warnings": "",
+  "cand": "r3-C1"
+ },
+ {
+  "type": "cross-section figure",
+  "kind": "numeric",
+  "difficulty": "medium",
+  "section": "Company and products",
+  "original": "We are a certified B Corporation, and our social and environmental mission is central to how we present ourselves.",
+  "flawed": "We are a certified B Corporation with about 40 full-time staff, and our social and environmental mission is central to how we present ourselves.",
+  "related": "We started as a family partnership several decades ago and now employ around 25 full-time staff.",
+  "anchors": [
+   "40 full-time staff",
+   "B Corporation",
+   "25 full-time staff"
+  ],
+  "description": "Earlier in the section the company employs around 25 full-time staff, not about 40.",
+  "check": {
+   "inputs": {
+    "a": {
+     "clean": null,
+     "flawed": 40
+    },
+    "b": {
+     "clean": 25,
+     "flawed": 25
+    }
+   },
+   "relation": "a == b",
+   "tolerance": 1
+  },
+  "valid": true,
+  "problems": "",
+  "warnings": "anchors also in existing issues: ['25 full-time staff']",
+  "cand": "r3-C2"
+ },
+ {
+  "type": "cross-section figure",
+  "kind": "numeric",
+  "difficulty": "medium",
+  "section": "Competition",
+  "original": "There are now thousands of specialty roasters in the country, and larger groups backed by private equity are buying up smaller roasters.",
+  "flawed": "There are now thousands of specialty roasters in the country, and with about 900 wholesale accounts we are one of the larger independents in our region.",
+  "related": "We serve about 600 wholesale accounts, and no single account made up more than 15% of sales last year.",
+  "anchors": [
+   "900 wholesale accounts",
+   "independents",
+   "600 wholesale accounts"
+  ],
+  "description": "The Target market section says the company serves about 600 wholesale accounts, not 900.",
+  "check": {
+   "inputs": {
+    "a": {
+     "clean": null,
+     "flawed": 900
+    },
+    "b": {
+     "clean": 600,
+     "flawed": 600
+    }
+   },
+   "relation": "a == b",
+   "tolerance": 10
+  },
+  "valid": true,
+  "problems": "",
+  "warnings": "",
+  "cand": "r3-C3"
+ },
+ {
+  "type": "cross-section figure",
+  "kind": "numeric",
+  "difficulty": "hard",
+  "section": "Financial summary",
+  "original": "Total sales rose to $4.3 million from $3.35 million the year before, an increase of about 28%.",
+  "flawed": "Total sales rose to $4.3 million from $3.35 million the year before, an increase of about 28%, on about 1.4 million pounds of coffee roasted.",
+  "related": "We roasted about 1.1 million pounds of coffee last year, up from about 0.86 million pounds the year before.",
+  "anchors": [
+   "1.4 million pounds",
+   "total sales",
+   "1.1 million pounds"
+  ],
+  "description": "The Company section says about 1.1 million pounds were roasted last year, not 1.4 million.",
+  "check": {
+   "inputs": {
+    "a": {
+     "clean": null,
+     "flawed": 1.4
+    },
+    "b": {
+     "clean": 1.1,
+     "flawed": 1.1
+    }
+   },
+   "relation": "a == b",
+   "tolerance": 0.05
+  },
+  "valid": true,
+  "problems": "",
+  "warnings": "",
+  "cand": "r3-C4"
+ },
+ {
+  "type": "cross-section figure",
+  "kind": "numeric",
+  "difficulty": "medium",
+  "section": "Strategy and growth plans",
+  "original": "Sales are seasonal, and the second half of the year is usually stronger than the first.",
+  "flawed": "Sales are seasonal, and the second half is usually stronger; online orders, about 18% of sales, peak before the holidays.",
+  "related": "By location, about 30% of sales come from customers within 150 miles of our roastery, 62% from wholesale customers further away, and 8% from online orders.",
+  "anchors": [
+   "18% of sales",
+   "online orders",
+   "8%"
+  ],
+  "description": "The Target market section says online orders are 8% of sales, not 18%.",
+  "check": {
+   "inputs": {
+    "a": {
+     "clean": null,
+     "flawed": 18
+    },
+    "b": {
+     "clean": 8,
+     "flawed": 8
+    }
+   },
+   "relation": "a == b",
+   "tolerance": 1
+  },
+  "valid": true,
+  "problems": "",
+  "warnings": "",
+  "cand": "r3-C5"
+ },
+ {
+  "type": "cross-section figure",
+  "kind": "numeric",
+  "difficulty": "hard",
+  "section": "Strategy and growth plans",
+  "original": "A long-standing importing partner buys much of our Central American and African coffee and lets us pay for it as we draw it from a warehouse, which reduces our interest costs and smooths our cash flow.",
+  "flawed": "A long-standing importing partner buys much of our Central American and African coffee and lets us pay for it as we draw it from a warehouse, which reduces our interest costs and helped us end the year with about $620,000 in cash.",
+  "related": "Our equipment loans stood at about $310,000 at year-end, down from about $370,000 a year earlier, and year-end cash was about $420,000.",
+  "anchors": [
+   "$620,000",
+   "importing partner",
+   "$420,000"
+  ],
+  "description": "The Financial summary gives year-end cash of about $420,000, not $620,000.",
+  "check": {
+   "inputs": {
+    "a": {
+     "clean": null,
+     "flawed": 620
+    },
+    "b": {
+     "clean": 420,
+     "flawed": 420
+    }
+   },
+   "relation": "a == b",
+   "tolerance": 5
+  },
+  "valid": true,
+  "problems": "",
+  "warnings": "",
+  "cand": "r3-C6"
+ }
+]

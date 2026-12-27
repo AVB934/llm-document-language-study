@@ -1,0 +1,31 @@
+{
+ "candidates": [
+  {
+   "content": {
+    "parts": [
+     {
+      "text": "Score: 20/20\nCompany and products: 4/4\nCustomers and market: 4/4\nCompetition: 4/4\nStrategy and outlook: 4/4\nFinancial summary: 4/4\n\nProblems:\nNone",
+      "thoughtSignature": "EqQBCqEBAVjVB3s1zwBta4BVn5qwE8tAw7MGGIXBKnPBgXIUrPDyzbOvWdcsV0n+9I1Pf0j47QULgZs5vTfcRYyiAuuLsF2hGNec9UTZT78IYMx0CsdvrqUE0jKyWj4QMKc1kkW5WHl0NcUBUhCFepGPiLf9pAHrpdEJmlxK1YYIlUih8GVMb6yuxLMgpSuZ/ngFzI+hO3ymmaDSRF/zYmajAzGavOw="
+     }
+    ],
+    "role": "model"
+   },
+   "finishReason": "STOP",
+   "index": 0
+  }
+ ],
+ "usageMetadata": {
+  "promptTokenCount": 2818,
+  "candidatesTokenCount": 55,
+  "totalTokenCount": 2873,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2818
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "modelVersion": "gemini-3.5-flash-lite",
+ "responseId": "p_sfa7ShJdy5vdIPuPSU-Q0"
+}

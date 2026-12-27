@@ -1,0 +1,110 @@
+{
+ "doc_id": "BUS-04",
+ "attempts": [
+  {
+   "at": "2026-11-16T09:22:08",
+   "errors": [
+    "number 7.9 of relation cash_prev - cash_curr == cash_change not found in the text"
+   ]
+  },
+  {
+   "at": "2026-11-16T09:23:13",
+   "errors": []
+  },
+  {
+   "at": "2026-11-16T10:39:43",
+   "errors": [],
+   "by": "Claude (Opus 5.5), research session 2026-11-16"
+  }
+ ],
+ "final": {
+  "document": "DriveLink Media - Business Overview\n\nCompany and products\nDriveLink Media is a digital marketing company for the car industry. We help car dealerships and vehicle manufacturers find and reach people who are shopping for a new or used car. We run a group of consumer car-research websites that offer vehicle specifications, pricing, safety data, reviews and comparison tools, free of charge. When a shopper on one of our sites asks a dealer for a price quote, we pass their details to that dealer as a sales lead. To maintain quality, we verify consumer details before delivering leads to dealers. We also buy leads from other websites, check their quality, and resell them. Our second main product is a pay-per-click advertising programme: shoppers on our websites, and on a network of partner websites, see targeted offers for specific makes and models, and advertisers pay only when someone clicks. We also sell display advertising on our websites and offer dealers website tools, such as online payment calculators and pop-up offers, that turn more website visitors into buyers.\n\nTarget market and customers\nOur customers are car dealers and vehicle manufacturers in the United States. In dollar terms, wholesale leads brought in about $67.3 million of our $118 million revenue, new-car leads $20.1 million, used-car leads $5.9 million and advertising $23.6 million. Last year, leads sold wholesale to manufacturers and other lead companies made up about 57% of revenue, new-car leads sold directly to dealers 17%, used-car leads 5%, and advertising 20%. The remaining 1%, about $1.1 million, came from website tools and other services. Dealers sign non-exclusive contracts that either side can end with 30 days' notice, and they pay a monthly subscription or a fee per lead. We work with major dealer groups across the country, though customer churn remains high due to short contract commitments. Our end users are consumers who are actively researching a car purchase and are likely to buy within a few months.\n\nCompetition\nWe compete for a share of the billions of dollars that dealers and manufacturers spend on marketing each year. Our competitors include large online car marketplaces and research sites, other lead generation companies, search engines and social media platforms, and dealers' and manufacturers' own websites. Many of our competitors have significantly larger financial resources, higher traffic volumes, and greater brand recognition among online shoppers. We believe our strengths are lead quality, which we measure by how many leads go on to buy a car within 90 days, and the flexibility of our click programme, which lets advertisers set their own budgets with no long-term commitment. We track buyer conversion rates through matching sales data provided by vehicle manufacturers and third-party registration databases. Advertisers can reallocate their spend quickly across different campaign types, which puts pressure on our pricing during downturns. We expect competition to remain intense as major platforms expand their direct marketing services to dealership groups.\n\nStrategy and growth plans\nEarly last year we changed strategy to focus on lead quality rather than volume. We cut low-quality traffic sources and concentrated on visitors more likely to buy. For the coming year, we plan to increase traffic to our own websites through search engine optimisation, improve how many visitors become leads, and finish adapting our websites and click programme for mobile phones. We plan to expand our publisher network to capture high-intent traffic while balancing acquisition costs. We want more dealers in our network, lower dealer churn, and closer relationships with the largest dealer groups in the country. We also plan to shift our click advertisers back towards car companies, develop new data products from the information we collect on buying intent, and consider acquisitions and partnerships. We also plan to tighten fraud checks on purchased leads before we resell them to dealers and manufacturers. We expect cash usage to continue in the first half of the year before operational changes improve profitability in the second half.\n\nFinancial summary\nTotal revenue fell by about 9% to $118 million, from $130 million the year before. Lead revenue fell by 6%, mainly because we removed poor-quality traffic and lost some dealers. Advertising revenue fell by 18% because of fewer clicks and lower prices per click. Excluding a one-off write-off in the previous year, our cost of revenue fell by about 10% because we spent less on paid search and buying traffic. Gross margin improved from 12% to 20% of revenue, mainly because the previous year included a one-off write-off of a licensed marketing platform. We cut sales, technology and administrative costs through lower headcount. Our net loss narrowed to $15.5 million, from $39 million the year before, when we also wrote down goodwill and other assets. We used $9.6 million of cash in operations, and our cash fell to $6.0 million from $13.9 million. Capital spending was modest and focused on our websites and data systems. We have a revolving credit facility, and our aim is to return to sustainable profitability during the coming year.",
+  "relations": [
+   {
+    "inputs": {
+     "a": 130,
+     "b": 118,
+     "g": 9
+    },
+    "relation": "(a - b) / a * 100 == g",
+    "tolerance": 0.6,
+    "sentences": [
+     "Total revenue fell by about 9% to $118 million, from $130 million the year before."
+    ]
+   },
+   {
+    "inputs": {
+     "w": 57,
+     "n": 17,
+     "u": 5,
+     "v": 20,
+     "o": 1
+    },
+    "relation": "w + n + u + v + o == 100",
+    "tolerance": 0.5,
+    "sentences": []
+   },
+   {
+    "inputs": {
+     "w": 67.3,
+     "n": 20.1,
+     "u": 5.9,
+     "v": 23.6,
+     "o": 1.1,
+     "t": 118
+    },
+    "relation": "w + n + u + v + o == t",
+    "tolerance": 0.06,
+    "sentences": []
+   },
+   {
+    "inputs": {
+     "w": 67.3,
+     "t": 118,
+     "s": 57
+    },
+    "relation": "w / t * 100 == s",
+    "tolerance": 0.6,
+    "sentences": []
+   },
+   {
+    "inputs": {
+     "v": 23.6,
+     "t": 118,
+     "s": 20
+    },
+    "relation": "v / t * 100 == s",
+    "tolerance": 0.6,
+    "sentences": []
+   }
+  ],
+  "real_issues": [
+   {
+    "sentence": "Total revenue fell by about 9% to $118 million, from $130 million the year before.",
+    "description": "Revenue is falling."
+   },
+   {
+    "sentence": "We used $9.6 million of cash in operations, and our cash fell to $6.0 million from $13.9 million.",
+    "description": "Burning cash fast and relying on a credit facility."
+   },
+   {
+    "sentence": "Dealers sign non-exclusive contracts that either side can end with 30 days' notice, and they pay a monthly subscription or a fee per lead.",
+    "description": "Dealers can leave at 30 days' notice, so churn is a risk."
+   }
+  ],
+  "removed_identifiers": [
+   "malware"
+  ]
+ },
+ "errors": [],
+ "warnings": [],
+ "writer": "Claude (Opus 5.5), research session 2026-11-16",
+ "origin": "extended pilot document",
+ "structure": "financial",
+ "history": [
+  {
+   "replaced_at": "2026-11-16T10:39:43",
+   "previous_document": "DriveLink Media - Business Overview\n\nCompany and products\nDriveLink Media is a digital marketing company for the car industry. We help car dealerships and vehicle manufacturers find and reach people who are shopping for a new or used car. We run a group of consumer car-research websites that offer vehicle specifications, pricing, safety data, reviews and comparison tools, free of charge. When a shopper on one of our sites asks a dealer for a price quote, we pass their details to that dealer as a sales lead. To maintain quality, we verify consumer details before delivering leads to dealers. We also buy leads from other websites, check their quality, and resell them. Our second main product is a pay-per-click advertising programme: shoppers on our websites, and on a network of partner websites, see targeted offers for specific makes and models, and advertisers pay only when someone clicks. We also sell display advertising on our websites and offer dealers website tools, such as online payment calculators and pop-up offers, that turn more website visitors into buyers.\n\nTarget market and customers\nOur customers are car dealers and vehicle manufacturers in the United States. Wholesale lead revenue reached $67.3 million last year, which generated 57% of our total revenue of $118 million. Direct new-car leads to dealers generated $20.1 million, while used-car leads contributed $5.9 million and advertising brought in $23.6 million. Last year, leads sold wholesale to manufacturers and other lead companies made up about 57% of revenue, new-car leads sold directly to dealers 17%, used-car leads 5%, and advertising 20%. Dealers sign non-exclusive contracts that either side can end with 30 days' notice, and they pay a monthly subscription or a fee per lead. We work with major dealer groups across the country, though customer churn remains high due to short contract commitments. Our end users are consumers who are actively researching a car purchase and are likely to buy within a few months.\n\nCompetition\nWe compete for a share of the billions of dollars that dealers and manufacturers spend on marketing each year. Our competitors include large online car marketplaces and research sites, other lead generation companies, search engines and social media platforms, and dealers' and manufacturers' own websites. Many of our competitors have significantly larger financial resources, higher traffic volumes, and greater brand recognition among online shoppers. We believe our strengths are lead quality, which we measure by how many leads go on to buy a car within 90 days, and the flexibility of our click programme, which lets advertisers set their own budgets with no long-term commitment. We track buyer conversion rates through matching sales data provided by vehicle manufacturers and third-party registration databases. Advertisers can reallocate their spend quickly across different campaign types, which puts pressure on our pricing during downturns. We expect competition to remain intense as major platforms expand their direct marketing services to dealership groups.\n\nStrategy and growth plans\nEarly last year we changed strategy to focus on lead quality rather than volume. We cut low-quality traffic sources and concentrated on visitors more likely to buy. For the coming year, we plan to increase traffic to our own websites through search engine optimisation, improve how many visitors become leads, and finish adapting our websites and click programme for mobile phones. We plan to expand our publisher network to capture high-intent traffic while balancing acquisition costs. We want more dealers in our network, lower dealer churn, and closer relationships with the largest dealer groups in the country. We also plan to shift our click advertisers back towards car companies, develop new data products from the information we collect on buying intent, and consider acquisitions and partnerships. Recent malware incidents and market disruptions present operational challenges that we plan to mitigate through upgraded infrastructure. We expect cash usage to continue in the first half of the year before operational changes improve profitability in the second half.\n\nFinancial summary\nTotal revenue fell by about 9% to $118 million, from $130 million the year before. Lead revenue fell by 6%, mainly because we removed poor-quality traffic and lost some dealers. Advertising revenue fell by 18% because of fewer clicks and lower prices per click. Excluding a one-off write-off in the previous year, our cost of revenue fell by about 10% because we spent less on paid search and buying traffic. Gross margin improved from 12% to 20% of revenue, mainly because the previous year included a one-off write-off of a licensed marketing platform. We cut sales, technology and administrative costs through lower headcount. Our net loss narrowed to $15.5 million, from $39 million the year before, when we also wrote down goodwill and other assets. We used $9.6 million of cash in operations, and our cash fell to $6.0 million from $13.9 million. Our total cash balance decreased by $7.9 million over the course of the year. We have a revolving credit facility, and our aim is to return to sustainable profitability during the coming year."
+  }
+ ]
+}

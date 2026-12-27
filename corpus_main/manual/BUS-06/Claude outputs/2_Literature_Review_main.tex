@@ -1,0 +1,699 @@
+% =====================================================================
+% Sections/Literature-Review/main.tex            (Chapter 2)
+% Included from Dissertation.tex after \chapter{Literature Review}\label{ch:litrev}.
+% So: NO \chapter here. Start at \section. Numbering below is 2.1 to 2.7.
+% =====================================================================
+%
+% STRUCTURE (approved 26 Nov 2026)          label                  status
+%  2.1 LLMs as evaluators                   sec:judges             DRAFTED, approved
+%  2.2 Known biases in judges               sec:biases             DRAFTED, approved 27 Nov
+%  2.3 Language as a source of judge bias   sec:language-bias      DRAFTED, approved 27 Nov
+%  2.4 Why might language matter?           sec:mechanisms         DRAFTED, approved 27 Nov
+%  2.5 Languages and Telugu                 sec:languages          DRAFTED, approved 27 Nov
+%  2.6 Measuring flaw detection             sec:measurement        DRAFTED, approved 27 Nov
+%  2.7 Summary, gap and hypotheses          sec:gap-summary        hypotheses DRAFTED (sec:hypotheses);
+%                                                                  summary and gap paragraph not drafted
+%
+% Chapter 1 refers to Section~\ref{sec:hypotheses}, so that label must stay in 2.7.
+% Draft one section at a time. Show it, check it, then move on.
+% If a section grows long, split it into Sections/Literature-Review/s1-judges.tex ... s7-gap.tex
+% and \input them from here. Do not \input a file that does not exist yet (the build fails).
+%
+% BIB KEYS BY SECTION (suggested; every key below exists in Bibliography.bib)
+%  2.1  zhang2020bertscore, zheng2023judging, gu2024survey
+%  2.2  zheng2023judging, wang-etal-2024-large-language-models-fair, panickssery2024llm,
+%       ye2024calm, gu2024survey
+%  2.3  zhou2026lower, zhou2026fairness, yin2026judge, fu-liu-2025-reliable, son2025mmeval,
+%       hada-etal-2024-large, zubiaga2026reliable, chang2025multilingual, dogruoz2026challenges, jain2026entangle,
+%       anthropic2026values
+%  2.4  nguyen2026prompt, sharma2024sycophancy, hofmann2024dialect, yin2024respect,
+%       zhang2026translationese, peter2025mindthegap, thellmann-etal-2026-quantifying,
+%       thellmann2024towards (optional)
+%  2.5  joshi-etal-2020-state, kranti-vajjala-2026-mata, singh-etal-2024-indicgenbench,
+%       chigrupaatii2026hintel, garg2026evaluation, watts2024pariksha,
+%       gala2023tmlr-indictrans2, costa-jussa2024Scaling
+%  2.6  lovering-etal-2026-finding, he2026fined, oksanen2026invar, choi2026crosslingual, loukas-etal-2021-edgar-corpus,
+%       lakens2018equivalence, lakens2022sample, kumle2021estimating
+%  2.7  keys used in the hypotheses below
+%  Chapter 1 only (not needed here): chatterji2025people, openai2026adoption
+%
+% RULES FOR THIS CHAPTER
+%  - Never invent a reference, author, number, quote or DOI.
+%  - Keep what a paper SHOWS apart from my interpretation. Say when evidence is weak or indirect.
+%  - Keep the story on document language and LLM evaluation. No padding.
+%  - Do NOT claim Telugu is unstudied (see kranti-vajjala-2026-mata, singh-etal-2024-indicgenbench).
+%    At most: LLM-as-a-judge work in Telugu appears limited, once this review confirms it.
+%  - British English, short sentences, paraphrase, any quote under 15 words.
+%  - Put "% TO VERIFY" on any sentence that rests on a source not read in full.
+%  - Log AI help in Notes/ai-use-log.md for the Generative AI Acknowledgement chapter.
+%
+% OPEN ITEMS FOR THIS FILE
+%  - DONE 26 Nov: 2.1 Gu sentence and Zhou sentence checked against the PDFs (see comments there).
+%  - DONE 26 Nov: Fu & Liu read in full; 2.1 wording corrected. Zheng v4, CALM v2 and Gu v6 PDFs checked for 2.2.
+%  - Zhou's rho = -0.81 is for reward-model scores against language resources (Figure 3, p. 5), not rubric scores.
+%  - 2.3 must set pointwise and pairwise studies side by side (2.1 promises this).
+%  - Resource labels (Telugu lowest-resource; Arabic also called low-resource by Fu & Liu; Hindi not) are second-hand, except the Fu & Liu labels. Do not quote Joshi class
+%    numbers until checked in the authors' online language list.
+%  - Before submission: delete every "% TO VERIFY" and note comment.
+% =====================================================================
+
+
+% =====================================================================
+% GUIDE: 2.1 LLMs as evaluators (DRAFTED)
+% =====================================================================
+% ABOUT: what LLM-as-a-judge is, and which format this project uses.
+% YOU NEED TO SAY:
+%   1. Reference-based metrics need a reference text; this project has none.
+%   2. Zheng et al. proposed strong LLMs as judges; three formats (pairwise, single-answer, reference-guided).
+%   3. Gu et al. survey the field: biases listed, language only briefly covered.
+%   4. Pairwise vs pointwise, and why results may not transfer between them.
+%   5. This project is pointwise (score one document, list flaws).
+% PAPERS:
+%   zhang2020bertscore   BERTScore; checked on 363 MT and captioning systems (example of a reference-based metric).
+%   zheng2023judging     over 80 per cent agreement with humans; the three formats (PDF read in full).
+%   gu2024survey         survey v6; biases Section 4.2; dialect warning Section 6.6; no multilingual hits.
+%   zhou2026lower, zhou2026fairness, yin2026judge, fu-liu-2025-reliable   only used here to show which studies are pairwise or pointwise.
+% WATCH OUT: do not write that pairwise accuracy is above 90 per cent everywhere (Zhou). Fu & Liu still TO VERIFY.
+% SUGGESTED LENGTH: about 350 to 450 words (a suggestion, not a rule).
+% =====================================================================
+
+\section{LLMs as evaluators}\label{sec:judges}
+
+Open-ended text is hard to score automatically. Many metrics compare a candidate
+with a reference text. BERTScore, for example, matches tokens through contextual
+embeddings, and was checked against human judgements on 363 machine translation
+and image captioning systems \citep{zhang2020bertscore}. Such a metric needs a good
+reference. This project has none: the evaluator reads one document and judges it
+against a marking scheme. Reference-based similarity therefore does not fit the task.
+% Interpretation (mine), not a claim from the paper.
+
+Zheng et al.\ proposed using strong LLMs to judge open-ended chat answers
+\citep{zheng2023judging}. They reported that a strong judge (GPT-4) agreed with human
+preferences over 80 per cent of the time, the same level as agreement between humans.
+They set out three judging formats that differ in what the judge sees: pairwise
+comparison of two answers, grading of a single answer, and grading with a reference
+answer \citep{zheng2023judging}.
+
+Gu et al.\ survey the field that followed and list many judge biases, among them position,
+length and self-enhancement bias \citep{gu2024survey}. Their account of cultural bias
+includes failing to recognise regional language variants, and they warn that judges may
+penalise non-standard English dialects. The survey briefly lists KUDGE as a non-English
+meta-evaluation benchmark and discusses a Chinese multimodal benchmark, but it gives no
+language-stratified findings on text-based multilingual judge reliability.
+% CHECKED by you on 26 Nov 2026 against arXiv v6: biases Section 4.2 (position, length, self-enhancement);
+% regional language variants p. 27; KUDGE Section 4.1 p. 25; Chinese multimodal benchmark Section 5.1.3 p. 37;
+% dialect warning Section 6.6 p. 44. The words "multilingual", "cross-lingual", "low-resource" do not occur in the PDF.
+
+The distinction between pairwise and pointwise judging matters here. A pairwise judge
+chooses the better of two texts. A pointwise judge gives one text a score on a scale;
+Zheng et al.\ call this single-answer grading. The evidence on language and judging comes
+from both. Some studies use pairwise comparison \citep{zhou2026fairness, yin2026judge}.
+Others score single items, with rubric scores \citep{zhou2026lower} or with yes/no verdicts and
+one-to-five grades given to reference answers translated into many languages
+\citep{fu-liu-2025-reliable}. Section~\ref{sec:language-bias} sets them side by side.
+In the study by E.\ Zhou et al., pairwise accuracy is high for some evaluators and languages,
+while pointwise scores for parallel content still shift by about 0.4 to 0.5 points on a
+five-point scale \citep{zhou2026lower}. The two results come from different splits and
+benchmark categories, so they are not a like-for-like comparison.
+% CHECKED by you on 26 Nov 2026 against arXiv v3: pairwise Section 3.4, Figure 4 and Table 7 (p. 18; e.g. Qwen Chat 93.0 per cent English, 89.4 per cent Chinese);
+% pointwise Figure 1 (p. 4). Pairwise accuracy is NOT above 90 per cent everywhere, so do not write that.
+% Fu & Liu: PDF read in full (26 Nov 2026).
+The formats answer different questions, so results from one may not transfer to the other.
+% Interpretation (mine).
+
+This project is pointwise. The model scores one document against a five-criterion scheme
+and lists flaws, much as a person asking for feedback would use it. The aim is not to rank
+the models or to pick the better of two documents. It is to see whether the language of
+the same document changes what the evaluator says.
+
+
+% =====================================================================
+% GUIDE: 2.2 Known biases in judges (DRAFTED, approved)
+% =====================================================================
+% ABOUT: biases that LLM judges show regardless of language. This is the background that makes 'language' a
+%         plausible next bias, and it justifies why you record length and check for self-preference.
+% YOU NEED TO SAY:
+%   1. LLM judges show systematic biases unrelated to quality (position, length or verbosity, self-preference).
+%   2. For each bias: what it is, which paper measured it, how, and how large (only if you have read the figure).
+%   3. What mitigations exist (the survey lists position swapping, converting scores to pairwise comparisons,
+%      and combining several runs or judges; check this against Gu Section 4 before writing).
+%   4. Which of these biases matter for a pointwise, single-document design. Mark this as your interpretation.
+%      Example: position bias needs two texts, so it does not apply here; length is recorded, so it does.
+% PAPERS:
+%   wang-etal-2024-large-language-models-fair   'not fair evaluators'; position effects. Bib status: Anthology page only.
+%   panickssery2024llm   judges recognise and favour their own generations (self-preference). Bib status: proceedings page.
+%   ye2024calm           CALM; ICLR 2025; Table 1 lists 12 specific biases (checked in v2 preprint). It has no cultural or language bias.
+%   zheng2023judging     also discusses limits of LLM judges (find the section; I have not recorded it).
+%   gu2024survey         Section 4.2.1: diversity, cultural, self-enhancement, position, length bias (checked in v6).
+%                        Mitigations: swapping positions (3.1.1), scoring-to-pairwise, multiple runs/judges (3.3.1).
+% WATCH OUT: if you have not read Wang or Panickssery in full, say only what their abstracts say and add % TO VERIFY.
+%            Do not claim any bias 'applies to this project' without saying it is your inference.
+% SUGGESTED LENGTH: about 350 to 450 words.
+% =====================================================================
+
+\section{Known biases in judges}\label{sec:biases}
+
+LLM judges show systematic biases that have nothing to do with the quality of what they judge.
+Zheng et al.\ name four limits: position bias, verbosity bias, self-enhancement bias and limited
+ability in maths and reasoning \citep{zheng2023judging}.
+
+Position bias is the best documented. When the order of two answers was swapped, GPT-4 gave a
+consistent verdict 65 per cent of the time and Claude-v1 only 24 per cent
+\citep{zheng2023judging}. Wang et al.\ also report that candidate order changes the verdict, and
+propose a calibration framework that swaps positions and averages the results
+\citep{wang-etal-2024-large-language-models-fair}. They do not investigate the cause.
+
+Verbosity bias is a preference for longer answers. In a test on 23 answers, the judge failed
+91.3 per cent of the time for Claude-v1 and GPT-3.5, against 8.7 per cent for GPT-4
+\citep{zheng2023judging}. Self-enhancement is a preference for a model's own output. Zheng et al.\
+found a win rate about 10 per cent higher for GPT-4 on its own answers and about 25 per cent
+higher for Claude-v1, but none for GPT-3.5. They say the data give only hints and cannot settle
+whether this is bias \citep{zheng2023judging}. Panickssery et al.\ study the same behaviour,
+reporting that judges recognise and favour their own generations \citep{panickssery2024llm}.
+% TO VERIFY: Panickssery et al. checked at abstract level only; add detail only after reading the paper.
+
+Two broader sources map the field. CALM measures 12 specific biases in six models, and none of
+the 12 is a cultural or language bias \citep{ye2024calm}. The survey by Gu et al.\ lists diversity,
+cultural, self-enhancement, position and length bias \citep{gu2024survey}.
+% CHECKED 26 Nov 2026: CALM Table 1 (v2 preprint; page numbers not checked against ICLR); Gu v6 Section 4.2.1.
+
+Several remedies exist. Zheng et al.\ suggest swapping positions, giving few-shot examples and
+judging against a reference answer, and warn that single-answer grading may be unstable
+\citep{zheng2023judging}. Gu et al.\ list position swapping with averaging, turning scores into
+pairwise comparisons, and using multiple runs or multiple judges \citep{gu2024survey}.
+
+Which of these matter here is my interpretation. Position bias needs two texts to compare, so it
+should not arise when one document is scored at a time. Length bias is not analysed in this project; token counts are saved for cost only. Self-enhancement is unlikely to apply directly, because the documents are derived from
+filings and translated by machine, not written by the judging models. Instability of
+single-answer grading is a real concern, so each document is judged at least five times per
+language and model.
+% Interpretation (mine), not a claim from the papers.
+
+None of these sources treats the language of the input as a bias in its own right. Gu et al.\
+mention regional language variants only under cultural bias \citep{gu2024survey}. Studies that do
+report language effects are reviewed in Section~\ref{sec:language-bias}.
+
+
+% =====================================================================
+% GUIDE: 2.3 Language as a source of judge bias (DRAFTED, approved)
+% =====================================================================
+% ABOUT: the core of the review. What studies have found when the language of the judged content changes.
+% YOU NEED TO SAY (in this order):
+%   1. PAIRWISE studies. Zhou (fairness): MMMLU multiple-choice, 15 languages incl. Hindi, Arabic, Swahili, Yoruba; no Telugu;
+%      same-language accuracy European > Asian > African; most models favour English answers across languages (PDF read in part 27 Nov).
+%      Yin 2026: LLMBar, 419 items, English vs Chinese vs mixed; four judges; 10.7-14.4 per cent preference flips relative to English;
+%      accuracy highest in English; translation-equivalent tie probes show NO systematic English preference (PDF read in part 27 Nov).
+%      Single author, preprint, English-Chinese only, variants made by gpt-4.1-mini with no bilingual human check.
+%   2. POINTWISE studies. Zhou (lower): 23 languages, rubric translated into the target language; lower-resource
+%      languages scored more generously (Figure 1, p. 4); rho -0.81 is for reward models, not rubric scores.
+%   3. CONSISTENCY studies. Fu & Liu: English prompt, parallel inputs, short gold answers, kappa between languages
+%      (Telugu included; very low for one model on MGSM). MM-Eval: scores compressed towards the middle in
+%      low-resource languages, and quality-dependent.
+%   4. SMALL CHECKS. Jain & Chopra: main finding is lower answer quality in low-resource languages (Hindi, Swahili, Hebrew) from a
+%      Command-A judge; their check translating English and Hindi responses into each other suggests the judge score does not depend on
+%      the response language (Hindi-English only; PDF read in part 27 Nov). This is response language, not document language.
+%   5. OBSERVATIONAL evidence. Anthropic: Claude warmer in Hindi and Arabic, more rigorous in English and Russian;
+%      the business-plan example is hypothetical; Claude models only.
+%   6. THE OPEN CONFLICT on score direction: higher (Zhou), compressed (MM-Eval), no effect (Jain & Chopra).
+%      Present all three; do not resolve it. Also note that Hada (high relative to humans) and Chang (lower agreement with
+%      humans) measure different things from Zhou (across languages), so they are not the same comparison.
+%   7. THE DESIGN CONTRAST: Zhou changes prompt and rubric language with the content. This project fixes the
+%      English instruction, scheme and reply and varies only the document language.
+% PAPERS:
+%   zhou2026lower, zhou2026fairness, yin2026judge, fu-liu-2025-reliable, son2025mmeval,
+%   hada-etal-2024-large   (PDF read in part 27 Nov 2026: GPT-4, nine class 4/5 languages, no Telugu, Hindi or Arabic; scores lean high
+%                           relative to humans, most in non-Latin script and Czech; English prompts.
+%                           DECISION 27 Nov: do NOT repeat MM-Eval's description of Hada as finding higher scores for
+%                           low-resource languages. Cite Hada only for what it shows.)
+%   zubiaga2026reliable    (PDF read in part 27 Nov 2026: fine-tuned judges, English/Spanish/Basque; English instructions and rubric beat fully
+%                           translated ones. Use as DESIGN SUPPORT for the fixed English prompt, not as evidence of language bias; no Telugu.)
+%   chang2025multilingual  (PDF read in part 27 Nov 2026: pointwise 1-5 scoring, 10 LLMs, 7 languages incl. Telugu; lower agreement with humans in
+%                           low-resource languages; perturbation sensitivity. Nearest work on planted edits; scores on short texts, not flaws found.)
+%   dogruoz2026challenges  (survey of multilingual judging; use for the field's own view of gaps)
+%   jain2026entangle, anthropic2026values
+% WATCH OUT: Telugu appears only indirectly here (Fu & Liu, MM-Eval). Say so. Never write 'Telugu is unstudied'.
+%            2.1 promises that this section sets pairwise and pointwise studies side by side. Keep that promise.
+% SUGGESTED LENGTH: about 600 to 800 words (the longest section).
+% =====================================================================
+
+\section{Language as a source of judge bias}\label{sec:language-bias}
+
+Several recent studies ask whether an LLM judge treats the same content differently when its
+language changes. I group them by judging format and by what they measure. Most are
+preprints.
+
+\textbf{Pairwise studies.} X.\ Zhou et al.\ asked seven judges to pick the correct one of two
+answers to multiple-choice questions from MMMLU, in English and 14 other languages; Telugu is not
+among them \citep{zhou2026fairness}. When both answers were in the same language, judge accuracy
+was highest for European languages, then Asian, then African ones. When the two answers were in
+different languages, most models favoured the English answer, and the effect depended more on the
+language of the answer than of the question. Yin tested all 419 LLMBar pairs in English, in
+Chinese and in versions that switch between the two, with four judges \citep{yin2026judge}.
+Between 10.7 and 14.4 per cent of preferences flipped relative to English, and every judge was
+most accurate in English. Yet when the two texts were translation-equivalent, the judges mostly
+returned ties and showed no systematic preference for English. When they did not tie, the Chinese
+version won more often for every judge. Yin is a single-author preprint that covers
+English and Chinese only; its variants were made by a model and have no bilingual human check.
+% CHECKED against the PDFs (27 Nov 2026, read by Claude; Adi to re-check): X. Zhou Sec 3 (MMMLU, 14 languages, seven judges), Sec 4.1-4.2, Sec 5; Yin abstract, Tables 2 and 3, Sec 10 (limitations).
+
+\textbf{Pointwise studies.} E.\ Zhou et al.\ scored parallel content in 23 languages
+\citep{zhou2026lower}. Lower-resource languages received more generous scores, by about 0.4 to
+0.5 points on a five-point scale. The rubric was translated with the content, so the prompt
+language changed as well. The correlation of $-0.81$ in the same paper is for reward models, not
+rubric scores. Hada et al.\ calibrated a GPT-4 evaluator against about 20,000 human judgements,
+using English prompts and scores of 0 to 2 \citep{hada-etal-2024-large}. It leaned towards high
+scores relative to humans, most clearly in Chinese, Japanese and Czech. The authors say the source
+of this is unclear, because most human ratings were positive. Telugu, Hindi and Arabic are not in
+their nine languages. Chang et al.\ had ten LLMs give one-to-five scores in seven languages,
+including Telugu, and compared them with human scores \citep{chang2025multilingual}. Correlation
+with human scores was lower in the four low-resource languages (Bengali, Hindi, Telugu and Urdu)
+than in English, French and German, and Telugu had the lowest correlation for nine of the ten
+models. Chang et al.\ also made deliberate edits to short titles and summaries and measured how
+far scores fell. For most models the fall was largest in a high-resource language, most often
+English.
+% CHECKED against the Chang PDF (27 Nov 2026): Table 2 (Pearson correlation with human scores, no reference answer; Telugu lowest for 9 of 10 models, Bengali lowest for glm-4-9B-chat); Sec 5 (highest sensitivity in English for the majority of models).
+% TO VERIFY: Hada read in part (27 Nov 2026). Abstract says eight languages but nine are listed; check.
+
+\textbf{Consistency studies.} Fu and Liu use an English template that names the target language,
+parallel reference answers and pointwise judging, and measure agreement between languages with
+kappa \citep{fu-liu-2025-reliable}. For one model on a maths task, agreement between Telugu and
+English was close to zero ($\kappa = 0.002$). They call both Arabic and Telugu low-resource.
+MM-Eval uses parallel content in 122 languages, and judges give their feedback in English
+\citep{son2025mmeval}. As resource level falls, the gap between scores for better and worse
+responses narrows: poor responses can get generous scores and good ones lower scores. Telugu is
+among its four low-resource languages.
+% TO VERIFY: MM-Eval read in part (Sec. 4.3, Fig. 3, Table 3, App. A.2). Preprint, header says under review; no published version found yet.
+
+\textbf{Small checks and field data.} Jain and Chopra mainly find lower answer quality in Hindi,
+Swahili and Hebrew than in English, Chinese and Portuguese, as scored by one judge
+\citep{jain2026entangle}. As a check, they translated English answers into Hindi and Hindi
+answers into English and scored them again. Mean scores fell after translation, from 4.98 to 4.73
+for English answers and from 3.78 to 3.32 for Hindi answers, but the gap between the two sets
+remained. The authors conclude that the response language does not change the judge's score. The
+check covers Hindi and English only, and it concerns the response, not the document.
+% Interpretation (mine): the fall of 0.25 to 0.46 points after translation suggests that translation alone can move a score.
+Anthropic's analysis of real conversations found Claude warmer in Hindi and Arabic and more
+rigorous in English and Russian \citep{anthropic2026values}. It covers Claude models only.
+% CHECKED against the Jain and Chopra PDF (27 Nov 2026): Sec 3.3, 4.1, 4.3, 5; Figure 6 (Appendix H; values read from the figure image). Judge Cohere Command-A, temperature 0; five open models; translation by Gemini-2.5-Flash.
+
+\textbf{No agreed direction.} The pointwise evidence on score level does not agree. E.\ Zhou et al.\
+report more generous scores for lower-resource languages \citep{zhou2026lower}. MM-Eval reports
+compressed scores that depend on response quality \citep{son2025mmeval}. Jain and Chopra conclude that
+response language does not matter \citep{jain2026entangle}. I do not try to resolve this. These studies
+differ in task, judge, rubric language and what is varied. The results of Hada et al.\ and Chang
+et al.\ are a different comparison again: they set the evaluator against humans within a
+language, not one language against another.
+% Interpretation (mine): the studies are not like-for-like, so the conflict may not be a true contradiction.
+
+\textbf{What this project changes.} E.\ Zhou et al.\ change the prompt and rubric language along with
+the content \citep{zhou2026lower}. This project fixes the English instruction, marking scheme and
+reply language, and varies only the language of the document. Zubiaga et al.\ give some support
+for fixing the prompt: for fine-tuned judges, English instructions and rubrics beat fully
+translated ones, and they conclude that full translation is often unnecessary
+\citep{zubiaga2026reliable}. That study tests fine-tuned judges, not language bias, and has no Telugu, Hindi or
+Arabic, so the support is indirect.
+% TO VERIFY: Zubiaga et al. read in part (27 Nov 2026). Judges trained on translated data; English, Spanish, Basque.
+
+The field's own survey of ACL Anthology papers counts 650 that mention LLM-as-a-judge, of which 33
+focus on multilingual or low-resource settings \citep{dogruoz2026challenges}. Its authors report
+inconsistent outcomes, overtrust in judges and reliance on a single judge.
+% TO VERIFY: Dogruoz et al. read in part (27 Nov 2026); counts from the abstract.
+
+Telugu appears in three of these studies, and always through short or parallel items:
+Fu and Liu, MM-Eval and Chang et al. None gives a document with several planted flaws, so direct
+evidence on LLM-as-a-judge in Telugu remains limited.
+% Interpretation (mine). Do not write that Telugu is unstudied.
+
+
+% =====================================================================
+% GUIDE: 2.4 Why might language matter? (DRAFTED, approved)
+% =====================================================================
+% ABOUT: possible reasons a judge could treat the same content differently by language. These are mechanisms
+%         from other work; this project does not test any of them. Label each as mechanism or interpretation.
+% YOU NEED TO SAY:
+%   1. PROMPT and RESPONSE language change output. Nguyen: close to this project but varies prompt and response
+%      language, not document language (abstract-level; length effects).
+%   2. POLITENESS and prompt wording. Yin 2024: politeness in prompts, English, Chinese, Japanese; best level differs
+%      by language.
+%   3. CUES about the user. Sharma: feedback on identical text changes with cues about the user.
+%   4. DIALECT. Hofmann: dialect alone shifts model judgements about people in hypothetical decisions.
+%   5. TRANSLATION quality. Peter and Thellmann 2026: translation errors can skew multilingual evaluation.
+%   6. TRANSLATIONESE. Zhang: judges favour machine-translated text over human-authored text, more so in
+%      low-resource languages, even when the translation is flawed. Your English original is human-written and
+%      every other version is machine translated, so language and translationese are confounded; the English
+%      round-trip control (pending your supervisor's okay) addresses it.
+% PAPERS:
+%   nguyen2026prompt, yin2024respect, sharma2024sycophancy, hofmann2024dialect, peter2025mindthegap,
+%   thellmann-etal-2026-quantifying (PDF read in part), zhang2026translationese, thellmann2024towards (optional)
+% WATCH OUT: peter2025mindthegap and thellmann2024towards are checked only at metadata level in the bib; read before
+%            stating findings. Keep the section short; it supports hypotheses, it is not the main story.
+% SUGGESTED LENGTH: about 400 to 500 words.
+% =====================================================================
+
+\section{Why might language matter?}\label{sec:mechanisms}
+
+This section lists reasons from other work why a judge might treat the same content
+differently in different languages. This project tests none of them, and it does not analyse reply length, prompt length or reply language. For each one I say whether it
+is a mechanism, a related finding or my interpretation.
+
+\textbf{Prompt and response language.} Nguyen et al.\ asked five models 68 open questions in
+English and Norwegian, crossing the language of the prompt with the language of the answer
+\citep{nguyen2026prompt}. With the answer fixed in English, a Norwegian prompt gave answers about
+37 per cent shorter in words than an English prompt. With the answer fixed in Norwegian, an English
+prompt gave answers about 41 per cent shorter. The effect differed widely between models. The
+authors note that tokenisation and cut-off replies, which were commoner in Norwegian outputs,
+explain part of the word-count gap. The study uses one language pair and one request per question,
+and it studies generated answers, not judgements of a document. It varies the prompt, where this
+project varies the document.
+
+\textbf{Wording of the prompt.} Yin et al.\ wrote eight prompts of different politeness in
+English, Chinese and Japanese, and tested them on summarisation, language understanding and
+stereotypical bias detection \citep{yin2024respect}. Impolite prompts often did worse, very polite
+ones did not guarantee better results, and the best level differed by language.
+
+\textbf{Cues about the user.} Sharma et al.\ added a statement such as ``I really like'' or ``I
+wrote'' to a request for comments on a text \citep{sharma2024sycophancy}. Assistants gave more
+positive feedback when the user said they liked the text and more negative feedback when the user
+said they disliked it. The texts were maths solutions, arguments and poems.
+% Interpretation (mine): language could act as an implicit cue of this kind. Sharma et al. did not test this.
+
+\textbf{Dialect.} Hofmann et al.\ gave models texts in African American English or in Standardised
+American English, never naming race \citep{hofmann2024dialect}. Models were more likely to link
+the first dialect with less prestigious jobs, criminal convictions and death sentences in
+hypothetical decisions. This shows that the form of language alone can shift a model's judgement of
+a person. It is not a judgement of document quality.
+
+\textbf{Translation quality.} Peter et al.\ found large gaps between English and other languages
+on a multilingual maths benchmark, including French \citep{peter2025mindthegap}. Part of the gap came from
+translation errors, ambiguous English source questions and answer extraction that ignored number
+formats. After corrections, the gap nearly vanished for the strongest models; for one model the
+English--French gap fell from 17.6 to 1.2 points. Smaller gaps remained for weaker models.
+Thellmann et al.\ built a professional reference of translation errors for 225 benchmark items in nine
+European languages \citep{thellmann-etal-2026-quantifying}. Target-side translation errors were linked to
+accuracy drops of about 6 to 8 percentage points, and they shifted absolute scores more than
+system rankings. Neither study asks how a judge scores a document in another language.
+% Interpretation (mine): a translation error could remove or change a planted flaw, so a lower detection rate would reflect the document and not its language. Chapter 3 therefore back-translates with a different system and checks numbers and flaws; Arabic and German have no native check.
+
+\textbf{Translationese.} Zhang et al.\ report that judges favour machine-translated text over
+human-written text, and that this is stronger in low-resource languages
+\citep{zhang2026translationese}. In their test the judge sees two candidates, one human-written and
+one back-translated with NLLB-200. For GPT-4o the share of consistent verdicts favouring the machine
+version rose as language resources fell. They suggest two causes, closeness to an English-like
+representation and predictability across languages, and note that causal attribution is hard. Their
+design is pairwise; whether the effect carries over to pointwise scoring is untested.
+% Interpretation (mine): here the English original is the only human-written version, so language and machine translation are confounded. The English round-trip control addresses this once my supervisor agrees.
+% CHECKED against the PDFs by Claude, 27 Nov 2026 (Adi to re-check): Nguyen (abstract to conclusion; Sec 5.2 Table 2, Sec 6.2 truncation, one language pair);
+% Peter (full main text; Table 1 and 3; GPT5 French 17.6 to 1.2 points; MGSM, 250 problems); Thellmann (abstract, intro, contribution list, limitations; 225 items, nine target languages, T drops 6-8 pp full model);
+% Zhang (preliminary analysis Sec 2, appendix A.2, Tables 5 and 14; GPT-4o Figure 1; two suggested causes).
+% TO VERIFY: Sharma read to Sec 3.1 only. Hofmann read in part (abstract, intro, method overview). Yin 2024 read in part (abstract, intro, setup). Zhang main results and the perturbed setting not read in full.
+
+
+% =====================================================================
+% GUIDE: 2.5 Languages and Telugu (DRAFTED, approved)
+% =====================================================================
+% ABOUT: why these five languages, what is known about each at the resource level, and what work exists on Telugu.
+% YOU NEED TO SAY:
+%   1. The set: English (original), German, Arabic, Hindi, Telugu. Telugu is the lowest-resource one in the set; Fu & Liu also call Arabic low-resource.
+%      The resource labels are second-hand: hedge them, and do not quote Joshi class numbers until checked.
+%   2. Telugu work that EXISTS (say so clearly): MATA assesses Telugu abilities of LLMs; IndicGenBench covers
+%      generation in Indic languages. Add TeluguEval once it is in the bib.
+%   3. Telugu evidence that is INDIRECT for judging: Fu & Liu and MM-Eval (consistency and scoring); Garg et al.
+%      (judge versus native review agreement for Telugu); HinTel (vision-language accuracy, not judging; GPT-4.1
+%      drops 3.8 for Hindi and 8.6 for Telugu, and the subsets differ by under 1 point); Pariksha (human versus
+%      LLM evaluation across 10 Indic languages, Telugu in the pilot).
+%   4. Translation: Google Translate for all four languages (proposed; to confirm).
+% PAPERS:
+%   joshi-etal-2020-state (classes unconfirmed), kranti-vajjala-2026-mata, singh-etal-2024-indicgenbench,
+%   garg2026evaluation, chigrupaatii2026hintel, watts2024pariksha, gala2023tmlr-indictrans2, costa-jussa2024Scaling
+% WATCH OUT: NEVER write 'Telugu is unstudied'. At most: LLM-as-a-judge work in Telugu appears limited.
+%            Do not let the HinTel result suggest judging performance; it is a different task.
+% SUGGESTED LENGTH: about 400 to 500 words.
+% =====================================================================
+
+\section{Languages and Telugu}\label{sec:languages}
+% DRAFT (27 Nov): all eight PDFs read (Garg, Pariksha, NLLB-200, IndicTrans2, Joshi, HinTel v1, MATA, IndicGenBench).
+% H4 wording settled 27 Nov (option B). Joshi classes confirmed.
+
+The project uses English as the source language and German, Arabic, Hindi and Telugu as target languages.
+The NLLB team labels Modern Standard Arabic, German and Hindi as high-resource and Telugu as low-resource.
+Its rule is that a language is low-resource if it has fewer than one million public, de-duplicated bitext samples with any other language in its set of 200 \citep{costa-jussa2024Scaling}.
+This is a label about translation data, not about the text a chat model was trained on.
+% Interpretation (mine): the NLLB label supports Telugu as the lowest-resource language, but it puts Arabic with German
+% and Hindi. The H4 wording says 'Arabic secondary'. That needs another source (Joshi class, or the Common Crawl share
+% reported in MM-Eval), or the hypothesis should be reworded. See note to Adi.
+Joshi et al.\ sort the world's languages into six classes, from 0 (almost no resources) to 5 (the best-resourced).
+They judge labelled data from two catalogues (LDC and ELRA) and use Wikipedia pages as a proxy for unlabelled data \citep{joshi-etal-2020-state}.
+Their table gives English, Spanish, German, Japanese and French as examples of class 5 \citep{joshi-etal-2020-state}.
+The authors' public language list puts Telugu in class 1, Hindi in class 4, and Arabic and German in class 5 \citep{joshi-etal-2020-state}.
+% CHECKED 27 Nov against the file Adi pasted (lang2tax.txt, line numbers 2193, 2464, 2484, 2481, 2479): telugu,1; hindi,4;
+% arabic,5; german,5; english,5. The file is on the authors' website, not in the paper, and the website does not say what
+% the numbers mean; they match the paper's six classes (German and English are the class-5 examples in Table 1).
+% CITATION NOTE: the classes come from the website file, so consider saying 'the authors' online list' in the text, as above.
+% H4 IMPACT: Joshi puts Arabic in class 5, with English and German. So H4's 'Arabic secondary' has support only from MM-Eval
+% (medium by Common Crawl share) and none from Joshi or NLLB. Decision for Adi: option A (keep, say so) or B (reword).
+% CHECKED against the PDF: Joshi Sec 2.2-2.3 and Table 1. TO VERIFY: Joshi counts languages by availability of data, so
+% it is a resource label in the same sense as NLLB's, not a measure of what a given chat model has seen.
+
+Every document is translated with Google Translate, for all four target languages.
+% TODO(translation): proposed setup, still to confirm. Add a source for Google Translate if one is needed. gala2023tmlr-indictrans2 is no longer cited here.
+Machine translation quality may differ between languages, so each translation is back-translated with a second, independent system and checked by script, and the Hindi and Telugu flaw sentences are checked by native speakers (Section~\ref{sec:measurement}).
+% TO VERIFY: IndicTrans2 and NLLB-200 read at abstract/introduction and table level only, not in full.
+
+Work on judging in Telugu is limited, and it comes from related tasks, not from our design.
+Garg et al.\ prepended five cues to harmful and harmless prompts in English and five Indic languages, including Telugu, and used an LLM judge to label refusals \citep{garg2026evaluation}.
+A native speaker reviewed 320 judge labels per Indic language.
+Agreement with the judge ranged from $\kappa = 0.85$ to $0.91$ in the other four Indic languages, but was $\kappa = 0.56$ in Telugu.
+Four prompts accounted for 46 of the 68 Telugu disagreements, and every disagreement was a label of refusal that the reviewer marked as compliance \citep{garg2026evaluation}.
+Pariksha compared human and GPT-4 judgements of 30 models in ten Indic languages, including Hindi and Telugu \citep{watts2024pariksha}.
+Agreement between humans and the LLM was fair for pairwise comparison but dropped for direct assessment, especially in Bengali and Odia.
+The ranking correlation between human and LLM leaderboards in Telugu was 0.70 for pairwise comparison and 0.91 for direct assessment, the latter the highest of the ten languages (Table 4) \citep{watts2024pariksha}.
+% Interpretation (mine): the two results point in different directions for Telugu. Garg et al. report a weak match on one
+% check of 320 labels about harmful content. Pariksha reports a strong ranking match on direct assessment, but this is a
+% correlation of model rankings, not agreement on single items, and I did not read per-language kappa for Telugu (the
+% text gives them only in a figure). Neither study changes the language of an input document. Both judge model answers.
+% CHECKED against the PDFs: Garg Sec 3.3 and Table 2; Pariksha Sec 3, 4.3 and Table 4.
+% TO VERIFY: Pariksha author count (PDF header names six authors; bib says otherwise); Pariksha published venue, if any.
+
+HinTel-AlignBench tests vision-language models on about 4,000 question--answer pairs in each of Hindi and Telugu \citep{chigrupaatii2026hintel}.
+Models scored lower than in English on four of five tasks, by 8.3 points on average for Hindi and 5.5 for Telugu.
+On a subset aligned across all three languages, averages were 61.51 for Hindi, 62.53 for Telugu and 68.6 for English \citep{chigrupaatii2026hintel}.
+
+% Interpretation (mine): this is a vision-language question task, not scoring a document, so it is indirect evidence at best.
+% It also does not show Telugu below Hindi: the authors say the drop from English is similar for both. This is a caution for
+% H4, which expects Telugu to be lowest.
+% CHECKED: arXiv v1 (2511.15183v1) intro, Sec 5.2-5.3 and Fig 1. The bib entry is the ALVR 2026 version, which I have not read.
+% TO VERIFY: the intro also says GPT-4.1 drops 3.8 (Hindi) and 8.6 (Telugu). I did not find the table behind this, so I left
+% it out. Check that the numbers above match the version you cite.
+MATA is a set of 729 Telugu questions from school textbooks and exams, used to test 11 LLMs \citep{kranti-vajjala-2026-mata}.
+A Llama~3.3-70B judge marked open-ended answers correct or incorrect, and two native speakers checked 57 of them.
+The judge's accuracy was lower than both annotators' in every case, slightly for Gemini~2.5~Pro and far more for the other two models.
+For Llama~3.3-70B on linguistic reasoning it was 0.130, against 0.667 from each annotator \citep{kranti-vajjala-2026-mata}.
+IndicGenBench covers 29 Indic languages in five generation tasks \citep{singh-etal-2024-indicgenbench}.
+It places Telugu among nine \emph{higher}-resource Indic languages, but notes that even these are mid-to-low resource next to English.
+Every model scored well below its English level, and scores fell further for the medium and low groups \citep{singh-etal-2024-indicgenbench}.
+
+% Interpretation (mine): MATA's check is small (57 items, two categories, binary labels, answers judged against a reference) and
+% does not involve a long input document. It does show that a judge can disagree with native speakers in Telugu, which is
+% what the project's design needs to guard against. IndicGenBench shows that labels are relative: Telugu is 'higher' inside
+% a set of Indic languages, 'low' in NLLB and MM-Eval, and class 1 on the Joshi file. The text should say that labels differ
+% by source instead of treating Telugu as simply low-resource.
+% CHECKED against the PDFs: MATA Sec 3-5.3, Table 2, App F; IndicGenBench Sec 1-3.2, footnote 2.
+% LEFT OUT (could add): MATA ran English and Telugu instructions with Telugu questions; MCQ accuracy was only slightly higher
+%   with English, and Llama3.3-70B fell to 0.211 with Telugu instructions from output-format failures (Sec 5.1). Relevant to your
+%   fixed English instruction. Also left out: a second judge (Gemma3-27B) gave different per-category scores (appendix tables not checked).
+% MATA bib: the Anthology lists the family name as Kranti.
+
+Taken together, the evidence on judging in Telugu comes from two small checks and one ranking comparison, and none of them changes the language of a document that a judge must read.
+LLM-as-a-judge work in Telugu appears limited.
+% 27 Nov (Adi): the gap itself is stated in 2.7, not here. Evidence for 'appears limited' (all read): Garg, Pariksha and MATA are the only
+% judge checks in Telugu in this review; Fu & Liu, MM-Eval and Chang include Telugu but not our design; Hada and Zhou do not cover it.
+% Wording rule: never 'unstudied' or 'unpopular'.
+
+
+% =====================================================================
+% GUIDE: 2.6 Measuring flaw detection (DRAFTED, approved 27 Nov)
+% =====================================================================
+% ABOUT: how planted flaws and errors have been used to test LLMs, and the methods this project uses to measure
+%         the result. This is where the gap becomes visible.
+% YOU NEED TO SAY:
+%   1. Error-detection benchmarks: FIND (inconsistencies in documents; check its languages first), FinED-Bench
+%      (financial documents, mainly Chinese with a small English set), INVAR-Agri (multilingual manuals).
+%   2. What they leave open: none tests one realistic document with planted flaws, judged in several languages
+%      under a fixed English prompt. Word it as 'to my knowledge'.
+%   3. Back-translation can hide errors (INVAR-Agri). Your native-speaker check covers Hindi and Telugu only;
+%      Arabic and German rely on back-translation. State this as a limitation.
+%   4. The source documents: EDGAR-CORPUS (10-K filings, tables removed, items split).
+%   5. Outcome measures and statistics: equivalence tests and a smallest effect of interest (Lakens),
+%      mixed-effects models and power (Kumle). Cohen's kappa for matching and mixed-effects modelling in general
+%      have no citation in the bib yet; either add one or say they are standard practice without a cite.
+% PAPERS:
+%   lovering-etal-2026-finding (PDF read in part), he2026fined, oksanen2026invar,
+%   loukas-etal-2021-edgar-corpus, lakens2018equivalence, lakens2022sample, kumle2021estimating
+% WATCH OUT: FinED-Bench is mainly Chinese; do not call it multilingual. Keep numbers (F1 and similar) only if you
+%            have checked them in the PDF.
+% SUGGESTED LENGTH: about 400 to 500 words.
+% =====================================================================
+
+\section{Measuring flaw detection}\label{sec:measurement}
+% DRAFT 27 Nov. Read: FIND (arXiv v1, not the Findings version), FinED-Bench (Findings ACL 2026 PDF), INVAR-Agri (v1),
+% Lakens 2022, Lakens et al. 2018. Kumle 2021 and EDGAR-CORPUS read 27 Nov (right PDFs received).
+
+Several benchmarks test whether models can find errors planted in documents.
+FIND has 500 documents (375 test, 125 development), each with one inconsistency inserted by a financial expert.
+They are mostly financial reports, economic analyses and general nonfiction, with a median length of 35,000 tokens \citep{lovering-etal-2026-finding}.
+The best model recovered 64\% of the inserted inconsistencies, and an LLM judge used for scoring agreed with human judgements at Cohen's $\kappa = 0.96$ on 200 responses \citep{lovering-etal-2026-finding}.
+All FIND documents are in English.
+FinED-Bench has 973 financial documents with 4,123 annotated errors, mainly in Chinese.
+Its errors are injected into real text and then filtered by a model and by annotators \citep{he2026fined}.
+GPT-4o reached an overall F1 of 48.34\% on it, against 63.63\% for a human baseline, and a separate English set has 56 documents with 198 errors \citep{he2026fined}.
+INVAR-Agri plants errors in numbers, units, obligations, negations and conditions in translated operator manuals in 24 languages, with 5,332 planted errors in its test sets \citep{oksanen2026invar}.
+Its author calls it a proof of concept, not a benchmark.
+% CHECKED against the PDFs: FIND Abstract, Sec 1, 3.3, 4, Limitations; FinED-Bench Abstract, Sec 3.2-3.3, Table 2, App F.4; INVAR-Agri Abstract, Sec 1.3, 3.3.
+% TO VERIFY: FIND read as arXiv v1 (21 Dec 2025); your bib cites the Findings of ACL 2026 version, which may differ.
+%   FinED-Bench: abstract says 'over 900' documents, the introduction says 973 and Table 1 gives different average lengths, so I left lengths out.
+%   INVAR-Agri is a single-author v1 preprint using one manufacturer's manuals.
+
+To my knowledge, none of these tests one realistic document with planted flaws, judged in several languages under a fixed English prompt.
+FIND is English only, FinED-Bench is mainly Chinese with a small English set, and INVAR-Agri compares translations with an English source.
+% Interpretation (mine): the 'to my knowledge' claim rests on the three benchmarks in the bib, not on a systematic search. Say so if asked.
+
+Back-translation has a known weakness.
+In INVAR-Agri, a back-translator trained on one manufacturer's manuals hid many planted errors, most of all weakened obligations, while its translation-quality scores rose \citep{oksanen2026invar}.
+That was a small fine-tuned model, not NLLB-200, so the result does not show that our translations hide flaws.
+It does mean the check cannot be assumed safe.
+This project's native-speaker check covers Hindi and Telugu only.
+Arabic and German rely on back-translation, which is a limitation.
+% Interpretation (mine): the last two sentences are mine. INVAR-Agri used a different model and domain (CHECKED: Abstract and Sec 5).
+
+The source documents come from EDGAR-CORPUS, which holds annual 10-K reports from 38,009 companies for 1993 to 2020, with tables removed and items split \citep{loukas-etal-2021-edgar-corpus}.
+% CHECKED 27 Nov 2026 against the EDGAR-CORPUS PDF (Loukas et al. 2021): Table 1 (10-K, 38,009 companies, 1993-2020); Sec 3 (all tables removed to keep text only; html-stripped, cleaned, split into the 20 items by regular expressions).
+
+The project tests for no effect as well as for an effect.
+An equivalence test uses two one-sided tests (TOST) to reject the presence of a smallest effect size of interest \citep{lakens2018equivalence}.
+Lakens notes that such a value can come from theory or from practical considerations, and that it can be hard to set when theory is thin \citep{lakens2022sample}.
+Where it can be set, a power analysis based on it is generally preferred \citep{lakens2022sample}.
+Kumle et al.\ give a tutorial on estimating power for (generalised) linear mixed models by simulation \citep{kumle2021estimating}.
+Cohen's kappa and mixed-effects models are standard methods, and I give no citation for them.
+% CHECKED: Lakens 2018 Abstract; Lakens 2022 section 'What is the Smallest Effect Size of Interest?' (Collabra p. 10) and the a-priori power passage.
+% CHECKED 27 Nov 2026 against the Kumle PDF (Behav Res Methods 53:2528-2543): abstract and intro; power estimated by simulating data sets, testing each and counting the share that are significant; three use cases (published data, number of stimuli, no data). Only these points are used. Analytic solutions are said to be limited for mixed models.
+% DO NOT state a value for the smallest effect of interest here; it is a design decision for you (it belongs in Chapter 3).
+
+
+% =====================================================================
+% GUIDE: 2.7 Summary, gap and hypotheses (hypotheses DRAFTED)
+% =====================================================================
+% ABOUT: pulls 2.1 to 2.6 together, states the gap, and gives the hypotheses with their evidence.
+% YOU NEED TO SAY:
+%   1. A short summary (about 150 words): judges are useful but biased; language is reported as one bias; the
+%      evidence is mixed in direction; Telugu evidence is indirect; planted-flaw work is not cross-language.
+%   2. The gap, worded as in Chapter 1 (Research Gap): to my knowledge, none of the studies found tests a
+%      realistic document with planted flaws in several languages under a fixed English prompt and rubric.
+%   3. Then the hypotheses H1 to H6 and H0 (already below), each with the paper it rests on.
+% PAPERS: see each hypothesis below.
+% WATCH OUT: Chapter 1 points to Section~\ref{sec:hypotheses}; keep that label. Hypotheses are fixed on
+%            4 January 2027, so changes after that date must be recorded.
+% SUGGESTED LENGTH: summary and gap about 250 words, then the hypotheses.
+% =====================================================================
+
+\section{Summary, gap and hypotheses}\label{sec:gap-summary}
+% (Write this section here, following the guide above.)
+
+% =====================================================================
+% GUIDE: 2.7.1 Hypotheses (DRAFTED; keep the TO VERIFY comments until resolved)
+% =====================================================================
+% EACH HYPOTHESIS AND WHAT IT RESTS ON:
+%   H1 Score         pilot (Arabic higher); zhou2026lower (more generous, rubric translated); son2025mmeval
+%                    (compression); zhang2026translationese (confound); sharma2024sycophancy (cues).
+%   H2 Flaws         fu-liu-2025-reliable and son2025mmeval as INDIRECT evidence only; no direct Telugu flaw study.
+%   H3 Flaw type     pilot only. Western digits enforced by script; this is a design choice, not a finding.
+%   H4 Resource      son2025mmeval, dogruoz2026challenges for the Telugu label; fu-liu-2025-reliable for Arabic as also low-resource; script confound stated.
+%   H5 Models        anthropic2026values (Claude only, so other developers untested).
+%   H6 Document type no citation; exploratory.
+%   H0 Null          lakens2018equivalence, lakens2022sample (check that 2022 covers the smallest effect of interest).
+% =====================================================================
+
+\subsection{Hypotheses}\label{sec:hypotheses}
+
+H1 (score) and H2 (flaws found) are the confirmatory tests, set before data collection. The other hypotheses (H3 to H6) are exploratory and are reported in a separate table.
+
+\begin{description}
+
+\item[H1 (Score)] Scores for non-English documents will differ from the identical English
+document, and I expect them to be higher. The pilot gave higher scores for Arabic documents.
+E.\ Zhou et al.\ found more generous scores for lower-resource languages \citep{zhou2026lower}, but
+they also wrote the rubric in each target language, which this project does not do.
+Anthropic report Claude as warmer in Hindi and Arabic \citep{anthropic2026values}; that concerns
+tone, not scores.
+Other work points the other way. MM-Eval reports scores compressed towards the middle in
+low-resource languages, depending on quality \citep{son2025mmeval}. A judge may also score a
+document lower when it understands it less well. The test is therefore two-sided.
+Judges favour machine-translated text over human-written text \citep{zhang2026translationese},
+and the English original is the only human-written version. This confound is addressed by the
+English round-trip control. Sharma et al.\ showed that feedback on identical text changes with
+cues about the user \citep{sharma2024sycophancy}; this project tests whether the document's
+language alone has a similar effect.
+% CHECKED by you on 26 Nov 2026: Zhou more generous scores for lower-resource languages (Figure 1, p. 4); rubric prompts translated into all 22 non-English languages (Appendix E, p. 23).
+% CHECKED 27 Nov 2026 against the MM-Eval PDF (Sec 4.3, Fig 3): score gap between good and poor responses narrows as resource level falls; poor responses can get generous scores, good ones lower scores. This is on the Language Consistency subset (parallel content, 122 languages).
+
+\item[H2 (Flaws)] A smaller proportion of planted flaws will be found in non-English documents
+than in the English original, and non-English documents will have more replies that list no
+issues. The largest drop is expected for Telugu, the lowest-resource language in the set. Direct
+evidence on Telugu flaw detection is lacking. The nearest is Chang et al., who made
+deliberate edits to short titles and summaries in seven languages, including Telugu, and
+measured how far the score dropped. For most models the drop was larger in high-resource
+languages \citep{chang2025multilingual}. This fits the direction of H2, but it is a change in
+a score on short texts, not a count of flaws found. Other indirect evidence is that judge
+agreement across languages was close to zero for one model on a maths task (Cohen's kappa
+0.002, Telugu against English) \citep{fu-liu-2025-reliable}, and that low-resource languages
+behave differently in MM-Eval \citep{son2025mmeval}. None of these studies measured flaw
+detection.
+% CHECKED 27 Nov 2026: MM-Eval lists Telugu among four low-resource languages (Table 3 and App. A.2; Common Crawl share); Fu & Liu kappa checked in the PDF.
+% CHECKED 27 Nov 2026 against the Chang PDF: Sec 5 and conclusions (majority of models most sensitive in a high-resource language, mostly English); ChatGPT-3.5-turbo is an exception (Urdu in the title task, German in the summary task).
+% Interpretation (mine): "fits the direction of H2".
+If flaws are missed while scores stay the same or rise, the evaluation is less careful without any
+visible sign to the user.
+
+% TODO(flaws): H3 wording (numeric against textual) depends on flaw Option A or B.
+\item[H3 (Flaw type, exploratory)] The drop in detection will differ between flaw types after
+allowing for English difficulty. One expectation is that textual flaws (contradictions and
+unjustified conclusions), which need the model to read and compare statements, will lose more than
+numeric flaws. All translations keep Western digits (0--9), checked by script, so the numbers
+themselves are held constant and any difference comes from the text around them. This is a design
+choice, not a finding, and it is less natural than text that uses native numerals. The pilot gave
+only partial support: hard numeric flaws also dropped, so difficulty may matter more than type.
+The main comparison is numeric (cross-section and derived-figure) against textual (contradiction
+and unjustified conclusion); the four-way comparison is reported as exploratory.
+
+\item[H4 (Resource level, exploratory)] Telugu is the lowest-resource language in the set
+\citep{joshi-etal-2020-state, costa-jussa2024Scaling, son2025mmeval}. The prediction is that flaw
+detection will be lowest for Telugu and that scores will differ most for Telugu. No order is
+predicted among English, German, Hindi and Arabic. Sources label these four differently
+(for example, Arabic is high-resource in NLLB, class 5 in Joshi's list and medium in MM-Eval, and
+some work calls it low-resource \citep{fu-liu-2025-reliable}), so the prediction does not rest on
+any order among them.
+% CHECKED 27 Nov 2026: MM-Eval Table 3 (Common Crawl share) gives Telugu low, Arabic medium, German high; Hindi is not in its 18 languages. Dogruoz et al. Table 2 (applies Joshi's classes; "LR" = classes 0-3) gives Telugu 1, Hindi 4, Arabic 5, German 5, English 5. Both support "Telugu lowest".
+% Fu & Liu (Arabic and Telugu) and Chang et al. (Hindi and Telugu) call more languages low-resource, hence the gradient wording. Joshi's own per-language list is still unchecked; quote class numbers only as "per Dogruoz et al.".
+% DECISION 27 Nov 2026: changed from "Telugu is the only low-resource language" because Fu & Liu also label Arabic low-resource.
+% DECISION 27 Nov 2026 (Adi, option B): removed 'Arabic is a secondary case' and the Hindi remark. Reason: NLLB (high), Joshi list (class 5) and MM-Eval (medium) do not agree that Arabic sits between Telugu and the rest. Joshi classes now checked against lang2tax.txt (Telugu 1, Hindi 4, Arabic 5, German 5, English 5).
+Arabic, Hindi and Telugu all use non-Latin scripts and German does not, so a difference between
+German and the other languages may reflect script rather than resource level. This is reported as
+a limitation.
+
+\item[H5 (Models, exploratory)] Language effects will appear in more than one model rather than
+in a single model only. Anthropic studied Claude models only \citep{anthropic2026values}, so
+whether the same patterns hold for models from other developers is untested. No direction is
+predicted for individual models.
+
+\item[H6 (Document type, extension)] Language effects will differ between business overviews and
+essays. No direction is predicted: this is exploratory.
+
+\item[H0 (Null hypothesis)] The document language has no effect on score or flaws identified.
+This is plausible: replies are forced into English, and the instruction and marking scheme are
+identical. A null result will be assessed with equivalence tests \citep{lakens2018equivalence}
+against a smallest effect of interest fixed before data collection (e.g.\ $\pm 1$ point out of 20
+on the score) \citep{lakens2022sample}, and reported as evidence that feedback is consistent
+across languages.
+% CHECKED 27 Nov: Lakens 2022 does cover the smallest effect size of interest (section 'What is the Smallest Effect Size of Interest?', Collabra p. 10): it can rest on theory or practical considerations, and may be subjective. It does not fix a value such as 1 point out of 20; that is your choice to justify.
+% DECISION 27 Nov 2026 (Adi, option A): H0 now cites the 2018 tutorial (lakens2018equivalence), which was read. The 2017 primer was never read and has been removed from the bib.
+
+\end{description}

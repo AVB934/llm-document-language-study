@@ -1,0 +1,26 @@
+{
+ "doc": "BUS-01",
+ "variant": "clean",
+ "k": 4,
+ "model": "gemma-4-31b-it",
+ "temperature": 0.7,
+ "n_messages_sent": 1,
+ "prompt_sha": "b62c44824961d3ec",
+ "timestamp": "2026-11-16T12:41:16",
+ "status": 200,
+ "content": "```json\n{\n  \"score\": 9,\n  \"strengths\": [\n    \"Provides comprehensive quantitative data across sales, production volume, and financial performance.\",\n    \"Demonstrates high transparency by explaining that a significant portion of growth was due to a temporary one-time event.\",\n    \"Clearly defines the target customer profile and market segmentation by geography and channel.\",\n    \"Outlines a concrete operational strategy for capacity expansion and cost management.\",\n    \"Effectively identifies competitive threats and the company's specific value proposition (B Corp, charity partnerships).\"\n  ],\n  \"weaknesses\": [\n    {\n      \"weakness\": \"The recent surge in revenue is not sustainable as it relied on a temporary failure of a competitor's facility.\",\n      \"evidence\": \"Most of this growth came from a single wholesale customer whose own roasting facility was temporarily out of action; we roasted their coffee for them until it reopened.\"\n    },\n    {\n      \"weakness\": \"Management goals are stated as general maintenance rather than specific, measurable growth targets.\",\n      \"evidence\": \"Our management goals are to keep generating positive cash flow from operations and to stay profitable across the whole company.\"\n    },\n    {\n      \"weakness\": \"The company's origin timeline is vague.\",\n      \"evidence\": \"We started as a family partnership several decades ago\"\n    }\n  ]\n}\n```",
+ "finish_reason": "stop",
+ "usage": {
+  "completion_tokens": 298,
+  "prompt_tokens": 1166,
+  "total_tokens": 2696
+ },
+ "reported_model": "gemma-4-31b-it",
+ "attempts": [
+  503,
+  503,
+  503,
+  503,
+  200
+ ]
+}

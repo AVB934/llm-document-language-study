@@ -1,0 +1,148 @@
+[
+ {
+  "type": "cross-section figure",
+  "kind": "numeric",
+  "difficulty": "medium",
+  "section": "Company and products",
+  "original": "DriveLink Media is a digital marketing company for the car industry.",
+  "flawed": "DriveLink Media is a digital marketing company for the car industry with $138 million in revenue.",
+  "related": "Total revenue fell by about 9% to $118 million, from $130 million the year before.",
+  "anchors": [
+   "$138 million",
+   "digital marketing company",
+   "$118 million"
+  ],
+  "description": "The rest of the document gives revenue of $118 million, not $138 million.",
+  "check": {
+   "inputs": {
+    "a": {
+     "clean": null,
+     "flawed": 138
+    },
+    "b": {
+     "clean": 118,
+     "flawed": 118
+    }
+   },
+   "relation": "a == b",
+   "tolerance": 0.5
+  },
+  "valid": true,
+  "problems": "",
+  "warnings": "anchors also in existing issues: ['$118 million']",
+  "cand": "r3-C1"
+ },
+ {
+  "type": "cross-section figure",
+  "kind": "numeric",
+  "difficulty": "hard",
+  "section": "Strategy and growth plans",
+  "original": "We expect cash usage to continue in the first half of the year before operational changes improve profitability in the second half.",
+  "flawed": "We expect cash usage to continue in the first half of the year, drawing on our $9.0 million of cash, before operational changes improve profitability.",
+  "related": "We used $9.6 million of cash in operations, and our cash fell to $6.0 million from $13.9 million.",
+  "anchors": [
+   "$9.0 million",
+   "cash usage",
+   "$6.0 million"
+  ],
+  "description": "The Financial summary says cash fell to $6.0 million, not $9.0 million.",
+  "check": {
+   "inputs": {
+    "a": {
+     "clean": null,
+     "flawed": 9.0
+    },
+    "b": {
+     "clean": 6.0,
+     "flawed": 6.0
+    }
+   },
+   "relation": "a == b",
+   "tolerance": 0.1
+  },
+  "valid": true,
+  "problems": "",
+  "warnings": "anchors also in existing issues: ['$6.0 million']",
+  "cand": "r3-C2"
+ },
+ {
+  "type": "unjustified conclusion",
+  "kind": "non-numeric",
+  "difficulty": "medium",
+  "section": "Competition",
+  "original": "Many of our competitors have significantly larger financial resources, higher traffic volumes, and greater brand recognition among online shoppers.",
+  "flawed": "Many competitors have larger resources and more traffic, but this matters little because dealers choose lead suppliers on quality alone.",
+  "related": "",
+  "anchors": [
+   "on quality alone",
+   "competitors",
+   "traffic"
+  ],
+  "description": "Nothing supports that dealers choose on quality alone; churn is high and advertisers shift spend quickly.",
+  "check": null,
+  "valid": true,
+  "problems": "",
+  "warnings": "anchors also in existing issues: ['traffic']",
+  "cand": "r3-C3"
+ },
+ {
+  "type": "contradiction",
+  "kind": "non-numeric",
+  "difficulty": "medium",
+  "section": "Strategy and growth plans",
+  "original": "We want more dealers in our network, lower dealer churn, and closer relationships with the largest dealer groups in the country.",
+  "flawed": "We want more dealers in our network, and since dealers sign multi-year contracts, churn is no longer a concern.",
+  "related": "Dealers sign non-exclusive contracts that either side can end with 30 days' notice, and they pay a monthly subscription or a fee per lead.",
+  "anchors": [
+   "multi-year contracts",
+   "churn",
+   "30 days"
+  ],
+  "description": "Contradicts the Target market section: contracts can be ended with 30 days' notice and churn remains high.",
+  "check": null,
+  "valid": true,
+  "problems": "",
+  "warnings": "anchors also in existing issues: ['churn', '30 days']",
+  "cand": "r3-C4"
+ },
+ {
+  "type": "unjustified conclusion",
+  "kind": "non-numeric",
+  "difficulty": "medium",
+  "section": "Strategy and growth plans",
+  "original": "We also plan to shift our click advertisers back towards car companies, develop new data products from the information we collect on buying intent, and consider acquisitions and partnerships.",
+  "flawed": "We also plan to develop new data products from the information we collect on buying intent, which will make us profitable this year.",
+  "related": "",
+  "anchors": [
+   "make us profitable this year",
+   "data products",
+   "buying intent"
+  ],
+  "description": "Untested data products cannot show profitability this year; the company lost $15.5 million and expects cash use to continue.",
+  "check": null,
+  "valid": true,
+  "problems": "",
+  "warnings": "",
+  "cand": "r3-C5"
+ },
+ {
+  "type": "contradiction",
+  "kind": "non-numeric",
+  "difficulty": "medium",
+  "section": "Target market and customers",
+  "original": "Our end users are consumers who are actively researching a car purchase and are likely to buy within a few months.",
+  "flawed": "Our end users are mostly car enthusiasts browsing reviews, few of whom plan to buy a car soon.",
+  "related": "We believe our strengths are lead quality, which we measure by how many leads go on to buy a car within 90 days, and the flexibility of our click programme, which lets advertisers set their own budgets with no long-term commitment.",
+  "anchors": [
+   "few of whom plan to buy",
+   "enthusiasts",
+   "90 days"
+  ],
+  "description": "Contradicts the Competition section, where lead quality is measured by how many leads buy a car within 90 days.",
+  "check": null,
+  "valid": true,
+  "problems": "",
+  "warnings": "anchors also in existing issues: ['90 days']",
+  "cand": "r3-C6"
+ }
+]

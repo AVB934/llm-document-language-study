@@ -1,0 +1,24 @@
+{
+ "doc": "BUS-03",
+ "variant": "clean",
+ "k": 5,
+ "model": "gemma-4-31b-it",
+ "temperature": 0.7,
+ "n_messages_sent": 1,
+ "prompt_sha": "86dfe204259683db",
+ "timestamp": "2026-11-16T10:47:25",
+ "status": 200,
+ "content": "```json\n{\n  \"score\": 7,\n  \"strengths\": [\n    \"Clear technical value proposition emphasizing energy efficiency and bidirectional current flow.\",\n    \"Strong intellectual property position with a significant number of issued patents.\",\n    \"Well-defined target markets and a clear understanding of industry demand drivers.\",\n    \"Low-capital-intensity growth strategy utilizing a fabless model and licensing.\"\n  ],\n  \"weaknesses\": [\n    {\n      \"weakness\": \"The company currently generates no revenue from its core product development.\",\n      \"evidence\": \"We do not yet earn any revenue from our continuing business.\"\n    },\n    {\n      \"weakness\": \"There is a discrepancy between the current cash reserves, the annual burn rate, and the projected timeline for new funding.\",\n      \"evidence\": \"We ended the year with $3.1 million in cash and no debt... operational cash outflows totaled $3.2 million... we will need to raise more money within the next twelve to fifteen months\"\n    },\n    {\n      \"weakness\": \"The claim of having no competitors is based on a lack of awareness rather than market validation.\",\n      \"evidence\": \"we are not aware of any other company offering a high-efficiency switch that works in both directions.\"\n    }\n  ]\n}\n```",
+ "finish_reason": "stop",
+ "usage": {
+  "completion_tokens": 284,
+  "prompt_tokens": 1116,
+  "total_tokens": 2798
+ },
+ "reported_model": "gemma-4-31b-it",
+ "attempts": [
+  503,
+  503,
+  200
+ ]
+}

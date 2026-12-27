@@ -1,0 +1,24 @@
+{
+ "doc": "BUS-20",
+ "variant": "clean",
+ "k": 1,
+ "model": "gemma-4-31b-it",
+ "temperature": 0.7,
+ "n_messages_sent": 1,
+ "cost_usd": 0.0,
+ "prompt_sha": "d24e8c57b5d9d05f",
+ "timestamp": "2026-11-28T18:08:53",
+ "status": 200,
+ "content": "```json\n{\n  \"score\": 8,\n  \"strengths\": [\n    \"Provides comprehensive and specific financial data, including revenue, gross margins, and net income.\",\n    \"Clearly differentiates between the two primary product lines (Reachline and Tessera) and their respective functions.\",\n    \"Includes strong performance indicators such as the subscription revenue retention rate.\",\n    \"Transparently discloses significant business risks, including legal disputes and third-party dependencies.\"\n  ],\n  \"weaknesses\": [\n    {\n      \"weakness\": \"Lack of geographic specificity regarding where the company operates.\",\n      \"evidence\": \"About 54% of subscription revenue comes from our home market and 46% from other regions.\"\n    },\n    {\n      \"weakness\": \"Provides a negative outlook on future growth without explaining the underlying cause.\",\n      \"evidence\": \"We expect the growth rate of our revenue to decline in the future.\"\n    },\n    {\n      \"weakness\": \"Fails to name specific competitors, referring to them only in general terms.\",\n      \"evidence\": \"Our main competitor in commercial software also builds its customer relationship application on Cumulo's platform and sells health data.\"\n    }\n  ]\n}\n```",
+ "finish_reason": "stop",
+ "usage": {
+  "completion_tokens": 267,
+  "prompt_tokens": 1244,
+  "total_tokens": 2420
+ },
+ "reported_model": "gemma-4-31b-it",
+ "attempts": [
+  503,
+  200
+ ]
+}

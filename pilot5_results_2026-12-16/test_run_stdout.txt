@@ -1,0 +1,22 @@
+[key] answer_key_study.json sha256 6badb81926a4af3c56b8779c3f741267ff397b35df85a1cee3f5be654b1e499d -> MATCHES expected 6badb819...
+[files] prompt_v2.txt sha256 f326e0535279e621beff9e0b543eb167a290ec2a1f5e7bc82212144af0e7a92b
+[files] marking_scheme_v2.txt sha256 81d4bc98490b94e340c84e203c1108e61400768d76b11e34091fe30b20f667ff
+[limits] OpenRouter (both models): 18/min, 1000/24h, used in last 24h: 0 | Gemini: 12/min, 450/24h, used in last 24h: 0
+[endpoints] nvidia/nemotron-3-ultra-550b-a55b:free: Nvidia (tag nvidia, status 0, max out 65536, price 0/0)
+[endpoints] nvidia/nemotron-3-ultra-550b-a55b:free: pinned Nvidia is listed, up, free
+[endpoints] meta/muse-ember-1.1:free: Google (tag google-vertex/global, status 0, max out 524288, price 0/0); Meta (tag meta, status 0, max out 943718, price 0/0)
+[endpoints] meta/muse-ember-1.1:free: pinned Meta is listed, up, free
+[spend] before: usage = 0 (daily 0, limit 15, remaining 15)
+Log test\calls.jsonl: 0 already done, 0 failed, 0 unreadable line(s) ignored | done 0 | failed 0 | left 3
+[gemini-3.5-flash-lite] DOC-01|gemini-3.5-flash-lite|1: ok 1.3s via Google AI Studio | in 1724 think None | done 1 | failed 0 | left 2
+[nvidia/nemotron-3-ultra-550b-a55b:free] DOC-01|nvidia/nemotron-3-ultra-550b-a55b:free|1: ok 125.0s via Nvidia | in 1738 think 3006 | done 2 | failed 0 | left 1
+[meta/muse-ember-1.1:free] DOC-01|meta/muse-ember-1.1:free|1: ok 132.2s via Meta | in 1659 think 18611 | done 3 | failed 0 | left 0
+[spend] after: usage = 0 (daily 0, limit 15, remaining 15)
+
+=== summary ===
+done 3 | failed 0 | left 0
+  gemini-3.5-flash-lite: done 1, failed 0, left 0
+  nvidia/nemotron-3-ultra-550b-a55b:free: done 1, failed 0, left 0
+  meta/muse-ember-1.1:free: done 1, failed 0, left 0
+replies with a finish reason that is not a normal stop (this session): none
+exit 0

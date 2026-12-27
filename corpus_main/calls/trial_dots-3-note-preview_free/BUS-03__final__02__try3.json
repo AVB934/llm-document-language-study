@@ -1,0 +1,41 @@
+{
+ "doc": "BUS-03",
+ "k": 2,
+ "round": 3,
+ "model": "dots-studio/dots-3-note-preview:free",
+ "temperature": 0.7,
+ "max_tokens": 4000,
+ "prompt_sha": "750a49c9a39cb3e9",
+ "timestamp": "2026-11-17T08:54:18",
+ "status": 200,
+ "content": "{\"score\": 6, \"strengths\": [\"Strong patent protection with 50 issued patents (36 domestic and 14 foreign) protecting a unique two-way power switch technology.\", \"Highly efficient prototype technology that loses less than 40% as much energy as conventional silicon switches, offering significant performance advantages.\", \"Large and growing global target market worth about $12 billion, driven by electric vehicles, renewable energy, and 5G networks.\", \"Focused business strategy after selling the power conversion systems division to concentrate entirely on the new switch.\", \"Asset-light commercialization plan utilizing established foundries to lower execution risks, alongside a clear path to market via partnerships and licensing.\"], \"weaknesses\": [{\"weakness\": \"No revenue from continuing operations, indicating the core product is still pre-commercial.\", \"evidence\": \"We do not yet earn any revenue from our continuing business.\"}, {\"weakness\": \"Very small team of only 6 full-time employees, limiting operational capacity.\", \"evidence\": \"We have 6 full-time employees.\"}, {\"weakness\": \"Need to raise additional funding within 12 to 15 months due to lack of revenue.\", \"evidence\": \"Because we do not yet have revenue, we will need to raise more money within the next twelve to fifteen months to continue developing and commercialising the technology.\"}, {\"weakness\": \"Cumulative historical revenue is entirely dependent on discontinued operations and grants rather than current products.\", \"evidence\": \"Since inception, cumulative revenue totals $15.2 million, including $12.7 million from discontinued operations and $2.5 million from grants.\"}, {\"weakness\": \"High cash burn rate with operational cash outflows of $3.2 million and continuing net losses.\", \"evidence\": \"operational cash outflows totaled $3.2 million.\"}, {\"weakness\": \"The divested division was sold for a relatively modest sum of $200,000 in cash and a 5% stake.\", \"evidence\": \"Last year we sold that division for about $200,000 in cash and a 5% stake in the buyer, so we can focus entirely on the new switch.\"}]}",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 1139,
+  "completion_tokens": 3490,
+  "total_tokens": 4629,
+  "cost": 0,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0,
+   "upstream_inference_prompt_cost": 0,
+   "upstream_inference_completions_cost": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 3360,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "reported_model": "dots-studio/dots-3-note-preview:free",
+ "attempts": [
+  200
+ ],
+ "outcome": "ok"
+}

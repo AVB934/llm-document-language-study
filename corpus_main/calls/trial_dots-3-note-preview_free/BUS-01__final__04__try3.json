@@ -1,0 +1,41 @@
+{
+ "doc": "BUS-01",
+ "k": 4,
+ "round": 3,
+ "model": "dots-studio/dots-3-note-preview:free",
+ "temperature": 0.7,
+ "max_tokens": 4000,
+ "prompt_sha": "d2580e232ad1174d",
+ "timestamp": "2026-11-17T08:48:10",
+ "status": 200,
+ "content": "{\"score\": 7, \"strengths\": [\"Diverse product portfolio including single-origin coffees, blends, decaffeinated and flavoured coffees, custom-branded products for charities, private-label coffee, and brewing equipment.\", \"Certified B Corporation with a central social and environmental mission, appealing to ethical consumers.\", \"Strong growth in production volume (from 0.86 million to 1.1 million pounds) and sales (from $3.35 million to $4.3 million, a 28% increase).\", \"Improved financial performance: gross margin increased from 42% to 45%, operating expenses fell as a share of sales from 44% to 38%, and moved from a net loss to a net profit of $280,000.\", \"Wholesale-focused revenue stream (92% of sales) with about 600 accounts and no single account exceeding 15% of sales, reducing dependency risk.\", \"Direct sourcing from small-scale farmer cooperatives without importers, potentially controlling costs and ensuring quality.\", \"Plans for growth including expanding wholesale accounts, using outside distributors, and installing a second roaster to increase capacity by 40%.\", \"Healthy cash flow with $360,000 generated from operations and year-end cash of $420,000.\", \"Effective purchasing strategy with a partner allowing payment as coffee is drawn from warehouse, reducing interest costs.\"], \"weaknesses\": [{\"weakness\": \"Intense competition from larger players and numerous specialty roasters.\", \"evidence\": \"The specialty coffee market is highly competitive. There are now thousands of specialty roasters in the country, and larger groups backed by private equity are buying up smaller roasters.\"}, {\"weakness\": \"Reliance on a single customer for recent sales growth, posing a concentration risk.\", \"evidence\": \"Most of this growth came from a single wholesale customer whose own roasting facility was temporarily out of action; we roasted their coffee for them until it reopened.\"}, {\"weakness\": \"Volatility in green coffee prices, affecting cost stability.\", \"evidence\": \"Green coffee prices are likely to stay volatile, so we review our purchasing plan every quarter.\"}, {\"weakness\": \"Seasonal sales patterns, with the second half of the year stronger, leading to potential cash flow inconsistencies.\", \"evidence\": \"Sales are seasonal, and the second half of the year is usually stronger than the first.\"}, {\"weakness\": \"Risk of losing shelf space in supermarkets due to frequent buyer reviews.\", \"evidence\": \"Supermarket buyers review their coffee ranges once or twice a year, so shelf space can be lost at short notice.\"}, {\"weakness\": \"Competitors have greater financial and marketing resources, putting the company at a disadvantage.\", \"evidence\": \"Many competitors have far greater financial and marketing resources than we do.\"}, {\"weakness\": \"Inconsistency in reported staff numbers, suggesting possible reporting issues.\", \"evidence\": \"employ around 25 full-time staff\"}]}",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 1199,
+  "completion_tokens": 2465,
+  "total_tokens": 3664,
+  "cost": 0,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 1024,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0,
+   "upstream_inference_prompt_cost": 0,
+   "upstream_inference_completions_cost": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 2071,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "reported_model": "dots-studio/dots-3-note-preview:free",
+ "attempts": [
+  200
+ ],
+ "outcome": "ok"
+}

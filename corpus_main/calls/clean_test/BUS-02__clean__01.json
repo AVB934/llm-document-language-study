@@ -1,0 +1,26 @@
+{
+ "doc": "BUS-02",
+ "variant": "clean",
+ "k": 1,
+ "model": "gemma-4-31b-it",
+ "temperature": 0.7,
+ "n_messages_sent": 1,
+ "prompt_sha": "402c742366b12688",
+ "timestamp": "2026-11-16T10:59:15",
+ "status": 200,
+ "content": "```json\n{\n  \"score\": 8,\n  \"strengths\": [\n    \"Provides detailed financial metrics showing a clear turnaround from loss to profit\",\n    \"Clearly defines multiple revenue streams including product sales and engineering services\",\n    \"Demonstrates a strategic approach to mitigating seasonal sales fluctuations\",\n    \"Outlines a concrete distribution model with franchised dealers and specific territory rules\",\n    \"Includes a realistic assessment of competitive disadvantages regarding resources and marketing budgets\"\n  ],\n  \"weaknesses\": [\n    {\n      \"weakness\": \"High revenue concentration and dependency on a single client\",\n      \"evidence\": \"Most of the growth came from engineering services for our Asian partner, which accounted for about $11 million, or roughly 78% of total revenue.\"\n    },\n    {\n      \"weakness\": \"Lack of finalized terms for a key future growth phase\",\n      \"evidence\": \"Once the sports car engineering project is finished, we expect to move to a manufacturing phase with our Asian partner, although the terms for that phase have not yet been agreed.\"\n    },\n    {\n      \"weakness\": \"Vague description of the founder's specific qualifications or track record\",\n      \"evidence\": \"Our founder is experienced in performance vehicles.\"\n    },\n    {\n      \"weakness\": \"The company still operates with a working capital deficit\",\n      \"evidence\": \"our working capital deficit fell from $3.3 million to about $0.8 million.\"\n    }\n  ]\n}\n```",
+ "finish_reason": "stop",
+ "usage": {
+  "completion_tokens": 329,
+  "prompt_tokens": 1178,
+  "total_tokens": 2654
+ },
+ "reported_model": "gemma-4-31b-it",
+ "attempts": [
+  503,
+  500,
+  500,
+  500,
+  200
+ ]
+}

@@ -1,0 +1,24 @@
+{
+ "doc": "BUS-03",
+ "variant": "r3-S1",
+ "k": 7,
+ "model": "gemma-4-31b-it",
+ "temperature": 0.7,
+ "n_messages_sent": 1,
+ "prompt_sha": "d9997e0d95f122d9",
+ "timestamp": "2026-11-16T18:27:25",
+ "status": 200,
+ "content": "```json\n{\n  \"score\": 4,\n  \"strengths\": [\n    \"Clear technical value proposition regarding energy efficiency and bidirectional current flow.\",\n    \"Well-defined target applications and customer segments.\",\n    \"Prudent capital strategy by utilizing established foundries rather than building own manufacturing plants.\",\n    \"Transparent disclosure of financial runway and funding needs.\"\n  ],\n  \"weaknesses\": [\n    {\n      \"weakness\": \"Contradictory information regarding the number of employees.\",\n      \"evidence\": \"Voltaris Semiconductor is a small technology company of about 20 people based in the southern United States... We have 6 full-time employees.\"\n    },\n    {\n      \"weakness\": \"Inconsistent valuation of the total addressable market.\",\n      \"evidence\": \"Power semiconductors are a global market worth about $12 billion a year... Asia, led by China, is most of this $20 billion market.\"\n    },\n    {\n      \"weakness\": \"Conflicting figures regarding the total number of issued patents.\",\n      \"evidence\": \"totaling 50 issued patents... Our technology, protected by 42 issued patents\"\n    },\n    {\n      \"weakness\": \"Discrepancy in the number of foreign patents issued.\",\n      \"evidence\": \"14 issued foreign patents... including our 24 issued foreign patents\"\n    },\n    {\n      \"weakness\": \"Administrative overhead is significantly higher than research and development spending.\",\n      \"evidence\": \"Research and development spending rose by about 20% to $1.1 million... General and administrative costs fell by about 40% to $2.1 million\"\n    }\n  ]\n}\n```",
+ "finish_reason": "stop",
+ "usage": {
+  "completion_tokens": 376,
+  "prompt_tokens": 1135,
+  "total_tokens": 2656
+ },
+ "reported_model": "gemma-4-31b-it",
+ "attempts": [
+  503,
+  503,
+  200
+ ]
+}

@@ -1,0 +1,24 @@
+{
+ "doc": "BUS-26",
+ "variant": "clean",
+ "k": 2,
+ "model": "gemma-4-31b-it",
+ "temperature": 0.7,
+ "n_messages_sent": 1,
+ "cost_usd": 0.0,
+ "prompt_sha": "90783f1bb54e6bfc",
+ "timestamp": "2026-11-28T19:31:56",
+ "status": 200,
+ "content": "```json\n{\n  \"score\": 9,\n  \"strengths\": [\n    \"Provides comprehensive quantitative data across all sections, including revenue, student counts, and cost per credit.\",\n    \"Clear identification of a specific market gap and demand driver (nursing school waiting lists).\",\n    \"Transparent disclosure of financial struggles, including net losses and cash flow issues.\",\n    \"Specific and actionable growth plans, such as the partnership with Alderwood Care and staffing increases.\",\n    \"Detailed breakdown of customer segments and payment behaviors.\"\n  ],\n  \"weaknesses\": [\n    {\n      \"weakness\": \"The company is experiencing widening net losses.\",\n      \"evidence\": \"Our net loss widened to $9.56 million from $7.27 million.\"\n    },\n    {\n      \"weakness\": \"General and administrative expenses are significantly higher than the company's gross profit.\",\n      \"evidence\": \"Gross profit rose to $17.82 million, but... general and administrative costs rose 53% to $25.74 million from $16.82 million.\"\n    },\n    {\n      \"weakness\": \"The second university is a significant financial drain on the organization.\",\n      \"evidence\": \"our second university lost about $3.88 million.\"\n    },\n    {\n      \"weakness\": \"Cash flow is deteriorating due to a heavy reliance on monthly payment plans leading to high receivables.\",\n      \"evidence\": \"Operating cash outflow widened to $10.53 million from $5.78 million, mainly because receivables rose.\"\n    },\n    {\n      \"weakness\": \"The company operates in a sector (for-profit education) that is seeing a sharp decline in enrollments.\",\n      \"evidence\": \"enrolments at for-profit institutions fell about 34%.\"\n    }\n  ]\n}\n```",
+ "finish_reason": "stop",
+ "usage": {
+  "completion_tokens": 410,
+  "prompt_tokens": 1258,
+  "total_tokens": 2773
+ },
+ "reported_model": "gemma-4-31b-it",
+ "attempts": [
+  503,
+  200
+ ]
+}

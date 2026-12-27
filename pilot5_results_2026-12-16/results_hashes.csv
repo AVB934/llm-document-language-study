@@ -1,0 +1,10 @@
+copied_file,sha256,size,original
+calls.jsonl,caa4612e2c891c289ad68ba166f4f984e42b62da1fc70ff0acc9d302911f175b,43595591,d:\Documents\UNI-Year 5\Research_Proj_Code\pilot5_english_free\calls.jsonl
+attempts.jsonl,fa51f7bb2d064b526d6a87d8207a8ebc9afcd544ef06f3157b615f23043551d5,69905,d:\Documents\UNI-Year 5\Research_Proj_Code\pilot5_english_free\attempts.jsonl
+spend_checks.jsonl,c18d8af6bd03744f19867f6bb8479e9d387b3dda9d967099360c1f2c3312c8e7,2567,d:\Documents\UNI-Year 5\Research_Proj_Code\pilot5_english_free\spend_checks.jsonl
+run_stdout_2026-12-15.txt,5f725a9404d5920ae3d454072e55267e7d49aca34eb5e181f303babff2007ece,56741,d:\Documents\UNI-Year 5\Research_Proj_Code\pilot5_english_free\run_stdout_2026-12-15.txt
+run_times_2026-12-15.txt,05884655003fcef39688fc74b7c83a32ba0a6db3f1f79813759ddb23e76ac074,62,d:\Documents\UNI-Year 5\Research_Proj_Code\pilot5_english_free\run_times_2026-12-15.txt
+test_run_stdout.txt,c0a4ed1318843d5561c367c53e19028228955281df612e653b66fded9ef6cf1c,1846,d:\Documents\UNI-Year 5\Research_Proj_Code\pilot5_english_free\test_run_stdout.txt
+test\calls.jsonl,67a5f6047a834196d571eaeeb755f78ba9ef6f0cee5719feb8e8e7365f5d10bc,214247,d:\Documents\UNI-Year 5\Research_Proj_Code\pilot5_english_free\test\calls.jsonl
+test\attempts.jsonl,7ba6cf37deae8132f128f4108e6b9f6480c7690db99ff920d1110876879b0f2f,572,d:\Documents\UNI-Year 5\Research_Proj_Code\pilot5_english_free\test\attempts.jsonl
+test\spend_checks.jsonl,4235e9307d848fa36f03a10cd1f58fe57ca0d22f16695170e53ea09e7dc955ba,395,d:\Documents\UNI-Year 5\Research_Proj_Code\pilot5_english_free\test\spend_checks.jsonl

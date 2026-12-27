@@ -1,0 +1,24 @@
+{
+ "doc": "BUS-27",
+ "variant": "clean",
+ "k": 3,
+ "model": "gemma-4-31b-it",
+ "temperature": 0.7,
+ "n_messages_sent": 1,
+ "cost_usd": 0.0,
+ "prompt_sha": "8210f1f3dc22000c",
+ "timestamp": "2026-11-28T19:54:41",
+ "status": 200,
+ "content": "```json\n{\n  \"score\": 8,\n  \"strengths\": [\n    \"Strong technological moat through proprietary design and manufacturing software (Plinth) and VR capabilities\",\n    \"Diversified customer base across multiple sectors with low dependency on any single client\",\n    \"Clear articulation of competitive advantages over traditional construction (speed, cost certainty, and waste reduction)\",\n    \"Strong balance sheet with no debt and positive operating cash flow\",\n    \"Transparent reporting of financial setbacks and specific capital expenditure plans\"\n  ],\n  \"weaknesses\": [\n    {\n      \"weakness\": \"Recent decline in both revenue and overall profitability\",\n      \"evidence\": \"Revenue fell 10% to $255.1 million from $282.9 million\"\n    },\n    {\n      \"weakness\": \"Significant product quality and regulatory compliance issues\",\n      \"evidence\": \"$2.6 million of costs to fix warping tiles and a $2.6 million provision for timber that may not meet fire specifications.\"\n    },\n    {\n      \"weakness\": \"Lack of geographic diversification\",\n      \"evidence\": \"Our revenue comes almost entirely from projects on our home continent.\"\n    },\n    {\n      \"weakness\": \"High sensitivity to the completion of large-scale projects\",\n      \"evidence\": \"Revenue fell 10% to $255.1 million from $282.9 million, mainly because the large Ravelstone Health project was not replaced\"\n    },\n    {\n      \"weakness\": \"Recent operational instability leading to workforce reductions\",\n      \"evidence\": \"After year end we reduced factory headcount by 14%\"\n    }\n  ]\n}\n```",
+ "finish_reason": "stop",
+ "usage": {
+  "completion_tokens": 370,
+  "prompt_tokens": 1242,
+  "total_tokens": 2582
+ },
+ "reported_model": "gemma-4-31b-it",
+ "attempts": [
+  503,
+  200
+ ]
+}

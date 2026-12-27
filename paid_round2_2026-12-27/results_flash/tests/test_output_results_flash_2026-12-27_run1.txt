@@ -1,0 +1,27 @@
+PASS without --unseal: SEALED, no score, nothing written 
+PASS wrong unseal word refused 
+PASS average score and SD equal a separate calculation 
+PASS found by type equal a separate count, 120 flaws each 
+PASS listed, matched, unmatched; one problem linked to two flaws counts once 
+PASS precision, recall and F1 
+PASS replies with 0 problems counted 
+PASS the note 'unmatched does not mean proven false' is shown 
+PASS per_flaw.csv: 96 flaws, right counts 
+PASS no blind code or answer text on screen 
+PASS a second run never overwrites 
+PASS same figures as round 1's own judged_replies() and summarise() 
+PASS 119 judge answers: STOP, no result 
+PASS a double judge answer: STOP, no result 
+PASS another judge model: STOP, no result 
+PASS an unusable judge answer: STOP, no result 
+PASS a judge answer of the wrong form: STOP, no result 
+PASS F1 and F2 swapped in a message: STOP, no result 
+PASS a total that is not the sum: STOP, no result 
+PASS another study model: STOP, no result 
+PASS a missing reply: STOP, no result 
+PASS a wrong problem count: STOP, no result 
+PASS other score names: STOP, no result 
+PASS changed judge file: STOP 
+PASS nothing forbidden touched so far 
+PASS REAL open inputs, no --unseal: checks pass, SEALED, judge file not opened 
+26/26 passed

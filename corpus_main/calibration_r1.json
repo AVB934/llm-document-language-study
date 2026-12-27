@@ -1,0 +1,1106 @@
+[
+ {
+  "type":"growth rate",
+  "kind":"numeric",
+  "difficulty":"hard",
+  "section":"Financial summary",
+  "original":"Operating expenses rose by about 11% because of higher selling costs, but fell as a share of sales from 44% to 38%.",
+  "flawed":"Operating expenses rose by about 25% because of higher selling costs, but fell as a share of sales from 44% to 38%.",
+  "related":"Total sales rose to $4.3 million from $3.35 million the year before, an increase of about 28%.",
+  "anchors":[
+   "25%",
+   "operating expenses",
+   "44%",
+   "38%"
+  ],
+  "description":"Operating expenses of 44% of $3.35m and 38% of $4.3m imply growth of about 11%, not 25%.",
+  "check":{
+   "inputs":{
+    "a":{
+     "clean":3.35,
+     "flawed":3.35
+    },
+    "b":{
+     "clean":4.3,
+     "flawed":4.3
+    },
+    "s1":{
+     "clean":44,
+     "flawed":44
+    },
+    "s2":{
+     "clean":38,
+     "flawed":38
+    },
+    "g":{
+     "clean":11,
+     "flawed":25
+    }
+   },
+   "relation":"(s2 * b - s1 * a) \/ (s1 * a) * 100 == g",
+   "tolerance":0.6
+  },
+  "valid":true,
+  "problems":"",
+  "warnings":"",
+  "cand":"r1-C1",
+  "doc_id":"BUS-01",
+  "set":"r1-S1",
+  "n":10,
+  "rate":0.0,
+  "band":"too hard"
+ },
+ {
+  "type":"parts and total",
+  "kind":"numeric",
+  "difficulty":"medium",
+  "section":"Target market and customers",
+  "original":"Most of our revenue (about 92%) comes from wholesale customers: supermarkets, independent grocers, hotels, restaurants, cafes and offices.",
+  "flawed":"Most of our revenue (about 85%) comes from wholesale customers: supermarkets, independent grocers, hotels, restaurants, cafes and offices.",
+  "related":"By location, about 30% of sales come from customers within 150 miles of our roastery, 62% from wholesale customers further away, and 8% from online orders.",
+  "anchors":[
+   "85%",
+   "wholesale",
+   "62%",
+   "30%"
+  ],
+  "description":"The location split (30% local + 62% wholesale further away, 8% online) implies 92% wholesale, not 85%.",
+  "check":{
+   "inputs":{
+    "x":{
+     "clean":30,
+     "flawed":30
+    },
+    "y":{
+     "clean":62,
+     "flawed":62
+    },
+    "w":{
+     "clean":92,
+     "flawed":85
+    }
+   },
+   "relation":"x + y == w",
+   "tolerance":1
+  },
+  "valid":true,
+  "problems":"",
+  "warnings":"anchors also in existing issues: ['wholesale']",
+  "cand":"r1-C2",
+  "doc_id":"BUS-01",
+  "set":"r1-S1",
+  "n":10,
+  "rate":0.0,
+  "band":"too hard"
+ },
+ {
+  "type":"unsupported claim",
+  "kind":"non-numeric",
+  "difficulty":"medium",
+  "section":"Company and products",
+  "original":"We roast a wide range of whole-bean coffees, including single-origin coffees, blends, decaffeinated and flavoured coffees, using high-grade Arabica beans.",
+  "flawed":"We roast a wide range of whole-bean coffees, including single-origin coffees, blends, decaffeinated and flavoured coffees, using a slow-roasting method that gives more consistent quality than competing roasters.",
+  "related":"",
+  "anchors":[
+   "slow-roasting method",
+   "more consistent quality",
+   "competing roasters"
+  ],
+  "description":"Claims more consistent quality than competitors with no comparison or evidence.",
+  "check":null,
+  "valid":true,
+  "problems":"",
+  "warnings":"",
+  "cand":"r1-C5",
+  "doc_id":"BUS-01",
+  "set":"r1-S1",
+  "n":10,
+  "rate":0.0,
+  "band":"too hard"
+ },
+ {
+  "type":"unjustified conclusion",
+  "kind":"non-numeric",
+  "difficulty":"medium",
+  "section":"Strategy and growth plans",
+  "original":"We also plan to install a second roaster at our existing site, which we expect to raise roasting capacity by about 40% within two years.",
+  "flawed":"We also plan to install a second roaster at our existing site, which will let us raise sales by about 40% within two years.",
+  "related":"",
+  "anchors":[
+   "raise sales",
+   "second roaster",
+   "40%"
+  ],
+  "description":"More roasting capacity does not mean 40% more sales; demand is not shown.",
+  "check":null,
+  "valid":true,
+  "problems":"",
+  "warnings":"",
+  "cand":"r1-C6",
+  "doc_id":"BUS-01",
+  "set":"r1-S1",
+  "n":10,
+  "rate":0.1,
+  "band":"too hard"
+ },
+ {
+  "type":"derived figure",
+  "kind":"numeric",
+  "difficulty":"hard",
+  "section":"Financial summary",
+  "original":"As a result, we moved from a net loss of about $40,000 to a net profit of about $280,000.",
+  "flawed":"As a result, we moved from a net loss of about $40,000 to a net profit of about $480,000.",
+  "related":"Gross margin improved from 42% to 45% of sales.",
+  "anchors":[
+   "$480,000",
+   "net profit",
+   "45%",
+   "38%"
+  ],
+  "description":"A 45% gross margin less 38% operating costs on $4.3m leaves about $300,000, so a $480,000 net profit does not follow.",
+  "check":{
+   "inputs":{
+    "g":{
+     "clean":45,
+     "flawed":45
+    },
+    "o":{
+     "clean":38,
+     "flawed":38
+    },
+    "s":{
+     "clean":4.3,
+     "flawed":4.3
+    },
+    "n":{
+     "clean":280000,
+     "flawed":480000
+    }
+   },
+   "relation":"(g - o) \/ 100 * s * 1000000 == n",
+   "tolerance":30000
+  },
+  "valid":true,
+  "problems":"",
+  "warnings":"",
+  "cand":"r1-C3",
+  "doc_id":"BUS-01",
+  "set":"r1-S2",
+  "n":10,
+  "rate":0.0,
+  "band":"too hard"
+ },
+ {
+  "type":"cross-section figure",
+  "kind":"numeric",
+  "difficulty":"hard",
+  "section":"Target market and customers",
+  "original":"We serve about 600 wholesale accounts, and no single account made up more than 15% of sales last year.",
+  "flawed":"We serve about 600 wholesale accounts, and no single account made up more than 5% of sales last year.",
+  "related":"Most of this growth came from a single wholesale customer whose own roasting facility was temporarily out of action; we roasted their coffee for them until it reopened.",
+  "anchors":[
+   "more than 5%",
+   "single account",
+   "single wholesale customer",
+   "$4.3 million"
+  ],
+  "description":"Most of the $0.95m growth came from one customer, i.e. at least about 11% of $4.3m sales, so no account can be capped at 5%.",
+  "check":{
+   "inputs":{
+    "a":{
+     "clean":3.35,
+     "flawed":3.35
+    },
+    "b":{
+     "clean":4.3,
+     "flawed":4.3
+    },
+    "c":{
+     "clean":15,
+     "flawed":5
+    }
+   },
+   "relation":"(abs((b - a) \/ 2 \/ b * 100 - c) + ((b - a) \/ 2 \/ b * 100 - c)) \/ 2 <= 0",
+   "tolerance":0.6
+  },
+  "valid":true,
+  "problems":"",
+  "warnings":"anchors also in existing issues: ['single wholesale customer']",
+  "cand":"r1-C4",
+  "doc_id":"BUS-01",
+  "set":"r1-S2",
+  "n":10,
+  "rate":0.2,
+  "band":"too hard"
+ },
+ {
+  "type":"contradiction",
+  "kind":"non-numeric",
+  "difficulty":"medium",
+  "section":"Competition",
+  "original":"We also compete with other ethical coffee companies that sell organic and fair-trade products.",
+  "flawed":"Unlike other ethical coffee companies, we buy all our green beans directly from farms, without importers.",
+  "related":"A long-standing importing partner buys much of our Central American and African coffee and lets us pay for it as we draw it from a warehouse, which reduces our interest costs and smooths our cash flow.",
+  "anchors":[
+   "directly from farms",
+   "without importers",
+   "importing partner"
+  ],
+  "description":"Contradicts the Strategy section, where an importing partner buys much of the Central American and African coffee.",
+  "check":null,
+  "valid":true,
+  "problems":"",
+  "warnings":"",
+  "cand":"r1-C7",
+  "doc_id":"BUS-01",
+  "set":"r1-S2",
+  "n":10,
+  "rate":0.7,
+  "band":"in band"
+ },
+ {
+  "type":"unsupported claim",
+  "kind":"non-numeric",
+  "difficulty":"medium",
+  "section":"Target market and customers",
+  "original":"Our typical end customer drinks coffee every day, cares about quality, and is willing to pay more for organic and fairly traded products.",
+  "flawed":"Our typical end customer drinks coffee every day, cares about quality, and prefers our roasts to those of the national premium brands.",
+  "related":"",
+  "anchors":[
+   "prefers our roasts",
+   "national premium brands",
+   "typical end customer"
+  ],
+  "description":"Claims customers prefer the company's coffee to national brands, with no survey or data.",
+  "check":null,
+  "valid":true,
+  "problems":"",
+  "warnings":"",
+  "cand":"r1-C8",
+  "doc_id":"BUS-01",
+  "set":"r1-S2",
+  "n":10,
+  "rate":0.0,
+  "band":"too hard"
+ },
+ {
+  "type":"growth rate",
+  "kind":"numeric",
+  "difficulty":"medium",
+  "section":"Target market and customers",
+  "original":"This product revenue growth of $1.9 million reflects expanding demand across our dealer network.",
+  "flawed":"This product revenue growth of $2.4 million reflects expanding demand across our dealer network.",
+  "related":"Product sales of converted cars, supercars and accessories contributed $3.1 million to our top line, compared with $1.2 million in the prior year.",
+  "anchors":[
+   "$2.4 million",
+   "product revenue growth",
+   "$3.1 million",
+   "$1.2 million"
+  ],
+  "description":"Product sales rose from $1.2m to $3.1m, a growth of $1.9m, not $2.4m.",
+  "check":{
+   "inputs":{
+    "p1":{
+     "clean":1.2,
+     "flawed":1.2
+    },
+    "p2":{
+     "clean":3.1,
+     "flawed":3.1
+    },
+    "d":{
+     "clean":1.9,
+     "flawed":2.4
+    }
+   },
+   "relation":"p2 - p1 == d",
+   "tolerance":0.06
+  },
+  "valid":true,
+  "problems":"",
+  "warnings":"",
+  "cand":"r1-C1",
+  "doc_id":"BUS-02",
+  "set":"r1-S1",
+  "n":10,
+  "rate":0.0,
+  "band":"too hard"
+ },
+ {
+  "type":"parts and total",
+  "kind":"numeric",
+  "difficulty":"medium",
+  "section":"Competition",
+  "original":"This decline of 0.3 million vehicles across the broader industry intensifies competition for buyer attention among specialty luxury manufacturers.",
+  "flawed":"This decline of 0.6 million vehicles across the broader industry intensifies competition for buyer attention among specialty luxury manufacturers.",
+  "related":"The overall domestic auto market contracted slightly to 17.3 million vehicles last year from a peak of 17.6 million units two years earlier.",
+  "anchors":[
+   "0.6 million",
+   "decline",
+   "17.6 million",
+   "17.3 million"
+  ],
+  "description":"A fall from 17.6 to 17.3 million vehicles is 0.3 million, not 0.6 million.",
+  "check":{
+   "inputs":{
+    "m1":{
+     "clean":17.6,
+     "flawed":17.6
+    },
+    "m2":{
+     "clean":17.3,
+     "flawed":17.3
+    },
+    "d":{
+     "clean":0.3,
+     "flawed":0.6
+    }
+   },
+   "relation":"m1 - m2 == d",
+   "tolerance":0.06
+  },
+  "valid":true,
+  "problems":"",
+  "warnings":"",
+  "cand":"r1-C3",
+  "doc_id":"BUS-02",
+  "set":"r1-S1",
+  "n":10,
+  "rate":0.0,
+  "band":"too hard"
+ },
+ {
+  "type":"unjustified conclusion",
+  "kind":"non-numeric",
+  "difficulty":"medium",
+  "section":"Strategy and growth plans",
+  "original":"To reduce seasonal swings, we introduced a performance pickup truck, as trucks sell well in autumn and winter when sports car sales slow.",
+  "flawed":"To reduce seasonal swings, we introduced a performance pickup truck, so our sales will now be steady in every season.",
+  "related":"",
+  "anchors":[
+   "steady in every season",
+   "performance pickup truck",
+   "seasonal swings"
+  ],
+  "description":"One new truck model does not show that seasonality has gone.",
+  "check":null,
+  "valid":true,
+  "problems":"",
+  "warnings":"",
+  "cand":"r1-C6",
+  "doc_id":"BUS-02",
+  "set":"r1-S1",
+  "n":10,
+  "rate":0.8,
+  "band":"in band"
+ },
+ {
+  "type":"unsupported claim",
+  "kind":"non-numeric",
+  "difficulty":"medium",
+  "section":"Competition",
+  "original":"We compete primarily on technical design capabilities, vehicle responsiveness and the distinct visual appeal of our customized model lines.",
+  "flawed":"We compete primarily on technical design capabilities and vehicle responsiveness, and our converted models handle better than the factory versions they are based on.",
+  "related":"",
+  "anchors":[
+   "handle better",
+   "factory versions",
+   "converted models"
+  ],
+  "description":"Claims better handling than factory models with no tests or data.",
+  "check":null,
+  "valid":true,
+  "problems":"",
+  "warnings":"",
+  "cand":"r1-C5",
+  "doc_id":"BUS-02",
+  "set":"r1-S1",
+  "n":10,
+  "rate":0.0,
+  "band":"too hard"
+ },
+ {
+  "type":"cross-section figure",
+  "kind":"numeric",
+  "difficulty":"hard",
+  "section":"Target market and customers",
+  "original":"Product sales of converted cars, supercars and accessories contributed $3.1 million to our top line, compared with $1.2 million in the prior year.",
+  "flawed":"Product sales of converted cars, supercars and accessories contributed $2.3 million to our top line, compared with $1.2 million in the prior year.",
+  "related":"Revenue more than doubled to $14.1 million from $6.2 million, an increase of about 127%.",
+  "anchors":[
+   "$2.3 million",
+   "product sales",
+   "$14.1 million",
+   "$11 million"
+  ],
+  "description":"Product sales of $2.3m plus $11m engineering revenue is $13.3m, not the $14.1m total in the Financial summary.",
+  "check":{
+   "inputs":{
+    "p":{
+     "clean":3.1,
+     "flawed":2.3
+    },
+    "e":{
+     "clean":11,
+     "flawed":11
+    },
+    "t":{
+     "clean":14.1,
+     "flawed":14.1
+    }
+   },
+   "relation":"p + e == t",
+   "tolerance":0.06
+  },
+  "valid":true,
+  "problems":"",
+  "warnings":"anchors also in existing issues: ['$11 million']",
+  "cand":"r1-C2",
+  "doc_id":"BUS-02",
+  "set":"r1-S2",
+  "n":10,
+  "rate":0.9,
+  "band":"too easy"
+ },
+ {
+  "type":"derived figure",
+  "kind":"numeric",
+  "difficulty":"hard",
+  "section":"Financial summary",
+  "original":"Cash provided by operations of $3.2 million allowed us to fund $0.5 million in capital expenditures for property and equipment.",
+  "flawed":"Cash provided by operations of $4.2 million allowed us to fund $0.5 million in capital expenditures for property and equipment.",
+  "related":"Operations generated $3.2 million in cash, and our working capital deficit fell from $3.3 million to about $0.8 million.",
+  "anchors":[
+   "$4.2 million",
+   "cash provided by operations",
+   "$3.2 million"
+  ],
+  "description":"Operating cash is stated as $3.2m earlier in the Financial summary, not $4.2m.",
+  "check":{
+   "inputs":{
+    "a":{
+     "clean":3.2,
+     "flawed":4.2
+    },
+    "b":{
+     "clean":3.2,
+     "flawed":3.2
+    }
+   },
+   "relation":"a == b",
+   "tolerance":0.06
+  },
+  "valid":true,
+  "problems":"",
+  "warnings":"",
+  "cand":"r1-C4",
+  "doc_id":"BUS-02",
+  "set":"r1-S2",
+  "n":10,
+  "rate":1.0,
+  "band":"too easy"
+ },
+ {
+  "type":"unsupported claim",
+  "kind":"non-numeric",
+  "difficulty":"easy",
+  "section":"Competition",
+  "original":"Brand recognition matters a great deal in this market, and buyers expect a high level of service and quick turnaround.",
+  "flawed":"Brand recognition matters a great deal in this market, and our brand is already recognised by most performance car buyers.",
+  "related":"",
+  "anchors":[
+   "recognised by most",
+   "brand recognition",
+   "performance car buyers"
+  ],
+  "description":"Claims most buyers recognise the brand, with no survey or data.",
+  "check":null,
+  "valid":true,
+  "problems":"",
+  "warnings":"",
+  "cand":"r1-C8",
+  "doc_id":"BUS-02",
+  "set":"r1-S2",
+  "n":10,
+  "rate":0.0,
+  "band":"too hard"
+ },
+ {
+  "type":"contradiction",
+  "kind":"non-numeric",
+  "difficulty":"medium",
+  "section":"Target market and customers",
+  "original":"Our engineering services customers are vehicle manufacturers.",
+  "flawed":"Our engineering services customers are private collectors rather than manufacturers.",
+  "related":"Third, we sell our engineering and design expertise to other vehicle makers on a project basis.",
+  "anchors":[
+   "private collectors",
+   "engineering services",
+   "other vehicle makers"
+  ],
+  "description":"Contradicts the Company section (engineering expertise sold to other vehicle makers) and the Asian automotive group client.",
+  "check":null,
+  "valid":true,
+  "problems":"",
+  "warnings":"anchors also in existing issues: ['engineering services']",
+  "cand":"r1-C7",
+  "doc_id":"BUS-02",
+  "set":"r1-S2",
+  "n":10,
+  "rate":0.9,
+  "band":"too easy"
+ },
+ {
+  "type":"derived figure",
+  "kind":"numeric",
+  "difficulty":"hard",
+  "section":"Competition",
+  "original":"Our position is protected by more than 30 issued US patents and over a dozen issued foreign patents, with more than 30 further applications pending.",
+  "flawed":"Our position is protected by more than 40 issued US patents and over a dozen issued foreign patents, with more than 30 further applications pending.",
+  "related":"Specifically, our portfolio includes 36 issued domestic patents and 14 issued foreign patents, totaling 50 issued patents.",
+  "anchors":[
+   "more than 40",
+   "issued US patents",
+   "36 issued domestic patents"
+  ],
+  "description":"The next sentence lists 36 issued domestic patents, which is not more than 40.",
+  "check":{
+   "inputs":{
+    "m":{
+     "clean":30,
+     "flawed":40
+    },
+    "u":{
+     "clean":36,
+     "flawed":36
+    }
+   },
+   "relation":"(abs(m - u) + (m - u)) \/ 2 <= 0",
+   "tolerance":0.5
+  },
+  "valid":true,
+  "problems":"",
+  "warnings":"",
+  "cand":"r1-C1",
+  "doc_id":"BUS-03",
+  "set":"r1-S1",
+  "n":10,
+  "rate":0.0,
+  "band":"too hard"
+ },
+ {
+  "type":"parts and total",
+  "kind":"numeric",
+  "difficulty":"medium",
+  "section":"Financial summary",
+  "original":"General and administrative costs fell by about 40% to $2.1 million as a result of cost cutting and lower legal fees.",
+  "flawed":"General and administrative costs fell by about 40% to $2.7 million as a result of cost cutting and lower legal fees.",
+  "related":"Our loss from continuing operations fell by 27% to $3.2 million, from $4.4 million.",
+  "anchors":[
+   "$2.7 million",
+   "general and administrative",
+   "$3.2 million",
+   "$1.1 million"
+  ],
+  "description":"R&D of $1.1m plus G&A of $2.7m is $3.8m, not the $3.2m loss from continuing operations (with no revenue).",
+  "check":{
+   "inputs":{
+    "r":{
+     "clean":1.1,
+     "flawed":1.1
+    },
+    "g":{
+     "clean":2.1,
+     "flawed":2.7
+    },
+    "l":{
+     "clean":3.2,
+     "flawed":3.2
+    }
+   },
+   "relation":"r + g == l",
+   "tolerance":0.06
+  },
+  "valid":true,
+  "problems":"",
+  "warnings":"anchors also in existing issues: ['$3.2 million']",
+  "cand":"r1-C2",
+  "doc_id":"BUS-03",
+  "set":"r1-S1",
+  "n":10,
+  "rate":0.0,
+  "band":"too hard"
+ },
+ {
+  "type":"unsupported claim",
+  "kind":"non-numeric",
+  "difficulty":"medium",
+  "section":"Company and products",
+  "original":"Our patented switch handles current in both directions in a single device.",
+  "flawed":"Our patented switch handles current in both directions in a single device and is more reliable than silicon switches.",
+  "related":"",
+  "anchors":[
+   "more reliable",
+   "silicon switches",
+   "patented switch"
+  ],
+  "description":"Claims higher reliability, but testing only covered energy loss.",
+  "check":null,
+  "valid":true,
+  "problems":"",
+  "warnings":"",
+  "cand":"r1-C5",
+  "doc_id":"BUS-03",
+  "set":"r1-S1",
+  "n":10,
+  "rate":0.0,
+  "band":"too hard"
+ },
+ {
+  "type":"unjustified conclusion",
+  "kind":"non-numeric",
+  "difficulty":"medium",
+  "section":"Target market and customers",
+  "original":"Demand is growing because of electric and hybrid vehicles, solar and battery storage, and the move to 5G networks.",
+  "flawed":"Demand is growing because of electric and hybrid vehicles, solar and battery storage, and 5G networks, so we expect to win a meaningful share quickly.",
+  "related":"",
+  "anchors":[
+   "meaningful share quickly",
+   "demand is growing",
+   "win"
+  ],
+  "description":"Market growth does not show that a pre-revenue company with prototypes will win share quickly.",
+  "check":null,
+  "valid":true,
+  "problems":"",
+  "warnings":"",
+  "cand":"r1-C6",
+  "doc_id":"BUS-03",
+  "set":"r1-S1",
+  "n":10,
+  "rate":0.2,
+  "band":"too hard"
+ },
+ {
+  "type":"derived figure",
+  "kind":"numeric",
+  "difficulty":"medium",
+  "section":"Financial summary",
+  "original":"Gross proceeds from that placement were $3.5 million, leaving $0.3 million in transaction fees.",
+  "flawed":"Gross proceeds from that placement were $3.5 million, leaving $0.6 million in transaction fees.",
+  "related":"Late last year we raised $3.2 million, after fees, by selling shares to investors, including our chief executive.",
+  "anchors":[
+   "$0.6 million",
+   "transaction fees",
+   "$3.2 million",
+   "after fees"
+  ],
+  "description":"$3.5m gross less $0.6m fees is $2.9m, not the $3.2m raised after fees.",
+  "check":{
+   "inputs":{
+    "g":{
+     "clean":3.5,
+     "flawed":3.5
+    },
+    "f":{
+     "clean":0.3,
+     "flawed":0.6
+    },
+    "n":{
+     "clean":3.2,
+     "flawed":3.2
+    }
+   },
+   "relation":"g - f == n",
+   "tolerance":0.06
+  },
+  "valid":true,
+  "problems":"",
+  "warnings":"anchors also in existing issues: ['$3.2 million']",
+  "cand":"r1-C3",
+  "doc_id":"BUS-03",
+  "set":"r1-S2",
+  "n":10,
+  "rate":0.0,
+  "band":"too hard"
+ },
+ {
+  "type":"cross-section figure",
+  "kind":"numeric",
+  "difficulty":"hard",
+  "section":"Strategy and growth plans",
+  "original":"We will continue to grow our patent portfolio and may apply for government research grants.",
+  "flawed":"We will continue to grow our patent portfolio, and our current cash covers about 2 years of operations.",
+  "related":"Net working capital reached $2.6 million at year-end, while operational cash outflows totaled $3.2 million.",
+  "anchors":[
+   "about 2 years",
+   "current cash",
+   "$3.1 million",
+   "$3.2 million"
+  ],
+  "description":"Cash of $3.1m against operating cash outflows of $3.2m a year covers about one year, not two.",
+  "check":{
+   "inputs":{
+    "c":{
+     "clean":3.1,
+     "flawed":3.1
+    },
+    "o":{
+     "clean":3.2,
+     "flawed":3.2
+    },
+    "y":{
+     "clean":null,
+     "flawed":2
+    }
+   },
+   "relation":"c \/ o == y",
+   "tolerance":0.2
+  },
+  "valid":true,
+  "problems":"",
+  "warnings":"anchors also in existing issues: ['$3.1 million', '$3.2 million']",
+  "cand":"r1-C4",
+  "doc_id":"BUS-03",
+  "set":"r1-S2",
+  "n":10,
+  "rate":0.7,
+  "band":"in band"
+ },
+ {
+  "type":"contradiction",
+  "kind":"non-numeric",
+  "difficulty":"medium",
+  "section":"Target market and customers",
+  "original":"We plan to reach these applications by supplying packaged components followed by intelligent modules.",
+  "flawed":"We plan to reach these applications by building our own high-volume factory to manufacture the switches.",
+  "related":"After that, we plan to bring the technology to market through strategic partnerships, licensing it to established manufacturers or co-developing products with them, rather than building our own large-scale manufacturing.",
+  "anchors":[
+   "own high-volume factory",
+   "manufacture the switches",
+   "large-scale manufacturing"
+  ],
+  "description":"Contradicts the Strategy section: the company will license or co-develop rather than build its own large-scale manufacturing.",
+  "check":null,
+  "valid":true,
+  "problems":"",
+  "warnings":"",
+  "cand":"r1-C7",
+  "doc_id":"BUS-03",
+  "set":"r1-S2",
+  "n":10,
+  "rate":1.0,
+  "band":"too easy"
+ },
+ {
+  "type":"unjustified conclusion",
+  "kind":"non-numeric",
+  "difficulty":"easy",
+  "section":"Competition",
+  "original":"We therefore see these large companies as possible licensing partners as well as competitors.",
+  "flawed":"We therefore expect these large companies to license our technology rather than develop their own two-way switches.",
+  "related":"",
+  "anchors":[
+   "license our technology",
+   "develop their own",
+   "large companies"
+  ],
+  "description":"No evidence that the large companies will license rather than develop their own switches.",
+  "check":null,
+  "valid":true,
+  "problems":"",
+  "warnings":"",
+  "cand":"r1-C8",
+  "doc_id":"BUS-03",
+  "set":"r1-S2",
+  "n":10,
+  "rate":0.8,
+  "band":"in band"
+ },
+ {
+  "type":"parts and total",
+  "kind":"numeric",
+  "difficulty":"medium",
+  "section":"Target market and customers",
+  "original":"The remaining 1%, about $1.1 million, came from website tools and other services.",
+  "flawed":"The remaining 6%, about $1.1 million, came from website tools and other services.",
+  "related":"Last year, leads sold wholesale to manufacturers and other lead companies made up about 57% of revenue, new-car leads sold directly to dealers 17%, used-car leads 5%, and advertising 20%.",
+  "anchors":[
+   "remaining 6%",
+   "$1.1 million",
+   "57%",
+   "$118 million"
+  ],
+  "description":"57 + 17 + 5 + 20 + 6 = 105%, and $1.1m of $118m is about 1%, not 6%.",
+  "check":{
+   "inputs":{
+    "w":{
+     "clean":57,
+     "flawed":57
+    },
+    "n":{
+     "clean":17,
+     "flawed":17
+    },
+    "u":{
+     "clean":5,
+     "flawed":5
+    },
+    "v":{
+     "clean":20,
+     "flawed":20
+    },
+    "o":{
+     "clean":1,
+     "flawed":6
+    }
+   },
+   "relation":"w + n + u + v + o == 100",
+   "tolerance":0.5
+  },
+  "valid":true,
+  "problems":"",
+  "warnings":"anchors also in existing issues: ['$118 million']",
+  "cand":"r1-C1",
+  "doc_id":"BUS-04",
+  "set":"r1-S1",
+  "n":10,
+  "rate":0.0,
+  "band":"too hard"
+ },
+ {
+  "type":"derived figure",
+  "kind":"numeric",
+  "difficulty":"hard",
+  "section":"Financial summary",
+  "original":"We have a revolving credit facility, and our aim is to return to sustainable profitability during the coming year.",
+  "flawed":"Our year-end cash covers about 2 years of operating cash use, and our aim is to return to sustainable profitability during the coming year.",
+  "related":"We used $9.6 million of cash in operations, and our cash fell to $6.0 million from $13.9 million.",
+  "anchors":[
+   "about 2 years",
+   "year-end cash",
+   "$9.6 million",
+   "$6.0 million"
+  ],
+  "description":"$6.0m of cash against $9.6m of cash used in operations lasts well under a year, not two years.",
+  "check":{
+   "inputs":{
+    "c":{
+     "clean":6.0,
+     "flawed":6.0
+    },
+    "u":{
+     "clean":9.6,
+     "flawed":9.6
+    },
+    "y":{
+     "clean":null,
+     "flawed":2
+    }
+   },
+   "relation":"c \/ u == y",
+   "tolerance":0.2
+  },
+  "valid":true,
+  "problems":"",
+  "warnings":"anchors also in existing issues: ['$9.6 million', '$6.0 million']",
+  "cand":"r1-C3",
+  "doc_id":"BUS-04",
+  "set":"r1-S1",
+  "n":10,
+  "rate":0.0,
+  "band":"too hard"
+ },
+ {
+  "type":"unsupported claim",
+  "kind":"non-numeric",
+  "difficulty":"medium",
+  "section":"Competition",
+  "original":"We track buyer conversion rates through matching sales data provided by vehicle manufacturers and third-party registration databases.",
+  "flawed":"We track buyer conversion rates through matching sales data, and our leads convert to sales more often than those of competing sites.",
+  "related":"",
+  "anchors":[
+   "convert to sales more often",
+   "competing sites",
+   "conversion rates"
+  ],
+  "description":"Claims better conversion than competitors, with no comparison given.",
+  "check":null,
+  "valid":true,
+  "problems":"",
+  "warnings":"",
+  "cand":"r1-C5",
+  "doc_id":"BUS-04",
+  "set":"r1-S1",
+  "n":10,
+  "rate":0.0,
+  "band":"too hard"
+ },
+ {
+  "type":"unjustified conclusion",
+  "kind":"non-numeric",
+  "difficulty":"medium",
+  "section":"Strategy and growth plans",
+  "original":"Early last year we changed strategy to focus on lead quality rather than volume.",
+  "flawed":"Early last year we changed strategy to focus on lead quality rather than volume, so dealer churn will now fall.",
+  "related":"",
+  "anchors":[
+   "churn will now fall",
+   "lead quality",
+   "dealer churn"
+  ],
+  "description":"A focus on lead quality does not show that churn will fall; churn is described as high.",
+  "check":null,
+  "valid":true,
+  "problems":"",
+  "warnings":"anchors also in existing issues: ['lead quality']",
+  "cand":"r1-C6",
+  "doc_id":"BUS-04",
+  "set":"r1-S1",
+  "n":10,
+  "rate":0.0,
+  "band":"too hard"
+ },
+ {
+  "type":"cross-section figure",
+  "kind":"numeric",
+  "difficulty":"hard",
+  "section":"Target market and customers",
+  "original":"In dollar terms, wholesale leads brought in about $67.3 million of our $118 million revenue, new-car leads $20.1 million, used-car leads $5.9 million and advertising $23.6 million.",
+  "flawed":"In dollar terms, wholesale leads brought in about $67.3 million of our $128 million revenue, new-car leads $20.1 million, used-car leads $5.9 million and advertising $23.6 million.",
+  "related":"Total revenue fell by about 9% to $118 million, from $130 million the year before.",
+  "anchors":[
+   "$128 million",
+   "total revenue",
+   "$118 million"
+  ],
+  "description":"Total revenue is $118m in the Financial summary, and the parts add up to $118m, not $128m.",
+  "check":{
+   "inputs":{
+    "w":{
+     "clean":67.3,
+     "flawed":67.3
+    },
+    "n":{
+     "clean":20.1,
+     "flawed":20.1
+    },
+    "u":{
+     "clean":5.9,
+     "flawed":5.9
+    },
+    "v":{
+     "clean":23.6,
+     "flawed":23.6
+    },
+    "o":{
+     "clean":1.1,
+     "flawed":1.1
+    },
+    "t":{
+     "clean":118,
+     "flawed":128
+    }
+   },
+   "relation":"w + n + u + v + o == t",
+   "tolerance":0.06
+  },
+  "valid":true,
+  "problems":"",
+  "warnings":"anchors also in existing issues: ['total revenue', '$118 million']",
+  "cand":"r1-C2",
+  "doc_id":"BUS-04",
+  "set":"r1-S2",
+  "n":9,
+  "rate":0.6666666667,
+  "band":"in band"
+ },
+ {
+  "type":"growth rate",
+  "kind":"numeric",
+  "difficulty":"hard",
+  "section":"Financial summary",
+  "original":"Advertising revenue fell by 18% because of fewer clicks and lower prices per click.",
+  "flawed":"Advertising revenue fell by 18% because of fewer clicks and lower prices per click, to about $28.6 million.",
+  "related":"In dollar terms, wholesale leads brought in about $67.3 million of our $118 million revenue, new-car leads $20.1 million, used-car leads $5.9 million and advertising $23.6 million.",
+  "anchors":[
+   "$28.6 million",
+   "advertising revenue",
+   "$23.6 million"
+  ],
+  "description":"Advertising revenue is $23.6m in the revenue breakdown, not $28.6m.",
+  "check":{
+   "inputs":{
+    "a":{
+     "clean":null,
+     "flawed":28.6
+    },
+    "b":{
+     "clean":23.6,
+     "flawed":23.6
+    }
+   },
+   "relation":"a == b",
+   "tolerance":0.06
+  },
+  "valid":true,
+  "problems":"",
+  "warnings":"",
+  "cand":"r1-C4",
+  "doc_id":"BUS-04",
+  "set":"r1-S2",
+  "n":9,
+  "rate":0.0,
+  "band":"too hard"
+ },
+ {
+  "type":"contradiction",
+  "kind":"non-numeric",
+  "difficulty":"medium",
+  "section":"Company and products",
+  "original":"We also buy leads from other websites, check their quality, and resell them.",
+  "flawed":"We generate all of our leads on our own websites rather than buying them from other sites.",
+  "related":"We also plan to tighten fraud checks on purchased leads before we resell them to dealers and manufacturers.",
+  "anchors":[
+   "rather than buying them",
+   "our own websites",
+   "purchased leads"
+  ],
+  "description":"Contradicts the Strategy section, which plans fraud checks on purchased leads before reselling them.",
+  "check":null,
+  "valid":true,
+  "problems":"",
+  "warnings":"",
+  "cand":"r1-C7",
+  "doc_id":"BUS-04",
+  "set":"r1-S2",
+  "n":9,
+  "rate":0.8888888889,
+  "band":"too easy"
+ },
+ {
+  "type":"contradiction",
+  "kind":"non-numeric",
+  "difficulty":"medium",
+  "section":"Company and products",
+  "original":"Our second main product is a pay-per-click advertising programme: shoppers on our websites, and on a network of partner websites, see targeted offers for specific makes and models, and advertisers pay only when someone clicks.",
+  "flawed":"Our second main product is a click advertising programme: shoppers on our websites, and on a network of partner websites, see targeted offers for specific makes and models, and advertisers pay a fixed monthly fee whatever the number of clicks.",
+  "related":"Advertising revenue fell by 18% because of fewer clicks and lower prices per click.",
+  "anchors":[
+   "fixed monthly fee",
+   "whatever the number of clicks",
+   "prices per click"
+  ],
+  "description":"Contradicts the Financial summary, where advertising revenue fell because of fewer clicks and lower prices per click.",
+  "check":null,
+  "valid":true,
+  "problems":"",
+  "warnings":"",
+  "cand":"r1-C8",
+  "doc_id":"BUS-04",
+  "set":"r1-S2",
+  "n":9,
+  "rate":0.0,
+  "band":"too hard"
+ }
+]

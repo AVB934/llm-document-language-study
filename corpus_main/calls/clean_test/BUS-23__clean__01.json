@@ -1,0 +1,24 @@
+{
+ "doc": "BUS-23",
+ "variant": "clean",
+ "k": 1,
+ "model": "gemma-4-31b-it",
+ "temperature": 0.7,
+ "n_messages_sent": 1,
+ "cost_usd": 0.0,
+ "prompt_sha": "cbed7451b66d347d",
+ "timestamp": "2026-11-28T19:43:26",
+ "status": 200,
+ "content": "```json\n{\n  \"score\": 8,\n  \"strengths\": [\n    \"Comprehensive coverage of diverse product lines and their specific applications.\",\n    \"Transparent financial reporting that distinguishes between one-time gains and operational performance.\",\n    \"Clear identification of target markets and specific growth catalysts like the Dunmere project.\",\n    \"Detailed analysis of the competitive landscape across different business segments.\"\n  ],\n  \"weaknesses\": [\n    {\n      \"weakness\": \"High customer concentration risk within the wind energy segment.\",\n      \"evidence\": \"Corvanta Wind, our largest customer, provided 34% of revenue in the year, and another turbine maker provided 15%.\"\n    },\n    {\n      \"weakness\": \"Severe historical financial instability and chronic operating losses.\",\n      \"evidence\": \"Our accumulated deficit was $990.3 million at year end, after many years of operating losses.\"\n    },\n    {\n      \"weakness\": \"Current net profitability is artificial, relying on a one-time legal settlement rather than core operations.\",\n      \"evidence\": \"Net income was $27.6 million, but excluding the gain and other items we made a loss of $13.4 million\"\n    },\n    {\n      \"weakness\": \"Exposure to intellectual property risks and potential licensing costs.\",\n      \"evidence\": \"Patents held by others cover some of our products and processes, and we may need licences or have to design around them.\"\n    }\n  ]\n}\n```",
+ "finish_reason": "stop",
+ "usage": {
+  "completion_tokens": 329,
+  "prompt_tokens": 1156,
+  "total_tokens": 2590
+ },
+ "reported_model": "gemma-4-31b-it",
+ "attempts": [
+  503,
+  200
+ ]
+}

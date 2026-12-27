@@ -1,0 +1,338 @@
+{
+ "doc_id": "BUS-23",
+ "writer": "claude-opus-5-5 (Claude Code research session)",
+ "saved_at": "2026-11-28T20:17:46",
+ "problems": [],
+ "below_minimum_after_audit": [],
+ "hooks": [
+  {
+   "type": "distant-conflict",
+   "detail": "local direct sales and service staff",
+   "sentences": [
+    {
+     "text": "We sell mainly through our own direct sales force, with local sales and service staff in each of our main markets.",
+     "section": "Company and products",
+     "section_no": 1,
+     "found": true
+    },
+    {
+     "text": "We will keep serving our main markets with local sales and field service staff, supported in our home market by manufacturers' representatives.",
+     "section": "Strategy and growth plans",
+     "section_no": 4,
+     "found": true
+    }
+   ],
+   "valid": true,
+   "problems": "",
+   "gap": 3,
+   "valid_after_audit": true,
+   "flagged_sentences": []
+  },
+  {
+   "type": "distant-conflict",
+   "detail": "grid customers are utilities, industrial sites and renewable developers",
+   "sentences": [
+    {
+     "text": "Our grid customers include electric utilities, industrial sites and renewable energy developers, and we have served more than 100 of them.",
+     "section": "Target market and customers",
+     "section_no": 2,
+     "found": true
+    },
+    {
+     "text": "Grid revenue, from utilities, industrial sites and renewable energy developers, was $35.3 million, or 61% of the total, compared with 70% a year earlier.",
+     "section": "Financial summary",
+     "section_no": 5,
+     "found": true
+    }
+   ],
+   "valid": true,
+   "problems": "",
+   "gap": 3,
+   "valid_after_audit": true,
+   "flagged_sentences": []
+  },
+  {
+   "type": "distant-conflict",
+   "detail": "superconductor ship protection replaces copper-based systems",
+   "sentences": [
+    {
+     "text": "For the navy, we supply ship protection systems that use our superconductor wire to reduce a ship's magnetic signature against mines.",
+     "section": "Company and products",
+     "section_no": 1,
+     "found": true
+    },
+    {
+     "text": "In ship protection, our main competition comes from defence contractors that supply the copper-based systems our superconductor versions are designed to replace.",
+     "section": "Competition",
+     "section_no": 3,
+     "found": true
+    }
+   ],
+   "valid": true,
+   "problems": "",
+   "gap": 2,
+   "valid_after_audit": true,
+   "flagged_sentences": []
+  },
+  {
+   "type": "local-contradiction",
+   "detail": "competitors",
+   "sentences": [
+    {
+     "text": "Other companies offer power control systems similar to Varion.",
+     "section": "Competition",
+     "section_no": 3,
+     "found": true
+    },
+    {
+     "text": "Our cable systems compete with traditional approaches such as new substations, overhead and underground lines, and transformers.",
+     "section": "Competition",
+     "section_no": 3,
+     "found": true
+    },
+    {
+     "text": "In wind, we compete indirectly with large turbine makers that design their own turbines, and with engineering firms that offer turbine design services.",
+     "section": "Competition",
+     "section_no": 3,
+     "found": true
+    }
+   ],
+   "valid": true,
+   "problems": "",
+   "valid_after_audit": true,
+   "flagged_sentences": []
+  },
+  {
+   "type": "local-contradiction",
+   "detail": "Varion systems",
+   "sentences": [
+    {
+     "text": "Varion systems use power electronics to control voltage and power flow on transmission networks.",
+     "section": "Company and products",
+     "section_no": 1,
+     "found": true
+    },
+    {
+     "text": "They connect wind farms and solar plants to the grid and protect industrial sites from voltage swings.",
+     "section": "Company and products",
+     "section_no": 1,
+     "found": true
+    },
+    {
+     "text": "Our transmission planners first study a customer's network, and this work often leads to Varion sales.",
+     "section": "Company and products",
+     "section_no": 1,
+     "found": true
+    }
+   ],
+   "valid": true,
+   "problems": "",
+   "valid_after_audit": true,
+   "flagged_sentences": []
+  },
+  {
+   "type": "conclusion",
+   "detail": "",
+   "sentences": [
+    {
+     "text": "We expect this pressure to keep driving demand for grid upgrades such as ours.",
+     "section": "Target market and customers",
+     "section_no": 2,
+     "found": true,
+     "role": "claim"
+    },
+    {
+     "text": "Grid operators face growing pressure from severe weather, more renewable generation and new loads such as electric vehicles.",
+     "section": "Target market and customers",
+     "section_no": 2,
+     "found": true,
+     "role": "evidence"
+    }
+   ],
+   "valid": true,
+   "problems": "",
+   "valid_after_audit": true,
+   "flagged_sentences": []
+  },
+  {
+   "type": "conclusion",
+   "detail": "",
+   "sentences": [
+    {
+     "text": "We expect these orders to support further sales of our electrical control systems to Corvanta.",
+     "section": "Target market and customers",
+     "section_no": 2,
+     "found": true,
+     "role": "claim"
+    },
+    {
+     "text": "Corvanta holds more than 930 megawatts of orders from government power auctions in its home market.",
+     "section": "Target market and customers",
+     "section_no": 2,
+     "found": true,
+     "role": "evidence"
+    }
+   ],
+   "valid": true,
+   "problems": "",
+   "valid_after_audit": true,
+   "flagged_sentences": []
+  },
+  {
+   "type": "conclusion",
+   "detail": "",
+   "sentences": [
+    {
+     "text": "We expect ship protection systems to become a longer-term source of revenue as we seek to fit them across the surface fleet.",
+     "section": "Strategy and growth plans",
+     "section_no": 4,
+     "found": true,
+     "role": "claim"
+    },
+    {
+     "text": "Our ship protection system has been designed into a new class of amphibious warships.",
+     "section": "Strategy and growth plans",
+     "section_no": 4,
+     "found": true,
+     "role": "evidence"
+    }
+   ],
+   "valid": true,
+   "problems": "",
+   "valid_after_audit": true,
+   "flagged_sentences": []
+  },
+  {
+   "type": "plan-constraint",
+   "detail": "",
+   "sentences": [
+    {
+     "text": "After the Dunmere project agreement takes effect, we will supply our cable system and supervise its installation, and we expect revenue of about $9.3 million to $11.3 million over its term.",
+     "section": "Strategy and growth plans",
+     "section_no": 4,
+     "found": true,
+     "role": "plan"
+    },
+    {
+     "text": "We have about 240 employees.",
+     "section": "Company and products",
+     "section_no": 1,
+     "found": true,
+     "role": "constraint"
+    }
+   ],
+   "valid": true,
+   "problems": "",
+   "valid_after_audit": true,
+   "flagged_sentences": []
+  },
+  {
+   "type": "plan-constraint",
+   "detail": "",
+   "sentences": [
+    {
+     "text": "We plan to keep investing in new products, after spending $10.2 million on research and development in the year.",
+     "section": "Strategy and growth plans",
+     "section_no": 4,
+     "found": true,
+     "role": "plan"
+    },
+    {
+     "text": "Operating cash flow was $44.0 million, compared with an outflow of $25.5 million, mainly because of the settlement payments.",
+     "section": "Financial summary",
+     "section_no": 5,
+     "found": true,
+     "role": "constraint"
+    }
+   ],
+   "valid": true,
+   "problems": "",
+   "valid_after_audit": true,
+   "flagged_sentences": []
+  },
+  {
+   "type": "plan-constraint",
+   "detail": "",
+   "sentences": [
+    {
+     "text": "We will also provide a $5.2 million letter of credit to secure our obligations on the project.",
+     "section": "Strategy and growth plans",
+     "section_no": 4,
+     "found": true,
+     "role": "plan"
+    },
+    {
+     "text": "Cash was $79.8 million at year end, and we had no debt other than normal trade payables.",
+     "section": "Financial summary",
+     "section_no": 5,
+     "found": true,
+     "role": "constraint"
+    }
+   ],
+   "valid": true,
+   "problems": "",
+   "valid_after_audit": true,
+   "flagged_sentences": []
+  },
+  {
+   "type": "recurring-name",
+   "detail": "product: Varion",
+   "sentences": [
+    {
+     "text": "Varion",
+     "section": "Company and products",
+     "found": true
+    },
+    {
+     "text": "Varion",
+     "section": "Competition",
+     "found": true
+    }
+   ],
+   "valid": true,
+   "problems": "",
+   "valid_after_audit": true,
+   "flagged_sentences": []
+  },
+  {
+   "type": "recurring-name",
+   "detail": "site: Dunmere",
+   "sentences": [
+    {
+     "text": "Dunmere",
+     "section": "Target market and customers",
+     "found": true
+    },
+    {
+     "text": "Dunmere",
+     "section": "Strategy and growth plans",
+     "found": true
+    }
+   ],
+   "valid": true,
+   "problems": "",
+   "valid_after_audit": true,
+   "flagged_sentences": []
+  },
+  {
+   "type": "recurring-name",
+   "detail": "customer: Corvanta Wind",
+   "sentences": [
+    {
+     "text": "Corvanta Wind",
+     "section": "Target market and customers",
+     "found": true
+    },
+    {
+     "text": "Corvanta Wind",
+     "section": "Financial summary",
+     "found": true
+    }
+   ],
+   "valid": true,
+   "problems": "",
+   "valid_after_audit": true,
+   "flagged_sentences": []
+  }
+ ]
+}

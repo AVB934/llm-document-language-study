@@ -1,0 +1,26 @@
+{
+ "doc": "BUS-04",
+ "variant": "r2-S1",
+ "k": 10,
+ "model": "gemma-4-31b-it",
+ "temperature": 0.7,
+ "n_messages_sent": 1,
+ "prompt_sha": "bc90811c11ea869e",
+ "timestamp": "2026-11-16T15:51:51",
+ "status": 200,
+ "content": "```json\n{\n  \"score\": 8,\n  \"strengths\": [\n    \"Clear and detailed breakdown of revenue streams by product category\",\n    \"Transparent assessment of competitive disadvantages\",\n    \"Specific definition of how lead quality is measured\",\n    \"Concrete strategic goals for the coming year\",\n    \"Honest reporting of financial losses and cash flow decline\"\n  ],\n  \"weaknesses\": [\n    {\n      \"weakness\": \"High customer attrition rate\",\n      \"evidence\": \"customer churn remains high due to short contract commitments\"\n    },\n    {\n      \"weakness\": \"Lack of quality control on certain sales leads\",\n      \"evidence\": \"To keep costs down, we pass consumer details to dealers without checking them first\"\n    },\n    {\n      \"weakness\": \"Significant resource gap compared to competitors\",\n      \"evidence\": \"Many of our competitors have significantly larger financial resources, higher traffic volumes, and greater brand recognition among online shoppers\"\n    },\n    {\n      \"weakness\": \"Declining overall revenue\",\n      \"evidence\": \"Total revenue fell by about 9% to $118 million, from $130 million the year before\"\n    },\n    {\n      \"weakness\": \"Rapidly diminishing cash reserves\",\n      \"evidence\": \"our cash fell to $6.0 million from $13.9 million\"\n    },\n    {\n      \"weakness\": \"Lack of long-term contractual security with clients\",\n      \"evidence\": \"Dealers sign non-exclusive contracts that either side can end with 30 days' notice\"\n    }\n  ]\n}\n```",
+ "finish_reason": "stop",
+ "usage": {
+  "completion_tokens": 362,
+  "prompt_tokens": 1188,
+  "total_tokens": 2528
+ },
+ "reported_model": "gemma-4-31b-it",
+ "attempts": [
+  503,
+  503,
+  503,
+  503,
+  200
+ ]
+}

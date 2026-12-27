@@ -1,0 +1,23 @@
+HAND MARKS AGAINST THE JUDGE (PILOT round): 23 replies, 92 flaws. P-ZDVF left out (no judge answer).
+
+L1: agree 89 of 92 = 96.7% (hand only 0, judge only 3)
+L2: agree 82 of 92 = 89.1% (hand only 2, judge only 8)
+L3: agree 83 of 92 = 90.2% (hand only 1, judge only 8)
+L2 kappa: 0.720   pass rule: at least 0.70   PASS
+
+Marks locked before the totals were opened: 8 replies, 32 flaws
+L2: agree 27 of 32 = 84.4% (hand only 0, judge only 5), kappa 0.636
+
+Disagreements (hand mark not equal to judge level): 12
+  P-C6NB  15-D1r  hand 1  judge 3  L2 DIFFERS  (locked before)
+  P-C6NB  15-L1  hand 1  judge 2  L2 DIFFERS  (locked before)
+  P-C6NB  15-C1  hand 1  judge 3  L2 DIFFERS  (locked before)
+  P-E2XX  21-L1  hand 1  judge 3  L2 DIFFERS  (locked before)
+  P-E2XX  21-C4  hand 1  judge 3  L2 DIFFERS  (locked before)
+  P-U4CH  10-C1  hand 1  judge 3  L2 DIFFERS
+  P-CFDT  07-C1  hand 3  judge 1  L2 DIFFERS
+  P-6Q35  14-C1  hand 0  judge 3  L2 DIFFERS
+  P-958H  20-L1  hand 2  judge 3
+  P-958H  20-C1  hand 2  judge 1  L2 DIFFERS
+  P-99ZP  19-L1  hand 0  judge 1
+  P-99ZP  19-C1  hand 0  judge 3  L2 DIFFERS

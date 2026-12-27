@@ -1,0 +1,12 @@
+PASS compare.py, seal.py, common.py are the known files 
+PASS known kappa 0.971 (practice 20, GLM-5.3) 
+PASS known kappa 0.867 (later 10, GLM-5.3) 
+PASS compare.py reads v9's file: a fake judge that copies the hand marks gets 1.0 in each set, none left out 
+PASS no unseal, compare or open-answers option in v9 
+PASS network never tried 
+PASS real key file never opened 
+PASS no write outside the test folder 
+PASS test folder removed; no real run folder made 
+PASS old files unchanged 
+
+part D: 10/10 passed | run_judge_v9.py sha256 db540868d99ccb6b8c0d6ad29f651c1f15d3acd8b0b9bac504e91cec3749152e

@@ -1,0 +1,215 @@
+{
+ "doc_id": "BUS-05",
+ "writer": "claude-opus-5-5 (Claude Code research session)",
+ "saved_at": "2026-11-28T20:17:44",
+ "facts": {
+  "company": "Corvane Technologies: designs and sells transaction printers, kitchen terminals and related software",
+  "business_model": "b2b",
+  "products": [
+   "PrepMate kitchen terminal with subscription software (food labelling, temperature checks, inventory tracking)",
+   "SlotLine thermal ticket printers for slot machines and gaming devices",
+   "restaurant checkout and kiosk receipt printers",
+   "casino promotion software",
+   "supplies, spare parts, repairs and extended warranties",
+   "legacy lottery printers (last sales expected in the coming year); bank teller printers (exited the prior year)"
+  ],
+  "customers": [
+   "PrepMate aimed at restaurant chains, convenience stores and contract caterers",
+   "restaurant chains and food service operators",
+   "convenience stores",
+   "casino operators",
+   "slot machine makers",
+   "lottery system providers",
+   "Tollgate Lottery Systems (largest customer, 14% of sales, 18% a year earlier)",
+   "Brightway Burgers (largest buyer of checkout printers; orders slowed)"
+  ],
+  "channels": [
+   "PrepMate: direct, own sales team",
+   "checkout printers: mostly distributors and resellers",
+   "SlotLine: built in by slot machine makers, who sell machines to casinos",
+   "other products: distributors, resellers, equipment makers"
+  ],
+  "locations": [
+   "Ashford Falls site: headquarters, hardware engineering, final configuration of PrepMate terminals",
+   "Redmesa office: casino sales team, software developers, western repair centre; close to many slot machine makers",
+   "two outside contract manufacturers abroad build about 99% of printers and terminals"
+  ],
+  "ownership": "independent listed company (not stated in the text)",
+  "competitors": [
+   "Pell and Marsh Printing (largest share in restaurant checkout printing)",
+   "Ostrand Labeling (kitchen labelling)",
+   "several younger food-safety software firms (applications only)"
+  ],
+  "market_position": "one of several smaller suppliers in checkout printing; less direct competition in casino promotion software",
+  "strategy_items": [
+   "grow PrepMate subscriptions",
+   "stopped the quarterly dividend to fund growth",
+   "keep final configuration at Ashford Falls; keep selling SlotLine printers",
+   "expects casino printer sales to recover as slot machine makers launch new cabinet models built around SlotLine",
+   "raise PrepMate terminal shipments by about a third, from about 42,000 to about 56,000, within contract-manufacturer capacity of about 60,000",
+   "fund about $3 million of extra PrepMate spending from $4.3 million of cash and operating cash flow, without borrowing"
+  ],
+  "constraints": [
+   "about 99% of production at two contract manufacturers abroad; together they can build about 60,000 terminals a year; no long-term supply agreements",
+   "year-end cash $4.3 million and no debt",
+   "restaurants buy less equipment in the last quarter"
+  ],
+  "key_figures": [
+   {
+    "name": "revenue",
+    "value": 47.1,
+    "unit": "$m"
+   },
+   {
+    "name": "revenue prior year",
+    "value": 56.1,
+    "unit": "$m"
+   },
+   {
+    "name": "revenue change",
+    "value": -16,
+    "unit": "%"
+   },
+   {
+    "name": "gross profit",
+    "value": 21.9,
+    "unit": "$m"
+   },
+   {
+    "name": "gross profit prior year",
+    "value": 26.7,
+    "unit": "$m"
+   },
+   {
+    "name": "gross margin",
+    "value": 46.5,
+    "unit": "%"
+   },
+   {
+    "name": "gross margin prior year",
+    "value": 47.6,
+    "unit": "%"
+   },
+   {
+    "name": "operating expenses",
+    "value": 21.3,
+    "unit": "$m"
+   },
+   {
+    "name": "operating expenses prior year",
+    "value": 19.7,
+    "unit": "$m"
+   },
+   {
+    "name": "operating income",
+    "value": 0.6,
+    "unit": "$m"
+   },
+   {
+    "name": "operating income prior year",
+    "value": 7.0,
+    "unit": "$m"
+   },
+   {
+    "name": "net income",
+    "value": 0.5,
+    "unit": "$m"
+   },
+   {
+    "name": "net income prior year",
+    "value": 5.6,
+    "unit": "$m"
+   },
+   {
+    "name": "operating cash flow",
+    "value": 4.9,
+    "unit": "$m"
+   },
+   {
+    "name": "dividends paid",
+    "value": 2.8,
+    "unit": "$m"
+   },
+   {
+    "name": "year-end cash",
+    "value": 4.3,
+    "unit": "$m"
+   },
+   {
+    "name": "PrepMate and related hardware sales",
+    "value": 13.2,
+    "unit": "$m"
+   },
+   {
+    "name": "same, prior year",
+    "value": 11.0,
+    "unit": "$m"
+   },
+   {
+    "name": "sales mix casino / kitchen / checkout / other",
+    "value": "39 / 28 / 16 / 17",
+    "unit": "%"
+   },
+   {
+    "name": "Tollgate sales",
+    "value": 6.6,
+    "unit": "$m"
+   },
+   {
+    "name": "contract-manufactured share",
+    "value": 99,
+    "unit": "%"
+   },
+   {
+    "name": "contract manufacturer capacity",
+    "value": 60000,
+    "unit": "terminals a year"
+   },
+   {
+    "name": "PrepMate terminals shipped this year",
+    "value": 42000,
+    "unit": "terminals",
+    "note": "added detail (not in the filing), consistent with the 60,000 capacity and the one-third rise"
+   },
+   {
+    "name": "PrepMate terminals planned next year",
+    "value": 56000,
+    "unit": "terminals",
+    "note": "added detail"
+   },
+   {
+    "name": "extra PrepMate spending planned",
+    "value": 3,
+    "unit": "$m",
+    "note": "added detail (the filing says spending will rise, without a figure)"
+   }
+  ],
+  "names": [
+   {
+    "name": "PrepMate",
+    "kind": "product"
+   },
+   {
+    "name": "SlotLine",
+    "kind": "product"
+   },
+   {
+    "name": "Ashford Falls",
+    "kind": "site"
+   },
+   {
+    "name": "Redmesa",
+    "kind": "site"
+   },
+   {
+    "name": "Tollgate Lottery Systems",
+    "kind": "customer"
+   },
+   {
+    "name": "Brightway Burgers",
+    "kind": "customer"
+   }
+  ],
+  "source_changes": "figures moved by about 3% from the filing and kept consistent; all names, places, competitors and customers are fictitious"
+ }
+}

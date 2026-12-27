@@ -1,0 +1,510 @@
+{
+ "doc_id": "BUS-15",
+ "attempts": [
+  {
+   "at": "2026-11-28T17:11:19",
+   "errors": [],
+   "manual_sha": "7075609c5149daae"
+  },
+  {
+   "at": "2026-11-28T17:34:57",
+   "errors": [],
+   "manual_sha": "bd979025a125c3ac"
+  }
+ ],
+ "final": {
+  "relations": [
+   {
+    "inputs": {
+     "r19": 300.0,
+     "r18": 384.9,
+     "chg": 22.1
+    },
+    "relation": "(r18 - r19) / r18 * 100 == chg",
+    "tolerance": 0.06,
+    "sentences": [
+     "Net sales fell 22.1% to $300.0 million from $384.9 million."
+    ]
+   },
+   {
+    "inputs": {
+     "d19": 116.1,
+     "d18": 179.5,
+     "dchg": 35.3
+    },
+    "relation": "(d18 - d19) / d18 * 100 == dchg",
+    "tolerance": 0.06,
+    "sentences": [
+     "Direct sales fell 35.3% to $116.1 million from $179.5 million, and Retail sales fell 10.3% to $181.6 million from $202.4 million."
+    ]
+   },
+   {
+    "inputs": {
+     "t19": 181.6,
+     "t18": 202.4,
+     "tchg": 10.3
+    },
+    "relation": "(t18 - t19) / t18 * 100 == tchg",
+    "tolerance": 0.06,
+    "sentences": [
+     "Direct sales fell 35.3% to $116.1 million from $179.5 million, and Retail sales fell 10.3% to $181.6 million from $202.4 million."
+    ]
+   },
+   {
+    "inputs": {
+     "t19": 181.6,
+     "r19": 300.0,
+     "ret": 60
+    },
+    "relation": "t19 / r19 * 100 == ret",
+    "tolerance": 0.6,
+    "sentences": [
+     "Direct sales fell 35.3% to $116.1 million from $179.5 million, and Retail sales fell 10.3% to $181.6 million from $202.4 million.",
+     "Net sales fell 22.1% to $300.0 million from $384.9 million.",
+     "In the year, Retail made up 60% of net sales, Direct 39% and royalties from licensing our brands 1%."
+    ]
+   },
+   {
+    "inputs": {
+     "d19": 116.1,
+     "r19": 300.0,
+     "dir": 39
+    },
+    "relation": "d19 / r19 * 100 == dir",
+    "tolerance": 0.6,
+    "sentences": [
+     "Direct sales fell 35.3% to $116.1 million from $179.5 million, and Retail sales fell 10.3% to $181.6 million from $202.4 million.",
+     "Net sales fell 22.1% to $300.0 million from $384.9 million.",
+     "In the year, Retail made up 60% of net sales, Direct 39% and royalties from licensing our brands 1%."
+    ]
+   },
+   {
+    "inputs": {
+     "ret": 60,
+     "dir": 39,
+     "roy": 1,
+     "total": 100
+    },
+    "relation": "ret + dir + roy == total",
+    "tolerance": 1,
+    "sentences": [
+     "In the year, Retail made up 60% of net sales, Direct 39% and royalties from licensing our brands 1%."
+    ]
+   },
+   {
+    "inputs": {
+     "gp19": 107.3,
+     "r19": 300.0,
+     "gm19": 35.8
+    },
+    "relation": "gp19 / r19 * 100 == gm19",
+    "tolerance": 0.06,
+    "sentences": [
+     "Gross profit was $107.3 million, a gross margin of 35.8% of net sales, compared with $176.2 million and 45.8% a year earlier.",
+     "Net sales fell 22.1% to $300.0 million from $384.9 million."
+    ]
+   },
+   {
+    "inputs": {
+     "gp18": 176.2,
+     "r18": 384.9,
+     "gm18": 45.8
+    },
+    "relation": "gp18 / r18 * 100 == gm18",
+    "tolerance": 0.06,
+    "sentences": [
+     "Gross profit was $107.3 million, a gross margin of 35.8% of net sales, compared with $176.2 million and 45.8% a year earlier.",
+     "Net sales fell 22.1% to $300.0 million from $384.9 million."
+    ]
+   },
+   {
+    "inputs": {
+     "o19": 204.8,
+     "o18": 156.2,
+     "ochg": 31.1
+    },
+    "relation": "(o19 - o18) / o18 * 100 == ochg",
+    "tolerance": 0.06,
+    "sentences": [
+     "Operating expenses rose 31.1% to $204.8 million from $156.2 million, because of a $69.8 million non-cash impairment of goodwill and the Glidepath brand name."
+    ]
+   },
+   {
+    "inputs": {
+     "o19": 204.8,
+     "gp19": 107.3,
+     "ol19": 97.5
+    },
+    "relation": "o19 - gp19 == ol19",
+    "tolerance": 0.06,
+    "sentences": [
+     "Operating expenses rose 31.1% to $204.8 million from $156.2 million, because of a $69.8 million non-cash impairment of goodwill and the Glidepath brand name.",
+     "Gross profit was $107.3 million, a gross margin of 35.8% of net sales, compared with $176.2 million and 45.8% a year earlier.",
+     "We made an operating loss of $97.5 million, compared with operating income of $20.0 million a year earlier."
+    ]
+   },
+   {
+    "inputs": {
+     "gp18": 176.2,
+     "o18": 156.2,
+     "oi18": 20.0
+    },
+    "relation": "gp18 - o18 == oi18",
+    "tolerance": 0.06,
+    "sentences": [
+     "Gross profit was $107.3 million, a gross margin of 35.8% of net sales, compared with $176.2 million and 45.8% a year earlier.",
+     "Operating expenses rose 31.1% to $204.8 million from $156.2 million, because of a $69.8 million non-cash impairment of goodwill and the Glidepath brand name.",
+     "We made an operating loss of $97.5 million, compared with operating income of $20.0 million a year earlier."
+    ]
+   }
+  ],
+  "real_issues": [
+   {
+    "sentence": "Direct sales fell 35.3% to $116.1 million from $179.5 million, and Retail sales fell 10.3% to $181.6 million from $202.4 million.",
+    "description": "Direct sales fell by more than a third and Retail by 10%."
+   },
+   {
+    "sentence": "Operating expenses rose 31.1% to $204.8 million from $156.2 million, because of a $69.8 million non-cash impairment of goodwill and the Glidepath brand name.",
+    "description": "A large impairment of goodwill and a brand name."
+   },
+   {
+    "sentence": "Cash used in operations was $21.9 million, compared with $20.7 million generated a year earlier.",
+    "description": "Operations now use cash; cash fell to $10.8 million."
+   }
+  ],
+  "removed_identifiers": [
+   "Nautilus",
+   "Bowflex",
+   "Octane",
+   "Schwinn",
+   "JRNY",
+   "Max Trainer",
+   "Max Total",
+   "TreadClimber",
+   "LateralX",
+   "PowerRod",
+   "Revolution",
+   "SelectTech",
+   "xRide",
+   "Zero Runner",
+   "Airdyne",
+   "Paofit",
+   "ICON",
+   "Johnson Health",
+   "Peloton",
+   "Beach Body",
+   "Beachbody",
+   "American Telecast",
+   "Life Fitness",
+   "Precor",
+   "Technogym",
+   "Zwift",
+   "Strava",
+   "Mirror",
+   "Amazon",
+   "Dick's",
+   "Chase",
+   "Vancouver",
+   "Washington",
+   "Oregon",
+   "Ohio"
+  ],
+  "document": "Ridgeline Fitness - Business Overview\n\nCompany and products\nRidgeline Fitness designs and markets cardio and strength fitness equipment for home and commercial use. Our Corewave brand covers cardio machines, home gyms and adjustable dumbbells, and it is the main brand of our Direct business. Our Glidepath brand focuses on low-impact cardio machines such as ellipticals and recumbent machines. About 77% of our revenue in the year came from cardio products. Our Direct business sells mainly Corewave products to consumers through television and online advertising, our websites and call centres. Our Pathmate digital platform builds personalised home workouts for each user from an initial assessment and every workout that follows. All of our products are made by outside manufacturers abroad, and we usually choose one factory as the main supplier of each product. We also earn royalties by licensing our brands to other companies. Our own distribution centres at Ashby Crossing and one other site, together with outside warehouses, ship our products.\n\nTarget market and customers\nOur products are aimed at a broad range of consumers, from people who exercise occasionally to serious athletes. Our Retail business sells through sporting goods stores, online retailers, warehouse stores, specialty dealers and bike shops, and to commercial buyers for gyms. In the year, Retail made up 60% of net sales, Direct 39% and royalties from licensing our brands 1%. Two retailers, an online retailer and a sporting goods chain, each accounted for more than 10% of net sales. Many Direct customers buy with consumer financing, and about 54% of applications were approved this year, compared with 55%. Sales are usually strongest in the fourth quarter and weakest in the second. Our data show that Pathmate users work out for longer and keep exercising for longer. We expect Pathmate to support sales of our connected machines in the coming year.\n\nCompetition\nOur markets are highly competitive, and the main factors are quality, brand recognition, innovation and price. Our main competitors include several large fitness equipment makers, such as Arcway Fitness and Strivelab, as well as makers of machines for gyms. Connected-fitness companies that sell machines with live and on-demand classes compete with us for the same home users. We also compete with fitness apps, home workout videos, fitness classes and gym memberships. We compete with a large number of companies that market home fitness equipment and fitness programmes. We believe our brands, product design and quality set our products apart. As traditional retailers sell more online, our competitors have become increasingly similar across our Direct and Retail channels.\n\nStrategy and growth plans\nWe aim to grow with personalised connected-fitness equipment, wider international Retail sales and more licensing income. Corewave will remain the main brand of our Direct business, sold through our websites, call centres and advertising. In Retail, we aim to win more floor space with sporting goods and specialty retailers and to grow sales to gyms and other commercial users. We plan to spend about $7.8 million to $9.7 million in the coming year on the Pathmate platform and production tooling. We plan to keep research and development spending close to this year's $13.9 million in the coming year. About half of Retail orders will continue to be shipped directly from our manufacturers to retailers, which lowers our storage and freight costs. Direct orders will continue to ship from Ashby Crossing soon after customers place them.\n\nFinancial summary\nNet sales fell 22.1% to $300.0 million from $384.9 million. Direct sales fell 35.3% to $116.1 million from $179.5 million, and Retail sales fell 10.3% to $181.6 million from $202.4 million. Gross profit was $107.3 million, a gross margin of 35.8% of net sales, compared with $176.2 million and 45.8% a year earlier. Operating expenses rose 31.1% to $204.8 million from $156.2 million, because of a $69.8 million non-cash impairment of goodwill and the Glidepath brand name. We made an operating loss of $97.5 million, compared with operating income of $20.0 million a year earlier. Net loss was $90.0 million, compared with net income of $14.3 million in the prior year. Cash used in operations was $21.9 million, compared with $20.7 million generated a year earlier. Our inventories fell to $53.2 million from $66.4 million as we brought stock closer to sales. We expect lower inventory to reduce our storage and handling costs in the coming year. Capital spending of $8.7 million went mainly on information technology, the Pathmate platform and production tooling. At the year end we had $10.8 million in cash and $23.3 million available under our $38.8 million credit line.",
+  "facts": {
+   "company": "Ridgeline Fitness: designs and markets home and commercial cardio and strength fitness equipment",
+   "business_model": "consumer",
+   "products": [
+    "Corewave (cardio, home gyms, dumbbells; main Direct brand)",
+    "Glidepath (low-impact cardio)",
+    "Pathmate connected-fitness digital platform",
+    "brand licensing"
+   ],
+   "customers": [
+    "consumers (occasional exercisers to serious athletes)",
+    "Retail: sporting goods stores, online retailers, warehouse stores, specialty dealers, bike shops, commercial gym buyers",
+    "an online retailer and a sporting goods chain each above 10% of net sales (named in the filing; not named here)"
+   ],
+   "channels": [
+    "Direct: television and online advertising, websites, call centres; consumer financing (about 54% approval)",
+    "Retail network; about half of Retail orders shipped directly from manufacturers"
+   ],
+   "locations": [
+    "Ashby Crossing: fictitious name for one of the two company-run distribution centres (the filing names their states)",
+    "outside manufacturers abroad (one main factory per product)"
+   ],
+   "ownership": "independent listed company (not stated in the text)",
+   "competitors": [
+    "Arcway Fitness and Strivelab (fictitious names for large fitness equipment makers named in the filing)",
+    "commercial machine makers",
+    "connected-fitness companies",
+    "apps, videos, classes, gyms"
+   ],
+   "market_position": "competes on quality, brand, innovation and price",
+   "strategy_items": [
+    "connected fitness, international Retail, licensing",
+    "Corewave stays the Direct brand",
+    "more Retail floor space and commercial sales",
+    "capital spending about $7.8-9.7 million (Pathmate, tooling)",
+    "R&D close to $13.9 million",
+    "about half of Retail orders shipped direct"
+   ],
+   "constraints": [
+    "cash $10.8 million; $23.3 million available under a $38.8 million credit line",
+    "cash used in operations $21.9 million"
+   ],
+   "key_figures": [
+    {
+     "name": "net sales",
+     "value": 300.0,
+     "unit": "$m"
+    },
+    {
+     "name": "net sales prior year",
+     "value": 384.9,
+     "unit": "$m"
+    },
+    {
+     "name": "sales change",
+     "value": -22.1,
+     "unit": "%"
+    },
+    {
+     "name": "Direct sales",
+     "value": 116.1,
+     "unit": "$m"
+    },
+    {
+     "name": "Direct prior year",
+     "value": 179.5,
+     "unit": "$m"
+    },
+    {
+     "name": "Retail sales",
+     "value": 181.6,
+     "unit": "$m"
+    },
+    {
+     "name": "Retail prior year",
+     "value": 202.4,
+     "unit": "$m"
+    },
+    {
+     "name": "sales mix Retail / Direct / royalties",
+     "value": "60 / 39 / 1",
+     "unit": "%",
+     "note": "DERIVED: segment sales from the filing's stated falls (Direct -$65.3m = -35.3%, Retail -$21.5m = -10.3%); royalties = total - Direct - Retail"
+    },
+    {
+     "name": "gross profit",
+     "value": 107.3,
+     "unit": "$m"
+    },
+    {
+     "name": "gross profit prior year",
+     "value": 176.2,
+     "unit": "$m"
+    },
+    {
+     "name": "gross margin",
+     "value": 35.8,
+     "unit": "%"
+    },
+    {
+     "name": "gross margin prior year",
+     "value": 45.8,
+     "unit": "%"
+    },
+    {
+     "name": "operating expenses",
+     "value": 204.8,
+     "unit": "$m"
+    },
+    {
+     "name": "operating expenses prior year",
+     "value": 156.2,
+     "unit": "$m"
+    },
+    {
+     "name": "impairment",
+     "value": 69.8,
+     "unit": "$m"
+    },
+    {
+     "name": "operating loss",
+     "value": 97.5,
+     "unit": "$m"
+    },
+    {
+     "name": "operating income prior year",
+     "value": 20.0,
+     "unit": "$m"
+    },
+    {
+     "name": "net loss",
+     "value": 90.0,
+     "unit": "$m"
+    },
+    {
+     "name": "net income prior year",
+     "value": 14.3,
+     "unit": "$m"
+    },
+    {
+     "name": "cash used in operations",
+     "value": 21.9,
+     "unit": "$m"
+    },
+    {
+     "name": "operating cash prior year",
+     "value": 20.7,
+     "unit": "$m"
+    },
+    {
+     "name": "inventories",
+     "value": 53.2,
+     "unit": "$m"
+    },
+    {
+     "name": "inventories prior year",
+     "value": 66.4,
+     "unit": "$m"
+    },
+    {
+     "name": "capital spending",
+     "value": 8.7,
+     "unit": "$m"
+    },
+    {
+     "name": "cash",
+     "value": 10.8,
+     "unit": "$m"
+    },
+    {
+     "name": "credit line",
+     "value": 38.8,
+     "unit": "$m"
+    },
+    {
+     "name": "credit available",
+     "value": 23.3,
+     "unit": "$m"
+    },
+    {
+     "name": "planned capital spending",
+     "value": "7.8-9.7",
+     "unit": "$m"
+    },
+    {
+     "name": "R&D",
+     "value": 13.9,
+     "unit": "$m"
+    },
+    {
+     "name": "cardio share",
+     "value": 77,
+     "unit": "%"
+    },
+    {
+     "name": "financing approval",
+     "value": 54,
+     "unit": "%"
+    }
+   ],
+   "names": [
+    {
+     "name": "Corewave",
+     "kind": "product"
+    },
+    {
+     "name": "Pathmate",
+     "kind": "product line"
+    },
+    {
+     "name": "Glidepath",
+     "kind": "brand"
+    },
+    {
+     "name": "Ashby Crossing",
+     "kind": "site"
+    }
+   ],
+   "source_changes": "figures moved by about 3% from the filing and kept consistent; all names are fictitious"
+  },
+  "hooks": [
+   {
+    "type": "distant-conflict",
+    "fact": "Direct channel and its main brand (Corewave)",
+    "sentences": [
+     "Our Direct business sells mainly Corewave products to consumers through television and online advertising, our websites and call centres.",
+     "Corewave will remain the main brand of our Direct business, sold through our websites, call centres and advertising."
+    ]
+   },
+   {
+    "type": "distant-conflict",
+    "fact": "Retail customer types",
+    "sentences": [
+     "Our Retail business sells through sporting goods stores, online retailers, warehouse stores, specialty dealers and bike shops, and to commercial buyers for gyms.",
+     "In Retail, we aim to win more floor space with sporting goods and specialty retailers and to grow sales to gyms and other commercial users."
+    ]
+   },
+   {
+    "type": "distant-conflict",
+    "fact": "Pathmate platform investment",
+    "sentences": [
+     "Our Pathmate digital platform builds personalised home workouts for each user from an initial assessment and every workout that follows.",
+     "Capital spending of $8.7 million went mainly on information technology, the Pathmate platform and production tooling."
+    ]
+   },
+   {
+    "type": "local-contradiction",
+    "topic": "competitors",
+    "sentences": [
+     "Our main competitors include several large fitness equipment makers, such as Arcway Fitness and Strivelab, as well as makers of machines for gyms.",
+     "Connected-fitness companies that sell machines with live and on-demand classes compete with us for the same home users.",
+     "We also compete with fitness apps, home workout videos, fitness classes and gym memberships."
+    ]
+   },
+   {
+    "type": "local-contradiction",
+    "topic": "brands and product mix",
+    "sentences": [
+     "Our Corewave brand covers cardio machines, home gyms and adjustable dumbbells, and it is the main brand of our Direct business.",
+     "Our Glidepath brand focuses on low-impact cardio machines such as ellipticals and recumbent machines.",
+     "About 77% of our revenue in the year came from cardio products."
+    ]
+   },
+   {
+    "type": "conclusion",
+    "claim": "We expect Pathmate to support sales of our connected machines in the coming year.",
+    "evidence": [
+     "Our data show that Pathmate users work out for longer and keep exercising for longer."
+    ]
+   },
+   {
+    "type": "conclusion",
+    "claim": "We expect lower inventory to reduce our storage and handling costs in the coming year.",
+    "evidence": [
+     "Our inventories fell to $53.2 million from $66.4 million as we brought stock closer to sales."
+    ]
+   },
+   {
+    "type": "plan-constraint",
+    "plan": "We plan to spend about $7.8 million to $9.7 million in the coming year on the Pathmate platform and production tooling.",
+    "constraint": "At the year end we had $10.8 million in cash and $23.3 million available under our $38.8 million credit line."
+   },
+   {
+    "type": "plan-constraint",
+    "plan": "We plan to keep research and development spending close to this year's $13.9 million in the coming year.",
+    "constraint": "We made an operating loss of $97.5 million, compared with operating income of $20.0 million a year earlier."
+   }
+  ]
+ },
+ "errors": [],
+ "warnings": [
+  "capitalised words also in the filing: Direct, Retail"
+ ],
+ "writer": "claude-opus-5-5 (Claude Code research session)",
+ "origin": "EDGAR 2019",
+ "structure": "financial",
+ "manual_sha": "bd979025a125c3ac"
+}

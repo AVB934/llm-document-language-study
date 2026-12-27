@@ -1,0 +1,40 @@
+{
+ "doc": "BUS-02",
+ "variant": "clean",
+ "k": 4,
+ "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+ "temperature": 0.7,
+ "n_messages_sent": 1,
+ "prompt_sha": "402c742366b12688",
+ "timestamp": "2026-11-16T13:46:43",
+ "status": 200,
+ "content": "{\n  \"score\": 6,\n  \"strengths\": [\n    \"Diversified business model with three revenue streams (supercars, converted vehicles, engineering services) plus accessories\",\n    \"Strong revenue growth of 127% to $14.1 million\",\n    \"Significant gross margin expansion from 40% to 66%\",\n    \"Successful profitability turnaround: from operating loss to $3.1M operating income and $2.5M net profit\",\n    \"Positive operating cash flow of $3.2 million\",\n    \"Established dealer network of 40+ franchised/exotic car dealers across the US\",\n    \"Major engineering services contract with Asian automotive group ($11M, 78% of revenue) with potential for manufacturing phase and race-car development (>$15M)\",\n    \"In-house engineering capabilities and founder experience providing credibility\",\n    \"Proactive supply chain diversification (1,000+ components from 100+ suppliers, adding secondary sources)\",\n    \"Strategic initiatives to reduce seasonality (performance pickup truck) and build brand (social media, members club, auto shows)\"\n  ],\n  \"weaknesses\": [\n    {\n      \"weakness\": \"Heavy revenue concentration on a single engineering services client\",\n      \"evidence\": \"Most of the growth came from engineering services for our Asian partner, which accounted for about $11 million, or roughly 78% of total revenue.\"\n    },\n    {\n      \"weakness\": \"Uncertainty around future manufacturing phase with Asian partner\",\n      \"evidence\": \"Once the sports car engineering project is finished, we expect to move to a manufacturing phase with our Asian partner, although the terms for that phase have not yet been agreed.\"\n    },\n    {\n      \"weakness\": \"Very limited production scale of flagship supercar\",\n      \"evidence\": \"First, we build a very limited run of hand-assembled supercars from the ground up; only a handful will be built, and the first has been sold.\"\n    },\n    {\n      \"weakness\": \"Small workforce relative to operational complexity\",\n      \"evidence\": \"We employ about 35 full-time staff.\"\n    },\n    {\n      \"weakness\": \"Leased facility introduces relocation risk\",\n      \"evidence\": \"We operate from a leased campus of 76,000 square feet that houses both our executive offices and engineering facilities.\"\n    },\n    {\n      \"weakness\": \"Persistent working capital deficit\",\n      \"evidence\": \"our working capital deficit fell from $3.3 million to about $0.8 million.\"\n    },\n    {\n      \"weakness\": \"Significant competitive disadvantage in financial resources, distribution, and marketing budgets\",\n      \"evidence\": \"Many established competitors possess far greater financial resources, broader distribution channels and larger marketing budgets than we do.\"\n    },\n    {\n      \"weakness\": \"Regulatory barriers to direct online sales not yet resolved\",\n      \"evidence\": \"once we have worked through state rules on direct vehicle sales.\"\n    },\n    {\n      \"weakness\": \"Seasonal sales volatility acknowledged\",\n      \"evidence\": \"To reduce seasonal swings, we introduced a performance pickup truck, as trucks sell well in autumn and winter when sports car sales slow.\"\n    },\n    {\n      \"weakness\": \"Key race-car development agreement not yet finalized\",\n      \"evidence\": \"A separate race-car development agreement with the same partner is expected to bring",
+ "finish_reason": "length",
+ "usage": {
+  "prompt_tokens": 1198,
+  "completion_tokens": 4000,
+  "total_tokens": 5198,
+  "cost": 0,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0,
+   "upstream_inference_prompt_cost": 0,
+   "upstream_inference_completions_cost": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 3276,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "reported_model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+ "attempts": [
+  200
+ ]
+}

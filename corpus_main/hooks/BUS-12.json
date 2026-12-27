@@ -1,0 +1,290 @@
+{
+ "doc_id": "BUS-12",
+ "writer": "claude-opus-5-5 (Claude Code research session)",
+ "saved_at": "2026-11-28T20:17:45",
+ "problems": [],
+ "below_minimum_after_audit": [],
+ "hooks": [
+  {
+   "type": "distant-conflict",
+   "detail": "delivery model (local yards near customers, job-site delivery)",
+   "sentences": [
+    {
+     "text": "Most of our products are delivered directly to the job site from our local yards and plants, which we place close to our main customers.",
+     "section": "Company and products",
+     "section_no": 1,
+     "found": true
+    },
+    {
+     "text": "We will keep placing yards and plants close to our main builder customers and delivering directly to their job sites.",
+     "section": "Strategy and growth plans",
+     "section_no": 4,
+     "found": true
+    }
+   ],
+   "valid": true,
+   "problems": "",
+   "gap": 3,
+   "valid_after_audit": true,
+   "flagged_sentences": []
+  },
+  {
+   "type": "distant-conflict",
+   "detail": "customer types (homebuilders, remodelling and multi-family contractors)",
+   "sentences": [
+    {
+     "text": "Our customers are mainly large production homebuilders, custom homebuilders, multi-family builders and professional remodelling contractors.",
+     "section": "Target market and customers",
+     "section_no": 2,
+     "found": true
+    },
+    {
+     "text": "Sales to single-family homebuilders and remodelling contractors fell 3.3%, while sales to multi-family, commercial and other contractors rose 11.8%.",
+     "section": "Financial summary",
+     "section_no": 5,
+     "found": true
+    }
+   ],
+   "valid": true,
+   "problems": "",
+   "gap": 3,
+   "valid_after_audit": true,
+   "flagged_sentences": []
+  },
+  {
+   "type": "distant-conflict",
+   "detail": "largest customers are large production homebuilders",
+   "sentences": [
+    {
+     "text": "Large production homebuilders, including Fenmore Homes and Larwood Communities, are our largest customers.",
+     "section": "Target market and customers",
+     "section_no": 2,
+     "found": true
+    },
+    {
+     "text": "Large production homebuilders such as Fenmore Homes will remain our main customers, alongside custom builders and remodelling contractors.",
+     "section": "Strategy and growth plans",
+     "section_no": 4,
+     "found": true
+    }
+   ],
+   "valid": true,
+   "problems": "",
+   "gap": 2,
+   "valid_after_audit": true,
+   "flagged_sentences": []
+  },
+  {
+   "type": "local-contradiction",
+   "detail": "competitors",
+   "sentences": [
+    {
+     "text": "The lumber and building materials distribution industry is highly fragmented, and many of our competitors are small, privately owned lumberyards, truss plants and local distributors.",
+     "section": "Competition",
+     "section_no": 3,
+     "found": true
+    },
+    {
+     "text": "Many smaller competitors have limited access to capital and lack large-scale purchasing and modern IT systems.",
+     "section": "Competition",
+     "section_no": 3,
+     "found": true
+    },
+    {
+     "text": "In professional remodelling, we compete with other distributors and with large home improvement retail chains.",
+     "section": "Competition",
+     "section_no": 3,
+     "found": true
+    }
+   ],
+   "valid": true,
+   "problems": "",
+   "valid_after_audit": true,
+   "flagged_sentences": []
+  },
+  {
+   "type": "local-contradiction",
+   "detail": "product range",
+   "sentences": [
+    {
+     "text": "We make floor and roof trusses and wall panels in our own plants, often designed and cut for each house.",
+     "section": "Company and products",
+     "section_no": 1,
+     "found": true
+    },
+    {
+     "text": "We also pre-hang interior and exterior doors and supply windows, trim, stairs and cabinets.",
+     "section": "Company and products",
+     "section_no": 1,
+     "found": true
+    },
+    {
+     "text": "Our other products include hardware, gypsum, insulation, roofing, siding and flooring, along with design help and installation services.",
+     "section": "Company and products",
+     "section_no": 1,
+     "found": true
+    }
+   ],
+   "valid": true,
+   "problems": "",
+   "valid_after_audit": true,
+   "flagged_sentences": []
+  },
+  {
+   "type": "conclusion",
+   "detail": "",
+   "sentences": [
+    {
+     "text": "We expect demand from homebuilders in our markets to keep growing in the coming year.",
+     "section": "Target market and customers",
+     "section_no": 2,
+     "found": true,
+     "role": "claim"
+    },
+    {
+     "text": "An industry group forecasts that single-family housing starts will rise by more than 3% in the coming year.",
+     "section": "Target market and customers",
+     "section_no": 2,
+     "found": true,
+     "role": "evidence"
+    }
+   ],
+   "valid": true,
+   "problems": "",
+   "valid_after_audit": true,
+   "flagged_sentences": []
+  },
+  {
+   "type": "conclusion",
+   "detail": "",
+   "sentences": [
+    {
+     "text": "We expect FrameKit sales to keep growing as more builders use factory-made framing.",
+     "section": "Strategy and growth plans",
+     "section_no": 4,
+     "found": true,
+     "role": "claim"
+    },
+    {
+     "text": "FrameKit is one of our fastest-growing products, because it saves builders time and labour and improves job-site safety.",
+     "section": "Strategy and growth plans",
+     "section_no": 4,
+     "found": true,
+     "role": "evidence"
+    }
+   ],
+   "valid": true,
+   "problems": "",
+   "valid_after_audit": true,
+   "flagged_sentences": []
+  },
+  {
+   "type": "plan-constraint",
+   "detail": "",
+   "sentences": [
+    {
+     "text": "We plan to keep acquiring local building materials suppliers, as we did this year at a total price of about $136.5 million.",
+     "section": "Strategy and growth plans",
+     "section_no": 4,
+     "found": true,
+     "role": "plan"
+    },
+    {
+     "text": "Operating activities generated $253.3 million of cash, compared with $216.3 million a year earlier.",
+     "section": "Financial summary",
+     "section_no": 5,
+     "found": true,
+     "role": "constraint"
+    }
+   ],
+   "valid": true,
+   "problems": "",
+   "valid_after_audit": true,
+   "flagged_sentences": []
+  },
+  {
+   "type": "plan-constraint",
+   "detail": "",
+   "sentences": [
+    {
+     "text": "We plan to fund this growth from cash flow and our revolving credit facility, whose total commitment was raised this year to about $438 million.",
+     "section": "Strategy and growth plans",
+     "section_no": 4,
+     "found": true,
+     "role": "plan"
+    },
+    {
+     "text": "At the year end we had $170.5 million in cash and $373.2 million of unused borrowing capacity under our revolving credit facility.",
+     "section": "Financial summary",
+     "section_no": 5,
+     "found": true,
+     "role": "constraint"
+    }
+   ],
+   "valid": true,
+   "problems": "",
+   "valid_after_audit": true,
+   "flagged_sentences": []
+  },
+  {
+   "type": "recurring-name",
+   "detail": "product: FrameKit",
+   "sentences": [
+    {
+     "text": "FrameKit",
+     "section": "Company and products",
+     "found": true
+    },
+    {
+     "text": "FrameKit",
+     "section": "Strategy and growth plans",
+     "found": true
+    }
+   ],
+   "valid": true,
+   "problems": "",
+   "valid_after_audit": true,
+   "flagged_sentences": []
+  },
+  {
+   "type": "recurring-name",
+   "detail": "place: Westmarch",
+   "sentences": [
+    {
+     "text": "Westmarch",
+     "section": "Company and products",
+     "found": true
+    },
+    {
+     "text": "Westmarch",
+     "section": "Strategy and growth plans",
+     "found": true
+    }
+   ],
+   "valid": true,
+   "problems": "",
+   "valid_after_audit": true,
+   "flagged_sentences": []
+  },
+  {
+   "type": "recurring-name",
+   "detail": "customer: Fenmore Homes",
+   "sentences": [
+    {
+     "text": "Fenmore Homes",
+     "section": "Target market and customers",
+     "found": true
+    },
+    {
+     "text": "Fenmore Homes",
+     "section": "Strategy and growth plans",
+     "found": true
+    }
+   ],
+   "valid": true,
+   "problems": "",
+   "valid_after_audit": true,
+   "flagged_sentences": []
+  }
+ ]
+}

@@ -1,0 +1,191 @@
+[
+ {
+  "type": "cross-section figure",
+  "kind": "numeric",
+  "difficulty": "medium",
+  "section": "Company and products",
+  "original": "Until recently we also built and sold complete power conversion systems for solar and battery storage.",
+  "flawed": "Until recently we also built and sold complete power conversion systems for solar and battery storage, which earned us about $14.7 million in total.",
+  "related": "Since inception, cumulative revenue totals $15.2 million, including $12.7 million from discontinued operations and $2.5 million from grants.",
+  "anchors": [
+   "$14.7 million",
+   "power conversion systems",
+   "$12.7 million"
+  ],
+  "description": "Two sentences later, discontinued operations brought in $12.7 million since inception, not $14.7 million.",
+  "check": {
+   "inputs": {
+    "a": {
+     "clean": null,
+     "flawed": 14.7
+    },
+    "b": {
+     "clean": 12.7,
+     "flawed": 12.7
+    }
+   },
+   "relation": "a == b",
+   "tolerance": 0.2
+  },
+  "valid": true,
+  "problems": "",
+  "warnings": "",
+  "cand": "r2-C1"
+ },
+ {
+  "type": "derived figure",
+  "kind": "numeric",
+  "difficulty": "medium",
+  "section": "Financial summary",
+  "original": "Including the division we sold, our total net loss roughly halved, to $4.0 million from $8.1 million.",
+  "flawed": "Including the division we sold, our total net loss roughly halved, to $4.0 million from $8.1 million, with the sold division accounting for $1.8 million.",
+  "related": "Our loss from continuing operations fell by 27% to $3.2 million, from $4.4 million.",
+  "anchors": [
+   "$1.8 million",
+   "sold division",
+   "$3.2 million",
+   "$4.0 million"
+  ],
+  "description": "A $4.0 million total loss less a $3.2 million continuing loss leaves $0.8 million for the sold division, not $1.8 million.",
+  "check": {
+   "inputs": {
+    "t": {
+     "clean": 4.0,
+     "flawed": 4.0
+    },
+    "c": {
+     "clean": 3.2,
+     "flawed": 3.2
+    },
+    "s": {
+     "clean": null,
+     "flawed": 1.8
+    }
+   },
+   "relation": "t - c == s",
+   "tolerance": 0.2
+  },
+  "valid": true,
+  "problems": "",
+  "warnings": "anchors also in existing issues: ['$3.2 million']",
+  "cand": "r2-C2"
+ },
+ {
+  "type": "parts and total",
+  "kind": "numeric",
+  "difficulty": "hard",
+  "section": "Financial summary",
+  "original": "Research and development spending rose by about 20% to $1.1 million, mainly because of higher staff costs.",
+  "flawed": "Research and development spending rose by about 20% to $1.6 million, mainly because of higher staff costs.",
+  "related": "Our loss from continuing operations fell by 27% to $3.2 million, from $4.4 million.",
+  "anchors": [
+   "$1.6 million",
+   "research and development",
+   "$2.1 million",
+   "$3.2 million"
+  ],
+  "description": "R&D plus G&A ($1.6m + $2.1m = $3.7m) does not match the $3.2 million continuing loss with no revenue.",
+  "check": {
+   "inputs": {
+    "r": {
+     "clean": 1.1,
+     "flawed": 1.6
+    },
+    "g": {
+     "clean": 2.1,
+     "flawed": 2.1
+    },
+    "l": {
+     "clean": 3.2,
+     "flawed": 3.2
+    }
+   },
+   "relation": "r + g == l",
+   "tolerance": 0.1
+  },
+  "valid": true,
+  "problems": "",
+  "warnings": "anchors also in existing issues: ['$3.2 million']",
+  "cand": "r2-C3"
+ },
+ {
+  "type": "contradiction",
+  "kind": "non-numeric",
+  "difficulty": "medium",
+  "section": "Strategy and growth plans",
+  "original": "Two external chip fabricators have produced our latest generation of wafers, and we are now testing packaged devices in our own laboratory.",
+  "flawed": "Our own fabrication plant has produced our latest generation of wafers, and we are now testing packaged devices in our laboratory.",
+  "related": "To lower execution risks, we rely on established foundries using standard silicon fabrication processes rather than building dedicated plants.",
+  "anchors": [
+   "our own fabrication plant",
+   "foundries",
+   "wafers"
+  ],
+  "description": "Contradicts the plan to rely on established foundries rather than building dedicated plants.",
+  "check": null,
+  "valid": true,
+  "problems": "",
+  "warnings": "",
+  "cand": "r2-C4"
+ },
+ {
+  "type": "unjustified conclusion",
+  "kind": "non-numeric",
+  "difficulty": "medium",
+  "section": "Company and products",
+  "original": "Lower energy loss means less heat, smaller cooling systems and more power from a smaller, cheaper unit.",
+  "flawed": "Lower energy loss means less heat and smaller cooling systems, so manufacturers will switch to our device as soon as samples are available.",
+  "related": "",
+  "anchors": [
+   "will switch to our device",
+   "samples",
+   "energy loss"
+  ],
+  "description": "Prototype test results do not show that manufacturers will adopt the device as soon as samples exist.",
+  "check": null,
+  "valid": true,
+  "problems": "",
+  "warnings": "anchors also in existing issues: ['samples']",
+  "cand": "r2-C5"
+ },
+ {
+  "type": "contradiction",
+  "kind": "non-numeric",
+  "difficulty": "medium",
+  "section": "Target market and customers",
+  "original": "Our customers will be manufacturers that build these products, either buying our devices or licensing our technology.",
+  "flawed": "Our customers will be end users such as utilities and vehicle owners, who will buy our switches directly from us.",
+  "related": "After that, we plan to bring the technology to market through strategic partnerships, licensing it to established manufacturers or co-developing products with them, rather than building our own large-scale manufacturing.",
+  "anchors": [
+   "end users",
+   "buy our switches directly",
+   "manufacturers"
+  ],
+  "description": "Contradicts the Strategy section: the technology reaches market through licensing and partnerships with manufacturers.",
+  "check": null,
+  "valid": true,
+  "problems": "",
+  "warnings": "",
+  "cand": "r2-C6"
+ },
+ {
+  "type": "unjustified conclusion",
+  "kind": "non-numeric",
+  "difficulty": "medium",
+  "section": "Competition",
+  "original": "We will compete with large, well-established semiconductor companies in Europe, the United States and Japan, which already sell one-directional switches in very high volumes.",
+  "flawed": "We will compete with large, well-established semiconductor companies in Europe, the United States and Japan, but their size gives them little advantage over us.",
+  "related": "",
+  "anchors": [
+   "little advantage over us",
+   "well-established",
+   "semiconductor companies"
+  ],
+  "description": "Competitors' scale and volumes are a clear advantage over a 6-person company with no revenue.",
+  "check": null,
+  "valid": true,
+  "problems": "",
+  "warnings": "",
+  "cand": "r2-C7"
+ }
+]

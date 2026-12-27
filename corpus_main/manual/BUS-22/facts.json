@@ -1,0 +1,226 @@
+{
+ "company": "Ostrel Media: television streaming platform (operating system, own channel, advertising) and streaming players",
+ "business_model": "b2b",
+ "products": [
+  "Ostrel OS: fictitious name for the filing's streaming operating system, licensed to TV brands and service operators",
+  "Fernway Channel: fictitious name for the filing's own free ad-supported channel",
+  "streaming players and audio products; advertising software from an acquisition"
+ ],
+ "customers": [
+  "advertisers, agencies and content publishers (platform revenue)",
+  "retailers, distributors and consumers (players)",
+  "Calloway Electronics: fictitious name for one of the three retailers the filing names as each above 10% of player revenue (e.g. Best Buy)"
+ ],
+ "channels": [
+  "large electronics stores, general and online retailers (three retailers 72% of player revenue)",
+  "TV brand licensing partners",
+  "service operators abroad",
+  "own website"
+ ],
+ "locations": [
+  "Tolland Bay: fictitious name for one of the filing's two third-party warehouses (the filing's other is in another country)",
+  "home market"
+ ],
+ "ownership": "independent listed company; raised equity in the year (not stated as ownership in the text)",
+ "competitors": [
+  "traditional and pay TV; other streaming devices and TV operating systems; TV brands' own systems; mobile streaming (no names in the filing)"
+ ],
+ "market_position": "nearly one in three smart TVs sold in the home market ran its OS; much larger competitors",
+ "strategy_items": [
+  "connect the whole TV industry",
+  "grow accounts through co-branded TVs and own players",
+  "build the Fernway Channel",
+  "integrate the $152.9 million advertising software acquisition",
+  "repay $103.0 million term loan quarterly",
+  "expand offices and facilities"
+ ],
+ "constraints": [
+  "cash $531.0 million",
+  "operating cash flow $14.1 million",
+  "about 1,700 employees, 875 in R&D"
+ ],
+ "key_figures": [
+  {
+   "name": "revenue",
+   "value": 1162.8,
+   "unit": "$m",
+   "note": "filing 1,128.9, moved by 3%"
+  },
+  {
+   "name": "revenue prior year",
+   "value": 764.8,
+   "unit": "$m",
+   "note": "DERIVED: filing 1,128.9 - platform increase 323.9 - player increase 62.5 = 742.5, moved by 3%"
+  },
+  {
+   "name": "revenue change",
+   "value": 52,
+   "unit": "%"
+  },
+  {
+   "name": "platform revenue",
+   "value": 761.4,
+   "unit": "$m",
+   "note": "DERIVED: filing platform increase 323.9 / 0.78 = 415.3 prior; 415.3 + 323.9 = 739.2, moved by 3%"
+  },
+  {
+   "name": "player revenue",
+   "value": 401.4,
+   "unit": "$m",
+   "note": "DERIVED: prior total 742.5 - prior platform 415.3 = 327.2 prior player; 327.2 + 62.5 = 389.7, moved by 3%; check 62.5 / 327.2 = 19.1%"
+  },
+  {
+   "name": "platform / player growth",
+   "value": "78 / 19",
+   "unit": "%"
+  },
+  {
+   "name": "three retailers' share of player revenue",
+   "value": "72 (68 prior)",
+   "unit": "%"
+  },
+  {
+   "name": "gross profit",
+   "value": 510.1,
+   "unit": "$m",
+   "note": "filing 495.2, moved by 3%"
+  },
+  {
+   "name": "gross profit prior year",
+   "value": 342.1,
+   "unit": "$m",
+   "note": "filing 332.1, moved by 3%"
+  },
+  {
+   "name": "gross margin",
+   "value": 43.9,
+   "unit": "%",
+   "note": "DERIVED: 510.1 / 1,162.8 (filing 495.2 / 1,128.9 = 43.9%)"
+  },
+  {
+   "name": "gross margin prior year",
+   "value": 44.7,
+   "unit": "%",
+   "note": "DERIVED: 342.1 / 764.8 (filing 332.1 / 742.5 = 44.7%)"
+  },
+  {
+   "name": "player gross profit change",
+   "value": -52,
+   "unit": "%"
+  },
+  {
+   "name": "operating expense increase",
+   "value": 221.2,
+   "unit": "$m",
+   "note": "DERIVED: filing R&D 94.3 + S&M 76.1 + G&A 44.4 = 214.8, moved by 3% (no opex total or operating result in the filing's text)"
+  },
+  {
+   "name": "R&D / S&M / G&A increases",
+   "value": "97.1 / 78.4 / 45.7",
+   "unit": "$m"
+  },
+  {
+   "name": "ARPU",
+   "value": 23.83,
+   "unit": "$",
+   "note": "filing 23.14, moved by 3%"
+  },
+  {
+   "name": "ARPU change",
+   "value": 29,
+   "unit": "%"
+  },
+  {
+   "name": "net loss",
+   "value": 61.7,
+   "unit": "$m",
+   "note": "filing 59.9, moved by 3%"
+  },
+  {
+   "name": "net loss prior year",
+   "value": 9.2,
+   "unit": "$m",
+   "note": "filing 8.9, moved by 3%"
+  },
+  {
+   "name": "operating cash flow",
+   "value": "14.1 (14.3 prior)",
+   "unit": "$m"
+  },
+  {
+   "name": "cash and equivalents",
+   "value": 531.0,
+   "unit": "$m"
+  },
+  {
+   "name": "share sale proceeds",
+   "value": 340.4,
+   "unit": "$m"
+  },
+  {
+   "name": "acquisition price",
+   "value": 152.9,
+   "unit": "$m"
+  },
+  {
+   "name": "term loan",
+   "value": 103.0,
+   "unit": "$m"
+  },
+  {
+   "name": "capex",
+   "value": 79.5,
+   "unit": "$m"
+  },
+  {
+   "name": "active accounts",
+   "value": 38.0,
+   "unit": "million"
+  },
+  {
+   "name": "account growth",
+   "value": 36,
+   "unit": "%"
+  },
+  {
+   "name": "streaming hours",
+   "value": 41.5,
+   "unit": "billion"
+  },
+  {
+   "name": "hours growth",
+   "value": 68,
+   "unit": "%"
+  },
+  {
+   "name": "new accounts from licensing",
+   "value": "56 (50 prior)",
+   "unit": "%"
+  },
+  {
+   "name": "employees",
+   "value": 1700,
+   "unit": "people"
+  },
+  {
+   "name": "R&D employees",
+   "value": 875,
+   "unit": "people"
+  }
+ ],
+ "names": [
+  {
+   "name": "Fernway Channel",
+   "kind": "product"
+  },
+  {
+   "name": "Tolland Bay",
+   "kind": "site"
+  },
+  {
+   "name": "Calloway Electronics",
+   "kind": "customer"
+  }
+ ],
+ "source_changes": "money figures and counts moved by about 3% and kept consistent; shares, margins and growth rates kept; all names and places fictitious; segment revenue levels and the prior-year total are DERIVED from the filing's stated increases"
+}

@@ -1,0 +1,353 @@
+{
+ "doc_id": "BUS-26",
+ "writer": "claude-opus-5-5 (Claude Code research session)",
+ "saved_at": "2026-11-28T20:17:46",
+ "problems": [],
+ "below_minimum_after_audit": [],
+ "hooks": [
+  {
+   "type": "distant-conflict",
+   "detail": "own internet marketing, no lead generation firms",
+   "sentences": [
+    {
+     "text": "We generate all prospective student leads through our own internet marketing rather than buying them from lead generation firms.",
+     "section": "Company and products",
+     "section_no": 1,
+     "found": true
+    },
+    {
+     "text": "We have no plans to use lead generation firms and will keep generating our own leads, adding local radio advertising near the Sallow Creek campus.",
+     "section": "Strategy and growth plans",
+     "section_no": 4,
+     "found": true
+    }
+   ],
+   "valid": true,
+   "problems": "",
+   "gap": 3,
+   "valid_after_audit": true,
+   "flagged_sentences": []
+  },
+  {
+   "type": "distant-conflict",
+   "detail": "students pay through the monthly payment plan",
+   "sentences": [
+    {
+     "text": "About 69% of Brennor University students pay through a monthly payment plan of $260, $335 or $385 a month, depending on the degree level.",
+     "section": "Target market and customers",
+     "section_no": 2,
+     "found": true
+    },
+    {
+     "text": "Brennor University students paying through the monthly plan rose 19% to 5,566.",
+     "section": "Financial summary",
+     "section_no": 5,
+     "found": true
+    }
+   ],
+   "valid": true,
+   "problems": "",
+   "gap": 3,
+   "valid_after_audit": true,
+   "flagged_sentences": []
+  },
+  {
+   "type": "distant-conflict",
+   "detail": "nursing is the main focus",
+   "sentences": [
+    {
+     "text": "About 81% of our 9,200 active students are studying for nursing degrees.",
+     "section": "Target market and customers",
+     "section_no": 2,
+     "found": true
+    },
+    {
+     "text": "Our main growth focus remains the nursing profession.",
+     "section": "Strategy and growth plans",
+     "section_no": 4,
+     "found": true
+    }
+   ],
+   "valid": true,
+   "problems": "",
+   "gap": 2,
+   "valid_after_audit": true,
+   "flagged_sentences": []
+  },
+  {
+   "type": "local-contradiction",
+   "detail": "structure of the market",
+   "sentences": [
+    {
+     "text": "Competition is highly fragmented and varies by location, programmes, delivery method, ownership, quality and selectivity.",
+     "section": "Competition",
+     "section_no": 3,
+     "found": true
+    },
+    {
+     "text": "No single institution has a large share of the market.",
+     "section": "Competition",
+     "section_no": 3,
+     "found": true
+    },
+    {
+     "text": "Our main competitors are universities that mainly enrol online students, with between about 39,000 and 93,000 degree students each.",
+     "section": "Competition",
+     "section_no": 3,
+     "found": true
+    }
+   ],
+   "valid": true,
+   "problems": "",
+   "valid_after_audit": true,
+   "flagged_sentences": []
+  },
+  {
+   "type": "local-contradiction",
+   "detail": "campus nursing programme",
+   "sentences": [
+    {
+     "text": "At our Sallow Creek campus, a hybrid bachelor's nursing programme lets students complete 83 of its 120 credits online.",
+     "section": "Company and products",
+     "section_no": 1,
+     "found": true
+    },
+    {
+     "text": "Online general education credits cost $155 per credit hour and core nursing credits $335.",
+     "section": "Company and products",
+     "section_no": 1,
+     "found": true
+    },
+    {
+     "text": "For a student with no prior college credits, the total cost is below $51,500.",
+     "section": "Company and products",
+     "section_no": 1,
+     "found": true
+    }
+   ],
+   "valid": true,
+   "problems": "",
+   "valid_after_audit": true,
+   "flagged_sentences": []
+  },
+  {
+   "type": "conclusion",
+   "detail": "",
+   "sentences": [
+    {
+     "text": "We expect strong demand for our campus nursing programme to continue.",
+     "section": "Target market and customers",
+     "section_no": 2,
+     "found": true,
+     "role": "claim"
+    },
+    {
+     "text": "Many public universities have long waiting lists for bachelor's nursing places, and about 58,000 qualified applicants were turned away in one recent year.",
+     "section": "Target market and customers",
+     "section_no": 2,
+     "found": true,
+     "role": "evidence"
+    }
+   ],
+   "valid": true,
+   "problems": "",
+   "valid_after_audit": true,
+   "flagged_sentences": []
+  },
+  {
+   "type": "conclusion",
+   "detail": "",
+   "sentences": [
+    {
+     "text": "We expect this programme to bring the highest lifetime value per enrolment of all our degrees, about $30,900.",
+     "section": "Strategy and growth plans",
+     "section_no": 4,
+     "found": true,
+     "role": "claim"
+    },
+    {
+     "text": "Of the first 127 students who entered the final two-year nursing core at Sallow Creek, 123 remain enrolled three semesters later.",
+     "section": "Strategy and growth plans",
+     "section_no": 4,
+     "found": true,
+     "role": "evidence"
+    }
+   ],
+   "valid": true,
+   "problems": "",
+   "valid_after_audit": true,
+   "flagged_sentences": []
+  },
+  {
+   "type": "conclusion",
+   "detail": "",
+   "sentences": [
+    {
+     "text": "We expect revenue of at least $10.3 million in the first quarter of the coming year.",
+     "section": "Financial summary",
+     "section_no": 5,
+     "found": true,
+     "role": "claim"
+    },
+    {
+     "text": "Fourth-quarter revenue rose 41% to $10.52 million.",
+     "section": "Financial summary",
+     "section_no": 5,
+     "found": true,
+     "role": "evidence"
+    }
+   ],
+   "valid": true,
+   "problems": "",
+   "valid_after_audit": true,
+   "flagged_sentences": []
+  },
+  {
+   "type": "plan-constraint",
+   "detail": "",
+   "sentences": [
+    {
+     "text": "We plan to increase enrolment adviser staff in our main nursing unit by 10% to 20% from the summer.",
+     "section": "Strategy and growth plans",
+     "section_no": 4,
+     "found": true,
+     "role": "plan"
+    },
+    {
+     "text": "We have 239 full-time employees and 417 adjunct professors.",
+     "section": "Company and products",
+     "section_no": 1,
+     "found": true,
+     "role": "constraint"
+    }
+   ],
+   "valid": true,
+   "problems": "",
+   "valid_after_audit": true,
+   "flagged_sentences": []
+  },
+  {
+   "type": "plan-constraint",
+   "detail": "",
+   "sentences": [
+    {
+     "text": "We plan to open a second nursing campus with Alderwood Care, a hospital system, about 5 months after year end.",
+     "section": "Strategy and growth plans",
+     "section_no": 4,
+     "found": true,
+     "role": "plan"
+    },
+    {
+     "text": "Shortly after year end we had cash of about $5.67 million, and our $5.15 million revolving credit facility was unused.",
+     "section": "Financial summary",
+     "section_no": 5,
+     "found": true,
+     "role": "constraint"
+    }
+   ],
+   "valid": true,
+   "problems": "",
+   "valid_after_audit": true,
+   "flagged_sentences": []
+  },
+  {
+   "type": "plan-constraint",
+   "detail": "",
+   "sentences": [
+    {
+     "text": "From the coming year, new nurse practitioner students on the monthly plan will pay $385 a month for 24 months, covering only the first year's courses.",
+     "section": "Strategy and growth plans",
+     "section_no": 4,
+     "found": true,
+     "role": "plan"
+    },
+    {
+     "text": "Net receivables rose to $14.15 million, after an allowance of $1.28 million, mainly because more students pay through the monthly payment plan.",
+     "section": "Financial summary",
+     "section_no": 5,
+     "found": true,
+     "role": "constraint"
+    }
+   ],
+   "valid": true,
+   "problems": "",
+   "valid_after_audit": true,
+   "flagged_sentences": []
+  },
+  {
+   "type": "recurring-name",
+   "detail": "product: Brennor University",
+   "sentences": [
+    {
+     "text": "Brennor University",
+     "section": "Company and products",
+     "found": true
+    },
+    {
+     "text": "Brennor University",
+     "section": "Target market and customers",
+     "found": true
+    },
+    {
+     "text": "Brennor University",
+     "section": "Financial summary",
+     "found": true
+    }
+   ],
+   "valid": true,
+   "problems": "",
+   "valid_after_audit": true,
+   "flagged_sentences": []
+  },
+  {
+   "type": "recurring-name",
+   "detail": "site: Sallow Creek",
+   "sentences": [
+    {
+     "text": "Sallow Creek",
+     "section": "Company and products",
+     "found": true
+    },
+    {
+     "text": "Sallow Creek",
+     "section": "Target market and customers",
+     "found": true
+    },
+    {
+     "text": "Sallow Creek",
+     "section": "Strategy and growth plans",
+     "found": true
+    },
+    {
+     "text": "Sallow Creek",
+     "section": "Financial summary",
+     "found": true
+    }
+   ],
+   "valid": true,
+   "problems": "",
+   "valid_after_audit": true,
+   "flagged_sentences": []
+  },
+  {
+   "type": "recurring-name",
+   "detail": "place: Norland",
+   "sentences": [
+    {
+     "text": "Norland",
+     "section": "Target market and customers",
+     "found": true
+    },
+    {
+     "text": "Norland",
+     "section": "Competition",
+     "found": true
+    }
+   ],
+   "valid": true,
+   "problems": "",
+   "valid_after_audit": true,
+   "flagged_sentences": []
+  }
+ ]
+}

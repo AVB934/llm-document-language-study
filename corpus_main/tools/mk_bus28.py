@@ -1,0 +1,123 @@
+# mk_bus28.py: text and audit facts of the clean document BUS-28 (no model calls).
+# Record only: do not re-run. The output path in mk_common.py is the original project folder, not this copy.
+from mk_common import *
+S = dict(
+# 1 Company
+c1="Copperleaf Grill operates and franchises full-service casual restaurants known for gourmet burgers, with 573 restaurants across Arvenia and one province of a neighbouring country.",
+c2="We own 468 restaurants, and franchisees operate 105 under our standards, paying us royalties and fees.",
+c3="Our signature product is a line of gourmet burgers made from fresh ground beef, served with all-you-can-eat fries.",
+c4="Besides beef burgers, we offer chicken, turkey, vegetarian and plant-based patties and a choice of buns and toppings.",
+c5="Burgers made up 66% of our entree sales in the year.",
+c6="We also serve appetisers, salads, soups, seafood, desserts, milkshakes and a range of drinks.",
+c7="Our restaurants offer a casual, playful and family-friendly atmosphere, and guests can set the pace of their visit.",
+c8="Our Ember Rewards loyalty programme lets us track how often members visit and what they buy.",
+c9="We have about 25,320 team members, and a typical restaurant employs about 57, most of them part-time.",
+# 2 Target
+t1="Our guests are mainly middle-income, multi-generational families and groups in Arvenia.",
+t2="The average check per guest was $13.86 in the year, including drinks.",
+t3="Franchisees run 105 of our restaurants, and our two largest franchisees own 44 of them.",
+t4="Off-premise dining, including takeaway, catering and delivery, is a growing part of our sales, and from the coming year it will include Vellini Pizza.",
+t5="Our business is seasonal, so quarterly results and comparable sales can vary significantly.",
+t6="We reach guests through national television, digital and social media, email, loyalty offers and public relations.",
+t7="Ember Rewards members' visits and purchases help us target our marketing.",
+t8="Ground beef was about 14% of our food costs, potatoes 13% and poultry 9%, and about 60% of our food and drink purchases were under fixed-price contracts.",
+# 3 Competition
+k1="The restaurant industry is highly competitive.",
+k2="Our main competition is other sit-down casual dining restaurants.",
+k3="On some occasions we also compete with quick-service and fast-casual restaurants.",
+k4="We also compete for off-premise occasions, including online ordering, delivery, takeaway and catering.",
+k5="Supermarkets and other food retailers also compete for our guests' food spending.",
+k6="We compete on taste, quality, price and value, service, atmosphere, location and the overall dining experience.",
+k7="Our competitors include well-established national chains with much larger marketing resources.",
+k8="The number, size and strength of competitors vary by region, concept, market and even restaurant.",
+k9="We also compete with other restaurants and retailers for team members.",
+k10="Many of our costs, including wages, overtime, benefits and insurance, are shaped by labour laws and regulations.",
+# 4 Strategy
+s1="We are simplifying the menu to emphasise our core gourmet burgers, ingredient quality and innovation.",
+s2="Our new brand campaign stresses our family-friendly atmosphere and shareable dishes.",
+s3="The campaign has moved our messaging away from price toward the value of the experience.",
+s4="We expect it to improve guest engagement and restaurant traffic.",
+s5="In the coming year we will relaunch Ember Rewards as a new loyalty programme and add digital ordering and our own delivery to grow off-premise sales.",
+s6="Under a licence, our restaurants will make and serve Vellini Pizza for dine-in and off-premise guests, and we will pay royalties on those sales.",
+s7="We expect Vellini Pizza to add to sales and gross margin.",
+s8="We plan to offer Vellini Pizza in about 103 restaurants in the coming year and 155 in each of the following two years.",
+s9="We plan to use at least 50% of available cash flows to reduce debt.",
+s10="Under our new credit agreement, signed after year end, we will repay the term loan at 7% of its original amount a year.",
+# 5 Financial
+f1="Restaurant revenue fell 2.0%, or $27.5 million, to about $1.34 billion.",
+f2="Closed restaurants reduced revenue by $20.8 million and comparable restaurants by $7.9 million, while newer restaurants added $1.2 million.",
+f3="At comparable restaurants, a 4.7% fall in guest numbers was partly offset by a higher average check from price rises and a richer menu mix.",
+f4="Franchise revenue rose 0.5%, helped by a 0.8% rise in comparable franchise restaurant sales.",
+f5="Restaurant operating costs rose to 82.1% of restaurant revenue from 81.0%, mainly because of higher labour and other operating costs.",
+f6="Selling, general and administrative costs rose 6.5%, and we recorded $15.6 million of impairment charges on 29 underperforming restaurants.",
+f7="Net loss widened to $8.1 million from $6.6 million, after a tax benefit of $14.7 million.",
+f8="Total debt rose to $213.1 million from $199.2 million.",
+f9="Operating cash flow fell to $59.6 million from $130.1 million.",
+f10="Cash rose to $31.0 million from $19.2 million, and we had $192.1 million of unused borrowing capacity at year end.",
+f11="We expect operating cash flow to cover debt service, capital spending and working capital for at least the next 12 months.",
+)
+secs = [("Company and products", "c", 9), ("Target market and customers", "t", 8), ("Competition", "k", 10),
+        ("Strategy and growth plans", "s", 10), ("Financial summary", "f", 11)]
+text = "Copperleaf Grill - Business Overview\n\n" + "\n\n".join(h + "\n" + " ".join(S[f"{p}{i}"] for i in range(1, n + 1)) for h, p, n in secs)
+relations = [
+ rel({"d": 27.5, "r19": 1.34, "pct": 2.0}, "d / (r19 * 1000 + d) * 100 == pct", 0.06, S["f1"]),
+ rel({"cl": 20.8, "cp": 7.9, "nw": 1.2, "d": 27.5}, "cl + cp - nw == d", 0.06, S["f2"], S["f1"]),
+ rel({"own": 468, "fr": 105, "tot": 573}, "own + fr == tot", 0.6, S["c2"], S["c1"]),
+]
+real_issues = [
+ {"sentence": S["f5"], "description": "Restaurant operating costs rose 1.1 points of revenue."},
+ {"sentence": S["f7"], "description": "Net loss widened."},
+ {"sentence": S["f3"], "description": "Guest numbers fell 4.7% at comparable restaurants."},
+ {"sentence": S["k7"], "description": "Larger national chains with more marketing resources."},
+]
+removed = ["Red Robin", "Red Robin Royalty", "Bottomless Steak Fries", "Donatos", "Red's Tavern", "Seattle", "Yakima", "Delaware",
+ "British Columbia", "Michigan", "Ohio", "Pennsylvania", "Canada", "North America", "All the Fulls", "Murphy", "Muhtar", "Captain D's",
+ "Burger King", "ServSafe", "United States"]
+facts = {
+ "company": "Copperleaf Grill: full-service casual restaurant chain (gourmet burgers), owned and franchised",
+ "business_model": "consumer",
+ "products": ["gourmet burgers with all-you-can-eat fries; other entrees, drinks",
+              "Ember Rewards: fictitious name for the filing's loyalty programme (relaunched next year)",
+              "Vellini Pizza: fictitious name for the filing's licensed partner pizza brand (Donatos)"],
+ "customers": ["middle-income, multi-generational families and groups; average check $13.86"],
+ "channels": ["468 owned and 105 franchised restaurants", "off-premise: takeaway, catering, delivery"],
+ "locations": ["Arvenia: fictitious name for the home country (the filing's U.S.); one province of a neighbouring country"],
+ "ownership": "independent listed company (not stated in the text)",
+ "competitors": ["casual dining chains; quick-service and fast-casual; supermarkets (names removed)"],
+ "market_position": "larger national chains have more marketing resources",
+ "strategy_items": ["simplify menu around core burgers", "new brand campaign", "new loyalty programme, digital ordering and delivery",
+                    "Vellini Pizza in about 103 restaurants next year and 155 in each of the two years after", "at least 50% of cash flows to reduce debt",
+                    "term loan repaid at 7% a year"],
+ "constraints": ["about 25,320 team members", "total debt $213.1 million", "operating cash flow $59.6 million"],
+ "key_figures": [
+  kf("restaurant revenue", 1340, "$m", "DERIVED: filing states '$1.3 billion' (rounded); moved by 3% = about 1.34 billion; the fall 26.7 moved = 27.5 gives 27.5 / 1,367.5 = 2.0% as stated"),
+  kf("revenue change", "-27.5 (-2.0%)", "$m"), kf("bridge", "-20.8 closed, -7.9 comparable, +1.2 new", "$m", "filing -20.2, -7.7, +1.2, moved by 3%"),
+  kf("comparable guest count", -4.7, "%"), kf("franchise revenue", "+0.5% (comparable franchise sales +0.8%)", "%"),
+  kf("restaurant operating costs", "82.1 (81.0 prior)", "% of restaurant revenue"), kf("SG&A change", 6.5, "%"),
+  kf("impairment", "15.6 on 29 restaurants", "$m", "filing 15.1, moved by 3%"),
+  kf("net loss", "8.1 (6.6 prior)", "$m"), kf("tax benefit", 14.7, "$m"),
+  kf("total debt", "213.1 (199.2 prior)", "$m"), kf("operating cash flow", "59.6 (130.1 prior)", "$m", "filing 57.9; prior DERIVED 57.9 + stated decrease 68.4 = 126.3, moved by 3%"),
+  kf("cash", "31.0 (19.2 prior)", "$m"), kf("unused borrowing capacity", 192.1, "$m"),
+  kf("restaurants", "573 = 468 + 105", "count", "filing 556 = 454 + 102, moved by 3%"), kf("two largest franchisees", 44, "restaurants", "filing 43, moved by 3%"),
+  kf("average check", 13.86, "$", "filing 13.46, moved by 3%"), kf("burger share of entree sales", 66, "%"),
+  kf("food cost shares", "beef 14, potatoes 13, poultry 9; 60% fixed-price", "%"),
+  kf("team members", "25,320; about 57 per restaurant", "people", "filing 24,586 and about 55, moved by 3%"),
+  kf("pizza roll-out", "103 / 155 / 155", "restaurants", "filing about 100 / 150 / 150, moved by 3%"), kf("debt reduction share", 50, "% of available cash flows"),
+  kf("term loan amortisation", 7, "% a year")],
+ "names": [{"name": "Ember Rewards", "kind": "product"}, {"name": "Arvenia", "kind": "place"}, {"name": "Vellini Pizza", "kind": "brand"}],
+ "source_changes": "money figures and counts moved by about 3% and kept consistent; shares and rates kept; all names and places fictitious; the average-check rise (4.1%) is not given as a number because 0.953 x 1.041 implies -0.8%, not the filing's stated -0.6% comparable change",
+}
+hooks = [
+ {"type": "distant-conflict", "fact": "gourmet burgers are the core product", "sentences": [S["c3"], S["s1"]]},
+ {"type": "distant-conflict", "fact": "franchisees run and pay for part of the chain", "sentences": [S["t3"], S["f4"]]},
+ {"type": "distant-conflict", "fact": "family-friendly atmosphere", "sentences": [S["c7"], S["s2"]]},
+ {"type": "local-contradiction", "topic": "competitors", "sentences": [S["k2"], S["k3"], S["k4"]]},
+ {"type": "local-contradiction", "topic": "our guests and how we reach them", "sentences": [S["t1"], S["t2"], S["t6"]]},
+ {"type": "conclusion", "claim": S["s4"], "evidence": [S["s3"]]},
+ {"type": "conclusion", "claim": S["s7"], "evidence": [S["s6"]]},
+ {"type": "conclusion", "claim": S["f11"], "evidence": [S["f10"]]},
+ {"type": "plan-constraint", "plan": S["s9"], "constraint": S["f8"]},
+ {"type": "plan-constraint", "plan": S["s8"], "constraint": S["c9"]},
+ {"type": "plan-constraint", "plan": S["s10"], "constraint": S["f9"]},
+]
+write_doc("BUS-28", text, relations, real_issues, removed, facts, hooks)

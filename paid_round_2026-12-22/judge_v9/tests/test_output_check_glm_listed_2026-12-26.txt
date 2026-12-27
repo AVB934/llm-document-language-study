@@ -1,0 +1,32 @@
+PASS listed: exit 0, yes, count 3
+PASS exactly one request: GET, right address, no body
+PASS facts shown: capabilities, context, empty values
+PASS other fields not shown or logged
+PASS log: one record, outcome listed
+PASS key and its pieces absent
+PASS second run refused after success, nothing sent, log unchanged
+PASS near names do not count: exit 3, NO
+PASS run allowed after 'not listed'; log appended; no facts is fine
+PASS HTTP 401: exit 1, one attempt, key hidden
+PASS HTTP 403: exit 1, one attempt, key hidden
+PASS HTTP 429: exit 1, one attempt, key hidden
+PASS HTTP 500: exit 1, one attempt, key hidden
+PASS timeout: exit 1, one attempt, key hidden
+PASS run allowed after a failure
+PASS unreadable list (not JSON): exit 1
+PASS unreadable list (no data): exit 1
+PASS unreadable list (empty list): exit 1
+PASS unreadable list (id not text): exit 1
+PASS unreadable list (data not a list): exit 1
+PASS no key: exit 1, nothing sent
+PASS odd text in a field: key hidden, no control characters
+PASS arguments []: refused
+PASS arguments ['--ru']: refused
+PASS arguments ['--run', '--model', 'x']: refused
+PASS redirect not followed
+PASS code has no generation address or POST
+PASS network never tried
+PASS real key file never opened
+PASS no log written in the real folder
+
+30/30 passed | script sha256 03d17014f36f0865706b62bccc918015d20de0c876aa536962fbdde3fb235f58

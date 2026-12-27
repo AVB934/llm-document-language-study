@@ -1,0 +1,27 @@
+[
+ {
+  "sentence": "Inventory rose to $983 million from $775 million, and goods bought ahead and held in warehouses made up 30% of it, compared with 25% a year earlier.",
+  "description": "Inventory grew about 27%, much faster than sales (9.2%), which ties up cash and raises markdown risk.",
+  "source": "writer: real issue"
+ },
+ {
+  "sentence": "Larger off-price rivals can often buy bigger volumes from the same brands that we rely on.",
+  "description": "Rivals with more buying power compete for the same branded goods.",
+  "source": "writer: real issue, Gemma: clean reviews"
+ },
+ {
+  "sentence": "Cold autumn weather and warm spring weather also lift demand for seasonal clothing.",
+  "description": "Sales depend partly on the weather, which the company cannot control.",
+  "source": "writer: real issue"
+ },
+ {
+  "sentence": "Over 99% of our sales are made in our stores, and our small online store mainly serves to bring shoppers into them.",
+  "description": "criticised in 5/5 reviews of the clean document",
+  "source": "Gemma: clean reviews"
+ },
+ {
+  "sentence": "We plan to open about 78 new stores in the coming year, or about 52 after 26 relocations and closings.",
+  "description": "criticised in 2/5 reviews of the clean document",
+  "source": "Gemma: clean reviews"
+ }
+]

@@ -1,0 +1,42 @@
+[
+ {
+  "sentence": "We made an operating loss of $19.2 million, compared with operating income of $3.3 million, and a net loss of $22.9 million, compared with net income of $0.1 million.",
+  "description": "Swing to an operating and net loss.",
+  "source": "writer: real issue, Gemma: clean reviews"
+ },
+ {
+  "sentence": "Two rival networks under common ownership are much larger than we are in revenue and customers, and their programming reaches more homes.",
+  "description": "Two much larger rival networks reach more homes.",
+  "source": "writer: real issue"
+ },
+ {
+  "sentence": "Our rivals mainly pay distributors a share of sales, while our carriage fees are mostly fixed, so our distribution costs are a higher share of sales than theirs.",
+  "description": "Fixed carriage fees make distribution costs a higher share of sales than rivals'.",
+  "source": "writer: real issue, Gemma: clean reviews"
+ },
+ {
+  "sentence": "Our share price has fallen below $1.00, so we no longer meet our stock exchange's listing rules.",
+  "description": "Share price below $1.00 and out of compliance with listing rules.",
+  "source": "writer: real issue, Gemma: clean reviews"
+ },
+ {
+  "sentence": "About 1,241,000 customers bought from us in the last 12 months, 7% fewer than a year earlier, mainly because we attracted fewer new customers.",
+  "description": "criticised in 3/5 reviews of the clean document",
+  "source": "Gemma: clean reviews"
+ },
+ {
+  "sentence": "A key beauty brand left us during the year, and the launch of a new major beauty brand was delayed until shortly before year end.",
+  "description": "criticised in 4/5 reviews of the clean document",
+  "source": "Gemma: clean reviews"
+ },
+ {
+  "sentence": "We have started a profit improvement plan that we expect to save about $5.2 million a year.",
+  "description": "criticised in 2/5 reviews of the clean document",
+  "source": "Gemma: clean reviews"
+ },
+ {
+  "sentence": "We expect online and mobile sales to remain an important source of future growth.",
+  "description": "criticised in 2/5 reviews of the clean document",
+  "source": "Gemma: clean reviews"
+ }
+]

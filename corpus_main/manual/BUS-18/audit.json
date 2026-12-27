@@ -1,0 +1,12 @@
+{
+ "text_sha": "912ab4e680e14701",
+ "version": "v1 (batch BUS-15 to BUS-18)",
+ "auditor": "claude-opus-5-5 (Claude Code research session), separate pass after drafting, AUDIT_PROMPT instructions",
+ "inconsistencies": [],
+ "checked": [
+  "revenue +12.7% ('13%'); mix 57 + 43 and 63 + 37; cost of revenues 60% of 449.3 vs 53% of 398.6 = +27.6% ('28%'): consistent",
+  "removed an unsupported reason for the margin fall",
+  "plans: repurchases up to $51.5 million vs $231.5 million cash; purchase commitments about $38.6 million vs $32.8 million operating cash flow (spread over years): consistent",
+  "ShelfSync under retailer brands (Company, Strategy); fee per activation (Company, Financial); client types (Target, Strategy); Harrowfield Brands only client above 10% (Target) and largest client (Financial): consistent"
+ ]
+}

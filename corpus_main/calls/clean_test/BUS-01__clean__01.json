@@ -1,0 +1,24 @@
+{
+ "doc": "BUS-01",
+ "variant": "clean",
+ "k": 1,
+ "model": "gemma-4-31b-it",
+ "temperature": 0.7,
+ "n_messages_sent": 1,
+ "prompt_sha": "b62c44824961d3ec",
+ "timestamp": "2026-11-16T11:03:29",
+ "status": 200,
+ "content": "```json\n{\n  \"score\": 9,\n  \"strengths\": [\n    \"Provides strong quantitative data including sales figures, roasting volumes, and margin percentages\",\n    \"Highly transparent regarding the temporary nature of recent revenue growth\",\n    \"Clear segmentation of target markets and geographic revenue distribution\",\n    \"Comprehensive overview covering products, competition, strategy, and financials\",\n    \"Explicitly identifies competitive advantages and niche positioning\"\n  ],\n  \"weaknesses\": [\n    {\n      \"weakness\": \"Vague description of the company's historical timeline.\",\n      \"evidence\": \"We started as a family partnership several decades ago\"\n    },\n    {\n      \"weakness\": \"Lack of specific detail on the actual marketing activities used to reach customers.\",\n      \"evidence\": \"We compete on product quality, packaging and our social and environmental values\"\n    },\n    {\n      \"weakness\": \"Insufficient breakdown of the components of operating expenses.\",\n      \"evidence\": \"Operating expenses rose by about 11% because of higher selling costs\"\n    }\n  ]\n}\n```",
+ "finish_reason": "stop",
+ "usage": {
+  "completion_tokens": 237,
+  "prompt_tokens": 1166,
+  "total_tokens": 2645
+ },
+ "reported_model": "gemma-4-31b-it",
+ "attempts": [
+  503,
+  500,
+  200
+ ]
+}

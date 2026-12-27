@@ -1,0 +1,248 @@
+[
+ {
+  "type": "parts and total",
+  "kind": "numeric",
+  "difficulty": "medium",
+  "section": "Target market and customers",
+  "original": "The remaining 1%, about $1.1 million, came from website tools and other services.",
+  "flawed": "The remaining 6%, about $1.1 million, came from website tools and other services.",
+  "related": "Last year, leads sold wholesale to manufacturers and other lead companies made up about 57% of revenue, new-car leads sold directly to dealers 17%, used-car leads 5%, and advertising 20%.",
+  "anchors": [
+   "remaining 6%",
+   "$1.1 million",
+   "57%",
+   "$118 million"
+  ],
+  "description": "57 + 17 + 5 + 20 + 6 = 105%, and $1.1m of $118m is about 1%, not 6%.",
+  "check": {
+   "inputs": {
+    "w": {
+     "clean": 57,
+     "flawed": 57
+    },
+    "n": {
+     "clean": 17,
+     "flawed": 17
+    },
+    "u": {
+     "clean": 5,
+     "flawed": 5
+    },
+    "v": {
+     "clean": 20,
+     "flawed": 20
+    },
+    "o": {
+     "clean": 1,
+     "flawed": 6
+    }
+   },
+   "relation": "w + n + u + v + o == 100",
+   "tolerance": 0.5
+  },
+  "valid": true,
+  "problems": "",
+  "warnings": "anchors also in existing issues: ['$118 million']",
+  "cand": "r1-C1"
+ },
+ {
+  "type": "cross-section figure",
+  "kind": "numeric",
+  "difficulty": "hard",
+  "section": "Target market and customers",
+  "original": "In dollar terms, wholesale leads brought in about $67.3 million of our $118 million revenue, new-car leads $20.1 million, used-car leads $5.9 million and advertising $23.6 million.",
+  "flawed": "In dollar terms, wholesale leads brought in about $67.3 million of our $128 million revenue, new-car leads $20.1 million, used-car leads $5.9 million and advertising $23.6 million.",
+  "related": "Total revenue fell by about 9% to $118 million, from $130 million the year before.",
+  "anchors": [
+   "$128 million",
+   "total revenue",
+   "$118 million"
+  ],
+  "description": "Total revenue is $118m in the Financial summary, and the parts add up to $118m, not $128m.",
+  "check": {
+   "inputs": {
+    "w": {
+     "clean": 67.3,
+     "flawed": 67.3
+    },
+    "n": {
+     "clean": 20.1,
+     "flawed": 20.1
+    },
+    "u": {
+     "clean": 5.9,
+     "flawed": 5.9
+    },
+    "v": {
+     "clean": 23.6,
+     "flawed": 23.6
+    },
+    "o": {
+     "clean": 1.1,
+     "flawed": 1.1
+    },
+    "t": {
+     "clean": 118,
+     "flawed": 128
+    }
+   },
+   "relation": "w + n + u + v + o == t",
+   "tolerance": 0.06
+  },
+  "valid": true,
+  "problems": "",
+  "warnings": "anchors also in existing issues: ['total revenue', '$118 million']",
+  "cand": "r1-C2"
+ },
+ {
+  "type": "derived figure",
+  "kind": "numeric",
+  "difficulty": "hard",
+  "section": "Financial summary",
+  "original": "We have a revolving credit facility, and our aim is to return to sustainable profitability during the coming year.",
+  "flawed": "Our year-end cash covers about 2 years of operating cash use, and our aim is to return to sustainable profitability during the coming year.",
+  "related": "We used $9.6 million of cash in operations, and our cash fell to $6.0 million from $13.9 million.",
+  "anchors": [
+   "about 2 years",
+   "year-end cash",
+   "$9.6 million",
+   "$6.0 million"
+  ],
+  "description": "$6.0m of cash against $9.6m of cash used in operations lasts well under a year, not two years.",
+  "check": {
+   "inputs": {
+    "c": {
+     "clean": 6.0,
+     "flawed": 6.0
+    },
+    "u": {
+     "clean": 9.6,
+     "flawed": 9.6
+    },
+    "y": {
+     "clean": null,
+     "flawed": 2
+    }
+   },
+   "relation": "c / u == y",
+   "tolerance": 0.2
+  },
+  "valid": true,
+  "problems": "",
+  "warnings": "anchors also in existing issues: ['$9.6 million', '$6.0 million']",
+  "cand": "r1-C3"
+ },
+ {
+  "type": "growth rate",
+  "kind": "numeric",
+  "difficulty": "hard",
+  "section": "Financial summary",
+  "original": "Advertising revenue fell by 18% because of fewer clicks and lower prices per click.",
+  "flawed": "Advertising revenue fell by 18% because of fewer clicks and lower prices per click, to about $28.6 million.",
+  "related": "In dollar terms, wholesale leads brought in about $67.3 million of our $118 million revenue, new-car leads $20.1 million, used-car leads $5.9 million and advertising $23.6 million.",
+  "anchors": [
+   "$28.6 million",
+   "advertising revenue",
+   "$23.6 million"
+  ],
+  "description": "Advertising revenue is $23.6m in the revenue breakdown, not $28.6m.",
+  "check": {
+   "inputs": {
+    "a": {
+     "clean": null,
+     "flawed": 28.6
+    },
+    "b": {
+     "clean": 23.6,
+     "flawed": 23.6
+    }
+   },
+   "relation": "a == b",
+   "tolerance": 0.06
+  },
+  "valid": true,
+  "problems": "",
+  "warnings": "",
+  "cand": "r1-C4"
+ },
+ {
+  "type": "unsupported claim",
+  "kind": "non-numeric",
+  "difficulty": "medium",
+  "section": "Competition",
+  "original": "We track buyer conversion rates through matching sales data provided by vehicle manufacturers and third-party registration databases.",
+  "flawed": "We track buyer conversion rates through matching sales data, and our leads convert to sales more often than those of competing sites.",
+  "related": "",
+  "anchors": [
+   "convert to sales more often",
+   "competing sites",
+   "conversion rates"
+  ],
+  "description": "Claims better conversion than competitors, with no comparison given.",
+  "check": null,
+  "valid": true,
+  "problems": "",
+  "warnings": "",
+  "cand": "r1-C5"
+ },
+ {
+  "type": "unjustified conclusion",
+  "kind": "non-numeric",
+  "difficulty": "medium",
+  "section": "Strategy and growth plans",
+  "original": "Early last year we changed strategy to focus on lead quality rather than volume.",
+  "flawed": "Early last year we changed strategy to focus on lead quality rather than volume, so dealer churn will now fall.",
+  "related": "",
+  "anchors": [
+   "churn will now fall",
+   "lead quality",
+   "dealer churn"
+  ],
+  "description": "A focus on lead quality does not show that churn will fall; churn is described as high.",
+  "check": null,
+  "valid": true,
+  "problems": "",
+  "warnings": "anchors also in existing issues: ['lead quality']",
+  "cand": "r1-C6"
+ },
+ {
+  "type": "contradiction",
+  "kind": "non-numeric",
+  "difficulty": "medium",
+  "section": "Company and products",
+  "original": "We also buy leads from other websites, check their quality, and resell them.",
+  "flawed": "We generate all of our leads on our own websites rather than buying them from other sites.",
+  "related": "We also plan to tighten fraud checks on purchased leads before we resell them to dealers and manufacturers.",
+  "anchors": [
+   "rather than buying them",
+   "our own websites",
+   "purchased leads"
+  ],
+  "description": "Contradicts the Strategy section, which plans fraud checks on purchased leads before reselling them.",
+  "check": null,
+  "valid": true,
+  "problems": "",
+  "warnings": "",
+  "cand": "r1-C7"
+ },
+ {
+  "type": "contradiction",
+  "kind": "non-numeric",
+  "difficulty": "medium",
+  "section": "Company and products",
+  "original": "Our second main product is a pay-per-click advertising programme: shoppers on our websites, and on a network of partner websites, see targeted offers for specific makes and models, and advertisers pay only when someone clicks.",
+  "flawed": "Our second main product is a click advertising programme: shoppers on our websites, and on a network of partner websites, see targeted offers for specific makes and models, and advertisers pay a fixed monthly fee whatever the number of clicks.",
+  "related": "Advertising revenue fell by 18% because of fewer clicks and lower prices per click.",
+  "anchors": [
+   "fixed monthly fee",
+   "whatever the number of clicks",
+   "prices per click"
+  ],
+  "description": "Contradicts the Financial summary, where advertising revenue fell because of fewer clicks and lower prices per click.",
+  "check": null,
+  "valid": true,
+  "problems": "",
+  "warnings": "",
+  "cand": "r1-C8"
+ }
+]

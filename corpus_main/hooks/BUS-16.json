@@ -1,0 +1,295 @@
+{
+ "doc_id": "BUS-16",
+ "writer": "claude-opus-5-5 (Claude Code research session)",
+ "saved_at": "2026-11-28T20:17:45",
+ "problems": [],
+ "below_minimum_after_audit": [],
+ "hooks": [
+  {
+   "type": "distant-conflict",
+   "detail": "sales channels",
+   "sentences": [
+    {
+     "text": "Our hardware is sold partly through distributors, systems integrators and resellers, while Sentrix and our largest hardware accounts are served by our own sales team.",
+     "section": "Company and products",
+     "section_no": 1,
+     "found": true
+    },
+    {
+     "text": "We will keep selling hardware through distributors and resellers alongside our own sales team, which also sells all Sentrix services.",
+     "section": "Strategy and growth plans",
+     "section_no": 4,
+     "found": true
+    }
+   ],
+   "valid": true,
+   "problems": "",
+   "gap": 3,
+   "valid_after_audit": true,
+   "flagged_sentences": []
+  },
+  {
+   "type": "distant-conflict",
+   "detail": "contract manufacturing",
+   "sentences": [
+    {
+     "text": "Contract manufacturers abroad build our hardware to our designs, using components that are mostly available from several suppliers.",
+     "section": "Company and products",
+     "section_no": 1,
+     "found": true
+    },
+    {
+     "text": "Working capital improved because inventory built up during last year's move to new contract manufacturers was sold.",
+     "section": "Financial summary",
+     "section_no": 5,
+     "found": true
+    }
+   ],
+   "valid": true,
+   "problems": "",
+   "gap": 4,
+   "valid_after_audit": true,
+   "flagged_sentences": []
+  },
+  {
+   "type": "distant-conflict",
+   "detail": "Sentrix customer markets",
+   "sentences": [
+    {
+     "text": "Sentrix serves about 65,000 customer sites in food service, retail, pharmacies, transport and education.",
+     "section": "Target market and customers",
+     "section_no": 2,
+     "found": true
+    },
+    {
+     "text": "Sentrix will stay focused on food service, retail, pharmacy, transport and education customers.",
+     "section": "Strategy and growth plans",
+     "section_no": 4,
+     "found": true
+    }
+   ],
+   "valid": true,
+   "problems": "",
+   "gap": 2,
+   "valid_after_audit": true,
+   "flagged_sentences": []
+  },
+  {
+   "type": "local-contradiction",
+   "detail": "competition",
+   "sentences": [
+    {
+     "text": "Our industry changes quickly, with rapid technical advances and evolving standards.",
+     "section": "Competition",
+     "section_no": 3,
+     "found": true
+    },
+    {
+     "text": "We compete for customers on product features, software and services, reputation, technical support, quality, price and availability.",
+     "section": "Competition",
+     "section_no": 3,
+     "found": true
+    },
+    {
+     "text": "Most companies serving the monitoring market are smaller firms without our experience of installing hardware at scale.",
+     "section": "Competition",
+     "section_no": 3,
+     "found": true
+    }
+   ],
+   "valid": true,
+   "problems": "",
+   "valid_after_audit": true,
+   "flagged_sentences": []
+  },
+  {
+   "type": "local-contradiction",
+   "detail": "hardware and software range",
+   "sentences": [
+    {
+     "text": "Our cellular routers and gateways connect remote sites and devices over mobile networks, either as the main link or as a backup to fixed lines.",
+     "section": "Company and products",
+     "section_no": 1,
+     "found": true
+    },
+    {
+     "text": "Our embedded radio and wireless modules are built by equipment makers into their own products.",
+     "section": "Company and products",
+     "section_no": 1,
+     "found": true
+    },
+    {
+     "text": "FleetLink, our device management platform, lets customers monitor and manage our hardware remotely.",
+     "section": "Company and products",
+     "section_no": 1,
+     "found": true
+    }
+   ],
+   "valid": true,
+   "problems": "",
+   "valid_after_audit": true,
+   "flagged_sentences": []
+  },
+  {
+   "type": "conclusion",
+   "detail": "",
+   "sentences": [
+    {
+     "text": "We expect Sentrix to keep growing faster than our hardware business.",
+     "section": "Target market and customers",
+     "section_no": 2,
+     "found": true,
+     "role": "claim"
+    },
+    {
+     "text": "Sentrix revenue rose 53% as new customers deployed it and existing customers bought more.",
+     "section": "Target market and customers",
+     "section_no": 2,
+     "found": true,
+     "role": "evidence"
+    }
+   ],
+   "valid": true,
+   "problems": "",
+   "valid_after_audit": true,
+   "flagged_sentences": []
+  },
+  {
+   "type": "conclusion",
+   "detail": "",
+   "sentences": [
+    {
+     "text": "We expect the new platform to make it easier to add sensors and customers in the coming year.",
+     "section": "Strategy and growth plans",
+     "section_no": 4,
+     "found": true,
+     "role": "claim"
+    },
+    {
+     "text": "We launched a new Sentrix platform that brings together the systems of the businesses we acquired.",
+     "section": "Strategy and growth plans",
+     "section_no": 4,
+     "found": true,
+     "role": "evidence"
+    }
+   ],
+   "valid": true,
+   "problems": "",
+   "valid_after_audit": true,
+   "flagged_sentences": []
+  },
+  {
+   "type": "plan-constraint",
+   "detail": "",
+   "sentences": [
+    {
+     "text": "We plan to pay about $5.6 million of remaining acquisition payments to the former owners of acquired businesses in the coming year.",
+     "section": "Strategy and growth plans",
+     "section_no": 4,
+     "found": true,
+     "role": "plan"
+    },
+    {
+     "text": "Operating cash flow rose by $32.7 million, mainly because working capital improved.",
+     "section": "Financial summary",
+     "section_no": 5,
+     "found": true,
+     "role": "constraint"
+    }
+   ],
+   "valid": true,
+   "problems": "",
+   "valid_after_audit": true,
+   "flagged_sentences": []
+  },
+  {
+   "type": "plan-constraint",
+   "detail": "",
+   "sentences": [
+    {
+     "text": "We plan to grow Sentrix beyond its current 65,000 customer sites through new customers and further acquisitions.",
+     "section": "Strategy and growth plans",
+     "section_no": 4,
+     "found": true,
+     "role": "plan"
+    },
+    {
+     "text": "We have about 560 employees.",
+     "section": "Company and products",
+     "section_no": 1,
+     "found": true,
+     "role": "constraint"
+    }
+   ],
+   "valid": true,
+   "problems": "",
+   "valid_after_audit": true,
+   "flagged_sentences": []
+  },
+  {
+   "type": "recurring-name",
+   "detail": "product: Sentrix",
+   "sentences": [
+    {
+     "text": "Sentrix",
+     "section": "Company and products",
+     "found": true
+    },
+    {
+     "text": "Sentrix",
+     "section": "Target market and customers",
+     "found": true
+    },
+    {
+     "text": "Sentrix",
+     "section": "Strategy and growth plans",
+     "found": true
+    }
+   ],
+   "valid": true,
+   "problems": "",
+   "valid_after_audit": true,
+   "flagged_sentences": []
+  },
+  {
+   "type": "recurring-name",
+   "detail": "site: Hollins Ford",
+   "sentences": [
+    {
+     "text": "Hollins Ford",
+     "section": "Company and products",
+     "found": true
+    },
+    {
+     "text": "Hollins Ford",
+     "section": "Financial summary",
+     "found": true
+    }
+   ],
+   "valid": true,
+   "problems": "",
+   "valid_after_audit": true,
+   "flagged_sentences": []
+  },
+  {
+   "type": "recurring-name",
+   "detail": "customer: Corbel Networks",
+   "sentences": [
+    {
+     "text": "Corbel Networks",
+     "section": "Target market and customers",
+     "found": true
+    },
+    {
+     "text": "Corbel Networks",
+     "section": "Financial summary",
+     "found": true
+    }
+   ],
+   "valid": true,
+   "problems": "",
+   "valid_after_audit": true,
+   "flagged_sentences": []
+  }
+ ]
+}

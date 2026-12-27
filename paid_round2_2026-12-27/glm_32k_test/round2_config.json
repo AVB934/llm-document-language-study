@@ -1,0 +1,30 @@
+{
+  "phase": "pilot",
+  "label": "GLM 5.4 TEST with a 32,000 output limit, PILOT round 2, 2026-12-27. NOT data.",
+  "seed": 20261227,
+  "roles": {
+    "mistral-5-flash": "test",
+    "zai-glm-5-4": "test"
+  },
+  "caps_usd": {
+    "mistral-5-flash": 0.01,
+    "zai-glm-5-4": 0.92
+  },
+  "round_cap_usd": 0.92,
+  "balance_every_n_calls": 10,
+  "recheck_wait_s": 60,
+  "end_second_wait_s": 120,
+  "spend_tolerance_usd": 0.001,
+  "stop": {
+    "no_answer_errors_in_a_row": 1,
+    "no_answer_errors_total": 1,
+    "cut_off_total": 2,
+    "empty_in_a_row": 2,
+    "unreadable_json_in_a_row": 2,
+    "rate_limited_total": 1
+  },
+  "re_sends": {
+    "after_429": 3,
+    "after_other_refusal": 1
+  }
+}

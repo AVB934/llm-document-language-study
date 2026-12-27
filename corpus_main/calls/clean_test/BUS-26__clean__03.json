@@ -1,0 +1,25 @@
+{
+ "doc": "BUS-26",
+ "variant": "clean",
+ "k": 3,
+ "model": "gemma-4-31b-it",
+ "temperature": 0.7,
+ "n_messages_sent": 1,
+ "cost_usd": 0.0,
+ "prompt_sha": "90783f1bb54e6bfc",
+ "timestamp": "2026-11-28T19:37:42",
+ "status": 200,
+ "content": "```json\n{\n  \"score\": 8,\n  \"strengths\": [\n    \"Provides detailed quantitative data regarding student enrollment, pricing, and financial performance.\",\n    \"Clear identification of target market and niche (nursing for working adults).\",\n    \"Transparent reporting on both growth and financial losses.\",\n    \"Specific growth strategies and expansion plans are outlined.\"\n  ],\n  \"weaknesses\": [\n    {\n      \"weakness\": \"The company is experiencing widening net losses.\",\n      \"evidence\": \"Our net loss widened to $9.56 million from $7.27 million.\"\n    },\n    {\n      \"weakness\": \"One of the two universities is significantly unprofitable.\",\n      \"evidence\": \"Brennor University made net income of about $2.0 million, while our second university lost about $3.88 million.\"\n    },\n    {\n      \"weakness\": \"Operating cash flow is deteriorating.\",\n      \"evidence\": \"Operating cash outflow widened to $10.53 million from $5.78 million, mainly because receivables rose.\"\n    },\n    {\n      \"weakness\": \"High concentration risk, with a vast majority of students in a single program.\",\n      \"evidence\": \"About 81% of our 9,200 active students are studying for nursing degrees.\"\n    },\n    {\n      \"weakness\": \"The broader sector for for-profit institutions is in decline.\",\n      \"evidence\": \"enrolments at for-profit institutions fell about 34%.\"\n    },\n    {\n      \"weakness\": \"General and administrative costs are increasing rapidly.\",\n      \"evidence\": \"general and administrative costs rose 53% to $25.74 million from $16.82 million.\"\n    }\n  ]\n}\n```",
+ "finish_reason": "stop",
+ "usage": {
+  "completion_tokens": 400,
+  "prompt_tokens": 1258,
+  "total_tokens": 2766
+ },
+ "reported_model": "gemma-4-31b-it",
+ "attempts": [
+  503,
+  503,
+  200
+ ]
+}

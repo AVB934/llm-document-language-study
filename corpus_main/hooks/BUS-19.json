@@ -1,0 +1,356 @@
+{
+ "doc_id": "BUS-19",
+ "writer": "claude-opus-5-5 (Claude Code research session)",
+ "saved_at": "2026-11-28T20:17:46",
+ "problems": [],
+ "below_minimum_after_audit": [],
+ "hooks": [
+  {
+   "type": "distant-conflict",
+   "detail": "garments sewn in own plants",
+   "sentences": [
+    {
+     "text": "More than 90% of the garments we sell are sewn in our own plants, mostly from fabric we make ourselves.",
+     "section": "Company and products",
+     "section_no": 1,
+     "found": true
+    },
+    {
+     "text": "We will keep sewing most of our garments in our own plants and add internal capacity to meet Activewear demand.",
+     "section": "Strategy and growth plans",
+     "section_no": 4,
+     "found": true
+    }
+   ],
+   "valid": true,
+   "problems": "",
+   "gap": 3,
+   "valid_after_audit": true,
+   "flagged_sentences": []
+  },
+  {
+   "type": "distant-conflict",
+   "detail": "direct sales through own websites and stores",
+   "sentences": [
+    {
+     "text": "Our own websites, business ecommerce sites and stores also sell directly to customers and consumers.",
+     "section": "Target market and customers",
+     "section_no": 2,
+     "found": true
+    },
+    {
+     "text": "Direct-to-consumer and business ecommerce and retail sales made up 8.1% of net sales, compared with 7.6% a year earlier.",
+     "section": "Financial summary",
+     "section_no": 5,
+     "found": true
+    }
+   ],
+   "valid": true,
+   "problems": "",
+   "gap": 3,
+   "valid_after_audit": true,
+   "flagged_sentences": []
+  },
+  {
+   "type": "distant-conflict",
+   "detail": "plants close to the main market",
+   "sentences": [
+    {
+     "text": "Our six sewing plants are in our home market and in nearby countries.",
+     "section": "Company and products",
+     "section_no": 1,
+     "found": true
+    },
+    {
+     "text": "Our plants near our main market let customers cut delivery times and spread their sourcing.",
+     "section": "Competition",
+     "section_no": 3,
+     "found": true
+    }
+   ],
+   "valid": true,
+   "problems": "",
+   "gap": 2,
+   "valid_after_audit": false,
+   "flagged_sentences": [
+    "Our six sewing plants are in our home market and in nearby countries."
+   ]
+  },
+  {
+   "type": "local-contradiction",
+   "detail": "basis of competition",
+   "sentences": [
+    {
+     "text": "Competition in our Activewear business turns on price, service, delivery time and quality, with the weight of each depending on the customer and product.",
+     "section": "Competition",
+     "section_no": 3,
+     "found": true
+    },
+    {
+     "text": "In private label work, quality and service usually matter more to customers than price.",
+     "section": "Competition",
+     "section_no": 3,
+     "found": true
+    },
+    {
+     "text": "Competition in our Lifestyle segment depends mainly on brand recognition, design and consumer preference.",
+     "section": "Competition",
+     "section_no": 3,
+     "found": true
+    }
+   ],
+   "valid": true,
+   "problems": "",
+   "valid_after_audit": true,
+   "flagged_sentences": []
+  },
+  {
+   "type": "local-contradiction",
+   "detail": "what Inkrun does",
+   "sentences": [
+    {
+     "text": "Inkrun prints garments digitally on demand and ships them to consumers for our customers.",
+     "section": "Company and products",
+     "section_no": 1,
+     "found": true
+    },
+    {
+     "text": "Inkrun runs a highly automated process using its own software.",
+     "section": "Company and products",
+     "section_no": 1,
+     "found": true
+    },
+    {
+     "text": "Inkrun serves e-retailers, promotional products firms, screen printers and licensed apparel sellers.",
+     "section": "Company and products",
+     "section_no": 1,
+     "found": true
+    }
+   ],
+   "valid": true,
+   "problems": "",
+   "valid_after_audit": true,
+   "flagged_sentences": []
+  },
+  {
+   "type": "conclusion",
+   "detail": "",
+   "sentences": [
+    {
+     "text": "We expect that growth to continue in the coming year across several sales channels.",
+     "section": "Company and products",
+     "section_no": 1,
+     "found": true,
+     "role": "claim"
+    },
+    {
+     "text": "Sales of our fashion basics line have grown quickly over the last several years.",
+     "section": "Company and products",
+     "section_no": 1,
+     "found": true,
+     "role": "evidence"
+    }
+   ],
+   "valid": true,
+   "problems": "",
+   "valid_after_audit": false,
+   "flagged_sentences": [
+    "We expect that growth to continue in the coming year across several sales channels."
+   ]
+  },
+  {
+   "type": "conclusion",
+   "detail": "",
+   "sentences": [
+    {
+     "text": "We expect sales through our own websites to keep growing as a result.",
+     "section": "Target market and customers",
+     "section_no": 2,
+     "found": true,
+     "role": "claim"
+    },
+    {
+     "text": "We moved the Brinewave website to a new platform during the year.",
+     "section": "Target market and customers",
+     "section_no": 2,
+     "found": true,
+     "role": "evidence"
+    },
+    {
+     "text": "Since the move, the site has had higher traffic and conversion, particularly on mobile devices.",
+     "section": "Target market and customers",
+     "section_no": 2,
+     "found": true,
+     "role": "evidence"
+    }
+   ],
+   "valid": true,
+   "problems": "",
+   "valid_after_audit": true,
+   "flagged_sentences": []
+  },
+  {
+   "type": "conclusion",
+   "detail": "",
+   "sentences": [
+    {
+     "text": "We expect Inkrun to keep growing as these combined facilities let it ship to more consumers within one day.",
+     "section": "Strategy and growth plans",
+     "section_no": 4,
+     "found": true,
+     "role": "claim"
+    },
+    {
+     "text": "Inkrun opened two new facilities in the year that combine digital printing with our garment distribution centres.",
+     "section": "Strategy and growth plans",
+     "section_no": 4,
+     "found": true,
+     "role": "evidence"
+    }
+   ],
+   "valid": true,
+   "problems": "",
+   "valid_after_audit": true,
+   "flagged_sentences": []
+  },
+  {
+   "type": "plan-constraint",
+   "detail": "",
+   "sentences": [
+    {
+     "text": "We plan to spend about $26 million to $29 million on capital projects in the coming year, including new Brinewave stores.",
+     "section": "Strategy and growth plans",
+     "section_no": 4,
+     "found": true,
+     "role": "plan"
+    },
+    {
+     "text": "Operating cash flow was $9.7 million, compared with $21.8 million, as receivables and inventory rose.",
+     "section": "Financial summary",
+     "section_no": 5,
+     "found": true,
+     "role": "constraint"
+    }
+   ],
+   "valid": true,
+   "problems": "",
+   "valid_after_audit": false,
+   "flagged_sentences": [
+    "Operating cash flow was $9.7 million, compared with $21.8 million, as receivables and inventory rose."
+   ]
+  },
+  {
+   "type": "plan-constraint",
+   "detail": "",
+   "sentences": [
+    {
+     "text": "Inkrun's goal is compound sales growth of 20% a year with operating margins in double digits.",
+     "section": "Strategy and growth plans",
+     "section_no": 4,
+     "found": true,
+     "role": "plan"
+    },
+    {
+     "text": "Inkrun runs 7 fulfilment facilities, 3 of which share a site with our distribution centres.",
+     "section": "Company and products",
+     "section_no": 1,
+     "found": true,
+     "role": "constraint"
+    }
+   ],
+   "valid": true,
+   "problems": "",
+   "valid_after_audit": true,
+   "flagged_sentences": []
+  },
+  {
+   "type": "plan-constraint",
+   "detail": "",
+   "sentences": [
+    {
+     "text": "We may repurchase up to $9.8 million more of our shares under our existing authority.",
+     "section": "Strategy and growth plans",
+     "section_no": 4,
+     "found": true,
+     "role": "plan"
+    },
+    {
+     "text": "At year end, $16.6 million of retained earnings was free of credit facility limits on dividends and share repurchases.",
+     "section": "Financial summary",
+     "section_no": 5,
+     "found": true,
+     "role": "constraint"
+    }
+   ],
+   "valid": true,
+   "problems": "",
+   "valid_after_audit": true,
+   "flagged_sentences": []
+  },
+  {
+   "type": "recurring-name",
+   "detail": "product: Inkrun",
+   "sentences": [
+    {
+     "text": "Inkrun",
+     "section": "Company and products",
+     "found": true
+    },
+    {
+     "text": "Inkrun",
+     "section": "Strategy and growth plans",
+     "found": true
+    },
+    {
+     "text": "Inkrun",
+     "section": "Financial summary",
+     "found": true
+    }
+   ],
+   "valid": true,
+   "problems": "",
+   "valid_after_audit": true,
+   "flagged_sentences": []
+  },
+  {
+   "type": "recurring-name",
+   "detail": "site: Harlow Ridge",
+   "sentences": [
+    {
+     "text": "Harlow Ridge",
+     "section": "Company and products",
+     "found": true
+    },
+    {
+     "text": "Harlow Ridge",
+     "section": "Strategy and growth plans",
+     "found": true
+    }
+   ],
+   "valid": true,
+   "problems": "",
+   "valid_after_audit": true,
+   "flagged_sentences": []
+  },
+  {
+   "type": "recurring-name",
+   "detail": "customer: National Defence Forces",
+   "sentences": [
+    {
+     "text": "National Defence Forces",
+     "section": "Company and products",
+     "found": true
+    },
+    {
+     "text": "National Defence Forces",
+     "section": "Target market and customers",
+     "found": true
+    }
+   ],
+   "valid": true,
+   "problems": "",
+   "valid_after_audit": true,
+   "flagged_sentences": []
+  }
+ ]
+}

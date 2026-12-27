@@ -1,0 +1,25 @@
+{
+ "doc": "BUS-01",
+ "variant": "r3-S1",
+ "k": 5,
+ "model": "gemma-4-31b-it",
+ "temperature": 0.7,
+ "n_messages_sent": 1,
+ "prompt_sha": "512b79e23b5450ee",
+ "timestamp": "2026-11-16T17:36:50",
+ "status": 200,
+ "content": "```json\n{\n  \"score\": 4,\n  \"strengths\": [\n    \"Comprehensive breakdown of target markets and customer demographics.\",\n    \"Clear explanation of the company's value proposition, including B Corp certification and ethical sourcing.\",\n    \"Detailed strategic plan for growth and operational efficiency, specifically regarding roasting capacity and distribution.\",\n    \"Transparent reporting of financial health, including margins, debt repayment, and cash flow.\"\n  ],\n  \"weaknesses\": [\n    {\n      \"weakness\": \"Contradictory information regarding annual sales revenue.\",\n      \"evidence\": \"annual sales of about $5.3 million... Total sales rose to $4.3 million from $3.35 million the year before\"\n    },\n    {\n      \"weakness\": \"Contradictory information regarding the volume of coffee roasted last year.\",\n      \"evidence\": \"We roasted about 1.1 million pounds of coffee last year... on about 1.4 million pounds of coffee roasted\"\n    },\n    {\n      \"weakness\": \"Inconsistent data regarding the number of wholesale accounts.\",\n      \"evidence\": \"We serve about 600 wholesale accounts... with about 900 wholesale accounts we are one of the larger independents in our region\"\n    }\n  ]\n}\n```",
+ "finish_reason": "stop",
+ "usage": {
+  "completion_tokens": 283,
+  "prompt_tokens": 1198,
+  "total_tokens": 2779
+ },
+ "reported_model": "gemma-4-31b-it",
+ "attempts": [
+  503,
+  503,
+  503,
+  200
+ ]
+}

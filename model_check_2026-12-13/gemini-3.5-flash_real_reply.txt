@@ -1,0 +1,11 @@
+Score: 18/20
+Company and products: 4/4
+Customers and market: 4/4
+Competition: 4/4
+Strategy and outlook: 3/4
+Financial summary: 3/4
+
+Problems:
+1. "Final configuration of PrepMate terminals will stay at Redmesa, close to our software developers." - This contradicts the statement in the Company and products section ("Our headquarters, hardware engineering and the final configuration of PrepMate terminals are at our Ashford Falls site."), which says final configuration takes place at Ashford Falls rather than Redmesa.
+2. "Operating expenses fell 8% to $21.3 million from $19.7 million, mainly because of spending on the PrepMate launch." - Going from $19.7 million to $21.3 million is an increase of approximately 8%, not a decrease ("fell").
+3. "Operating activities generated $4.9 million of cash, and we paid no dividends during the year." - This contradicts the Strategy and growth plans section ("To fund this, we stopped paying a quarterly dividend after the final payment in the fourth quarter."), which states that a dividend payment was made in the fourth quarter of the year.

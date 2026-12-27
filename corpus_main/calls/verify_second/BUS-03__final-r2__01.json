@@ -1,0 +1,40 @@
+{
+ "doc": "BUS-03",
+ "variant": "final-r2",
+ "k": 1,
+ "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+ "temperature": 0.7,
+ "n_messages_sent": 1,
+ "prompt_sha": "750a49c9a39cb3e9",
+ "timestamp": "2026-11-17T07:46:27",
+ "status": 200,
+ "content": "{\n  \"score\": 4,\n  \"strengths\": [\n    \"Innovative bidirectional power switch technology with clear differentiation from conventional one-directional switches\",\n    \"Significant energy efficiency advantage: prototypes lose less than 40% as much energy as conventional silicon switches\",\n    \"Strong intellectual property portfolio with 50 issued patents (36 US, 14 foreign) and over 30 pending applications\",\n    \"Capital-efficient fabless strategy using established foundries and standard silicon processes\",\n    \"Focused business model after divesting non-core systems division\",\n    \"Large and growing addressable market ($12 billion globally) across multiple high-growth sectors (EV, renewable energy, industrial)\",\n    \"Clear go-to-market path via strategic partnerships and licensing rather than capital-intensive manufacturing\",\n    \"Debt-free balance sheet with $3.1 million cash on hand\"\n  ],\n  \"weaknesses\": [\n    {\n      \"weakness\": \"No revenue from continuing operations; the company is pre-revenue\",\n      \"evidence\": \"We do not yet earn any revenue from our continuing business.\"\n    },\n    {\n      \"weakness\": \"Cash runway shorter than claimed: operational cash outflows ($3.2M) nearly equal cash on hand ($3.1M), implying less than one year of runway despite stating two years\",\n      \"evidence\": \"We ended the year with $3.1 million in cash and no debt. Net working capital reached $2.6 million at year-end, while operational cash outflows totaled $3.2 million.\"\n    },\n    {\n      \"weakness\": \"Contradictory patent counts: document states both 14 and 24 issued foreign patents\",\n      \"evidence\": \"Specifically, our portfolio includes 36 issued domestic patents and 14 issued foreign patents, totaling 50 issued patents. These patents carry a 20-year legal term, and the earliest of them expire in 2033. Maintaining the portfolio, including our 24 issued foreign patents, costs us legal and filing fees each year.\"\n    },\n    {\n      \"weakness\": \"Very small team (6 employees) for complex semiconductor development and commercialization\",\n      \"evidence\": \"We have 6 full-time employees.\"\n    },\n    {\n      \"weakness\": \"Dependent on external foundries for manufacturing, creating supply chain and execution risk\",\n      \"evidence\": \"Two external chip fabricators have produced our latest generation of wafers, and we are now testing packaged devices in our own laboratory.\"\n    },\n    {\n      \"weakness\": \"Urgent need to raise additional capital within 12-15 months to continue operations\",\n      \"evidence\": \"Because we do not yet have revenue, we will need to raise more money within the next twelve to fifteen months to continue developing and commercialising the technology.\"\n    },\n    {\n      \"weakness\": \"Technology unproven at scale; only lab-tested prototypes exist, no engineering samples or customer validation yet\",\n      \"evidence\": \"Our technology has moved from computer simulation to working prototypes. Two external chip fabricators have produced our latest generation of wafers, and we are now testing packaged devices in our own laboratory. Our next step is to produce engineering samples that potential customers and partners can evaluate.\"\n    },\n    {\n      \"weakness\": \"No confirmed customers, partnerships, or licensing agreements announced\",\n      \"evidence\": \"Our customers will be manufacturers that build these products, either buying our devices or licensing our technology. We plan to reach these applications by supplying packaged components followed by intelligent modules.\"\n    },\n    {\n      \"weakness\": \"High general and administrative costs ($2.1M) relative to company size and R&D spending ($1.1M)\",\n      \"evidence\": \"General and administrative costs fell by about 40% to $2.1 million as a result of cost cutting and lower legal fees.\"\n    },\n    {\n      \"weakness\": \"Early patents expiring in 2033, limiting remaining protective life for core technology\",\n      \"evidence\": \"These patents carry a 20-year legal term, and the earliest of them expire in 2033.\"\n    },\n    {\n      \"weakness\": \"Divested systems division for minimal consideration ($200k cash + 5% stake), suggesting low valuation or distress\",\n      \"evidence\": \"Last year we sold that division for about $200,000 in cash and a 5% stake in the buyer, so we can focus entirely on the new switch.\"\n    },\n    {\n      \"weakness\": \"Cumulative revenue heavily weighted toward discontinued operations ($12.7M of $15.2M), not the current business\",\n      \"evidence\": \"Since inception, cumulative revenue totals $15.2 million, including $12.7 million from discontinued operations and $2.5 million from grants.\"\n    }\n  ]\n}",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 1153,
+  "completion_tokens": 2193,
+  "total_tokens": 3346,
+  "cost": 0,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0,
+   "upstream_inference_prompt_cost": 0,
+   "upstream_inference_completions_cost": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 1147,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "reported_model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+ "attempts": [
+  200
+ ]
+}

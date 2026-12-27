@@ -1,0 +1,77 @@
+PASS config: prices $0.15 / $0.50, cap $2 
+PASS same instructions, scoring rule and inputs as v8 (11 hashes) 
+PASS refused: run without --i-approve 
+PASS refused: model mistral-large-latest 
+PASS refused: model zai-glm-5-3 
+PASS refused: model zai-glm-5-3-flash-x 
+PASS refused: model None 
+PASS refused: unknown set, dry run with a model, short option 
+PASS refused: probe before its dry run 
+PASS refused: check30 and round480 before the probe 
+PASS nothing sent so far, no folder made 
+PASS dry run of the probe: nothing sent, key not loaded 
+PASS dry run never overwrites 
+PASS probe passes 
+PASS request: exact settings, nothing else 
+PASS request: right address, POST, two messages, instructions unchanged 
+PASS probe is made up: no real changed sentence in it 
+PASS probe is not sent twice 
+PASS setting refused (400): stop, one attempt, reason shown, key hidden 
+PASS setting refused: $0, no record, next step stays closed 
+PASS probe 429: no retry, may be run again later 
+PASS probe without token counts does not open the next step; worst case charged 
+PASS check30 dry run: 30 messages equal to those GLM-5.3 was sent 
+PASS --max-calls 2: two sent, exit 0 
+PASS text and parts answers both usable; thinking not in the answer 
+PASS round480 closed at 2 of 30 
+PASS rest sent, none twice 
+PASS bodies sent are 30 different messages 
+PASS spend = probe + 30 answers, exact 
+PASS screen and files: key absent; answers and thinking not on screen 
+PASS at most 18 calls in any 60 s 
+PASS round480 dry run: file equal to the saved v8 one 
+PASS round480: first 10 then the remaining 470, none twice 
+PASS sealed: no blind code, answer or thinking on screen; codes never sent 
+PASS unusable kinds named 
+PASS unusable: one attempt each 
+PASS unusable: not re-sent by the main or the later round 
+PASS round480 stays closed with 22 usable 
+PASS 429, 5xx and timeouts: one retry, then usable 
+PASS waits: Retry-After for 429, 20 s otherwise 
+PASS 429 costs $0; 5xx and timeouts cost their worst case 
+PASS technical failures recorded as failed 
+PASS later round: only 429/5xx/timeout replies, one attempt each (the dropped connection is not re-sent) 
+PASS later round happens once per reply 
+PASS 3 failed in a row: stop, exit 3, 6 attempts 
+PASS a usable answer resets the row 
+PASS HTTP 302: stop at once, no retry, $0, reply stays unsent, key hidden 
+PASS HTTP 400: stop at once, no retry, $0, reply stays unsent, key hidden 
+PASS HTTP 401: stop at once, no retry, $0, reply stays unsent, key hidden 
+PASS HTTP 402: stop at once, no retry, $0, reply stays unsent, key hidden 
+PASS HTTP 403: stop at once, no retry, $0, reply stays unsent, key hidden 
+PASS HTTP 404: stop at once, no retry, $0, reply stays unsent, key hidden 
+PASS HTTP 418: stop at once, no retry, $0, reply stays unsent, key hidden 
+PASS HTTP 422: stop at once, no retry, $0, reply stays unsent, key hidden 
+PASS redirects not followed by the real opener 
+PASS another model named: alarm, exit 2, stop for good 
+PASS cap: one unit short, nothing sent 
+PASS cap: exactly enough, sent 
+PASS cap: no room for the retry, stop 
+FAIL tests ran to the end (D:\Documents\UNI-Year 5\Research_Proj_Code\paid_round_2026-12-22\judge_v9\tests\test_judge_v9.py", line 321, in <module>
+    tests()
+    ~~~~~^^
+  File "D:\Documents\UNI-Year 5\Research_Proj_Code\paid_round_2026-12-22\judge_v9\tests\test_judge_v9.py", line 250, in tests
+    w = World(); w.seed_check30(); w.prep("round480"); v.CFG["cap_units"] = real_cap
+                 ~~~~~~~~~~~~~~^^
+  File "D:\Documents\UNI-Year 5\Research_Proj_Code\paid_round_2026-12-22\judge_v9\tests\test_judge_v9.py", line 138, in seed_check30
+    self.prep(); assert self.go(*RUN, "--set", "check30") == 0; self.reqs.clear(); self.at.clear()
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError
+)
+PASS network never tried 
+PASS real key file never opened 
+PASS no write outside the test folder 
+PASS test folder removed; no real run folder made 
+PASS old files unchanged 
+
+64/65 passed | run_judge_v9.py sha256 ddd0e94d9da21cbb953c31fe37765dd34876d86fde180b099a01c8319d5d278a

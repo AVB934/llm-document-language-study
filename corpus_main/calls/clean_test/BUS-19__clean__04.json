@@ -1,0 +1,23 @@
+{
+ "doc": "BUS-19",
+ "variant": "clean",
+ "k": 4,
+ "model": "gemma-4-31b-it",
+ "temperature": 0.7,
+ "n_messages_sent": 1,
+ "cost_usd": 0.0,
+ "prompt_sha": "5c6b9fcb4a8311b5",
+ "timestamp": "2026-11-28T18:12:28",
+ "status": 200,
+ "content": "```json\n{\n  \"score\": 8,\n  \"strengths\": [\n    \"Comprehensive coverage of business operations, including product segments, target markets, and competitive landscape.\",\n    \"Provides specific, quantitative financial data and KPIs (e.g., net sales, gross margins, and customer counts).\",\n    \"Clear articulation of vertical integration and infrastructure assets.\",\n    \"Includes concrete capital expenditure plans and specific growth targets for the Inkrun segment.\"\n  ],\n  \"weaknesses\": [\n    {\n      \"weakness\": \"Vague growth projections for the fashion basics line compared to the specificity provided for Inkrun.\",\n      \"evidence\": \"We expect that growth to continue in the coming year across several sales channels.\"\n    },\n    {\n      \"weakness\": \"Contradictory or confusing organizational structure regarding whether Inkrun is a standalone service or part of the Activewear segment.\",\n      \"evidence\": \"Activewear sales rose 9.3% to $400.8 million, mainly from growth at Inkrun and an acquisition\"\n    },\n    {\n      \"weakness\": \"Lack of detailed analysis regarding the cause of a significant decline in operating cash flow.\",\n      \"evidence\": \"Operating cash flow was $9.7 million, compared with $21.8 million, as receivables and inventory rose.\"\n    }\n  ]\n}\n```",
+ "finish_reason": "stop",
+ "usage": {
+  "completion_tokens": 296,
+  "prompt_tokens": 1226,
+  "total_tokens": 2495
+ },
+ "reported_model": "gemma-4-31b-it",
+ "attempts": [
+  200
+ ]
+}

@@ -1,0 +1,10 @@
+Score: 16/20
+Company and products: 4/4
+Customers and market: 4/4
+Competition: 3/4
+Strategy and outlook: 3/4
+Financial summary: 2/4
+
+Problems:
+1. "In the year, casino and gaming products made up 39% of sales, kitchen and food service technology 28%, restaurant checkout printers 16% and supplies, service and legacy products 17%." - These percentages add up to 100%, but the financial summary states that total revenue fell 16% to $47.1 million while individual product segments (such as PrepMate at $13.2 million) are mentioned elsewhere without clear alignment to the total revenue drop by segment.
+2. "Operating expenses fell 8% to $21.3 million from $19.7 million, mainyl because of spending on the PrepMate launch." - This sentence contains a mathematical contradiction and a typo ("mainyl"): expenses cannot have "fallen 8%" if the figure went up from $19.7 million to $21.3 million (which is actually an increase of about 8% or more).

@@ -1,0 +1,116 @@
+PASS allowlist in the script holds exactly mistral-5-nano
+PASS URLs, max_tokens 500, prompt
+PASS Scrubber comes from pilot5 run_pilot.py (hash f4722ac7)
+PASS check_pin refuses a file whose hash differs
+PASS scrub: the full key
+PASS scrub: a 10-character piece
+PASS scrub: a 6-character piece
+PASS scrub: a 5-character piece is kept (limit is 6)
+PASS scrub: anything after 'Bearer '
+PASS scrub: inside nested objects
+PASS scrub: the original OpenRouter pattern still works
+PASS scrub: plain text is left alone
+PASS flint_call.py unchanged (3eec2445)
+PASS load_mistral_key gives the same value as flint's loader on 7 fake files
+PASS load_mistral_key returns only MISTRAL_API_KEY
+PASS A clean: lines, exit 0, loaded value
+PASS A clean CRLF file: lines, exit 0, loaded value
+PASS A export: lines, exit 0, loaded value
+PASS A spaces around =: lines, exit 0, loaded value
+PASS A comment + _OLD: lines, exit 0, loaded value
+PASS A no key line: lines, exit 1, loaded value
+PASS A empty value: lines, exit 1, loaded value
+PASS A trailing space: lines, exit 1, loaded value
+PASS A double quotes: lines, exit 1, loaded value
+PASS A single quotes: lines, exit 1, loaded value
+PASS A quotes + space: lines, exit 1, loaded value
+PASS A line break: lines, exit 1, loaded value
+PASS A two key lines: lines, exit 1, loaded value
+PASS A space inside: lines, exit 1, loaded value
+PASS A non-ASCII: lines, exit 1, loaded value
+PASS A other characters: lines, exit 1, loaded value
+PASS A BOM first line: lines, exit 1, loaded value
+PASS A environment: lines, exit 0, loaded value
+PASS A environment space: lines, exit 1, loaded value
+PASS A only .env.txt: lines, exit 1, loaded value
+PASS A with .env.example: lines, exit 0, loaded value
+PASS A: can be rerun; log appends one record per run (2)
+PASS A: log record fields only (no key, no length)
+PASS B ok: lines exactly as expected, exit 0
+PASS B ok: one request, GET, models URL, no body, timeout 60
+PASS B ok: the key is sent only in the Authorization header
+PASS B ok: large model names are not printed
+PASS B ok: log has 1 record, outcome ok, nano names, no headers
+PASS B rerun after success: REFUSED, exit 2, nothing sent, refusal logged
+PASS B 401: status, scrubbed error (key and Bearer removed), STOP, exit 1
+PASS B rerun after 401 is allowed; timeout: no response, STOP, exit 1
+PASS B 200 but unreadable list: counts as failure, exit 1
+PASS B after 3 failures runs again; no nano name -> 'none', exit 0
+PASS B log keeps every run (4 records: http_error, no_response, bad_json, ok)
+PASS B error with a 10-char key piece -> removed
+PASS B long error body cut to 300 characters
+PASS B no key: STOP, nothing sent, exit 1, logged no_key
+PASS C with the script's own allowlist: another nano name (ministral-nano-2512) REFUSED, nothing sent, no log
+PASS C with the script's own allowlist: mistral-large-4 REFUSED, nothing sent
+PASS C with the script's own allowlist: mistral-5-0-nano REFUSED, nothing sent
+PASS C with the script's own allowlist: mistral-small-latest REFUSED, nothing sent
+PASS C with an empty allowlist: REFUSED
+PASS C large model: REFUSED, nothing sent
+PASS C a nano name not in the allowlist: REFUSED
+PASS C allowlist with a non-nano name: REFUSED
+PASS C allowlist mixing nano and non-nano: REFUSED even for the nano name
+PASS C after all refusals: still no log file
+PASS C ok: lines exactly as expected incl. finish_reason (seconds by pattern), exit 0
+PASS C ok: exactly one request, POST, chat URL, timeout 60
+PASS C ok: body = nano model, the one prompt, max_tokens 500, NO temperature, NO reasoning_effort
+PASS C ok: key only in the Authorization header
+PASS C ok: log = 'started' then 'result' (ok, status 200, tokens, reply, cost not in response)
+PASS C ok: log has finish_reason 'stop' and reasoning_tokens 'not in response'
+PASS C ok: log has no headers
+PASS C with the script's own allowlist: mistral-5-nano sent once, model mistral-5-nano, max_tokens 500
+PASS C reasoning tokens read from usage.completion_tokens_details.reasoning_tokens -> logged 123
+PASS C reasoning tokens read from usage.reasoning_tokens -> logged 77
+PASS C finish_reason missing -> 'not in response' on screen and in the log
+PASS C finish_reason 'length' is printed and logged as given
+PASS C second run: REFUSED, nothing sent, log unchanged (2 records)
+PASS C 429: one request only (no retry), scrubbed error, STOP, exit 1
+PASS C after 429 with no tokens and no reply: rerun ALLOWED (rule changed 2026-12-21), note on screen and in the log
+PASS C after 429 then a run WITH a reply: REFUSED
+PASS C 500: one request only (no retry), scrubbed error, STOP, exit 1
+PASS C after 500 with no tokens and no reply: rerun ALLOWED (rule changed 2026-12-21), note on screen and in the log
+PASS C after 500 then a run WITH a reply: REFUSED
+PASS C timeout: no response, STOP, one request
+PASS C after a timeout (no HTTP status, model may have run): rerun REFUSED
+PASS C 200 but unreadable reply: STOP, exit 1
+PASS C after a 200 with an unreadable reply: rerun REFUSED
+PASS C rerun rule: one run rejected with 400, no tokens, no reply (like the real log) -> ALLOWED
+PASS C rerun rule: two runs rejected (400, 429) -> ALLOWED
+PASS C rerun rule: earlier rerun note + rejected runs -> ALLOWED
+PASS C rerun rule: a 500 WITH token counts -> REFUSED
+PASS C rerun rule: a 400 WITH a reply -> REFUSED
+PASS C rerun rule: a 400 with reasoning tokens -> REFUSED
+PASS C rerun rule: an ok run -> REFUSED
+PASS C rerun rule: a 399 status -> REFUSED
+PASS C rerun rule: no response (status none) -> REFUSED
+PASS C rerun rule: 'started' with no result (crash mid-call) -> REFUSED
+PASS C rerun rule: rejected run, then a run with a reply -> REFUSED
+PASS C rerun rule: an unknown record type -> REFUSED
+PASS the REAL check_C_log.jsonl (read only) would allow one rerun, and is not changed
+PASS C cost given in usage -> printed as given (1e-05)
+PASS C model returned differs -> note line after it
+PASS C reply containing the key -> scrubbed
+PASS C no key: STOP, nothing sent, no log (a real run stays possible)
+PASS CLI: --model with check A -> REFUSED
+PASS CLI: check C without --model -> REFUSED
+PASS CLI: check A runs
+PASS CLI: check C uses the script's allowlist -> other name REFUSED
+PASS python -I mistral_check.py --help works (reads no key)
+PASS every screen line in every test has one of the fixed formats
+PASS no screen line holds the fake key or any 6-character piece of it
+PASS the key length (32) is never printed
+PASS no log or output file holds the key or any 6-character piece of it
+PASS the real urlopen was never used, no socket opened
+PASS source: only one print() (inside say), the key file path named exactly once, environment never written
+PASS no __pycache__ in mistral_check_2026-12-21 or pilot5_english_free
+
+114/114 passed

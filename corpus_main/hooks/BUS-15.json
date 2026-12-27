@@ -1,0 +1,320 @@
+{
+ "doc_id": "BUS-15",
+ "writer": "claude-opus-5-5 (Claude Code research session)",
+ "saved_at": "2026-11-28T20:17:45",
+ "problems": [],
+ "below_minimum_after_audit": [],
+ "hooks": [
+  {
+   "type": "distant-conflict",
+   "detail": "Direct channel and its main brand (Corewave)",
+   "sentences": [
+    {
+     "text": "Our Direct business sells mainly Corewave products to consumers through television and online advertising, our websites and call centres.",
+     "section": "Company and products",
+     "section_no": 1,
+     "found": true
+    },
+    {
+     "text": "Corewave will remain the main brand of our Direct business, sold through our websites, call centres and advertising.",
+     "section": "Strategy and growth plans",
+     "section_no": 4,
+     "found": true
+    }
+   ],
+   "valid": true,
+   "problems": "",
+   "gap": 3,
+   "valid_after_audit": true,
+   "flagged_sentences": []
+  },
+  {
+   "type": "distant-conflict",
+   "detail": "Retail customer types",
+   "sentences": [
+    {
+     "text": "Our Retail business sells through sporting goods stores, online retailers, warehouse stores, specialty dealers and bike shops, and to commercial buyers for gyms.",
+     "section": "Target market and customers",
+     "section_no": 2,
+     "found": true
+    },
+    {
+     "text": "In Retail, we aim to win more floor space with sporting goods and specialty retailers and to grow sales to gyms and other commercial users.",
+     "section": "Strategy and growth plans",
+     "section_no": 4,
+     "found": true
+    }
+   ],
+   "valid": true,
+   "problems": "",
+   "gap": 2,
+   "valid_after_audit": true,
+   "flagged_sentences": []
+  },
+  {
+   "type": "distant-conflict",
+   "detail": "Pathmate platform investment",
+   "sentences": [
+    {
+     "text": "Our Pathmate digital platform builds personalised home workouts for each user from an initial assessment and every workout that follows.",
+     "section": "Company and products",
+     "section_no": 1,
+     "found": true
+    },
+    {
+     "text": "Capital spending of $8.7 million went mainly on information technology, the Pathmate platform and production tooling.",
+     "section": "Financial summary",
+     "section_no": 5,
+     "found": true
+    }
+   ],
+   "valid": true,
+   "problems": "",
+   "gap": 4,
+   "valid_after_audit": true,
+   "flagged_sentences": []
+  },
+  {
+   "type": "local-contradiction",
+   "detail": "competitors",
+   "sentences": [
+    {
+     "text": "Our main competitors include several large fitness equipment makers, such as Arcway Fitness and Strivelab, as well as makers of machines for gyms.",
+     "section": "Competition",
+     "section_no": 3,
+     "found": true
+    },
+    {
+     "text": "Connected-fitness companies that sell machines with live and on-demand classes compete with us for the same home users.",
+     "section": "Competition",
+     "section_no": 3,
+     "found": true
+    },
+    {
+     "text": "We also compete with fitness apps, home workout videos, fitness classes and gym memberships.",
+     "section": "Competition",
+     "section_no": 3,
+     "found": true
+    }
+   ],
+   "valid": true,
+   "problems": "",
+   "valid_after_audit": true,
+   "flagged_sentences": []
+  },
+  {
+   "type": "local-contradiction",
+   "detail": "brands and product mix",
+   "sentences": [
+    {
+     "text": "Our Corewave brand covers cardio machines, home gyms and adjustable dumbbells, and it is the main brand of our Direct business.",
+     "section": "Company and products",
+     "section_no": 1,
+     "found": true
+    },
+    {
+     "text": "Our Glidepath brand focuses on low-impact cardio machines such as ellipticals and recumbent machines.",
+     "section": "Company and products",
+     "section_no": 1,
+     "found": true
+    },
+    {
+     "text": "About 77% of our revenue in the year came from cardio products.",
+     "section": "Company and products",
+     "section_no": 1,
+     "found": true
+    }
+   ],
+   "valid": true,
+   "problems": "",
+   "valid_after_audit": true,
+   "flagged_sentences": []
+  },
+  {
+   "type": "conclusion",
+   "detail": "",
+   "sentences": [
+    {
+     "text": "We expect Pathmate to support sales of our connected machines in the coming year.",
+     "section": "Target market and customers",
+     "section_no": 2,
+     "found": true,
+     "role": "claim"
+    },
+    {
+     "text": "Our data show that Pathmate users work out for longer and keep exercising for longer.",
+     "section": "Target market and customers",
+     "section_no": 2,
+     "found": true,
+     "role": "evidence"
+    }
+   ],
+   "valid": true,
+   "problems": "",
+   "valid_after_audit": true,
+   "flagged_sentences": []
+  },
+  {
+   "type": "conclusion",
+   "detail": "",
+   "sentences": [
+    {
+     "text": "We expect lower inventory to reduce our storage and handling costs in the coming year.",
+     "section": "Financial summary",
+     "section_no": 5,
+     "found": true,
+     "role": "claim"
+    },
+    {
+     "text": "Our inventories fell to $53.2 million from $66.4 million as we brought stock closer to sales.",
+     "section": "Financial summary",
+     "section_no": 5,
+     "found": true,
+     "role": "evidence"
+    }
+   ],
+   "valid": true,
+   "problems": "",
+   "valid_after_audit": true,
+   "flagged_sentences": []
+  },
+  {
+   "type": "plan-constraint",
+   "detail": "",
+   "sentences": [
+    {
+     "text": "We plan to spend about $7.8 million to $9.7 million in the coming year on the Pathmate platform and production tooling.",
+     "section": "Strategy and growth plans",
+     "section_no": 4,
+     "found": true,
+     "role": "plan"
+    },
+    {
+     "text": "At the year end we had $10.8 million in cash and $23.3 million available under our $38.8 million credit line.",
+     "section": "Financial summary",
+     "section_no": 5,
+     "found": true,
+     "role": "constraint"
+    }
+   ],
+   "valid": true,
+   "problems": "",
+   "valid_after_audit": true,
+   "flagged_sentences": []
+  },
+  {
+   "type": "plan-constraint",
+   "detail": "",
+   "sentences": [
+    {
+     "text": "We plan to keep research and development spending close to this year's $13.9 million in the coming year.",
+     "section": "Strategy and growth plans",
+     "section_no": 4,
+     "found": true,
+     "role": "plan"
+    },
+    {
+     "text": "We made an operating loss of $97.5 million, compared with operating income of $20.0 million a year earlier.",
+     "section": "Financial summary",
+     "section_no": 5,
+     "found": true,
+     "role": "constraint"
+    }
+   ],
+   "valid": true,
+   "problems": "",
+   "valid_after_audit": true,
+   "flagged_sentences": []
+  },
+  {
+   "type": "recurring-name",
+   "detail": "product: Corewave",
+   "sentences": [
+    {
+     "text": "Corewave",
+     "section": "Company and products",
+     "found": true
+    },
+    {
+     "text": "Corewave",
+     "section": "Strategy and growth plans",
+     "found": true
+    }
+   ],
+   "valid": true,
+   "problems": "",
+   "valid_after_audit": true,
+   "flagged_sentences": []
+  },
+  {
+   "type": "recurring-name",
+   "detail": "product line: Pathmate",
+   "sentences": [
+    {
+     "text": "Pathmate",
+     "section": "Company and products",
+     "found": true
+    },
+    {
+     "text": "Pathmate",
+     "section": "Target market and customers",
+     "found": true
+    },
+    {
+     "text": "Pathmate",
+     "section": "Strategy and growth plans",
+     "found": true
+    },
+    {
+     "text": "Pathmate",
+     "section": "Financial summary",
+     "found": true
+    }
+   ],
+   "valid": true,
+   "problems": "",
+   "valid_after_audit": true,
+   "flagged_sentences": []
+  },
+  {
+   "type": "recurring-name",
+   "detail": "brand: Glidepath",
+   "sentences": [
+    {
+     "text": "Glidepath",
+     "section": "Company and products",
+     "found": true
+    },
+    {
+     "text": "Glidepath",
+     "section": "Financial summary",
+     "found": true
+    }
+   ],
+   "valid": true,
+   "problems": "",
+   "valid_after_audit": true,
+   "flagged_sentences": []
+  },
+  {
+   "type": "recurring-name",
+   "detail": "site: Ashby Crossing",
+   "sentences": [
+    {
+     "text": "Ashby Crossing",
+     "section": "Company and products",
+     "found": true
+    },
+    {
+     "text": "Ashby Crossing",
+     "section": "Strategy and growth plans",
+     "found": true
+    }
+   ],
+   "valid": true,
+   "problems": "",
+   "valid_after_audit": true,
+   "flagged_sentences": []
+  }
+ ]
+}

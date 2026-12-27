@@ -1,0 +1,9 @@
+Score: 19/20
+Company and products: 4/4
+Target market and customers: 4/4
+Competition: 4/4
+Strategy and growth plans: 4/4
+Financial summary: 3/4
+Problems:
+1. "Our headquarters, hardware engineering and the final configuration of PrepMate terminals are at our Ashford Falls site." and "Final configuration of PrepMate terminals will stay at Redmesa, close to our software developers." - These two sentences contradict each other about where the final configuration of PrepMate terminals takes place.
+2. "Operating expenses fell 8% to $21.3 million from $19.7 million, mainly because of spending on the PrepMate launch." - The figures show an increase from $19.7 million to $21.3 million (about 8% rise), not a decrease; the word "fell" is incorrect. Additionally, the stated reason (spending on the PrepMate launch) would explain an increase, not a decrease.

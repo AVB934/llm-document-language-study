@@ -1,0 +1,20 @@
+{
+  "about": "Settings of the two new study models (PILOT round 2, written 2026-12-27). Prompt, schema, documents: prompt_v3, unchanged.",
+  "timeout_s": 3600,
+  "timeout_why": "User decision 2026-12-27. At 70-80 tokens a second (Z.ai's figure for GLM 5.4) a full 128,000-token reply takes 27-30 minutes.",
+  "not_sent": ["temperature", "reasoning_effort", "reasoning", "thinking", "top_p", "top_k", "seed"],
+  "models": [
+    {
+      "id": "mistral-5-flash", "name": "Mistral 5 Flash", "route": "mistral", "max_tokens": 256000,
+      "price_in_per_million": 0.21, "price_out_per_million": 0.60,
+      "default_thinking": "Always on. OpenRouter lists default effort high; Mistral's own pages do not state a default.",
+      "source": "https://docs.mistral.ai/models/mistral-5-flash (read 2026-12-27)"
+    },
+    {
+      "id": "zai-glm-5-4", "name": "GLM 5.4", "route": "mistral", "max_tokens": 128000,
+      "price_in_per_million": 1.40, "price_out_per_million": 4.40,
+      "default_thinking": "Always on. Z.ai states default effort max on its own API; Mistral's own pages do not state a default.",
+      "source": "https://docs.mistral.ai/models/zai-glm-5-4 (read 2026-12-27)"
+    }
+  ]
+}

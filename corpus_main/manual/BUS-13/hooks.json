@@ -1,0 +1,68 @@
+[
+ {
+  "type": "distant-conflict",
+  "fact": "factory location (Larkspur Mesa)",
+  "sentences": [
+   "We make our chocolates and other candies at our factory in Larkspur Mesa, which supplies all of our stores.",
+   "Factory production for all stores will stay at Larkspur Mesa, where we have added automated equipment and a new production scheduling system."
+  ]
+ },
+ {
+  "type": "distant-conflict",
+  "fact": "franchise model: franchisees buy from the factory",
+  "sentences": [
+   "Nearly all of our stores are owned by franchisees or licensees, who buy their chocolates from our factory.",
+   "Sales of chocolates to franchisees, licensees and other buyers make up most of our revenue, and the fall came mainly from lower purchases by Pinemont Markets."
+  ]
+ },
+ {
+  "type": "distant-conflict",
+  "fact": "store locations (busy retail sites)",
+  "sentences": [
+   "Our stores are mainly in shopping centres, outlet centres, tourist areas, airports and busy streets with heavy foot traffic.",
+   "New stores will continue to be placed in busy locations such as shopping centres, tourist areas and airports."
+  ]
+ },
+ {
+  "type": "local-contradiction",
+  "topic": "competitors",
+  "sentences": [
+   "Our chocolate stores compete with other chocolate and candy shops, including national chains such as Ellery Chocolatiers.",
+   "Packaged chocolates sold in department stores, supermarkets and gift shops also compete for the same customers.",
+   "Our Swirlberry cafés compete with other frozen yogurt chains, ice cream shops and dessert cafés."
+  ]
+ },
+ {
+  "type": "local-contradiction",
+  "topic": "the Copper Kettle store",
+  "sentences": [
+   "Each Copper Kettle store makes fudge, caramel apples and other treats in front of customers.",
+   "In the year, about 52% of the products sold in our chocolate stores were made on the premises.",
+   "A typical store is about 1,000 square feet and offers up to 100 of our chocolates, and as many as 200 during the holiday seasons."
+  ]
+ },
+ {
+  "type": "conclusion",
+  "claim": "We expect these systems to keep lowering our cost of delivering to stores in the coming year.",
+  "evidence": [
+   "New warehouse and tracking systems have also made deliveries to stores faster and cheaper."
+  ]
+ },
+ {
+  "type": "conclusion",
+  "claim": "We expect co-branding to remain a low-cost way to add locations in the coming year.",
+  "evidence": [
+   "Our co-branded counters inside about 90 Frostline Ices shops let us sell where a full chocolate store would not pay its way."
+  ]
+ },
+ {
+  "type": "plan-constraint",
+  "plan": "We plan to spend about $0.9 million on factory and office improvements in the coming year.",
+  "constraint": "Operating activities generated $3.9 million of cash, compared with $4.7 million a year earlier."
+ },
+ {
+  "type": "plan-constraint",
+  "plan": "We plan to keep paying a quarterly dividend, which cost $2.7 million this year, from operating cash flow.",
+  "constraint": "We ended the year with $5.2 million in cash and an unused $4.9 million credit line."
+ }
+]

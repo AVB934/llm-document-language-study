@@ -1,0 +1,13 @@
+scope,level,n,agree,pct_agree,both_true,hand_only,judge_only,true_agreement,kappa_L2
+pooled,L1,80,80,100.0,59,0,0,1.0,
+pooled,L2,80,79,98.8,54,1,0,0.991,0.971
+pooled,L3,80,79,98.8,54,1,0,0.991,
+gemini-3.5-flash-lite,L1,28,28,100.0,18,0,0,1.0,
+gemini-3.5-flash-lite,L2,28,28,100.0,16,0,0,1.0,1.0
+gemini-3.5-flash-lite,L3,28,28,100.0,16,0,0,1.0,
+meta/muse-ember-1.1:free,L1,24,24,100.0,23,0,0,1.0,
+meta/muse-ember-1.1:free,L2,24,23,95.8,20,1,0,0.976,0.833
+meta/muse-ember-1.1:free,L3,24,23,95.8,20,1,0,0.976,
+nvidia/nemotron-3-ultra-550b-a55b:free,L1,28,28,100.0,18,0,0,1.0,
+nvidia/nemotron-3-ultra-550b-a55b:free,L2,28,28,100.0,18,0,0,1.0,1.0
+nvidia/nemotron-3-ultra-550b-a55b:free,L3,28,28,100.0,18,0,0,1.0,

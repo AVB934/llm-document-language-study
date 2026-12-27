@@ -1,0 +1,33 @@
+{
+ "relations": [
+  {"inputs": {"ns19": 6842, "ns18": 6267, "g": 9.2}, "relation": "(ns19 - ns18) / ns18 * 100 == g", "tolerance": 0.06,
+   "sentences": ["Net sales rose 9.2% to $6,842 million from $6,267 million."]},
+  {"inputs": {"gp19": 2880, "ns19": 6842, "gm19": 42.1}, "relation": "gp19 / ns19 * 100 == gm19", "tolerance": 0.06,
+   "sentences": ["Gross profit was $2,880 million, or 42.1% of net sales, compared with $2,620 million, or 41.8%, a year earlier."]},
+  {"inputs": {"gp18": 2620, "ns18": 6267, "gm18": 41.8}, "relation": "gp18 / ns18 * 100 == gm18", "tolerance": 0.06,
+   "sentences": ["Gross profit was $2,880 million, or 42.1% of net sales, compared with $2,620 million, or 41.8%, a year earlier."]},
+  {"inputs": {"sga19": 2059, "ns19": 6842, "sp19": 30.1}, "relation": "sga19 / ns19 * 100 == sp19", "tolerance": 0.06,
+   "sentences": ["Selling, general and administrative expenses rose 8.4% to $2,059 million, which was 30.1% of net sales compared with 30.3%."]},
+  {"inputs": {"sga19": 2059, "ns18": 6267, "sp18": 30.3, "sg": 8.4}, "relation": "(sga19 - ns18 * sp18 / 100) / (ns18 * sp18 / 100) * 100 == sg", "tolerance": 0.06,
+   "sentences": ["Selling, general and administrative expenses rose 8.4% to $2,059 million, which was 30.1% of net sales compared with 30.3%.",
+                 "Net sales rose 9.2% to $6,842 million from $6,267 million."]},
+  {"inputs": {"newst": 491, "comp": 191, "wk": 107, "ns19": 6842, "ns18": 6267}, "relation": "newst + comp - wk == ns19 - ns18", "tolerance": 1,
+   "sentences": ["New and non-comparable stores added about $491 million of sales in the year and comparable stores about $191 million, while the extra week in the prior year accounted for about $107 million.",
+                 "Net sales rose 9.2% to $6,842 million from $6,267 million."]},
+  {"inputs": {"gross": 78, "out": 26, "net": 52}, "relation": "gross - out == net", "tolerance": 0.5,
+   "sentences": ["We plan to open about 78 new stores in the coming year, or about 52 after 26 relocations and closings."]},
+  {"inputs": {"dc": 98, "direct": 2, "total": 100}, "relation": "dc + direct == total", "tolerance": 0.5,
+   "sentences": ["Four distribution centres ship about 98% of the units our stores receive, and suppliers ship the remaining 2% directly to stores."]}
+ ],
+ "real_issues": [
+  {"sentence": "Inventory rose to $983 million from $775 million, and goods bought ahead and held in warehouses made up 30% of it, compared with 25% a year earlier.",
+   "description": "Inventory grew about 27%, much faster than sales (9.2%), which ties up cash and raises markdown risk."},
+  {"sentence": "Larger off-price rivals can often buy bigger volumes from the same brands that we rely on.",
+   "description": "Rivals with more buying power compete for the same branded goods."},
+  {"sentence": "Cold autumn weather and warm spring weather also lift demand for seasonal clothing.",
+   "description": "Sales depend partly on the weather, which the company cannot control."}
+ ],
+ "removed_identifiers": ["Burlington", "Burlington Stores", "Burlington Coat Factory", "BCFWC", "New Jersey", "Delaware", "Puerto Rico",
+  "Edgewater Park", "San Bernardino", "Redlands", "Riverside", "California", "Plainfield", "Indiana", "Cohoes", "Luxury Linens",
+  "MJM Designer Shoes", "Baby Depot", "Facebook", "Twitter", "Pinterest", "LIBOR"]
+}

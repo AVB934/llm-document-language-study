@@ -1,0 +1,71 @@
+PASS A exit 0, 120 requests, 120 ok lines, 120 distinct keys
+PASS A run_order.json: seed 20261220, 120 calls, calls sent in that order
+PASS A all 24 documents x replicas 1..5 covered
+PASS A every prompt hash equals the frozen record (24 docs)
+PASS A request body: model, user message, max_tokens 131072, pin primeintellect, no fallbacks, nothing else
+PASS A request timeout = 1800 s (runner setting) on every model request
+PASS A only the OpenRouter key header is sent; no Gemini endpoint touched
+PASS A spend read 6 times: before, after 25/50/75/100 calls, after
+PASS A free_model_daily_requests logged (7); label never kept
+PASS A 120 attempts lines; files only: calls, attempts, spend_checks, run_order
+PASS A fake key and label text in no file; runner settings back to its 3 models
+PASS A2 rerun of a finished run: 0 requests, exit 0
+PASS B crash at request 51: 50 ok lines, 51 attempts recorded
+PASS B resume: 70 requests, 120 ok in total, each key once, none of the first 50 re-sent
+PASS B the call in flight at the crash (order 51) is the first one sent on resume
+PASS C 429 (RA 1), 429 (RA 1), ok: waits [30, 60], call ok, exit 0
+PASS C2 429 with RA 45: wait 45 (RA above back-off 30)
+PASS C3 429 inside a 200 body (no Retry-After): wait 30
+PASS D nine 429s: 9 requests, waits [30,60,120,240,480,900,900,900], status rate_limited_stop, exit 1
+PASS D the 9 failed attempts kept with error bodies (key removed)
+PASS D resume: the stopped call is sent again; 120 ok
+PASS E Retry-After 901: 1 request, no wait, exit 1, stop_events retry_after_too_long value 901, call left
+PASS E2 Retry-After exactly 900: waits 900, not a stop
+PASS F 881 free attempts in 24 h: 881 + 120 > 1000 -> refused, 0 requests, exit 2
+PASS F2 880 + 1 extra 429 attempt: stops at 1000 instead of waiting; 119 ok, 1 left, exit 1
+PASS F3 only ':free' attempts count (500 non-free ignored, 50 free counted)
+PASS G spend 0.01 before: 0 requests, ALARM_STOP.json, exit 2
+PASS G2 spend rises at the 25-call check: stops (25 requests), alarm, exit 2
+PASS G3 restart with ALARM_STOP.json present: refused, no network
+PASS H empty twice: retried once (20 s pause), status empty, the rest ok, exit 1
+PASS H2 restart without --retry-failed: the empty call is NOT re-sent (0 requests)
+PASS H3 --retry-failed: exactly that call re-sent; 120 ok
+PASS H4 three calls fail twice each: queue stops after 3 failed in a row (6 requests), exit 1
+PASS H5 provider mismatch: stop after 1 request, status provider_mismatch
+PASS H6 cut-off reply (finish length): runner logs it ok with finish_reason length (parse script counts it failed)
+PASS H7 cut-off reply never re-sent, not even with --retry-failed
+PASS I endpoint status -2: exit 2, 0 requests, no key read, no files
+PASS I pinned hash differs: refused, no network
+usage: run_intellect_pilot.py (--check | --run | --status) [--i-approve]
+                              [--retry-failed]
+run_intellect_pilot.py: error: one of the arguments --check --run --status is required
+PASS I argv [] refused, no network, no files
+PASS I argv ['--run'] refused, no network, no files
+usage: run_intellect_pilot.py (--check | --run | --status) [--i-approve]
+                              [--retry-failed]
+run_intellect_pilot.py: error: one of the arguments --check --run --status is required
+PASS I argv ['--i-approve'] refused, no network, no files
+usage: run_intellect_pilot.py (--check | --run | --status) [--i-approve]
+                              [--retry-failed]
+run_intellect_pilot.py: error: one of the arguments --check --run --status is required
+PASS I argv ['--retry-failed'] refused, no network, no files
+PASS I argv ['--check', '--i-approve'] refused, no network, no files
+usage: run_intellect_pilot.py (--check | --run | --status) [--i-approve]
+                              [--retry-failed]
+run_intellect_pilot.py: error: argument --check: not allowed with argument --run
+PASS I argv ['--run', '--check', '--i-approve'] refused, no network, no files
+usage: run_intellect_pilot.py (--check | --run | --status) [--i-approve]
+                              [--retry-failed]
+run_intellect_pilot.py: error: one of the arguments --check --run --status is required
+PASS I argv ['--x'] refused, no network, no files
+PASS I --check: 0 model requests, only endpoints + key GETs, exit 0, no run_order/calls files
+PASS I --status: offline, 'done 10 | failed 0 | left 110'
+PASS J key loader returns only OPENROUTER_API_KEY (from the file); no Gemini key
+[files] 8 pinned files match
+[prompts] all 24 prompts equal the frozen prompt hashes
+[endpoints] prime-intellect/intellect-4:free: provider 'PrimeIntellect', status 0, price 0/0, max out 131072 -> OK
+PASS J a Gemini key handed in is refused before any model request
+PASS K pilot5_english_free/, intellect_check_2026-12-20/, freeze csv, parser, study_config/, judge attempts unchanged
+PASS K no __pycache__ in pilot5_english_free, study_config, intellect_check, the new folder, tests
+
+51/51 passed

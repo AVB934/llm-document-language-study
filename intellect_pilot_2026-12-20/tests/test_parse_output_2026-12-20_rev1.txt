@@ -1,0 +1,15 @@
+PASS precondition: GOOD parses ok; GARBAGE does not; DIFFERS flags total_differs
+PASS cut-off (finish length) -> cut_off; garbage -> parse_fail
+PASS total_differs and no_problems replies get the parser's own outcome, and are flagged
+PASS earlier failed line then ok -> ok
+PASS report: planned 120, ok 112, FAILED 6, left 2
+PASS report: failed by reason lists cut_off 1, failed 1, empty 1, provider_mismatch 1, rate_limited_stop 1
+PASS report table: DOC-02 row shows FAIL EMPTY PROV 429 ok; DOC-24 row ends with two '-'
+PASS parsed jsonl: one line per ok-logged reply (114), layout of parsed_pilot + finish_reason + outcome, other model ignored
+PASS unreadable line counted (1); exit 1 because of failures
+PASS no reply text printed on screen
+PASS refuses to overwrite its outputs
+PASS all 120 ok -> exit 0, FAILED 0, left 0
+PASS parser pinned hash checked (0f6a2a87)
+
+13/13 passed

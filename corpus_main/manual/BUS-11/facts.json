@@ -1,0 +1,207 @@
+{
+ "company": "Merrowfield Education: contract operator of campus bookstores (physical and virtual), textbook wholesaler, digital study services",
+ "business_model": "consumer",
+ "products": [
+  "about 750 physical and about 660 virtual campus bookstores (about 1,410)",
+  "ReadyDay inclusive-access programme (sales +89%)",
+  "Studyhall digital subscription service (about 50,000 subscribers)",
+  "wholesale textbooks; inventory and checkout software"
+ ],
+ "customers": [
+  "college and university students (about 6 million)",
+  "schools as contract partners (unnamed)",
+  "about 3,400 other bookstores (wholesale)",
+  "about 390 bookstores (software)"
+ ],
+ "channels": [
+  "official exclusive campus bookstores under school contracts",
+  "virtual stores shipping to students or campus pickup",
+  "school-branded websites",
+  "digital services sold directly to students"
+ ],
+ "locations": [
+  "Fenwick Crossing: one automated distribution facility, more than 11 million books a year"
+ ],
+ "ownership": "independent listed company (not stated in the text)",
+ "competitors": [
+  "Hartwell Campus Services (full-service contracts)",
+  "two online course material firms",
+  "online retailers, rental websites, publishers selling direct",
+  "digital content firms",
+  "sports merchandise sellers, food service companies, retailers"
+ ],
+ "market_position": "about 35% of college bookstores still run by colleges; renewal rate above 90%; average relationship about 15 years",
+ "strategy_items": [
+  "keep exclusive contract model",
+  "ship from Fenwick Crossing",
+  "grow Studyhall",
+  "open the 66 new bookstores signed (about $61 million first-year sales)",
+  "capital spending near $45.0 million",
+  "reduce borrowings from $129.5 million",
+  "offer ReadyDay at more schools"
+ ],
+ "constraints": [
+  "about 5,800 employees (3,600 full time) plus about 14,600 temporary staff at peak",
+  "operating cash flow $117.2 million",
+  "borrowings $129.5 million; agreement extended five years"
+ ],
+ "key_figures": [
+  {
+   "name": "sales",
+   "value": 1974,
+   "unit": "$m"
+  },
+  {
+   "name": "sales prior year",
+   "value": 2138,
+   "unit": "$m"
+  },
+  {
+   "name": "sales change",
+   "value": -7.7,
+   "unit": "%"
+  },
+  {
+   "name": "retail sales",
+   "value": 1832,
+   "unit": "$m"
+  },
+  {
+   "name": "retail prior year",
+   "value": 1964,
+   "unit": "$m"
+  },
+  {
+   "name": "wholesale sales",
+   "value": 216.7,
+   "unit": "$m"
+  },
+  {
+   "name": "wholesale prior year",
+   "value": 250.6,
+   "unit": "$m"
+  },
+  {
+   "name": "digital sales",
+   "value": 20.7,
+   "unit": "$m"
+  },
+  {
+   "name": "digital prior year",
+   "value": 15.2,
+   "unit": "$m"
+  },
+  {
+   "name": "sales mix retail / wholesale / digital (before eliminations)",
+   "value": "89 / 10 / 1",
+   "unit": "%",
+   "note": "derived from segment sales"
+  },
+  {
+   "name": "gross profit",
+   "value": 511.9,
+   "unit": "$m"
+  },
+  {
+   "name": "gross profit prior year",
+   "value": 540.5,
+   "unit": "$m"
+  },
+  {
+   "name": "gross margin",
+   "value": 25.9,
+   "unit": "%"
+  },
+  {
+   "name": "gross margin prior year",
+   "value": 25.3,
+   "unit": "%"
+  },
+  {
+   "name": "selling and administrative expenses",
+   "value": 411.2,
+   "unit": "$m"
+  },
+  {
+   "name": "same, prior year",
+   "value": 420.8,
+   "unit": "$m"
+  },
+  {
+   "name": "impairment",
+   "value": 56.1,
+   "unit": "$m"
+  },
+  {
+   "name": "impairment prior year",
+   "value": 303.7,
+   "unit": "$m"
+  },
+  {
+   "name": "net loss",
+   "value": 23.7,
+   "unit": "$m"
+  },
+  {
+   "name": "net loss prior year",
+   "value": 245.0,
+   "unit": "$m"
+  },
+  {
+   "name": "operating cash flow",
+   "value": 117.2,
+   "unit": "$m"
+  },
+  {
+   "name": "operating cash flow prior year",
+   "value": 58.2,
+   "unit": "$m"
+  },
+  {
+   "name": "capital spending",
+   "value": 45.0,
+   "unit": "$m"
+  },
+  {
+   "name": "borrowings",
+   "value": 129.5,
+   "unit": "$m"
+  },
+  {
+   "name": "borrowings prior year",
+   "value": 190.5,
+   "unit": "$m"
+  },
+  {
+   "name": "year-end cash",
+   "value": 15.0,
+   "unit": "$m",
+   "note": "added detail (the filing's text gives no year-end cash figure)"
+  },
+  {
+   "name": "new bookstores signed",
+   "value": 66,
+   "unit": "stores"
+  },
+  {
+   "name": "their first-year sales",
+   "value": 61,
+   "unit": "$m"
+  }
+ ],
+ "names": [
+  {
+   "name": "ReadyDay",
+   "kind": "product"
+  },
+  {
+   "name": "Studyhall",
+   "kind": "product line"
+  },
+  {
+   "name": "Fenwick Crossing",
+   "kind": "site"
+  }
+ ],
+ "source_changes": "figures moved by about 3% from the filing and kept consistent; all names, places and competitors are fictitious"
+}

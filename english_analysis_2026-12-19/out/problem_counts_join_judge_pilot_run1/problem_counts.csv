@@ -1,0 +1,6 @@
+scope,n_replies,mean_problems,sd_problems,mean_matched_any_level,mean_unmatched,sd_unmatched,mean_unmatched_vs_L2,total_problems,total_unmatched
+gemini-3.5-flash-lite,120,2.56,1.28,2.24,0.32,0.69,0.57,307,38
+muse-ember-1.1,116,7.57,4.8,3.84,3.72,4.75,3.91,878,432
+nemotron-3-ultra-550b-a55b,114,4.06,1.41,3.01,1.05,1.04,1.37,463,120
+all_3_models,350,4.71,3.64,3.02,1.69,3.18,1.94,1648,590
+gemini+nemotron,234,3.29,1.54,2.62,0.68,0.95,0.96,770,158

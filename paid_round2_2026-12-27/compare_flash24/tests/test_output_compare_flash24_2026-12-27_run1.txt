@@ -1,0 +1,34 @@
+PASS without --unseal: SEALED, nothing written 
+PASS wrong unseal word refused 
+PASS L1, L2, L3: agreement, one-sided counts and kappa equal a separate calculation 
+PASS 94 of 96 agree at L2, kappa 0.958: PASS 
+PASS title, extra-information note and the first check's NOT PASSED are in the report 
+PASS judge higher 2, lower 2, equal 92 
+PASS table of mark against level adds up to 96 
+PASS 4 disagreements, the right pairs, 2 of them at L2 
+PASS other replies in the judge file are not counted 
+PASS saved files match hashes.csv 
+PASS a second run never overwrites 
+PASS kappa 0.7083: PASS 
+PASS kappa 0.6875, below 0.70: NOT PASSED 
+PASS 93.8% agreement but kappa 0.217: NOT PASSED (percent does not decide) 
+PASS kappa not defined: NOT PASSED 
+PASS marks not locked yet: STOP 
+PASS lock file shows 95 filled: STOP 
+PASS sheet changed after locking: STOP 
+PASS empty mark: STOP 
+PASS mark 4: STOP 
+PASS 95 marks: STOP 
+PASS a reply of the first check on the sheet: STOP 
+PASS changed pass rule: STOP 
+PASS missing judge answer: STOP 
+PASS double judge answer: STOP 
+PASS another judge model: STOP 
+PASS unusable judge answer: STOP 
+PASS changed judge file: STOP 
+PASS the pass rule in the script is 0.70 
+PASS REAL input files (hash only): all 6 match the pinned values 
+PASS the judge file is pinned to the hash in CHANGES.md 
+PASS real judge answers, first results, marking key and .env never opened 
+PASS no real output folder was made 
+33/33 passed

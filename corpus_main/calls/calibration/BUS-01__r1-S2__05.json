@@ -1,0 +1,22 @@
+{
+ "doc": "BUS-01",
+ "variant": "r1-S2",
+ "k": 5,
+ "model": "gemma-4-31b-it",
+ "temperature": 0.7,
+ "n_messages_sent": 1,
+ "prompt_sha": "ec5fb88eb357e2fa",
+ "timestamp": "2026-11-16T15:20:33",
+ "status": 200,
+ "content": "```json\n{\n  \"score\": 8,\n  \"strengths\": [\n    \"Provides detailed quantitative financial data, including revenue, gross margins, and net profit.\",\n    \"Clearly defines customer segmentation and revenue distribution by channel and geography.\",\n    \"Transparently identifies that a significant portion of recent growth was due to a temporary, one-off customer situation.\",\n    \"Well-defined competitive analysis that identifies both the threats (private equity) and the company's unique value proposition (charity partnerships).\"\n  ],\n  \"weaknesses\": [\n    {\n      \"weakness\": \"Contradiction regarding whether the company uses importers for sourcing beans.\",\n      \"evidence\": \"we buy all our green beans directly from farms, without importers.\"\n    },\n    {\n      \"weakness\": \"Contradiction regarding the use of an importing partner for specific regions.\",\n      \"evidence\": \"A long-standing importing partner buys much of our Central American and African coffee\"\n    },\n    {\n      \"weakness\": \"Lack of specific, measurable targets for sales and market expansion.\",\n      \"evidence\": \"we plan to keep adding wholesale accounts outside our home region\"\n    }\n  ]\n}\n```",
+ "finish_reason": "stop",
+ "usage": {
+  "completion_tokens": 262,
+  "prompt_tokens": 1167,
+  "total_tokens": 2736
+ },
+ "reported_model": "gemma-4-31b-it",
+ "attempts": [
+  200
+ ]
+}

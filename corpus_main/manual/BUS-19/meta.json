@@ -1,0 +1,141 @@
+{
+ "relations": [
+  {
+   "inputs": {
+    "r19": 444.8,
+    "r18": 407.4,
+    "chg": 9.2
+   },
+   "relation": "(r19 - r18) / r18 * 100 == chg",
+   "tolerance": 0.06,
+   "sentences": [
+    "Net sales rose 9.2% to $444.8 million from $407.4 million, with growth in both segments."
+   ]
+  },
+  {
+   "inputs": {
+    "a": 400.8,
+    "l": 44.0,
+    "r19": 444.8
+   },
+   "relation": "a + l == r19",
+   "tolerance": 0.06,
+   "sentences": [
+    "Activewear sales rose 9.3% to $400.8 million, mainly from growth at Inkrun and an acquisition, and Lifestyle sales rose 8.1% to $44.0 million.",
+    "Net sales rose 9.2% to $444.8 million from $407.4 million, with growth in both segments."
+   ]
+  },
+  {
+   "inputs": {
+    "s19": 72.3,
+    "s18": 69.0,
+    "schg": 4.8
+   },
+   "relation": "(s19 - s18) / s18 * 100 == schg",
+   "tolerance": 0.06,
+   "sentences": [
+    "Selling, general and administrative expenses rose 4.8% to $72.3 million, or 16.3% of net sales, from $69.0 million, or 16.9%."
+   ]
+  },
+  {
+   "inputs": {
+    "s19": 72.3,
+    "r19": 444.8,
+    "sp19": 16.3
+   },
+   "relation": "s19 / r19 * 100 == sp19",
+   "tolerance": 0.06,
+   "sentences": [
+    "Selling, general and administrative expenses rose 4.8% to $72.3 million, or 16.3% of net sales, from $69.0 million, or 16.9%.",
+    "Net sales rose 9.2% to $444.8 million from $407.4 million, with growth in both segments."
+   ]
+  },
+  {
+   "inputs": {
+    "s18": 69.0,
+    "r18": 407.4,
+    "sp18": 16.9
+   },
+   "relation": "s18 / r18 * 100 == sp18",
+   "tolerance": 0.06,
+   "sentences": [
+    "Selling, general and administrative expenses rose 4.8% to $72.3 million, or 16.3% of net sales, from $69.0 million, or 16.9%.",
+    "Net sales rose 9.2% to $444.8 million from $407.4 million, with growth in both segments."
+   ]
+  },
+  {
+   "inputs": {
+    "a19": 400.8,
+    "ag": 9.3,
+    "l19": 44.0,
+    "lg": 8.1,
+    "r18": 407.4
+   },
+   "relation": "a19 / (1 + ag / 100) + l19 / (1 + lg / 100) == r18",
+   "tolerance": 0.15,
+   "sentences": [
+    "Activewear sales rose 9.3% to $400.8 million, mainly from growth at Inkrun and an acquisition, and Lifestyle sales rose 8.1% to $44.0 million.",
+    "Net sales rose 9.2% to $444.8 million from $407.4 million, with growth in both segments."
+   ]
+  }
+ ],
+ "real_issues": [
+  {
+   "sentence": "We have many competitors in making and selling clothing, many of them larger, with better-known brands and bigger marketing budgets.",
+   "description": "Many competitors are larger, with better-known brands and bigger marketing budgets."
+  },
+  {
+   "sentence": "Gross margin fell to 19.7% of net sales from 20.7%, mainly because of higher raw material costs and acquisition costs.",
+   "description": "Gross margin fell a full point on raw material and integration costs."
+  },
+  {
+   "sentence": "Operating income was $16.4 million, compared with $17.9 million a year earlier.",
+   "description": "Operating income fell despite 9% sales growth."
+  },
+  {
+   "sentence": "Interest expense rose to $7.8 million from $5.9 million because of higher debt and interest rates.",
+   "description": "Interest expense rose with higher debt."
+  }
+ ],
+ "removed_identifiers": [
+  "Delta Apparel",
+  "Delta Group",
+  "Delta Activewear",
+  "Delta Platinum",
+  "DTG2Go",
+  "Salt Life",
+  "Salt Life Group",
+  "Salt Life Lager",
+  "Soffe",
+  "COAST",
+  "Coast Apparel",
+  "FunTees",
+  "Pro Weight",
+  "Magnum Weight",
+  "Ringspun",
+  "Kudzu",
+  "Parkdale",
+  "Parkdale Mills",
+  "Honduras",
+  "El Salvador",
+  "Mexico",
+  "North Carolina",
+  "South Carolina",
+  "Greenville",
+  "Georgia",
+  "Tennessee",
+  "Clinton",
+  "San Pedro Sula",
+  "Caribbean",
+  "Western Hemisphere",
+  "Silk Screen Ink",
+  "Digital Print Service",
+  "Sports Authority",
+  "Deepwater Horizon",
+  "NYSE",
+  "New York",
+  "Dallas",
+  "Thanksgiving",
+  "United States"
+ ]
+}

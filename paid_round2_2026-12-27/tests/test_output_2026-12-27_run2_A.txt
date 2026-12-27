@@ -1,0 +1,41 @@
+== settings
+PASS caps: GLM $10, Flash $3, tests $1.50 in all 
+PASS max output 256,000 and 128,000; timeout 3,600 s 
+PASS prices per token 
+PASS run order: 120 different replies per model, 24 documents x 5; test order 2 per model 
+PASS the worst case of both test calls fits each test cap 
+== the 4 test calls
+PASS dry runs work, send nothing, write nothing 
+PASS refused without --i-approve 
+PASS a study run is refused before the test calls 
+PASS exactly 4 calls, Flash first, then GLM; exit 0 
+PASS the request holds only model, messages, max_tokens, response_format (no thinking setting) 
+PASS strict v3 schema, one user message, Mistral address, 3,600 s 
+PASS the report shows tokens, thinking, finish and cost 
+PASS cost from tokens: 2 x (2,200 in + 10,000 out) per model 
+PASS a second --test-calls sends nothing 
+PASS test calls are not counted as study replies 
+PASS test call problem (cut): 1 call per model, exit 1, the study run stays refused 
+PASS test call problem (wrong model): 1 call per model, exit 1, the study run stays refused 
+PASS test call problem (HTTP 400): 1 call per model, exit 1, the study run stays refused 
+PASS test call problem (timeout): 1 call per model, exit 1, the study run stays refused 
+PASS key not accepted: one call only, then everything stops 
+PASS Flash refused, GLM fine: GLM is still tested and only GLM may run 
+PASS test calls refused with 429: re-sent only with --retry-rejected, then the unsent ones; all 4 usable 
+== stops
+PASS 2 cut-off replies stop the model, and it stays stopped 
+PASS a timeout counts at its worst case and is never sent again 
+PASS after a crash the lock is gone and that reply is not sent again 
+PASS 3 x HTTP 429 in a row stop; they cost $0 and may be sent again 
+PASS a second run is refused while round.lock exists 
+PASS missing thinking counts are said, not hidden 
+PASS a redirect is refused (the key goes nowhere else) 
+== safety
+PASS the key, or any 6 characters of it, is in no screen line and no file 
+PASS the real key file was never opened 
+PASS no network was tried 
+PASS nothing was written outside the test folder 
+PASS no existing project file was changed, added or removed 
+PASS this folder is unchanged too (no logs, no raw files) 
+
+part A: 35/35 passed

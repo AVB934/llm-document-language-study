@@ -1,0 +1,14 @@
+{
+ "text_sha": "0c908c6f844d541f",
+ "version": "v1 (batch BUS-11 to BUS-14)",
+ "auditor": "claude-opus-5-5 (Claude Code research session), separate pass after drafting, AUDIT_PROMPT instructions",
+ "inconsistencies": [],
+ "checked": [
+  "sales (2138 - 1974) / 2138 = -7.67%; retail -6.72%; wholesale -13.53%; digital +36.2%",
+  "mix before eliminations: 1832 / 2069.4 = 88.5%, 216.7 / 2069.4 = 10.5%, 20.7 / 2069.4 = 1.0%: 89 + 10 + 1 = 100",
+  "gross margin 511.9 / 1974 = 25.9%, 540.5 / 2138 = 25.3%; selling and administrative -2.3%",
+  "stores 750 + 660 = 1,410; 66 new stores signed; staff 5,800 (3,600 full time) plus 14,600 temporary",
+  "capital spending plan near $45.0 million vs $117.2 million operating cash flow; borrowings 129.5 (from 190.5), plan to reduce further: consistent",
+  "exclusive contract model (Company, Strategy); Fenwick Crossing (Company, Strategy); students as buyers (Target, Strategy): consistent"
+ ]
+}

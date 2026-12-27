@@ -1,0 +1,14 @@
+{
+ "text_sha": "dbd6627ed2f21741",
+ "version": "v1 (batch BUS-19 to BUS-22; replacement filing cik 1428439)",
+ "auditor": "claude-opus-5-5 (Claude Code research session), separate pass after drafting, AUDIT_PROMPT instructions",
+ "inconsistencies": [],
+ "checked": [
+  "revenue +52% (1,162.8 vs 764.8); platform 761.4 + player 401.4 = 1,162.8; 761.4/1.78 + 401.4/1.19 = 765.1 vs 764.8; gross profit +49%, margins 43.9% and 44.7%; opex rise 221.2 = 97.1 + 78.4 + 45.7: consistent",
+  "net loss widening 52.5 vs gross profit rise 168.0 minus opex rise 221.2 = -53.2: consistent within other income (not stated as a sum)",
+  "fixed: 'Most of our players and co-branded TVs are sold ... supplied from Tolland Bay' - co-branded TVs are made and sold by TV brand partners, not shipped from our warehouses -> players only",
+  "fixed: removed 'Player volumes rose 29%, while the average selling price fell 9%' (1.29 x 0.91 = +17% vs stated player revenue +19%; the filing's own figures, gap from audio products and mix)",
+  "Calloway Electronics one of three retailers each above 10% (Target) and the three together 72% (Financial): consistent",
+  "plans: $152.9 million acquisition vs $531.0 million cash; term loan $103.0 million vs operating cash flow $14.1 million; office expansion vs 1,700 staff: no conflict stated"
+ ]
+}

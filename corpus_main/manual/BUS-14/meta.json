@@ -1,0 +1,126 @@
+{
+ "relations": [
+  {
+   "inputs": {
+    "r19": 11155,
+    "r18": 10948,
+    "chg": 2
+   },
+   "relation": "(r19 - r18) / r18 * 100 == chg",
+   "tolerance": 0.6,
+   "sentences": [
+    "Net sales rose 2% to $11,155 million from $10,948 million."
+   ]
+  },
+  {
+   "inputs": {
+    "gp19": 3718,
+    "gp18": 4133,
+    "gchg": 10
+   },
+   "relation": "(gp18 - gp19) / gp18 * 100 == gchg",
+   "tolerance": 0.6,
+   "sentences": [
+    "Gross profit fell 10% to $3,718 million, a gross margin of 33.3% of sales, compared with $4,133 million and 37.8% a year earlier."
+   ]
+  },
+  {
+   "inputs": {
+    "gp19": 3718,
+    "r19": 11155,
+    "gm19": 33.3
+   },
+   "relation": "gp19 / r19 * 100 == gm19",
+   "tolerance": 0.06,
+   "sentences": [
+    "Gross profit fell 10% to $3,718 million, a gross margin of 33.3% of sales, compared with $4,133 million and 37.8% a year earlier.",
+    "Net sales rose 2% to $11,155 million from $10,948 million."
+   ]
+  },
+  {
+   "inputs": {
+    "gp18": 4133,
+    "r18": 10948,
+    "gm18": 37.8
+   },
+   "relation": "gp18 / r18 * 100 == gm18",
+   "tolerance": 0.06,
+   "sentences": [
+    "Gross profit fell 10% to $3,718 million, a gross margin of 33.3% of sales, compared with $4,133 million and 37.8% a year earlier.",
+    "Net sales rose 2% to $11,155 million from $10,948 million."
+   ]
+  },
+  {
+   "inputs": {
+    "o19": 2482,
+    "o18": 2653,
+    "ochg": 6
+   },
+   "relation": "(o18 - o19) / o18 * 100 == ochg",
+   "tolerance": 0.6,
+   "sentences": [
+    "Operating expenses, covering selling, administration, research and engineering, fell 6% to $2,482 million from $2,653 million, mainly because a large legal charge in the prior year did not recur."
+   ]
+  },
+  {
+   "inputs": {
+    "a": 35,
+    "b": 28,
+    "c": 14,
+    "d": 23,
+    "total": 100
+   },
+   "relation": "a + b + c + d == total",
+   "tolerance": 1,
+   "sentences": [
+    "In the year, optical communications made up 35% of our segment sales, display glass 28%, specialty materials 14% and environmental, life sciences and other products 23%."
+   ]
+  }
+ ],
+ "real_issues": [
+  {
+   "sentence": "The margin fell mainly because of faster depreciation, asset write-offs and lower display and optical sales, which left factories less fully used.",
+   "description": "Gross margin fell 4.5 points on write-offs and weaker display and optical volumes."
+  },
+  {
+   "sentence": "Meridia Telecom, one of our largest optical customers, cut its network spending in the second half of the year, as did another large operator.",
+   "description": "Large optical customers cut spending; optical sales are expected to fall."
+  },
+  {
+   "sentence": "Our share of results at a polysilicon affiliate included a $358 million impairment charge.",
+   "description": "A large impairment at an affiliate hit earnings."
+  }
+ ],
+ "removed_identifiers": [
+  "Corning",
+  "Gorilla",
+  "EAGLE XG",
+  "IRIS",
+  "LOTUS",
+  "Astra",
+  "Vascade",
+  "LEAF",
+  "SMF-28",
+  "ClearCurve",
+  "InfiniCor",
+  "FlexNAP",
+  "Centrix",
+  "Hemlock",
+  "HSG",
+  "Dow",
+  "Asahi",
+  "Nippon Electric Glass",
+  "Thermo Fisher",
+  "Greiner",
+  "Eppendorf",
+  "Starstedt",
+  "Danaher",
+  "Kentucky",
+  "South Korea",
+  "Japan",
+  "Taiwan",
+  "China",
+  "Wuhan",
+  "New York"
+ ]
+}

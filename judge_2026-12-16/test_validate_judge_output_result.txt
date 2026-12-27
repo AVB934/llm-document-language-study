@@ -1,0 +1,15 @@
+DOC-01 ids: ['05-D1', '05-PC1', '05-C1', '05-W1']
+
+Example A (made up, should be VALID):
+{"flaws": [{"id": "05-D1", "L1": true, "L2": true, "L3": true, "problem_no": 2}, {"id": "05-PC1", "L1": true, "L2": true, "L3": false, "problem_no": 1}, {"id": "05-C1", "L1": true, "L2": false, "L3": false, "problem_no": 4}, {"id": "05-W1", "L1": false, "L2": false, "L3": false, "problem_no": 0}]}
+  -> VALID
+
+Example B (made up, should be INVALID):
+{"flaws": [{"id": "05-D1", "L1": true, "L2": false, "L3": true, "problem_no": 3}, {"id": "05-PC1", "L1": true, "L2": false, "L3": false, "problem_no": 0}, {"id": "05-C1", "L1": false, "L2": false, "L3": false, "problem_no": 0}, {"id": "06-D1", "L1": false, "L2": false, "L3": false, "problem_no": 0}]}
+  -> INVALID:
+     item 1 (05-D1): L3 is TRUE but L2 is FALSE
+     item 2 (05-PC1): a level is TRUE but problem_no is 0
+     missing ids: ['05-W1']
+     ids not in this document: ['06-D1']
+
+TEST PASSED

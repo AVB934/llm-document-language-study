@@ -1,0 +1,13 @@
+{
+ "text_sha": "3f2019524e5c4717",
+ "version": "v1 (batch BUS-19 to BUS-22)",
+ "auditor": "claude-opus-5-5 (Claude Code research session), separate pass after drafting, AUDIT_PROMPT instructions",
+ "inconsistencies": [],
+ "checked": [
+  "revenue +25% (888.1 vs 711.3); subscription +24% and 80.5% ('81%') of revenue; rise 139.1 = 99.3 + 39.8; opex rise 75.1 = 27.6 + 20.7 + 26.8; net income +52%: consistent",
+  "customers 741 total vs Tessera 589 + Reachline 345 = 934: explained in the same sentence (some customers use both)",
+  "Tessera 47% / Reachline 53% of revenue; subscription home 54% / other 46%: sum to 100",
+  "fixed wording: 'down from $9.9 million, which included fitting out...' was ambiguous -> 'compared with $9.9 million a year earlier, when it included fitting out our Marrin Hill head office'",
+  "Halvex Medicines named as a large customer (Target) and as below 10% of revenue (Financial): consistent with the filing (no customer above 10%)"
+ ]
+}

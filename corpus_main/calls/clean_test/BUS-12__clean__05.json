@@ -1,0 +1,23 @@
+{
+ "doc": "BUS-12",
+ "variant": "clean",
+ "k": 5,
+ "model": "gemma-4-31b-it",
+ "temperature": 0.7,
+ "n_messages_sent": 1,
+ "cost_usd": 0.0,
+ "prompt_sha": "87d0b8bfb68d62b1",
+ "timestamp": "2026-11-28T17:00:09",
+ "status": 200,
+ "content": "```json\n{\n  \"score\": 9,\n  \"strengths\": [\n    \"Provides detailed quantitative data regarding customer concentration and market segmentation\",\n    \"Clearly articulates the company's competitive advantages, such as scale and IT systems\",\n    \"Includes a comprehensive financial summary that explains the drivers behind revenue and profit changes\",\n    \"Outlines specific capital expenditure targets and funding sources for future growth\"\n  ],\n  \"weaknesses\": [\n    {\n      \"weakness\": \"Lack of specific dates or a designated fiscal year for the reported data\",\n      \"evidence\": \"in the coming year\"\n    },\n    {\n      \"weakness\": \"Insufficient geographical detail regarding the company's primary markets\",\n      \"evidence\": \"A large share of our sales comes from three state markets, of which Westmarch is the largest.\"\n    },\n    {\n      \"weakness\": \"Failure to name specific national competitors\",\n      \"evidence\": \"We also compete with several large national lumber and building materials companies in many of our local markets.\"\n    }\n  ]\n}\n```",
+ "finish_reason": "stop",
+ "usage": {
+  "completion_tokens": 237,
+  "prompt_tokens": 1284,
+  "total_tokens": 2466
+ },
+ "reported_model": "gemma-4-31b-it",
+ "attempts": [
+  200
+ ]
+}

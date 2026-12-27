@@ -1,0 +1,9 @@
+Score: 17/20
+Company and products: 4/4
+Target market and customers: 4/4
+Competition: 3/4
+Strategy and growth plans: 3/4
+Financial summary: 3/4
+
+Problems:
+1. "Operating expenses fell 8% to $21.3 million from $19.7 million, mainly because of spending on the PrepMate launch." - The text states that expenses "fell 8% to $21.3 million from $19.7 million," which is mathematically contradictory, as going from 19.7 to 21.3 would be an *increase*, not a fall.

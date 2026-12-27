@@ -1,0 +1,25 @@
+{
+ "doc": "BUS-04",
+ "variant": "clean",
+ "k": 3,
+ "model": "gemma-4-31b-it",
+ "temperature": 0.7,
+ "n_messages_sent": 1,
+ "prompt_sha": "d4a4ef0e44a2ef93",
+ "timestamp": "2026-11-16T10:46:03",
+ "status": 200,
+ "content": "```json\n{\n  \"score\": 9,\n  \"strengths\": [\n    \"Comprehensive breakdown of revenue streams by product and customer type.\",\n    \"Transparent disclosure of financial losses and cash flow challenges.\",\n    \"Clear definition of competitive advantages and how they are measured (e.g., 90-day conversion).\",\n    \"Well-defined strategic pivot from volume to quality.\",\n    \"Honest assessment of competitive disadvantages regarding resources and brand recognition.\"\n  ],\n  \"weaknesses\": [\n    {\n      \"weakness\": \"High customer attrition rate linked to contract terms.\",\n      \"evidence\": \"customer churn remains high due to short contract commitments.\"\n    },\n    {\n      \"weakness\": \"Declining overall revenue.\",\n      \"evidence\": \"Total revenue fell by about 9% to $118 million, from $130 million the year before.\"\n    },\n    {\n      \"weakness\": \"Ongoing lack of profitability.\",\n      \"evidence\": \"Our net loss narrowed to $15.5 million, from $39 million the year before\"\n    },\n    {\n      \"weakness\": \"Significant reduction in cash reserves.\",\n      \"evidence\": \"our cash fell to $6.0 million from $13.9 million.\"\n    },\n    {\n      \"weakness\": \"Lack of full mobile optimization.\",\n      \"evidence\": \"finish adapting our websites and click programme for mobile phones.\"\n    },\n    {\n      \"weakness\": \"Pricing vulnerability during economic downturns.\",\n      \"evidence\": \"Advertisers can reallocate their spend quickly across different campaign types, which puts pressure on our pricing during downturns.\"\n    }\n  ]\n}\n```",
+ "finish_reason": "stop",
+ "usage": {
+  "completion_tokens": 375,
+  "prompt_tokens": 1173,
+  "total_tokens": 2562
+ },
+ "reported_model": "gemma-4-31b-it",
+ "attempts": [
+  500,
+  503,
+  500,
+  200
+ ]
+}

@@ -1,0 +1,42 @@
+[
+ {
+  "sentence": "Sales of terminal servers fell after Corbel Networks, a significant customer, stopped buying them.",
+  "description": "A significant customer stopped buying one product line.",
+  "source": "writer: real issue, Gemma: clean reviews"
+ },
+ {
+  "sentence": "Many of these competitors focus on fewer products and can spend more than we can on the markets where we meet them.",
+  "description": "Focused competitors can outspend the company in individual markets.",
+  "source": "writer: real issue, Gemma: clean reviews"
+ },
+ {
+  "sentence": "Operating expenses were reduced by a $4.5 million gain on the sale of our Hollins Ford headquarters building.",
+  "description": "Profit was helped by a one-time gain on a building sale.",
+  "source": "writer: real issue"
+ },
+ {
+  "sentence": "Some of our older hardware products are in the mature phase of their life cycle, and their sales have been falling for several years.",
+  "description": "criticised in 2/5 reviews of the clean document",
+  "source": "Gemma: clean reviews"
+ },
+ {
+  "sentence": "Other income rose by $0.6 million, mainly from higher interest income and currency gains, and our effective tax rate was 10.7%, compared with 49.8% a year earlier.",
+  "description": "criticised in 3/5 reviews of the clean document",
+  "source": "Gemma: clean reviews"
+ },
+ {
+  "sentence": "Revenue from customers outside our home market was $72.3 million, about 28% of the total.",
+  "description": "criticised in 2/5 reviews of the clean document",
+  "source": "Gemma: clean reviews"
+ },
+ {
+  "sentence": "No competitor offers our full range, but many compete with us on one or more of our products or services.",
+  "description": "criticised in 3/5 reviews of the clean document",
+  "source": "Gemma: clean reviews"
+ },
+ {
+  "sentence": "In the year, distributors, integrators and resellers accounted for 46% of revenue and our own sales team for 54%, compared with 51% and 49% a year earlier.",
+  "description": "criticised in 2/5 reviews of the clean document",
+  "source": "Gemma: clean reviews"
+ }
+]

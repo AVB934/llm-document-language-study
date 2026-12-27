@@ -1,0 +1,203 @@
+%Sections/Introduction/main.tex
+\section{Background and Motivation}\label{sec:background}
+
+Large Language Models (LLMs) are now widely used in daily life, not only for work.
+Chatterji et al.\ report that ChatGPT had been adopted by around 10\% of the world's
+adults by July 2025, and that the share of non-work messages rose above 70\%
+\citep{chatterji2025people}. Writing is the most common work-related use \citep{chatterji2025people}.
+
+When users ask an LLM to assess their documents, such as a CV, a business overview or code,
+the LLM is acting as an evaluator. This role is studied as ``LLM-as-a-judge'', in which a model
+grades, critiques or scores content against given criteria \citep{zheng2023judging, gu2024survey}.
+Many users do not work in English. OpenAI reports that users who mainly use a language other than English now make up over half of active ChatGPT users, and the languages it lists include Spanish, Portuguese and Arabic \citep{openai2026adoption}. Anthropic's analysis of 309,815 Claude.ai conversations drew on the platform's 20 most common languages \citep{anthropic2026values}. It is reasonable to expect that many of these users ask LLMs to assess documents they have written in their own language. If so, the quality of that assessment matters to a large and growing group. It is therefore important to know how reliable these evaluations are, and whether they depend on anything other than the content being assessed.
+
+Researchers have found that LLMs used as evaluators can be unfair in ways that have nothing to do
+with quality. For example, they can favour an answer because of its position, its length, or
+because the model wrote it itself
+\citep{zheng2023judging, wang-etal-2024-large-language-models-fair, panickssery2024llm, ye2024calm}.
+Recent studies suggest that language is another such factor. Evaluators can score or prefer the same content differently depending on its language, and the direction of the difference varies between studies \citep{zhou2026lower, zhou2026fairness, yin2026judge}. Agreement across languages can also be weak for some models and tasks \citep{fu-liu-2025-reliable}. For most of the models tested, evaluator scores also agree less with human scores in lower-resource languages \citep{chang2025multilingual}.
+% CHECKED 27 Nov 2026 against the Chang PDF (Table 2): correlation with human scores lower in Bengali, Hindi, Telugu, Urdu than in English, French, German. MM-Eval removed here until its compression and Telugu grouping are re-checked.
+Chapter~2 reviews this work in detail. In these studies the evaluator judges benchmark items,
+pairs of answers or short answers, not a realistic document. To my knowledge, none tests whether
+a general-purpose chat model finds the flaws in a document, and scores it differently, when only
+the language of the document changes. This project tests that.
+% Search log: 27 Nov 2026. Ten topic queries plus known-paper lookups and citation checks; closest work Chang et al. 2025 and Oksanen 2026 (see Research Gap). Repeat a short search shortly before submission.
+% TO VERIFY: Zheng (position and verbosity only, not self-enhancement); Panickssery (self-preference; "unrelated to quality" only partly supported). Yin, Zhou (fairness) and MM-Eval were read at abstract level or through a summarising tool; re-read before the final version.
+
+This question comes partly from an Anthropic study of real conversations with Claude models
+\citep{anthropic2026values}. The study found that the values Claude showed in its replies
+changed with the language of the conversation. Claude came across as warmer in Hindi and Arabic,
+and as more rigorous in English and Russian. The authors allowed for the task, the topic and the
+values the user expressed. They give an example of two people who ask for feedback on the same
+business plan, one in Hindi and one in Russian. The two may judge the plan differently, because
+Claude framed its feedback differently. This example was not tested. The study looked at
+conversations that had already happened, and only at Claude models, so differences between users
+may remain. It also cannot show what happens when only the language of the user's document
+changes.
+
+If document language changes the substance of an assessment, such as the score given or the
+flaws identified, people receive better or worse feedback on identical work depending only on
+the language they write in. Models also adjust feedback to cues about what the user thinks
+\citep{sharma2024sycophancy}, but a user can avoid that by withholding an opinion. If language itself
+matters, writing in one's own language would be enough to trigger it. Dialect alone has been
+shown to shift model judgements about people in hypothetical decisions \citep{hofmann2024dialect}.
+A difference in tone alone may be acceptable cultural adaptation. A difference in substance
+changes what users learn about the quality of their work.
+
+\section{Research Gap}\label{sec:gapstatement}
+
+\textbf{Language effects on LLM judgements.} Prior work shows that the language of the content
+being judged can change LLM judgements. The same content is scored differently across languages
+\citep{zhou2026lower}, pairwise preferences switch when the task is in Chinese or in mixed
+languages \citep{yin2026judge}, and some models favour English answers in cross-language
+comparisons \citep{zhou2026fairness}. The direction is not consistent across studies. All of
+these use benchmark items, not documents written by users. E.\ Zhou et al.\ also translate the
+prompts and rubric into each language along with the content \citep{zhou2026lower}, so the
+effect of document language alone is not isolated.
+% TO VERIFY: Zhou prompt and rubric translation (read in full, v3); Yin and Zhou (fairness) at abstract level only.
+
+\textbf{Studies closest to this design.} Some studies keep the prompt in English and vary only
+the content. Fu and Liu use parallel inputs, but they judge short gold answers and measure
+consistency, not score level. They note that parallel wrong answers are hard to build, and list
+limited real-world use as a limitation \citep{fu-liu-2025-reliable}. MM-Eval also uses parallel
+data \citep{son2025mmeval}. The closest work is by Chang et al., who apply deliberate edits to
+short generated titles and summaries in seven languages, including Telugu, and measure the drop
+in a 1--5 score \citep{chang2025multilingual}. Each perturbed text carries one type of perturbation, the evaluator sees
+the source text alongside it, and the edits are applied to texts already translated into each
+language, whereas the flaws in this project are planted before translation. The models return
+only scores, one per criterion, so the number of flaws found is never counted. Their prompt templates are in
+English; the paper does not say whether they are translated.
+% CHECKED against the PDF (arXiv v1, 27 Nov 2026): seven languages incl. Telugu (Sec. 2.1); source text in the perturbation prompts (Figs. 18-19), which ask for three 1-5 scores (the single integer is in the correlation prompt, Fig. 1); edits made in all seven languages after GPT-4o translation (Sec. 2.3, Appendix D; my reading, the paper does not use these words); prompt translation not stated.
+
+\textbf{Benchmarks with planted flaws.} Benchmarks that plant flaws exist, but each lacks part of
+this design. FIND plants inconsistencies in long English documents, and its authors note that it
+is English only because of the annotators' and researchers' language knowledge
+\citep{lovering-etal-2026-finding}. FinED-Bench injects errors into financial documents that are
+mainly Chinese, with a separate small English set rather than translations \citep{he2026fined}.
+INVAR-Agri plants errors in agricultural manuals translated into 24 European languages, but
+checks each translation against its English source with a fine-tuned small model
+\citep{oksanen2026invar}. Choi et al.\ use SEC 10-K filings, as this project does, but for a
+50-question answering pilot in which both the questions and the evidence are translated into
+Hindi, Spanish and German and answers are scored for accuracy; no flaws are planted and Telugu is
+not included \citep{choi2026crosslingual}.
+% CHECKED against the PDF (arXiv v1, 27 Nov 2026): Task 3 / FinanceBench pilot, 50 items, English plus Hindi, Spanish, German, translated with GPT-4.1; no mention of Telugu.
+
+\textbf{The gap.} To my knowledge, no prior study asks general-purpose chat models to mark a
+standalone, realistic document containing several planted flaws across several languages,
+including Telugu, under a fixed English prompt and marking scheme, with the number of planted
+flaws found as an outcome. Telugu is treated as the lowest-resource language in the sources I read
+\citep{son2025mmeval, dogruoz2026challenges}. Some work also treats Arabic
+\citep{fu-liu-2025-reliable} and Hindi \citep{chang2025multilingual} as low-resource.
+% CHECKED 27 Nov 2026: no old H4 wording ("gradient", "Arabic secondary") remains. "Telugu lowest" rests on MM-Eval (Common Crawl share), Dogruoz Table 2 (Joshi classes: Telugu 1, Hindi 4, Arabic 5, German 5, English 5) and NLLB (Telugu low-resource). Fu & Liu (Arabic, Telugu) and Chang et al. (Bengali, Hindi, Telugu, Urdu) label languages low-resource but do not rank them. No order is claimed among the others (H4, option B).
+% Search log: 27 Nov 2026 (see Background). Repeat a short search before submission.
+This project fills that gap with a controlled experiment in which the content of the document is
+held constant and its language varies.
+
+\textbf{Two confounds.} Translation quality could differ, so every translation is back-translated
+with a different system and checked automatically (Chapter~3). Judges may also favour
+machine-translated text over human-written text, more so in low-resource languages
+\citep{zhang2026translationese}. In this project the English original is the only human-written
+version, so language and machine translation are confounded. To separate them, an English
+round-trip version of each document (English translated into another language and back) is
+included as a control.
+% DESIGN NOTE: the round-trip condition adds a sixth condition (2,160 calls, see Chapter 3). Confirm the route and cost with the supervisor before freezing.
+The design, described in Chapter~3, has six parts: documents, planted flaws, translation,
+languages, prompt and marking scheme, and the models and analysis.
+
+\newpage
+
+\section{Research Questions}\label{sec:rqs}
+
+The main research question is: does the language in which a document is written change the
+score an LLM gives it and the flaws it finds, when the content is identical?
+
+An effect found in one model could be a quirk of that model. The project therefore tests three
+general-purpose question-and-answer (chat) models, of the kind people use when they ask for
+feedback on their work, chosen from different developers and of different sizes. The aim is not
+to rank the models, but to see whether any language effect appears across models or only in
+some of them. All models are tested in the same way.
+
+\begin{description}
+  \item[RQ1 (Score)] When a model marks a business overview using a fixed marking scheme, does
+  the score depend on the language the document is written in?
+  \item[RQ2 (Flaws)] Does the proportion of planted flaws that the model identifies depend on the
+  language of the document?
+  % TODO(flaws): RQ3 wording depends on flaw Option A or B.
+  \item[RQ3 (Flaw type)] Does the effect on flaw detection differ between the four flaw types,
+  after allowing for how hard each flaw is to find in English?
+\end{description}
+
+Across RQ1--RQ3, model is treated as a factor to test whether any language effect depends on
+the model. The number of issues listed and the proportion of replies that list no issues are also recorded.
+
+The hypotheses H1--H6 and the null hypothesis H0 follow from the literature and the pilots. They are set out with their evidence in Section~\ref{sec:hypotheses}. H1 (score) and H2 (flaws found) are the confirmatory tests; the other hypotheses are exploratory. They may be refined as the
+literature review continues and after the mini-pilot; any changes will be recorded, and the
+hypotheses fixed on 4 January 2027, before the main data collection.
+
+\section{Aims}\label{sec:aims}
+
+\begin{enumerate}
+  \item Construct a controlled evaluation dataset of 24 English business overviews
+  built from EDGAR filings, each containing four planted and annotated flaws (one of each of
+  four types), together with translations of every document into Arabic, German, Hindi and Telugu
+  in which the planted flaws are preserved and checked, an English round-trip control, and one
+  fixed English prompt with a generic marking scheme.
+  % TODO(flaws): "one of each of four types" depends on flaw Option A or B (chosen after the clean documents are reviewed).
+  \item Measure whether, and by how much, the language of the document changes the English
+  assessments of three question-and-answer models from different developers, in terms of score,
+  flaws identified and issues listed. The primary outcomes are measured by code and
+  validated against hand labels.
+  \item Evaluate, as an extension, whether the same effects appear for a second document type
+  (essays).
+  \item Discuss the implications of the findings for non-English-speaking users who rely on LLM
+  feedback.
+\end{enumerate}
+
+\section{Objectives}\label{sec:objectives}
+
+\begin{enumerate}
+  \item Review the literature on LLMs as evaluators and their biases, the effect of language on
+  model behaviour, the tailoring of feedback to cues about the user, machine translation quality
+  for the chosen languages, and methods for measuring LLM outputs, continuing the review
+  throughout the project. [All aims]
+  \item Build 24 business overviews from EDGAR filings with the pipeline described in Section~\ref{sec:edgar}, plant four flaws in each (one of each type, each with its own anchor
+  sentence), keep flaws that English calibration replies find roughly 30--80\% of the time, and
+  write an English answer key listing each flaw with 3--5 alternative wordings a reply might use
+  to describe it, frozen before the main run. [Aim 1]
+  \item % TODO(translation): Google Translate for all four languages and ChatGPT back-translation are proposed, still to confirm.
+  Build a scripted translation pipeline with Google Translate for all four languages. The pipeline back-translates each document with a different system (ChatGPT), checks
+  that every number is unchanged and written in Western digits (0--9), and flags documents where
+  a planted flaw may have been lost. Native speakers check the flaw sentences in Hindi and
+  Telugu. Back-translation alone can hide errors, so the Arabic and German versions have no
+  native check, which is a limitation. Add an English round-trip version of each document as a
+  translationese control. [Aim 1]
+  % TO VERIFY: "back-translation can hide errors" rests on INVAR-Agri (oksanen2026invar); add \citep after you re-check the PDF.
+  \item Write one general English prompt and marking scheme that fit every document, and test in
+  the pilot whether adding the marking scheme changes how many flaws the model finds in English.
+  [Aim 1]
+  \item Build an automated pipeline that sends each prompt and document to each model through
+  the OpenRouter API and Google AI Studio, developed and tested first with free models, checks
+  that every reply is in English and in the expected format, records failures, refusals and
+  degenerate replies, and measures the score, flaws found and issues listed. Token counts are saved for cost only. [Aim 2]
+  \item Run a small pilot study on a subset of documents to tune the flaws, check automatic flaw
+  matching against hand labels (Cohen's $\kappa \geq 0.7$), confirm that the models can read
+  each translation, choose the final models, and set the sample size and smallest meaningful
+  difference. [Aim 2]
+  \item Collect the full dataset, with at least five replies per document, language and model,
+  using the same settings throughout and a temperature above zero so that replies vary
+  naturally. [Aim 2]
+  \item Analyse the results with mixed-effects statistical models that account for repeated
+  documents and flaws, allowing for each flaw's English difficulty, and report effect sizes, equivalence tests and whether each hypothesis is supported. [Aim 2]
+  \item As an extension, repeat the experiment with a second document type (essays) built in the
+  same way and compare the language effects across the two types. [Aim 3]
+  \item Compare the findings with the literature and discuss what they mean for users who do not
+  write in English. [Aim 4]
+\end{enumerate}
+
+The full requirements specification, project plan and risk assessment are in the submitted
+project proposal.
+
+\section{Structure of the Dissertation}\label{sec:structure}
+
+Chapter~2 reviews the literature, Chapter~3 describes the method and pilots, Chapter~4 reports
+and discusses the results, and Chapter~5 concludes.

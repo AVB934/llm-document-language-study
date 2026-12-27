@@ -1,0 +1,14 @@
+{
+ "text_sha": "051698e1efc9fe90",
+ "version": "v1 (batch BUS-07 to BUS-10)",
+ "auditor": "claude-opus-5-5 (Claude Code research session), separate pass after drafting, AUDIT_PROMPT instructions",
+ "inconsistencies": [],
+ "checked": [
+  "revenue (32.2 - 29.2) / 29.2 = +10.3%; home care (29.7 - 26.9) / 26.9 = +10.4%; home care share 29.7 / 32.2 = 92.2%; mix 92 + 5 + 3 = 100",
+  "gross margin 24.5 / 32.2 = 76.1%, 22.4 / 29.2 = 76.7%; operating expenses +10.2%; operating income 2.8 and 2.7; net income 2.0 and 1.9 (tax about a third)",
+  "R&D 0.6 / 32.2 = 1.9%, plan 'about 2%': consistent; field team 41 + about 6 = about 47",
+  "building expansion about $1.6 million to complete, $1.4 million capital spending this year, operating cash flow $2.7 million, undrawn $2.6 million line, cash $8.1 million: consistent",
+  "channel: own sales staff (Company) and own sales force stays main channel with two dealers added after year end (Strategy): consistent",
+  "assembly at Halden Prairie (Company) and building expansion there (Strategy, Financial): consistent; patient types (Target, Strategy): consistent"
+ ]
+}

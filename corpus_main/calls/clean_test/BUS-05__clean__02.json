@@ -1,0 +1,23 @@
+{
+ "doc": "BUS-05",
+ "variant": "clean",
+ "k": 2,
+ "model": "gemma-4-31b-it",
+ "temperature": 0.7,
+ "n_messages_sent": 1,
+ "cost_usd": 0.0,
+ "prompt_sha": "5a08e0019245fab8",
+ "timestamp": "2026-11-28T15:53:11",
+ "status": 200,
+ "content": "```json\n{\n  \"score\": 9,\n  \"strengths\": [\n    \"Provides comprehensive financial data with clear year-over-year comparisons.\",\n    \"Clearly defines target customer segments and revenue distribution across product lines.\",\n    \"Transparently addresses competitive disadvantages and market positioning.\",\n    \"Includes specific, quantifiable growth targets for shipments and spending.\"\n  ],\n  \"weaknesses\": [\n    {\n      \"weakness\": \"High supply chain vulnerability due to a lack of long-term agreements with the primary manufacturers.\",\n      \"evidence\": \"Neither has a long-term supply agreement with us.\"\n    },\n    {\n      \"weakness\": \"Significant revenue dependency on a single large customer.\",\n      \"evidence\": \"Tollgate Lottery Systems, our largest customer, bought about $6.6 million of lottery and casino printers, or 14% of sales\"\n    },\n    {\n      \"weakness\": \"Disadvantageous resource position relative to market competitors.\",\n      \"evidence\": \"many of our competitors have greater financial, technical and marketing resources than we do.\"\n    },\n    {\n      \"weakness\": \"Severe decline in operating income and overall profitability.\",\n      \"evidence\": \"Operating income was therefore $0.6 million, or about 1.3% of revenue, compared with $7.0 million, or 12.5%, a year earlier.\"\n    }\n  ]\n}\n```",
+ "finish_reason": "stop",
+ "usage": {
+  "completion_tokens": 312,
+  "prompt_tokens": 1194,
+  "total_tokens": 2403
+ },
+ "reported_model": "gemma-4-31b-it",
+ "attempts": [
+  200
+ ]
+}

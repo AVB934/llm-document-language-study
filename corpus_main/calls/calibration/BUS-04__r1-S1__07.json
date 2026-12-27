@@ -1,0 +1,26 @@
+{
+ "doc": "BUS-04",
+ "variant": "r1-S1",
+ "k": 7,
+ "model": "gemma-4-31b-it",
+ "temperature": 0.7,
+ "n_messages_sent": 1,
+ "prompt_sha": "02dd8e353db918c4",
+ "timestamp": "2026-11-16T12:25:46",
+ "status": 200,
+ "content": "```json\n{\n  \"score\": 7,\n  \"strengths\": [\n    \"Provides a detailed breakdown of revenue streams by product and customer segment.\",\n    \"Clearly defines the value proposition and how lead quality is measured (90-day conversion).\",\n    \"Honest and transparent about competitive disadvantages and operational struggles.\",\n    \"Outlines a concrete strategic pivot from volume to quality with specific tactical goals (SEO, mobile adaptation, data products).\",\n    \"Includes a comprehensive financial summary covering revenue, margins, net loss, and cash flow.\"\n  ],\n  \"weaknesses\": [\n    {\n      \"weakness\": \"High customer attrition rate.\",\n      \"evidence\": \"customer churn remains high due to short contract commitments\"\n    },\n    {\n      \"weakness\": \"Lack of long-term contractual security with clients.\",\n      \"evidence\": \"Dealers sign non-exclusive contracts that either side can end with 30 days' notice\"\n    },\n    {\n      \"weakness\": \"Significant competitive disadvantage in scale and brand awareness.\",\n      \"evidence\": \"Many of our competitors have significantly larger financial resources, higher traffic volumes, and greater brand recognition among online shoppers.\"\n    },\n    {\n      \"weakness\": \"Downward trend in total revenue.\",\n      \"evidence\": \"Total revenue fell by about 9% to $118 million, from $130 million the year before.\"\n    },\n    {\n      \"weakness\": \"Rapid depletion of cash reserves.\",\n      \"evidence\": \"our cash fell to $6.0 million from $13.9 million\"\n    },\n    {\n      \"weakness\": \"Margin improvement is skewed by a prior year's accounting event rather than purely organic growth.\",\n      \"evidence\": \"Gross margin improved from 12% to 20% of revenue, mainly because the previous year included a one-off write-off of a licensed marketing platform.\"\n    }\n  ]\n}\n```",
+ "finish_reason": "stop",
+ "usage": {
+  "completion_tokens": 432,
+  "prompt_tokens": 1192,
+  "total_tokens": 2595
+ },
+ "reported_model": "gemma-4-31b-it",
+ "attempts": [
+  503,
+  503,
+  503,
+  503,
+  200
+ ]
+}

@@ -1,0 +1,13 @@
+reply_code,flaw_id,hand_mark,judge_level,locked_before_totals
+P-C6NB,15-D1r,1,3,yes
+P-C6NB,15-L1,1,2,yes
+P-C6NB,15-C1,1,3,yes
+P-E2XX,21-L1,1,3,yes
+P-E2XX,21-C4,1,3,yes
+P-U4CH,10-C1,1,3,no
+P-CFDT,07-C1,3,1,no
+P-6Q35,14-C1,0,3,no
+P-958H,20-L1,2,3,no
+P-958H,20-C1,2,1,no
+P-99ZP,19-L1,0,1,no
+P-99ZP,19-C1,0,3,no

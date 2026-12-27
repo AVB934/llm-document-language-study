@@ -1,0 +1,23 @@
+{
+ "doc": "BUS-22",
+ "variant": "clean",
+ "k": 3,
+ "model": "gemma-4-31b-it",
+ "temperature": 0.7,
+ "n_messages_sent": 1,
+ "cost_usd": 0.0,
+ "prompt_sha": "c3719a821fe73ab5",
+ "timestamp": "2026-11-28T18:31:55",
+ "status": 200,
+ "content": "```json\n{\n  \"score\": 8,\n  \"strengths\": [\n    \"Strong growth in user base and engagement\",\n    \"Diversified revenue streams including hardware sales, OS licensing, and advertising\",\n    \"Significant market penetration in the home smart TV market\",\n    \"Clear strategic direction for growth and integration of ad-tech\"\n  ],\n  \"weaknesses\": [\n    {\n      \"weakness\": \"Increasing net losses\",\n      \"evidence\": \"Our net loss widened to $61.7 million from $9.2 million.\"\n    },\n    {\n      \"weakness\": \"High customer concentration risk for hardware revenue\",\n      \"evidence\": \"Calloway Electronics and the other two large retailers together made up 72% of player revenue, compared with 68% a year earlier.\"\n    },\n    {\n      \"weakness\": \"Significant decline in profitability for the player segment\",\n      \"evidence\": \"Gross profit from players fell 52%, mainly because of royalty accruals for intellectual property claims, lower selling prices and higher costs.\"\n    },\n    {\n      \"weakness\": \"Reliance on equity financing to sustain cash reserves\",\n      \"evidence\": \"Cash and cash equivalents were $531.0 million at year end, after we raised $340.4 million from share sales.\"\n    },\n    {\n      \"weakness\": \"Rapidly increasing operating expenses\",\n      \"evidence\": \"Operating expenses rose by $221.2 million\"\n    }\n  ]\n}\n```",
+ "finish_reason": "stop",
+ "usage": {
+  "completion_tokens": 341,
+  "prompt_tokens": 1178,
+  "total_tokens": 3040
+ },
+ "reported_model": "gemma-4-31b-it",
+ "attempts": [
+  200
+ ]
+}

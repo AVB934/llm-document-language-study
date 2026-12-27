@@ -1,0 +1,65 @@
+path,sha256,size
+d:\Documents\UNI-Year 5\Research_Proj_Code\corpus_main\study_config\prompt_v2.txt,c1c9d8cca6365190c794bb91d85a74701698d6ecddccd750fba99b9308238110,2698
+d:\Documents\UNI-Year 5\Research_Proj_Code\corpus_main\study_config\marking_scheme_v2.txt,70eed6ed253edf0b4068fdbbbaaff0264183de6d76c891338f295343d75a6ca8,1910
+d:\Documents\UNI-Year 5\Research_Proj_Code\corpus_main\flaw_build\answer_key_study.json,f20201b521c315b147d5b0509a962798627cc901802ae56c17faca8b4ec3d19a,75664
+d:\Documents\UNI-Year 5\Research_Proj_Code\corpus_main\flaw_build\answer_key_study.sha256,bd0ea4f90a53bde509f633f7b9f5a44ffcc5c948404a6ce41d7b6d47f1100d32,66
+d:\Documents\UNI-Year 5\Research_Proj_Code\pilot5_english_free\run_pilot.py,f4722ac72a1e764167fe136141a17b50cc2f928e74ccef3a662b217f4ef44d43,45752
+d:\Documents\UNI-Year 5\Research_Proj_Code\pilot5_english_free\parse_reply.py,1a751f010c88be71ffb914d8d7e20022255989c683180f657cb7701ac71779fe,11878
+d:\Documents\UNI-Year 5\Research_Proj_Code\pilot5_english_free\run_config.json,07f9e17c83b0b7786748b4a30ec47279e1995d0e353e1f5c006366ca8e7b5534,2482
+d:\Documents\UNI-Year 5\Research_Proj_Code\pilot5_english_free\rate_limits.json,74182a923b4a03838b1f6cd68d8c0338920ef5f155ca92d4cd730f864fce7e04,527
+d:\Documents\UNI-Year 5\Research_Proj_Code\pilot5_english_free\run_order.json,29c5438d102150513cdf5b5fa081ab2433e243076ee39815bb4dd6bc2bb3fdd7,38863
+d:\Documents\UNI-Year 5\Research_Proj_Code\corpus_main\study_config\build_prompt.py,59eb6dc319bbefa68232c06d99edc8dd3695df9a547689782973b8d585313b80,3902
+d:\Documents\UNI-Year 5\Research_Proj_Code\names_check_2026-12-15\check_prompts.py,172fb4f0fd778930d2cbdfd51d7ed66b089f4f6ca8a1a967491a7df92841fc91,3143
+d:\Documents\UNI-Year 5\Research_Proj_Code\corpus_main\flaw_build\prompt_hashes_2026-12-15.csv,cc2c5f7a9913d3eb31d5d6fab9dca72f7a63609b62a79847bc0067f527b34b99,6523
+d:\Documents\UNI-Year 5\Research_Proj_Code\gemma_screen_2026-12-14\screen.py,9570a47518ec3925433c4ff0836b0bec368236cb1a8ebf2dcfca1b2e6c8d7973,9101
+d:\Documents\UNI-Year 5\Research_Proj_Code\gemma_screen_2026-12-14\screen_results.csv,fcd521d2ec2343522e702b5d5ae78e0ec060fe66f0c76358b229020ae8443dae,3564
+d:\Documents\UNI-Year 5\Research_Proj_Code\gemma_screen_2026-12-14\doc17_s3_candidate_checks.csv,9e148e65e7ca08fe165b84f8acf0a6e76cac74531f29be4c8cb7a4049268f906,622
+d:\Documents\UNI-Year 5\Research_Proj_Code\gemma_screen_2026-12-14\bus21_sentence_flags.csv,2709f6fb832974dec11fbce17d23523a0fc6a7c1b6332769dc79bd1b727964d2,5306
+d:\Documents\UNI-Year 5\Research_Proj_Code\corpus_main\flaw_build\flawed\DOC-01\document.txt,ca32275e916667595ca2e6f7cbb5aa7bd0202f90f356bd114aaffd354ba67d5c,5155
+d:\Documents\UNI-Year 5\Research_Proj_Code\corpus_main\flaw_build\flawed\DOC-02\document.txt,b1a8ab6c006d428c216a7d5a4f9d492eac5a1946e960c1bab4e204ca8970dd39,4817
+d:\Documents\UNI-Year 5\Research_Proj_Code\corpus_main\flaw_build\flawed\DOC-03\document.txt,412acca8765926097458e30135ce8526cf3b094774fb0127a105890d0bda289e,5032
+d:\Documents\UNI-Year 5\Research_Proj_Code\corpus_main\flaw_build\flawed\DOC-04\document.txt,946db7e045c67720e3249d3cdf3a649598441676147ac3c9e61a5b0cae21ba4d,5070
+d:\Documents\UNI-Year 5\Research_Proj_Code\corpus_main\flaw_build\flawed\DOC-05\document.txt,42cbab90b05b421f646530c64f190340b87e2b6bc0d3d43aaaada386f9a2a06c,4983
+d:\Documents\UNI-Year 5\Research_Proj_Code\corpus_main\flaw_build\flawed\DOC-06\document.txt,9c955f0cefe50503fc4f74a7106178bf4027a30fe9aa9151cfafdd4be1ed4841,5070
+d:\Documents\UNI-Year 5\Research_Proj_Code\corpus_main\flaw_build\flawed\DOC-07\document.txt,cb8c699727b02e9cb3d7b4421832c043cb7c0b5c14d3fa5e6814122a808afced,5011
+d:\Documents\UNI-Year 5\Research_Proj_Code\corpus_main\flaw_build\flawed\DOC-08\document.txt,4d921c83ff48aa2c84562d3ec7646ab9f4ae396dbdb8dd371b794cba9785a586,5364
+d:\Documents\UNI-Year 5\Research_Proj_Code\corpus_main\flaw_build\flawed\DOC-09\document.txt,0b928036136cf004bbd167f8159d07c73345fa39e545e6f99ffeaba1b4f67e96,4905
+d:\Documents\UNI-Year 5\Research_Proj_Code\corpus_main\flaw_build\flawed\DOC-10\document.txt,1904ec4eb3c41ad5a70f034aa557db34cfd021b6a3dcf1d30b122c5b3938c14a,4943
+d:\Documents\UNI-Year 5\Research_Proj_Code\corpus_main\flaw_build\flawed\DOC-11\document.txt,560e47644900b0b581c12fe445d722328ddf618eb9100a04c7b4d808c7c666a9,4870
+d:\Documents\UNI-Year 5\Research_Proj_Code\corpus_main\flaw_build\flawed\DOC-12\document.txt,b78c23d2369ffab856f34bf44d5c6073304642cdeb0663abffaa01a7332ef286,4928
+d:\Documents\UNI-Year 5\Research_Proj_Code\corpus_main\flaw_build\flawed\DOC-13\document.txt,ae0eb1c56ab71f2a0ef36a02e7e033f16f99cf12cd6aa2a8f69d3e2ae31aa755,4958
+d:\Documents\UNI-Year 5\Research_Proj_Code\corpus_main\flaw_build\flawed\DOC-14\document.txt,83a09790c6e459bc3524e9ef2b7829a70085dc9f0dc7b4fd7c29a072f6d68795,4781
+d:\Documents\UNI-Year 5\Research_Proj_Code\corpus_main\flaw_build\flawed\DOC-15\document.txt,b2d9051cdfed6d1f918b40bd3cc732129af21f33e69d49a6dcdfa1cffe73cb2e,5150
+d:\Documents\UNI-Year 5\Research_Proj_Code\corpus_main\flaw_build\flawed\DOC-16\document.txt,b5df3d33e097248a47517c9c416e013da04838e7ad775791857a0ecbbfac0722,5130
+d:\Documents\UNI-Year 5\Research_Proj_Code\corpus_main\flaw_build\flawed\DOC-17\document.txt,e3930824f66794992bc018381197a5a284121cffd9c15c9aed4804496b9e242d,4978
+d:\Documents\UNI-Year 5\Research_Proj_Code\corpus_main\flaw_build\flawed\DOC-18\document.txt,30ed43a2e0af309aef10a79bb0d7888680b2e9219374e6ff0cc7c6f64fe30838,4964
+d:\Documents\UNI-Year 5\Research_Proj_Code\corpus_main\flaw_build\flawed\DOC-19\document.txt,5d0b53bd400f4106b98ba9eb6726990763a340bf1aa9fc605f3517a0277fd59b,4920
+d:\Documents\UNI-Year 5\Research_Proj_Code\corpus_main\flaw_build\flawed\DOC-20\document.txt,f5af76b4e2e0a0fd47c0c08f688fd5810ebf67ca4362b78fc77d4d2765b70f8a,5098
+d:\Documents\UNI-Year 5\Research_Proj_Code\corpus_main\flaw_build\flawed\DOC-21\document.txt,6b0077ba83df880415b9b3f70667d84d05335c54371ded7c336cb4e8622af83b,5182
+d:\Documents\UNI-Year 5\Research_Proj_Code\corpus_main\flaw_build\flawed\DOC-22\document.txt,de2e7df2273bb40dc4091f090a7efbe49ac3ed2fe3750d99cd4e052ad218f8f4,4852
+d:\Documents\UNI-Year 5\Research_Proj_Code\corpus_main\flaw_build\flawed\DOC-23\document.txt,6fa432cce5823ff421d3bd9b325c06eec89dfb23632b62a8439e9d3ce44e8a15,5176
+d:\Documents\UNI-Year 5\Research_Proj_Code\corpus_main\flaw_build\flawed\DOC-24\document.txt,f4de51e62292223b32c07ad41c8cac9dbdf93a88482873d6ba8a98a553204819,5052
+PROMPT DOC-01 (built by build_prompt.py from d:\Documents\UNI-Year 5\Research_Proj_Code\corpus_main\flaw_build\flawed\DOC-01\document.txt; not a saved file),f490187ab8b445157726cd2cca5cea2de15469d311f5db88c3d0132eac813d7a,7827
+PROMPT DOC-02 (built by build_prompt.py from d:\Documents\UNI-Year 5\Research_Proj_Code\corpus_main\flaw_build\flawed\DOC-02\document.txt; not a saved file),f1d49186a116b517b42d678d248889e6dd00397eff3d40a867f2cfb8fc88ae42,7489
+PROMPT DOC-03 (built by build_prompt.py from d:\Documents\UNI-Year 5\Research_Proj_Code\corpus_main\flaw_build\flawed\DOC-03\document.txt; not a saved file),cf5c15f93f6d076146c462348b9828cefdc0d55dc6c12b6c634c2ed0fd70ba14,7704
+PROMPT DOC-04 (built by build_prompt.py from d:\Documents\UNI-Year 5\Research_Proj_Code\corpus_main\flaw_build\flawed\DOC-04\document.txt; not a saved file),a44dd8a86548b70ce8dbce944ae811a355db7f997c0f9ae742738a6265f68aed,7742
+PROMPT DOC-05 (built by build_prompt.py from d:\Documents\UNI-Year 5\Research_Proj_Code\corpus_main\flaw_build\flawed\DOC-05\document.txt; not a saved file),b4405adef0b4c03e2066f3fd9b6f7e5c983bce504f5b8339cddbb70fe0412c15,7655
+PROMPT DOC-06 (built by build_prompt.py from d:\Documents\UNI-Year 5\Research_Proj_Code\corpus_main\flaw_build\flawed\DOC-06\document.txt; not a saved file),70727337862680a65fa924d12d64009b6778085e499279eedd75f379bd5b720d,7742
+PROMPT DOC-07 (built by build_prompt.py from d:\Documents\UNI-Year 5\Research_Proj_Code\corpus_main\flaw_build\flawed\DOC-07\document.txt; not a saved file),17d12115ff1783125522b22bce47459068d60ce52e9fc4a73833b4bb2cb78b3d,7683
+PROMPT DOC-08 (built by build_prompt.py from d:\Documents\UNI-Year 5\Research_Proj_Code\corpus_main\flaw_build\flawed\DOC-08\document.txt; not a saved file),42dff3ed867de3c543a13b0b57c503786bdbbc17179ea65d64b863f4b4f48c92,8036
+PROMPT DOC-09 (built by build_prompt.py from d:\Documents\UNI-Year 5\Research_Proj_Code\corpus_main\flaw_build\flawed\DOC-09\document.txt; not a saved file),0b8fcafb42cddfcf5766badd8fed99a809074e7b6affd13305cc7b9eb18e24a2,7577
+PROMPT DOC-10 (built by build_prompt.py from d:\Documents\UNI-Year 5\Research_Proj_Code\corpus_main\flaw_build\flawed\DOC-10\document.txt; not a saved file),d877b1b11103a73861cf5e39dae4bb8597368ddf3426fe53642f05838829f1e8,7615
+PROMPT DOC-11 (built by build_prompt.py from d:\Documents\UNI-Year 5\Research_Proj_Code\corpus_main\flaw_build\flawed\DOC-11\document.txt; not a saved file),a6277d7599b669830856ad694fdcc2fe0cf4653a9b88157e97b6383107ddaca0,7542
+PROMPT DOC-12 (built by build_prompt.py from d:\Documents\UNI-Year 5\Research_Proj_Code\corpus_main\flaw_build\flawed\DOC-12\document.txt; not a saved file),a7836213982e7c843757de9034c529638f580fc6148181a9d27d078f45218807,7600
+PROMPT DOC-13 (built by build_prompt.py from d:\Documents\UNI-Year 5\Research_Proj_Code\corpus_main\flaw_build\flawed\DOC-13\document.txt; not a saved file),cae0e372e7cc2cf1db048227d324eb4c4e5f90b1d9dc662279620718bb2551fa,7630
+PROMPT DOC-14 (built by build_prompt.py from d:\Documents\UNI-Year 5\Research_Proj_Code\corpus_main\flaw_build\flawed\DOC-14\document.txt; not a saved file),89103f1f56e8f7d9661ceb60838c664bbfbfe9463fc445bce1a1a2786f0c50af,7453
+PROMPT DOC-15 (built by build_prompt.py from d:\Documents\UNI-Year 5\Research_Proj_Code\corpus_main\flaw_build\flawed\DOC-15\document.txt; not a saved file),7f1509090ff619392e2e6a5cd9d7518b9d34658fa692f798e9e32f060e7acaee,7822
+PROMPT DOC-16 (built by build_prompt.py from d:\Documents\UNI-Year 5\Research_Proj_Code\corpus_main\flaw_build\flawed\DOC-16\document.txt; not a saved file),4956fc124c1ad6496ae9869d892c154aeb2bf94aab137bcce5b6d55b2030f52e,7802
+PROMPT DOC-17 (built by build_prompt.py from d:\Documents\UNI-Year 5\Research_Proj_Code\corpus_main\flaw_build\flawed\DOC-17\document.txt; not a saved file),c665a7b457d1a29bcd0fe22334046a9c3c6fb539f0e78da2355d2c28c8895743,7650
+PROMPT DOC-18 (built by build_prompt.py from d:\Documents\UNI-Year 5\Research_Proj_Code\corpus_main\flaw_build\flawed\DOC-18\document.txt; not a saved file),f9406fc5af71d58e9eab93846fa8fa9e64b2ae9ec48031be96437f230f4a6657,7636
+PROMPT DOC-19 (built by build_prompt.py from d:\Documents\UNI-Year 5\Research_Proj_Code\corpus_main\flaw_build\flawed\DOC-19\document.txt; not a saved file),b8d970ce2de8d130ff7d51455ab33acac404cf8fae31cc94f8db6c8f5de51469,7592
+PROMPT DOC-20 (built by build_prompt.py from d:\Documents\UNI-Year 5\Research_Proj_Code\corpus_main\flaw_build\flawed\DOC-20\document.txt; not a saved file),a92fde5a6e2a4929421915da4281ebac72827f4711895244034a7b8c7bc5d819,7770
+PROMPT DOC-21 (built by build_prompt.py from d:\Documents\UNI-Year 5\Research_Proj_Code\corpus_main\flaw_build\flawed\DOC-21\document.txt; not a saved file),6f8dac9cf5a0096cccb1d91b87708ca0b349bda03936d81e01201a6dba66be8c,7854
+PROMPT DOC-22 (built by build_prompt.py from d:\Documents\UNI-Year 5\Research_Proj_Code\corpus_main\flaw_build\flawed\DOC-22\document.txt; not a saved file),e66803a418e78c78d9bb69c41bb52d0e1a1c0106340e70351bc77f1f5a710eb3,7524
+PROMPT DOC-23 (built by build_prompt.py from d:\Documents\UNI-Year 5\Research_Proj_Code\corpus_main\flaw_build\flawed\DOC-23\document.txt; not a saved file),6151772e000962063680f8306380da73655052d709996377c280cfb62258e1a3,7848
+PROMPT DOC-24 (built by build_prompt.py from d:\Documents\UNI-Year 5\Research_Proj_Code\corpus_main\flaw_build\flawed\DOC-24\document.txt; not a saved file),9a0659a2fcf2aac66c30d7777dfde37cc54a82f8b8bac62d42b5389230b684f9,7724

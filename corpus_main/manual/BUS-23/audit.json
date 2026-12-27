@@ -1,0 +1,13 @@
+{
+ "text_sha": "ee4d7cfe7f444d80",
+ "version": "v1 (batch BUS-23 to BUS-28)",
+ "auditor": "claude-opus-5-5 (Claude Code research session), separate pass after drafting, AUDIT_PROMPT instructions",
+ "inconsistencies": [],
+ "checked": [
+  "revenue +16% (57.9 vs 49.9); grid 35.3 + wind 22.6 = 57.9; shares 61/39 (70/30 prior, implying grid about flat and wind up about half, as in the filing); R&D -15%, 18% and 24% of revenue: consistent",
+  "settlement: paid 59.3 in two instalments vs gain 54.3 net of costs; net income 27.6 vs loss 13.4 excluding the gain: consistent with the filing's non-GAAP figures",
+  "customers: Corvanta 34% + another turbine maker 15% = 49% (relation listed)",
+  "fixed: the Dunmere subcontract only takes effect once an amendment is signed with the funding agency -> 'After the Dunmere project agreement takes effect, we will supply...'",
+  "plans: project revenue $9.3-11.3 million vs about 240 employees; R&D plan vs operating cash flow $44.0 million (settlement-driven); $5.2 million letter of credit vs $79.8 million cash: no conflict stated"
+ ]
+}

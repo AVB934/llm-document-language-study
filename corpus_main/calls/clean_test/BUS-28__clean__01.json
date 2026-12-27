@@ -1,0 +1,24 @@
+{
+ "doc": "BUS-28",
+ "variant": "clean",
+ "k": 1,
+ "model": "gemma-4-31b-it",
+ "temperature": 0.7,
+ "n_messages_sent": 1,
+ "cost_usd": 0.0,
+ "prompt_sha": "14917b44c0db5adb",
+ "timestamp": "2026-11-28T19:55:03",
+ "status": 200,
+ "content": "```json\n{\n  \"score\": 8,\n  \"strengths\": [\n    \"Provides a comprehensive overview covering operations, target markets, competition, strategy, and financials.\",\n    \"Includes specific quantitative data, such as revenue figures, cost percentages, and restaurant counts.\",\n    \"Clearly outlines a forward-looking growth strategy and a specific plan for debt reduction.\",\n    \"Transparently reports negative financial trends, including net losses and falling guest numbers.\"\n  ],\n  \"weaknesses\": [\n    {\n      \"weakness\": \"The expansion target for Vellini Pizza is ambiguous as to whether the numbers represent total restaurants or additional restaurants per year.\",\n      \"evidence\": \"We plan to offer Vellini Pizza in about 103 restaurants in the coming year and 155 in each of the following two years.\"\n    },\n    {\n      \"weakness\": \"The document mentions a repayment percentage for a term loan but fails to provide the original principal amount of that loan.\",\n      \"evidence\": \"we will repay the term loan at 7% of its original amount a year.\"\n    },\n    {\n      \"weakness\": \"Vague geographic information regarding the company's international presence.\",\n      \"evidence\": \"573 restaurants across Arvenia and one province of a neighbouring country.\"\n    }\n  ]\n}\n```",
+ "finish_reason": "stop",
+ "usage": {
+  "completion_tokens": 291,
+  "prompt_tokens": 1231,
+  "total_tokens": 2806
+ },
+ "reported_model": "gemma-4-31b-it",
+ "attempts": [
+  503,
+  200
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "doc": "BUS-01",
+ "variant": "r1-S2",
+ "k": 2,
+ "model": "gemma-4-31b-it",
+ "temperature": 0.7,
+ "n_messages_sent": 1,
+ "prompt_sha": "ec5fb88eb357e2fa",
+ "timestamp": "2026-11-16T11:20:04",
+ "status": 200,
+ "content": "```json\n{\n  \"score\": 7,\n  \"strengths\": [\n    \"Provides specific and detailed financial metrics, including revenue growth, margins, and debt levels\",\n    \"Clear breakdown of revenue streams and customer concentration\",\n    \"Transparently identifies the one-time nature of a significant portion of recent growth\",\n    \"Well-defined competitive positioning and identification of a specific market niche\"\n  ],\n  \"weaknesses\": [\n    {\n      \"weakness\": \"Direct contradiction regarding whether the company uses importers to source its coffee beans\",\n      \"evidence\": \"Unlike other ethical coffee companies, we buy all our green beans directly from farms, without importers. ... A long-standing importing partner buys much of our Central American and African coffee\"\n    },\n    {\n      \"weakness\": \"Fails to define the specific details of the company's social and environmental mission\",\n      \"evidence\": \"our social and environmental mission is central to how we present ourselves.\"\n    }\n  ]\n}\n```",
+ "finish_reason": "stop",
+ "usage": {
+  "completion_tokens": 221,
+  "prompt_tokens": 1167,
+  "total_tokens": 4045
+ },
+ "reported_model": "gemma-4-31b-it",
+ "attempts": [
+  503,
+  503,
+  500,
+  200
+ ]
+}

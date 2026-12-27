@@ -1,0 +1,80 @@
+[
+ {
+  "type": "distant-conflict",
+  "fact": "SeaNode production location (Bramfield)",
+  "sentences": [
+   "We make SeaNode recorders and most of our other seismic products at our Bramfield plant, which also houses most of our engineers.",
+   "Production of new SeaNode stations for the rental fleet will continue at our Bramfield plant."
+  ]
+ },
+ {
+  "type": "distant-conflict",
+  "fact": "business model: rental from own fleet",
+  "sentences": [
+   "We both sell our wireless recorders and rent them out from our own fleet, which held about 32,000 SeaNode stations and about 86,000 land channels at the year end.",
+   "Most of the revenue increase came from renting SeaNode stations from our own fleet to marine contractors."
+  ]
+ },
+ {
+  "type": "distant-conflict",
+  "fact": "industrial product customers (manufacturers and distributors)",
+  "sentences": [
+   "Our industrial products are sold to specialty manufacturers, research institutes and distributors, and our security products mainly to government agencies.",
+   "Most of the growth we expect outside oil and gas should come from industrial products sold to manufacturers and distributors."
+  ]
+ },
+ {
+  "type": "local-contradiction",
+  "topic": "competitors",
+  "sentences": [
+   "Valdane Instruments and Torvik Sensing, a joint venture, are our main competitors for traditional seismic products and land wireless systems.",
+   "Several low-cost manufacturers abroad also make traditional seismic products, and smaller firms have launched their own land wireless systems.",
+   "In ocean-bottom recording, our main competitors are Halcyon Subsea and Nordvik Nodes, each of which uses its own node design."
+  ]
+ },
+ {
+  "type": "local-contradiction",
+  "topic": "seismic product range",
+  "sentences": [
+   "Our traditional products include geophones, hydrophones, cables and connectors, many of which wear out in field use and must be replaced.",
+   "Our TerraNode land recorders work without connecting cables, so each station records data on its own.",
+   "Our SeaNode recorders bring the same cable-free design to the ocean floor."
+  ]
+ },
+ {
+  "type": "conclusion",
+  "claim": "We expect demand for ocean-bottom surveys to keep improving in the coming year as oil producers raise exploration budgets.",
+  "evidence": [
+   "Crude oil prices have recovered from their low point, and marine contractors are again gathering more seismic data on the ocean floor."
+  ]
+ },
+ {
+  "type": "conclusion",
+  "claim": "We expect SeaNode rental revenue to rise further in the coming year.",
+  "evidence": [
+   "Rental contracts signed during the year already cover much of the SeaNode fleet for the coming year."
+  ]
+ },
+ {
+  "type": "conclusion",
+  "claim": "We expect land wireless revenue in the coming year to exceed this year's level.",
+  "evidence": [
+   "We recently received an order for about 31,000 stations of TerraNode C, our new land model, after selling about 5,000 to another customer."
+  ]
+ },
+ {
+  "type": "plan-constraint",
+  "plan": "We plan to invest about $6.2 million in the rental fleet in the coming year, mostly in new SeaNode stations.",
+  "constraint": "We ended the year with $19.5 million in cash and short-term investments."
+ },
+ {
+  "type": "plan-constraint",
+  "plan": "We plan to spend up to $5.2 million on property, plant and equipment in the coming year.",
+  "constraint": "Operating activities generated $5.8 million of cash, compared with $10.7 million used a year earlier."
+ },
+ {
+  "type": "plan-constraint",
+  "plan": "We plan to avoid long-term debt and to use our credit agreement, which allows borrowing of up to $31 million, only for short-term needs.",
+  "constraint": "At the year end, $27.8 million of the credit agreement was available, and nothing was drawn."
+ }
+]

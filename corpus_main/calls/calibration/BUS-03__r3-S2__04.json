@@ -1,0 +1,23 @@
+{
+ "doc": "BUS-03",
+ "variant": "r3-S2",
+ "k": 4,
+ "model": "gemma-4-31b-it",
+ "temperature": 0.7,
+ "n_messages_sent": 1,
+ "prompt_sha": "282d0585c08d9fb8",
+ "timestamp": "2026-11-16T18:36:43",
+ "status": 200,
+ "content": "```json\n{\n  \"score\": 6,\n  \"strengths\": [\n    \"Clear and compelling technical value proposition regarding bidirectional power flow and energy efficiency.\",\n    \"Strong intellectual property position with a significant number of issued patents.\",\n    \"Well-defined target markets and a realistic strategy to avoid capital-intensive manufacturing (fabless model).\",\n    \"Transparent disclosure of the need for future funding and current burn rate.\"\n  ],\n  \"weaknesses\": [\n    {\n      \"weakness\": \"Contradictory reporting of cash on hand.\",\n      \"evidence\": \"which our $5.1 million of cash could not fund. ... We ended the year with $3.1 million in cash and no debt.\"\n    },\n    {\n      \"weakness\": \"Administrative expenses are disproportionately high compared to research and development for a small tech firm.\",\n      \"evidence\": \"Research and development spending rose by about 20% to $1.1 million ... General and administrative costs fell by about 40% to $2.1 million\"\n    },\n    {\n      \"weakness\": \"The company has no current revenue from its primary business operations.\",\n      \"evidence\": \"We do not yet earn any revenue from our continuing business.\"\n    },\n    {\n      \"weakness\": \"The business faces a critical liquidity timeline, requiring new capital within a year to survive.\",\n      \"evidence\": \"we will need to raise more money within the next twelve to fifteen months to continue developing and commercialising the technology.\"\n    }\n  ]\n}\n```",
+ "finish_reason": "stop",
+ "usage": {
+  "completion_tokens": 341,
+  "prompt_tokens": 1129,
+  "total_tokens": 2838
+ },
+ "reported_model": "gemma-4-31b-it",
+ "attempts": [
+  503,
+  200
+ ]
+}

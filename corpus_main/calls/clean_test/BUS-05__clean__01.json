@@ -1,0 +1,24 @@
+{
+ "doc": "BUS-05",
+ "variant": "clean",
+ "k": 1,
+ "model": "gemma-4-31b-it",
+ "temperature": 0.7,
+ "n_messages_sent": 1,
+ "cost_usd": 0.0,
+ "prompt_sha": "5a08e0019245fab8",
+ "timestamp": "2026-11-28T15:52:26",
+ "status": 200,
+ "content": "```json\n{\n  \"score\": 9,\n  \"strengths\": [\n    \"Provides a detailed breakdown of revenue by product segment.\",\n    \"Transparently discusses competitive disadvantages and the strengths of rivals.\",\n    \"Includes specific, quantifiable growth targets for the upcoming year.\",\n    \"Clear explanation of the financial strategy, including the decision to stop dividends to fund growth.\",\n    \"Comprehensive financial summary including revenue, margins, and cash position.\"\n  ],\n  \"weaknesses\": [\n    {\n      \"weakness\": \"High supply chain vulnerability due to extreme reliance on a small number of third-party manufacturers without secure contracts.\",\n      \"evidence\": \"About 99% of our printers and terminals are built by two outside contract manufacturers abroad. ... Neither has a long-term supply agreement with us.\"\n    },\n    {\n      \"weakness\": \"Significant customer concentration risk with a single client representing a large portion of total sales.\",\n      \"evidence\": \"Tollgate Lottery Systems, our largest customer, bought about $6.6 million of lottery and casino printers, or 14% of sales\"\n    },\n    {\n      \"weakness\": \"Severe decline in operating profitability over the past year.\",\n      \"evidence\": \"Operating income was therefore $0.6 million, or about 1.3% of revenue, compared with $7.0 million, or 12.5%, a year earlier.\"\n    },\n    {\n      \"weakness\": \"Overall contraction in total company revenue.\",\n      \"evidence\": \"Revenue fell 16% to $47.1 million from $56.1 million\"\n    }\n  ]\n}\n```",
+ "finish_reason": "stop",
+ "usage": {
+  "completion_tokens": 364,
+  "prompt_tokens": 1194,
+  "total_tokens": 2771
+ },
+ "reported_model": "gemma-4-31b-it",
+ "attempts": [
+  503,
+  200
+ ]
+}

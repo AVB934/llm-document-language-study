@@ -1,0 +1,6 @@
+{"t": 1797508812.374396, "at": "2026-12-17T12:00:12+00:00", "model": "gemma-4-31b-it", "code": "R-3RCP", "kind": "first"}
+{"t": 1797508850.019046, "at": "2026-12-17T12:00:50+00:00", "model": "gemma-4-31b-it", "code": "R-3RCP", "kind": "retry"}
+{"t": 1797508850.436721, "at": "2026-12-17T12:00:50+00:00", "model": "gemma-4-31b-it", "code": "R-UWMA", "kind": "first"}
+{"t": 1797508870.8055434, "at": "2026-12-17T12:01:10+00:00", "model": "gemma-4-31b-it", "code": "R-UWMA", "kind": "retry"}
+{"t": 1797508897.576505, "at": "2026-12-17T12:01:37+00:00", "model": "gemma-4-31b-it", "code": "R-PWKU", "kind": "first"}
+{"t": 1797508942.8673718, "at": "2026-12-17T12:02:22+00:00", "model": "gemma-4-31b-it", "code": "R-PWKU", "kind": "retry"}

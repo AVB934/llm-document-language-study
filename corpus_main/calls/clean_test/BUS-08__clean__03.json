@@ -1,0 +1,23 @@
+{
+ "doc": "BUS-08",
+ "variant": "clean",
+ "k": 3,
+ "model": "gemma-4-31b-it",
+ "temperature": 0.7,
+ "n_messages_sent": 1,
+ "cost_usd": 0.0,
+ "prompt_sha": "e53148289f19c67f",
+ "timestamp": "2026-11-28T15:45:10",
+ "status": 200,
+ "content": "```json\n{\n  \"score\": 8,\n  \"strengths\": [\n    \"Provides comprehensive quantitative data regarding financial performance, including revenue growth and gross margins.\",\n    \"Clearly identifies specific competitors and the competitive dynamics of the industry.\",\n    \"Includes concrete forward-looking investment figures and growth targets.\",\n    \"Transparently discloses significant business risks such as customer concentration and operating losses.\"\n  ],\n  \"weaknesses\": [\n    {\n      \"weakness\": \"High customer concentration risk, with nearly half of revenue coming from only two main clients.\",\n      \"evidence\": \"Kestrel Marine Surveys, which rents a large part of our SeaNode fleet, and a sister company together accounted for about 26% of revenue, and another contractor for about 20%.\"\n    },\n    {\n      \"weakness\": \"The company is not yet operationally profitable.\",\n      \"evidence\": \"The operating loss narrowed to $6.2 million from $21.4 million.\"\n    },\n    {\n      \"weakness\": \"Heavy revenue dependence on the volatile oil and gas industry.\",\n      \"evidence\": \"In the year, oil and gas products made up 70% of revenue\"\n    },\n    {\n      \"weakness\": \"Vulnerability to price-based competition and low-cost overseas manufacturers.\",\n      \"evidence\": \"Most seismic products are sold mainly on price, so low manufacturing cost matters for holding market share.\"\n    }\n  ]\n}\n```",
+ "finish_reason": "stop",
+ "usage": {
+  "completion_tokens": 322,
+  "prompt_tokens": 1214,
+  "total_tokens": 2516
+ },
+ "reported_model": "gemma-4-31b-it",
+ "attempts": [
+  200
+ ]
+}

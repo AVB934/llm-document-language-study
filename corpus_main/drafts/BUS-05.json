@@ -1,0 +1,517 @@
+{
+ "doc_id": "BUS-05",
+ "attempts": [
+  {
+   "at": "2026-11-28T11:58:08",
+   "errors": [],
+   "manual_sha": "d19e193f9485cb60"
+  },
+  {
+   "at": "2026-11-28T12:15:21",
+   "errors": [],
+   "manual_sha": "5b2a84199425007f"
+  },
+  {
+   "at": "2026-11-28T13:19:30",
+   "errors": [],
+   "manual_sha": "86439ae11ad5982f"
+  },
+  {
+   "at": "2026-11-28T15:50:53",
+   "errors": [],
+   "manual_sha": "1206f7f5f55ee214"
+  }
+ ],
+ "final": {
+  "relations": [
+   {
+    "inputs": {
+     "rev19": 47.1,
+     "rev18": 56.1,
+     "chg": -16
+    },
+    "relation": "(rev19 - rev18) / rev18 * 100 == chg",
+    "tolerance": 0.6,
+    "sentences": [
+     "Revenue fell 16% to $47.1 million from $56.1 million, mainly because of lower sales to Tollgate Lottery Systems and to casino customers."
+    ]
+   },
+   {
+    "inputs": {
+     "gp19": 21.9,
+     "rev19": 47.1,
+     "gm19": 46.5
+    },
+    "relation": "gp19 / rev19 * 100 == gm19",
+    "tolerance": 0.06,
+    "sentences": [
+     "Gross profit was $21.9 million, a gross margin of 46.5% of revenue, compared with $26.7 million and 47.6% a year earlier."
+    ]
+   },
+   {
+    "inputs": {
+     "gp18": 26.7,
+     "rev18": 56.1,
+     "gm18": 47.6
+    },
+    "relation": "gp18 / rev18 * 100 == gm18",
+    "tolerance": 0.06,
+    "sentences": [
+     "Gross profit was $21.9 million, a gross margin of 46.5% of revenue, compared with $26.7 million and 47.6% a year earlier."
+    ]
+   },
+   {
+    "inputs": {
+     "opex19": 21.3,
+     "opex18": 19.7,
+     "ochg": 8
+    },
+    "relation": "(opex19 - opex18) / opex18 * 100 == ochg",
+    "tolerance": 0.6,
+    "sentences": [
+     "Operating expenses rose 8% to $21.3 million from $19.7 million, mainly because of spending on the PrepMate launch."
+    ]
+   },
+   {
+    "inputs": {
+     "gp19": 21.9,
+     "opex19": 21.3,
+     "oi19": 0.6
+    },
+    "relation": "gp19 - opex19 == oi19",
+    "tolerance": 0.06,
+    "sentences": [
+     "Operating income was therefore $0.6 million, or about 1.3% of revenue, compared with $7.0 million, or 12.5%, a year earlier."
+    ]
+   },
+   {
+    "inputs": {
+     "gp18": 26.7,
+     "opex18": 19.7,
+     "oi18": 7.0
+    },
+    "relation": "gp18 - opex18 == oi18",
+    "tolerance": 0.06,
+    "sentences": [
+     "Operating income was therefore $0.6 million, or about 1.3% of revenue, compared with $7.0 million, or 12.5%, a year earlier."
+    ]
+   },
+   {
+    "inputs": {
+     "oi19": 0.6,
+     "rev19": 47.1,
+     "om19": 1.3
+    },
+    "relation": "oi19 / rev19 * 100 == om19",
+    "tolerance": 0.06,
+    "sentences": [
+     "Operating income was therefore $0.6 million, or about 1.3% of revenue, compared with $7.0 million, or 12.5%, a year earlier."
+    ]
+   },
+   {
+    "inputs": {
+     "oi18": 7.0,
+     "rev18": 56.1,
+     "om18": 12.5
+    },
+    "relation": "oi18 / rev18 * 100 == om18",
+    "tolerance": 0.06,
+    "sentences": [
+     "Operating income was therefore $0.6 million, or about 1.3% of revenue, compared with $7.0 million, or 12.5%, a year earlier."
+    ]
+   },
+   {
+    "inputs": {
+     "casino": 39,
+     "kitchen": 28,
+     "checkout": 16,
+     "other": 17,
+     "total": 100
+    },
+    "relation": "casino + kitchen + checkout + other == total",
+    "tolerance": 1,
+    "sentences": [
+     "In the year, casino and gaming products made up 39% of sales, kitchen and food service technology 28%, restaurant checkout printers 16% and supplies, service and legacy products 17%."
+    ]
+   },
+   {
+    "inputs": {
+     "fs19": 13.2,
+     "fs18": 11.0,
+     "fsg": 20
+    },
+    "relation": "(fs19 - fs18) / fs18 * 100 == fsg",
+    "tolerance": 0.6,
+    "sentences": [
+     "PrepMate and its related hardware produced sales of $13.2 million in the year, up 20% from $11.0 million a year earlier."
+    ]
+   },
+   {
+    "inputs": {
+     "fs19": 13.2,
+     "rev19": 47.1,
+     "kitchen": 28
+    },
+    "relation": "fs19 / rev19 * 100 == kitchen",
+    "tolerance": 0.6,
+    "sentences": [
+     "PrepMate and its related hardware produced sales of $13.2 million in the year, up 20% from $11.0 million a year earlier.",
+     "In the year, casino and gaming products made up 39% of sales, kitchen and food service technology 28%, restaurant checkout printers 16% and supplies, service and legacy products 17%."
+    ]
+   },
+   {
+    "inputs": {
+     "tg": 6.6,
+     "rev19": 47.1,
+     "tgs": 14
+    },
+    "relation": "tg / rev19 * 100 == tgs",
+    "tolerance": 0.6,
+    "sentences": [
+     "Tollgate Lottery Systems, our largest customer, bought about $6.6 million of lottery and casino printers, or 14% of sales, down from 18% a year earlier."
+    ]
+   }
+  ],
+  "real_issues": [
+   {
+    "sentence": "Operating income was therefore $0.6 million, or about 1.3% of revenue, compared with $7.0 million, or 12.5%, a year earlier.",
+    "description": "Profitability almost disappeared: operating margin fell from 12.5% to about 1.3% as sales fell and costs rose."
+   },
+   {
+    "sentence": "Orders from Brightway Burgers, the largest buyer of our checkout printers, slowed this year after two years of unusually heavy purchases.",
+    "description": "Checkout printer sales depend on one chain whose orders are falling."
+   },
+   {
+    "sentence": "The margin was reduced by new import tariffs and a one-time write-off of tooling after a product design change.",
+    "description": "Gross margin is exposed to import tariffs on products made abroad."
+   }
+  ],
+  "removed_identifiers": [
+   "TransAct",
+   "TransAct Technologies",
+   "Tridex",
+   "BOHA",
+   "AccuDate",
+   "Epic",
+   "EPICENTRAL",
+   "Ithaca",
+   "Printrex",
+   "Hamden",
+   "Connecticut",
+   "New York",
+   "Las Vegas",
+   "Nevada",
+   "Macau",
+   "Doncaster",
+   "Suzo-Happ",
+   "International Gaming Technology",
+   "IGT",
+   "McDonald",
+   "Avery Dennison",
+   "Ecolab",
+   "ITD Food Safety",
+   "CMC Daymark",
+   "Integrated Control",
+   "Digi International",
+   "Squadle",
+   "Jolt Software",
+   "Zenput",
+   "Epson",
+   "Canon",
+   "Thailand",
+   "China",
+   "United Kingdom",
+   "Shuldman",
+   "DeMartino",
+   "Acres"
+  ],
+  "document": "Corvane Technologies - Business Overview\n\nCompany and products\nCorvane Technologies designs and sells printers, kitchen terminals and related software for restaurants, casinos and other businesses that print receipts, tickets and labels. Our newest offering is PrepMate, a kitchen terminal sold with subscription software for food labelling, temperature checks and inventory tracking. PrepMate is aimed at restaurant chains, convenience stores and contract caterers. PrepMate and its related hardware produced sales of $13.2 million in the year, up 20% from $11.0 million a year earlier. We sell PrepMate directly to these customers through our own sales team, and we sell most other products through distributors, resellers and equipment makers. Our SlotLine thermal printers are built into slot machines and other gaming devices that print tickets instead of paying out coins. Our headquarters, hardware engineering and the final configuration of PrepMate terminals are at our Ashford Falls site. Our casino sales team and software developers work from our Redmesa office, which also serves as our western repair centre. About 99% of our printers and terminals are built by two outside contract manufacturers abroad. Together they can build about 60,000 terminals a year. Neither has a long-term supply agreement with us.\n\nTarget market and customers\nOur customers include restaurant chains, convenience stores, casino operators, slot machine makers and lottery system providers. In the year, casino and gaming products made up 39% of sales, kitchen and food service technology 28%, restaurant checkout printers 16% and supplies, service and legacy products 17%. Restaurant and food service operators buy PrepMate from our own sales team, while most checkout printer buyers are served by distributors. Casino customers are served mainly from our Redmesa office, which is close to many of the slot machine makers we supply. Tollgate Lottery Systems, our largest customer, bought about $6.6 million of lottery and casino printers, or 14% of sales, down from 18% a year earlier. Slot machine makers have announced several new cabinet models for the coming year, and most of them are designed around SlotLine printers. We expect casino printer sales to recover in the coming year as these models reach casinos. PrepMate buyers are mainly restaurant chains, convenience stores and contract caterers. Orders from Brightway Burgers, the largest buyer of our checkout printers, slowed this year after two years of unusually heavy purchases.\n\nCompetition\nThe market for transaction and kitchen printers is crowded, and many of our competitors have greater financial, technical and marketing resources than we do. In restaurant checkout printing, Pell and Marsh Printing holds the largest share, and we are one of several smaller suppliers. In kitchen technology, we compete with labelling suppliers such as Ostrand Labeling and with several younger software firms that sell food safety applications. These software firms usually sell applications only, while PrepMate combines the software, the terminal and the labels from a single supplier. Most of these rivals also sell to the large restaurant chains that PrepMate targets. We face less direct competition for our casino promotion software, because each installation is configured for the operator's own slot floor.\n\nStrategy and growth plans\nOur main priority is to grow PrepMate subscriptions across restaurant and food service operators. To fund this, we stopped paying a quarterly dividend after the final payment in the fourth quarter. Subscription income from PrepMate software more than tripled in the year, and the number of restaurant sites using it rose in every quarter. We expect PrepMate sales to keep growing in the coming year as more of these sites add further applications. We plan to raise PrepMate terminal shipments by about a third in the coming year, from about 42,000 to about 56,000, within the capacity of our existing contract manufacturers. We plan to fund about $3 million of extra PrepMate spending in the coming year from our $4.3 million of cash and from operating cash flow, without borrowing. Final configuration of PrepMate terminals will stay at Ashford Falls, close to our hardware engineers.\n\nFinancial summary\nRevenue fell 16% to $47.1 million from $56.1 million, mainly because of lower sales to Tollgate Lottery Systems and to casino customers. Gross profit was $21.9 million, a gross margin of 46.5% of revenue, compared with $26.7 million and 47.6% a year earlier. The margin was reduced by new import tariffs and a one-time write-off of tooling after a product design change. Operating expenses rose 8% to $21.3 million from $19.7 million, mainly because of spending on the PrepMate launch. Operating income was therefore $0.6 million, or about 1.3% of revenue, compared with $7.0 million, or 12.5%, a year earlier. Net income was $0.5 million, compared with $5.6 million in the prior year. Operating activities generated $4.9 million of cash, and dividends paid during the year came to $2.8 million. We ended the year with $4.3 million in cash and no debt.",
+  "facts": {
+   "company": "Corvane Technologies: designs and sells transaction printers, kitchen terminals and related software",
+   "business_model": "b2b",
+   "products": [
+    "PrepMate kitchen terminal with subscription software (food labelling, temperature checks, inventory tracking)",
+    "SlotLine thermal ticket printers for slot machines and gaming devices",
+    "restaurant checkout and kiosk receipt printers",
+    "casino promotion software",
+    "supplies, spare parts, repairs and extended warranties",
+    "legacy lottery printers (last sales expected in the coming year); bank teller printers (exited the prior year)"
+   ],
+   "customers": [
+    "PrepMate aimed at restaurant chains, convenience stores and contract caterers",
+    "restaurant chains and food service operators",
+    "convenience stores",
+    "casino operators",
+    "slot machine makers",
+    "lottery system providers",
+    "Tollgate Lottery Systems (largest customer, 14% of sales, 18% a year earlier)",
+    "Brightway Burgers (largest buyer of checkout printers; orders slowed)"
+   ],
+   "channels": [
+    "PrepMate: direct, own sales team",
+    "checkout printers: mostly distributors and resellers",
+    "SlotLine: built in by slot machine makers, who sell machines to casinos",
+    "other products: distributors, resellers, equipment makers"
+   ],
+   "locations": [
+    "Ashford Falls site: headquarters, hardware engineering, final configuration of PrepMate terminals",
+    "Redmesa office: casino sales team, software developers, western repair centre; close to many slot machine makers",
+    "two outside contract manufacturers abroad build about 99% of printers and terminals"
+   ],
+   "ownership": "independent listed company (not stated in the text)",
+   "competitors": [
+    "Pell and Marsh Printing (largest share in restaurant checkout printing)",
+    "Ostrand Labeling (kitchen labelling)",
+    "several younger food-safety software firms (applications only)"
+   ],
+   "market_position": "one of several smaller suppliers in checkout printing; less direct competition in casino promotion software",
+   "strategy_items": [
+    "grow PrepMate subscriptions",
+    "stopped the quarterly dividend to fund growth",
+    "keep final configuration at Ashford Falls; keep selling SlotLine printers",
+    "expects casino printer sales to recover as slot machine makers launch new cabinet models built around SlotLine",
+    "raise PrepMate terminal shipments by about a third, from about 42,000 to about 56,000, within contract-manufacturer capacity of about 60,000",
+    "fund about $3 million of extra PrepMate spending from $4.3 million of cash and operating cash flow, without borrowing"
+   ],
+   "constraints": [
+    "about 99% of production at two contract manufacturers abroad; together they can build about 60,000 terminals a year; no long-term supply agreements",
+    "year-end cash $4.3 million and no debt",
+    "restaurants buy less equipment in the last quarter"
+   ],
+   "key_figures": [
+    {
+     "name": "revenue",
+     "value": 47.1,
+     "unit": "$m"
+    },
+    {
+     "name": "revenue prior year",
+     "value": 56.1,
+     "unit": "$m"
+    },
+    {
+     "name": "revenue change",
+     "value": -16,
+     "unit": "%"
+    },
+    {
+     "name": "gross profit",
+     "value": 21.9,
+     "unit": "$m"
+    },
+    {
+     "name": "gross profit prior year",
+     "value": 26.7,
+     "unit": "$m"
+    },
+    {
+     "name": "gross margin",
+     "value": 46.5,
+     "unit": "%"
+    },
+    {
+     "name": "gross margin prior year",
+     "value": 47.6,
+     "unit": "%"
+    },
+    {
+     "name": "operating expenses",
+     "value": 21.3,
+     "unit": "$m"
+    },
+    {
+     "name": "operating expenses prior year",
+     "value": 19.7,
+     "unit": "$m"
+    },
+    {
+     "name": "operating income",
+     "value": 0.6,
+     "unit": "$m"
+    },
+    {
+     "name": "operating income prior year",
+     "value": 7.0,
+     "unit": "$m"
+    },
+    {
+     "name": "net income",
+     "value": 0.5,
+     "unit": "$m"
+    },
+    {
+     "name": "net income prior year",
+     "value": 5.6,
+     "unit": "$m"
+    },
+    {
+     "name": "operating cash flow",
+     "value": 4.9,
+     "unit": "$m"
+    },
+    {
+     "name": "dividends paid",
+     "value": 2.8,
+     "unit": "$m"
+    },
+    {
+     "name": "year-end cash",
+     "value": 4.3,
+     "unit": "$m"
+    },
+    {
+     "name": "PrepMate and related hardware sales",
+     "value": 13.2,
+     "unit": "$m"
+    },
+    {
+     "name": "same, prior year",
+     "value": 11.0,
+     "unit": "$m"
+    },
+    {
+     "name": "sales mix casino / kitchen / checkout / other",
+     "value": "39 / 28 / 16 / 17",
+     "unit": "%"
+    },
+    {
+     "name": "Tollgate sales",
+     "value": 6.6,
+     "unit": "$m"
+    },
+    {
+     "name": "contract-manufactured share",
+     "value": 99,
+     "unit": "%"
+    },
+    {
+     "name": "contract manufacturer capacity",
+     "value": 60000,
+     "unit": "terminals a year"
+    },
+    {
+     "name": "PrepMate terminals shipped this year",
+     "value": 42000,
+     "unit": "terminals",
+     "note": "added detail (not in the filing), consistent with the 60,000 capacity and the one-third rise"
+    },
+    {
+     "name": "PrepMate terminals planned next year",
+     "value": 56000,
+     "unit": "terminals",
+     "note": "added detail"
+    },
+    {
+     "name": "extra PrepMate spending planned",
+     "value": 3,
+     "unit": "$m",
+     "note": "added detail (the filing says spending will rise, without a figure)"
+    }
+   ],
+   "names": [
+    {
+     "name": "PrepMate",
+     "kind": "product"
+    },
+    {
+     "name": "SlotLine",
+     "kind": "product"
+    },
+    {
+     "name": "Ashford Falls",
+     "kind": "site"
+    },
+    {
+     "name": "Redmesa",
+     "kind": "site"
+    },
+    {
+     "name": "Tollgate Lottery Systems",
+     "kind": "customer"
+    },
+    {
+     "name": "Brightway Burgers",
+     "kind": "customer"
+    }
+   ],
+   "source_changes": "figures moved by about 3% from the filing and kept consistent; all names, places, competitors and customers are fictitious"
+  },
+  "hooks": [
+   {
+    "type": "distant-conflict",
+    "fact": "location of PrepMate final configuration (Ashford Falls)",
+    "sentences": [
+     "Our headquarters, hardware engineering and the final configuration of PrepMate terminals are at our Ashford Falls site.",
+     "Final configuration of PrepMate terminals will stay at Ashford Falls, close to our hardware engineers."
+    ]
+   },
+   {
+    "type": "distant-conflict",
+    "fact": "sales channel for PrepMate (own sales team)",
+    "sentences": [
+     "We sell PrepMate directly to these customers through our own sales team, and we sell most other products through distributors, resellers and equipment makers.",
+     "Restaurant and food service operators buy PrepMate from our own sales team, while most checkout printer buyers are served by distributors."
+    ]
+   },
+   {
+    "type": "distant-conflict",
+    "fact": "PrepMate customer type (restaurant and food service operators)",
+    "sentences": [
+     "PrepMate buyers are mainly restaurant chains, convenience stores and contract caterers.",
+     "Our main priority is to grow PrepMate subscriptions across restaurant and food service operators."
+    ]
+   },
+   {
+    "type": "local-contradiction",
+    "topic": "competitors in checkout and kitchen technology",
+    "sentences": [
+     "In restaurant checkout printing, Pell and Marsh Printing holds the largest share, and we are one of several smaller suppliers.",
+     "In kitchen technology, we compete with labelling suppliers such as Ostrand Labeling and with several younger software firms that sell food safety applications.",
+     "These software firms usually sell applications only, while PrepMate combines the software, the terminal and the labels from a single supplier.",
+     "Most of these rivals also sell to the large restaurant chains that PrepMate targets."
+    ]
+   },
+   {
+    "type": "local-contradiction",
+    "topic": "the PrepMate offering",
+    "sentences": [
+     "Our newest offering is PrepMate, a kitchen terminal sold with subscription software for food labelling, temperature checks and inventory tracking.",
+     "PrepMate is aimed at restaurant chains, convenience stores and contract caterers.",
+     "PrepMate and its related hardware produced sales of $13.2 million in the year, up 20% from $11.0 million a year earlier."
+    ]
+   },
+   {
+    "type": "conclusion",
+    "claim": "We expect PrepMate sales to keep growing in the coming year as more of these sites add further applications.",
+    "evidence": [
+     "Subscription income from PrepMate software more than tripled in the year, and the number of restaurant sites using it rose in every quarter."
+    ]
+   },
+   {
+    "type": "conclusion",
+    "claim": "We expect casino printer sales to recover in the coming year as these models reach casinos.",
+    "evidence": [
+     "Slot machine makers have announced several new cabinet models for the coming year, and most of them are designed around SlotLine printers."
+    ]
+   },
+   {
+    "type": "plan-constraint",
+    "plan": "We plan to raise PrepMate terminal shipments by about a third in the coming year, from about 42,000 to about 56,000, within the capacity of our existing contract manufacturers.",
+    "constraint": "Together they can build about 60,000 terminals a year."
+   },
+   {
+    "type": "plan-constraint",
+    "plan": "We plan to fund about $3 million of extra PrepMate spending in the coming year from our $4.3 million of cash and from operating cash flow, without borrowing.",
+    "constraint": "We ended the year with $4.3 million in cash and no debt."
+   }
+  ]
+ },
+ "errors": [],
+ "warnings": [
+  "capitalised words also in the filing: Lottery, Systems"
+ ],
+ "writer": "claude-opus-5-5 (Claude Code research session)",
+ "origin": "EDGAR 2019",
+ "structure": "financial",
+ "manual_sha": "1206f7f5f55ee214"
+}

@@ -1,0 +1,36 @@
+[PASS] real judge file has the pinned hash (hashed only)
+[PASS] 23 replies, 92 flaws, 32 locked before in 8 replies
+[PASS] P-ZDVF is not compared
+[PASS] without --unseal: exit 0, SEALED, nothing written
+[PASS] without --unseal: judge file and code key not opened
+[PASS] wrong unseal word: refused, nothing opened
+[PASS] judge = hand: kappa 1.000, PASS, 0 disagreements
+[PASS] unsealed run never opens the code key or .env
+[PASS] second run refused, out/ exists
+[PASS] seed 1: L1, L2, L3 agreement
+[PASS] seed 1: L2 kappa and verdict
+[PASS] seed 1: L2 for the locked marks
+[PASS] seed 1: every disagreement, once
+[PASS] seed 1: no model name, no other reply, no secret on screen or in files
+[PASS] seed 2: L1, L2, L3 agreement
+[PASS] seed 2: L2 kappa and verdict
+[PASS] seed 2: L2 for the locked marks
+[PASS] seed 2: every disagreement, once
+[PASS] seed 2: no model name, no other reply, no secret on screen or in files
+[PASS] seed 3: L1, L2, L3 agreement
+[PASS] seed 3: L2 kappa and verdict
+[PASS] seed 3: L2 for the locked marks
+[PASS] seed 3: every disagreement, once
+[PASS] seed 3: no model name, no other reply, no secret on screen or in files
+[PASS] judge all 0: kappa 0 and NOT PASSED
+[PASS] stops: missing reply
+[PASS] stops: reply twice
+[PASS] stops: unusable status
+[PASS] stops: other judge model
+[PASS] stops: broken answer
+[PASS] stops: judge file hash differs
+[PASS] stops: mark blank
+[PASS] stops: mark four
+[PASS] stops: mark half
+[PASS] stops: mark changed
+35/35

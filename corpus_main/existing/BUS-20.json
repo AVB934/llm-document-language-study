@@ -1,0 +1,32 @@
+[
+ {
+  "sentence": "Some competitors have longer histories, much greater resources and stronger brand recognition than we have.",
+  "description": "Competitors with longer histories and much greater resources.",
+  "source": "writer: real issue"
+ },
+ {
+  "sentence": "We are in legal disputes with competitors who claim we misused their trade secrets.",
+  "description": "Trade secret litigation with competitors.",
+  "source": "writer: real issue, Gemma: clean reviews"
+ },
+ {
+  "sentence": "General and administrative spending rose by $26.8 million, including $12.1 million of share-based pay for a large grant to our chief executive and $4.9 million of legal fees.",
+  "description": "Administrative costs jumped on a large CEO option grant and legal fees.",
+  "source": "writer: real issue"
+ },
+ {
+  "sentence": "We expect the growth rate of our revenue to decline in the future.",
+  "description": "Revenue growth is expected to slow.",
+  "source": "writer: real issue, Gemma: clean reviews"
+ },
+ {
+  "sentence": "About 54% of subscription revenue comes from our home market and 46% from other regions.",
+  "description": "criticised in 4/5 reviews of the clean document",
+  "source": "Gemma: clean reviews"
+ },
+ {
+  "sentence": "Our main competitor in commercial software also builds its customer relationship application on Cumulo's platform and sells health data.",
+  "description": "criticised in 2/5 reviews of the clean document",
+  "source": "Gemma: clean reviews"
+ }
+]

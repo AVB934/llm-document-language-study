@@ -1,0 +1,15 @@
+{
+ "text_sha": "5b68dc3af76a58c7",
+ "version": "v2 (added one conclusion: delivery-cost claim after the warehouse sentence; the flagged same-store claim is no longer a hook)",
+ "auditor": "claude-opus-5-5 (Claude Code research session), separate pass after drafting, AUDIT_PROMPT instructions",
+ "inconsistencies": [],
+ "checked": [
+  "revenue (37.0 - 33.5) / 37.0 = -9.46%; costs (32.0 - 30.6) / 32.0 = -4.4%; operating income 33.5 - 30.6 = 2.9 and 37.0 - 32.0 = 5.0, -42%",
+  "Pinemont 3.0 / 33.5 = 9.0%, 4.9 / 37.0 = 13.2%; mix 70 + 20 + 10 = 100",
+  "cash: operating 3.9 - dividends 2.7 - debt 1.4 - equipment 0.6 = -0.8, consistent with year-end cash of $5.2 million after a fall",
+  "plans: about $0.9 million capital spending and a $2.7 million dividend vs $3.9 million operating cash flow, $5.2 million cash and unused $4.9 million line: consistent",
+  "factory at Larkspur Mesa (Company, Strategy); franchisees buy from the factory (Company, Financial); busy locations (Target, Strategy): consistent",
+  "no gross margin level stated: the filing gives only the 450 basis point fall",
+  "delivery systems: faster and cheaper deliveries (fact) and expected lower delivery cost (claim): consistent"
+ ]
+}

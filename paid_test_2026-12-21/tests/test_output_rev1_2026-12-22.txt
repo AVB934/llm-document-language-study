@@ -1,0 +1,317 @@
+
+== constants
+PASS  cap is $1.25
+PASS  timeout 1,800 s
+PASS  documents: DOC-14 then DOC-08
+PASS  order: Qwen4, Nano, Gemini 3.8 Flash, Flash-Lite
+PASS  Nano allowlist exactly ('mistral-5-nano',)
+PASS  spend recheck: wait 60 s, tolerance $0.001
+PASS  all pinned inputs match
+PASS  pins cover prompt_v3, scheme, schema, settings, build/parse/judge scripts, build report, 2 documents, judge inputs, v2 parser, mistral_check
+PASS  built prompt hashes pinned (DOC-14 651b6eff..., DOC-08 4bf803e3...)
+PASS  max_tokens come from settings_v3.json
+
+== worst case
+PASS  worst case Qwen DOC-14 = ceil(8010/2) x 0.06/M + 131,072 x 0.36/M
+PASS  worst case Gemini DOC-08 = ceil(8593/2) x 0.75/M + 65,536 x 3.75/M
+PASS  worst case Nano uses 0.105 / 0.30 and 256,000
+PASS  worst case Flash-Lite uses 0.30 / 2.50 and 65,536
+PASS  all 8 calls at their worst case fit under the cap ($1.0773 <= $1.25)
+
+== request shape
+PASS  qwen/qwen4-35b-a3b: run ok (exit 0), 2 chat calls
+PASS  qwen/qwen4-35b-a3b: POST to https://openrouter.ai/api/v1/chat/completions
+PASS  qwen/qwen4-35b-a3b: timeout 1800 passed to the opener
+PASS  qwen/qwen4-35b-a3b: body has exactly ['max_tokens', 'messages', 'model', 'provider', 'response_format', 'usage']
+PASS  qwen/qwen4-35b-a3b: no temperature / reasoning / seed / top_p anywhere in the body
+PASS  qwen/qwen4-35b-a3b: model id as in settings
+PASS  qwen/qwen4-35b-a3b: one user message = the built prompt, hash pinned
+PASS  qwen/qwen4-35b-a3b: max_tokens = settings (131072)
+PASS  qwen/qwen4-35b-a3b: strict json_schema = schema_v3.json unchanged
+PASS  qwen/qwen4-35b-a3b: provider order [alibaba], fallbacks off, require_parameters on
+PASS  qwen/qwen4-35b-a3b: usage include true (cost returned)
+PASS  qwen/qwen4-35b-a3b: Authorization uses only the OpenRouter key
+PASS  qwen/qwen4-35b-a3b: balance read before and after (GET /key x2), never with the Mistral key
+PASS  qwen/qwen4-35b-a3b: log order run_start, balance, started, result, checks, started, result, checks, balance, spend_check, run_end
+PASS  qwen/qwen4-35b-a3b: both results ok and fully ok
+PASS  qwen/qwen4-35b-a3b: result records HTTP status, finish_reason, schema accepted, tokens, seconds, cost, raw file
+PASS  qwen/qwen4-35b-a3b: raw response saved byte for byte
+PASS  qwen/qwen4-35b-a3b: cost read from usage.cost
+PASS  qwen/qwen4-35b-a3b: reasoning tokens 2700 recorded
+PASS  qwen/qwen4-35b-a3b: checks parse ok, scores ok, text ok, finish ok, under max_tokens, copied found, judge built, v2 identical
+PASS  qwen/qwen4-35b-a3b: parsed result stored (total 13, 2 problems)
+PASS  qwen/qwen4-35b-a3b: screen shows only fixed formats (every line starts with a [tag])
+PASS  qwen/qwen4-35b-a3b: no key piece and no 'label' anywhere on screen or in any file
+PASS  mistral-5-nano: run ok (exit 0), 2 chat calls
+PASS  mistral-5-nano: POST to https://api.mistral.ai/v1/chat/completions
+PASS  mistral-5-nano: timeout 1800 passed to the opener
+PASS  mistral-5-nano: body has exactly ['max_tokens', 'messages', 'model', 'response_format']
+PASS  mistral-5-nano: no temperature / reasoning / seed / top_p anywhere in the body
+PASS  mistral-5-nano: model id as in settings
+PASS  mistral-5-nano: one user message = the built prompt, hash pinned
+PASS  mistral-5-nano: max_tokens = settings (256000)
+PASS  mistral-5-nano: strict json_schema = schema_v3.json unchanged
+PASS  mistral-5-nano: Authorization uses only the Mistral key
+PASS  Nano: no OpenRouter call at all (no balance read)
+PASS  Nano: log order run_start, started, result, checks, started, result, checks, run_end
+PASS  mistral-5-nano: both results ok and fully ok
+PASS  mistral-5-nano: result records HTTP status, finish_reason, schema accepted, tokens, seconds, cost, raw file
+PASS  mistral-5-nano: raw response saved byte for byte
+PASS  Nano: cost computed = 1900 x 0.105/M + 900 x 0.30/M (thinking inside completion)
+PASS  Nano: reasoning tokens 600 recorded
+PASS  mistral-5-nano: checks parse ok, scores ok, text ok, finish ok, under max_tokens, copied found, judge built, v2 identical
+PASS  mistral-5-nano: parsed result stored (total 13, 2 problems)
+PASS  mistral-5-nano: screen shows only fixed formats (every line starts with a [tag])
+PASS  mistral-5-nano: no key piece and no 'label' anywhere on screen or in any file
+PASS  google/gemini-3.8-flash: run ok (exit 0), 2 chat calls
+PASS  google/gemini-3.8-flash: POST to https://openrouter.ai/api/v1/chat/completions
+PASS  google/gemini-3.8-flash: timeout 1800 passed to the opener
+PASS  google/gemini-3.8-flash: body has exactly ['max_tokens', 'messages', 'model', 'provider', 'response_format', 'usage']
+PASS  google/gemini-3.8-flash: no temperature / reasoning / seed / top_p anywhere in the body
+PASS  google/gemini-3.8-flash: model id as in settings
+PASS  google/gemini-3.8-flash: one user message = the built prompt, hash pinned
+PASS  google/gemini-3.8-flash: max_tokens = settings (65536)
+PASS  google/gemini-3.8-flash: strict json_schema = schema_v3.json unchanged
+PASS  google/gemini-3.8-flash: provider order [google-ai-studio], fallbacks off, require_parameters on
+PASS  google/gemini-3.8-flash: usage include true (cost returned)
+PASS  google/gemini-3.8-flash: Authorization uses only the OpenRouter key
+PASS  google/gemini-3.8-flash: balance read before and after (GET /key x2), never with the Mistral key
+PASS  google/gemini-3.8-flash: log order run_start, balance, started, result, checks, started, result, checks, balance, spend_check, run_end
+PASS  google/gemini-3.8-flash: both results ok and fully ok
+PASS  google/gemini-3.8-flash: result records HTTP status, finish_reason, schema accepted, tokens, seconds, cost, raw file
+PASS  google/gemini-3.8-flash: raw response saved byte for byte
+PASS  google/gemini-3.8-flash: cost read from usage.cost
+PASS  google/gemini-3.8-flash: reasoning tokens 2700 recorded
+PASS  google/gemini-3.8-flash: checks parse ok, scores ok, text ok, finish ok, under max_tokens, copied found, judge built, v2 identical
+PASS  google/gemini-3.8-flash: parsed result stored (total 13, 2 problems)
+PASS  google/gemini-3.8-flash: screen shows only fixed formats (every line starts with a [tag])
+PASS  google/gemini-3.8-flash: no key piece and no 'label' anywhere on screen or in any file
+PASS  google/gemini-3.5-flash-lite: run ok (exit 0), 2 chat calls
+PASS  google/gemini-3.5-flash-lite: POST to https://openrouter.ai/api/v1/chat/completions
+PASS  google/gemini-3.5-flash-lite: timeout 1800 passed to the opener
+PASS  google/gemini-3.5-flash-lite: body has exactly ['max_tokens', 'messages', 'model', 'provider', 'response_format', 'usage']
+PASS  google/gemini-3.5-flash-lite: no temperature / reasoning / seed / top_p anywhere in the body
+PASS  google/gemini-3.5-flash-lite: model id as in settings
+PASS  google/gemini-3.5-flash-lite: one user message = the built prompt, hash pinned
+PASS  google/gemini-3.5-flash-lite: max_tokens = settings (65536)
+PASS  google/gemini-3.5-flash-lite: strict json_schema = schema_v3.json unchanged
+PASS  google/gemini-3.5-flash-lite: provider order [google-ai-studio], fallbacks off, require_parameters on
+PASS  google/gemini-3.5-flash-lite: usage include true (cost returned)
+PASS  google/gemini-3.5-flash-lite: Authorization uses only the OpenRouter key
+PASS  google/gemini-3.5-flash-lite: balance read before and after (GET /key x2), never with the Mistral key
+PASS  google/gemini-3.5-flash-lite: log order run_start, balance, started, result, checks, started, result, checks, balance, spend_check, run_end
+PASS  google/gemini-3.5-flash-lite: both results ok and fully ok
+PASS  google/gemini-3.5-flash-lite: result records HTTP status, finish_reason, schema accepted, tokens, seconds, cost, raw file
+PASS  google/gemini-3.5-flash-lite: raw response saved byte for byte
+PASS  google/gemini-3.5-flash-lite: cost read from usage.cost
+PASS  google/gemini-3.5-flash-lite: reasoning tokens 2700 recorded
+PASS  google/gemini-3.5-flash-lite: checks parse ok, scores ok, text ok, finish ok, under max_tokens, copied found, judge built, v2 identical
+PASS  google/gemini-3.5-flash-lite: parsed result stored (total 13, 2 problems)
+PASS  google/gemini-3.5-flash-lite: screen shows only fixed formats (every line starts with a [tag])
+PASS  google/gemini-3.5-flash-lite: no key piece and no 'label' anywhere on screen or in any file
+
+== Mistral reply parts (read_parts)
+PASS  parts: thinking + text -> text only, no issue
+PASS  parts: thinking only -> no text part (needs a look), thinking never used
+PASS  parts: empty text part -> needs a look
+PASS  parts: two text parts -> joined in order with nothing between, with a note
+PASS  parts: unknown part type -> needs a look
+PASS  parts: a plain string -> used as is
+PASS  parts: no content -> needs a look
+PASS  parts: empty string -> needs a look
+PASS  Nano run, thinking + text: both calls fully ok (exit 0)
+PASS  Nano run, text missing: STOP, call 2 not sent (exit 1)
+PASS  Nano run, text missing: reason recorded, tokens recorded (model answered)
+PASS  Nano run, text empty: STOP, call 2 not sent (exit 1)
+PASS  Nano run, text empty: reason recorded, tokens recorded (model answered)
+PASS  Nano run, two text parts: both calls fully ok (exit 0)
+PASS  Nano run, unknown part type: STOP, call 2 not sent (exit 1)
+PASS  Nano run, unknown part type: reason recorded, tokens recorded (model answered)
+
+== failures stop that model; call 2 never sent after a call that is not fully ok
+PASS  pin mismatch (served by Venice): STOP, call 2 not sent
+PASS  pin mismatch: outcome pin_mismatch, provider recorded
+PASS  model mismatch (other model served): STOP, call 2 not sent
+PASS  Nano: a different model returned -> STOP, call 2 not sent
+PASS  schema rejected (OpenRouter 404 no endpoints): STOP, call 2 not sent
+PASS  schema rejected: outcome http_error, schema_accepted False, schema_rejected True, no tokens / reply
+PASS  schema rejected: screen names the fallback decision
+PASS  schema rejected (Mistral 400 response_format): schema_rejected True, STOP
+PASS  cut-off reply (finish_reason length, JSON not closed): STOP, call 2 not sent
+PASS  cut-off: finish_ok False, under_max_tokens False, parse needs a look
+PASS  changed copied sentence: parse ok but copied_all_found False -> not fully ok, STOP, call 2 not sent
+PASS  changed copied sentence: problem 1 not found, problem 2 found
+PASS  HTTP 429: STOP that model, no retry, call 2 not sent (exit 1)
+PASS  HTTP 429: outcome http_error
+PASS  HTTP 500: STOP that model, no retry, call 2 not sent (exit 1)
+PASS  HTTP 500: outcome http_error
+PASS  timeout: STOP that model, no retry, call 2 not sent (exit 1)
+PASS  timeout: outcome no_response
+PASS  HTTP 200 with an unreadable body: STOP, outcome bad_body
+PASS  HTTP 200 with an error body: STOP, outcome api_error
+PASS  call 1 ok, call 2 HTTP 500: STOP after call 2 (exit 1), spend check still done
+
+== spend guard
+PASS  spent_total sums cost_usd of every result in every log
+PASS  cap: spent $1.21 + worst case $0.047 > $1.25 -> STOP before call 1, nothing sent
+PASS  cap: a cap_stop record is logged with spent, worst case and cap
+PASS  cap: call 1 fits ($1.20 + 0.0474 <= 1.25), after its $0.01 call 2 would not ($1.21 + 0.0474) -> call 1 sent, call 2 not
+PASS  OpenRouter limit_remaining $0.01 < worst case of call 1 -> STOP, nothing sent
+PASS  balance read before fails -> STOP, nothing sent
+PASS  spend check: usage +0.0024 = summed cost 0.0024 -> ok, no wait
+PASS  spend check: first read after does not match, wait 60 s, re-read matches -> ok (exit 0)
+PASS  spend check: both reads logged, spend_check ok after recheck
+PASS  spend check: 're-read' said on screen
+PASS  spend check: rise BIGGER than the summed cost, still bigger after the re-read -> ALARM stop (exit 1), ALARM_STOP.json written
+PASS  after an ALARM every later run is refused, nothing sent
+PASS  spend check: balance read after fails twice -> ALARM stop
+PASS  no usage.cost in the response -> cost computed from tokens, cost_source computed
+
+== rev1: balance printed after every read; no-limit key; one-way spend stop
+PASS  print: balance before = usage, limit, limit remaining
+PASS  print: balance after = usage, limit, limit remaining (NEW in rev1)
+PASS  match: one spend_check, verdict match, ok True, no wait, exit 0
+PASS  NO-LIMIT key (limit and limit_remaining null): the run is NOT stopped for that -> both calls sent, exit 0
+PASS  NO-LIMIT key: 'limit: none set (our $1.25 cap is the guard)' printed before AND after
+PASS  NO-LIMIT key: usage still printed before and after
+PASS  NO-LIMIT key: both balance reads logged with limit null
+PASS  NO-LIMIT key: no ALARM
+PASS  print: the re-read is printed too (usage, limit, limit remaining)
+PASS  smaller first, match on the re-read: verdicts [smaller, match], exit 0, no ALARM
+PASS  SMALLER rise (usage +0 vs summed cost 0.0024): wait 60 s, re-read, then only a note -> exit 0, NO ALARM
+PASS  SMALLER rise: both after-reads logged (before, after, after_recheck)
+PASS  SMALLER rise: verdicts [smaller, smaller]; the last record carries a note and stop False
+PASS  SMALLER rise: 'NOTE' and 'no stop' on screen
+PASS  SMALLER rise: run_end says spend_ok True
+PASS  SMALLER rise: the next model (Nano) is NOT refused -> exit 0
+PASS  BIGGER on the first after-read alone does NOT stop: wait 60 s, re-read matches -> exit 0, no ALARM (logic test)
+PASS  BIGGER rise after the re-check: verdicts [bigger, bigger], stop True, ALARM_STOP.json, exit 1
+PASS  BIGGER rise: ALARM_STOP.json says why (bigger rise), with usage change and summed cost
+PASS  BIGGER rise on a NO-LIMIT key (e.g. someone else spending on a shared key): ALARM, exit 1
+PASS  edge: rise = cost + $0.0009 -> match, no wait
+PASS  edge: rise = cost + $0.0011 (twice) -> bigger, ALARM
+PASS  edge: rise = cost - $0.0011 (twice) -> smaller, note only, exit 0
+PASS  FAILED after-read (both): STOP with ALARM, exit 1, verdicts [read_failed, read_failed]
+PASS  FAILED after-read: both reads logged with their error
+PASS  FAILED after-read: 'read failed' printed for the after-read and the re-read
+PASS  FAILED after-read: ALARM reason names the failed read
+PASS  failed first after-read, re-read works and matches -> spend checked, exit 0, no ALARM
+PASS  failed first after-read, re-read shows a BIGGER rise -> ALARM
+PASS  failed first after-read, re-read shows a SMALLER rise -> note only, exit 0
+PASS  after-read timing out twice -> ALARM (same as a failed read)
+PASS  spend tolerance and wait unchanged: $0.001, 60 s
+
+== never twice, rerun rule, order, approval, pins
+PASS  second run after an ok run: REFUSED (exit 2), nothing sent, no balance read
+PASS  rerun after a 429 with no tokens and no reply: ALLOWED, both calls sent, exit 0
+PASS  rerun: screen says rerun allowed; log has a rerun_allowed note
+PASS  a further run after the rerun (which had replies): REFUSED
+PASS  rerun after two rejected runs (404, 400): ALLOWED
+PASS  rerun after a timeout: REFUSED (the model may have answered)
+PASS  rerun after a cut-off reply with tokens: REFUSED (the model may have answered)
+PASS  rerun after a pin mismatch: REFUSED (the model may have answered)
+PASS  rerun after call 1 ok + call 2 429: REFUSED (call 1 had a reply)
+PASS  order: Nano before Qwen has run -> REFUSED, nothing sent
+PASS  order: Flash-Lite before Gemini 3.8 Flash has run -> REFUSED
+PASS  order: all four in order in one folder -> each exit 0
+PASS  spent_total after the four runs = 6 x 0.0012 (OpenRouter) + 2 Nano computed
+PASS  no --i-approve -> REFUSED, nothing sent
+PASS  model not in the test -> REFUSED
+PASS  Nano with an empty allowlist -> REFUSED
+PASS  Nano with an allowlist name without "nano" -> REFUSED
+PASS  a pinned input with a different hash -> REFUSED, nothing sent, no key read
+PASS  OpenRouter key missing -> STOP, nothing sent
+
+== dry run (no key, no network, no file written)
+PASS  dry run qwen/qwen4-35b-a3b: exit 0, no opener call, no key read, no file written
+PASS  dry run qwen/qwen4-35b-a3b: shows max_tokens, worst case and the cap, never the prompt text
+PASS  dry run mistral-5-nano: exit 0, no opener call, no key read, no file written
+PASS  dry run mistral-5-nano: shows max_tokens, worst case and the cap, never the prompt text
+PASS  dry run google/gemini-3.8-flash: exit 0, no opener call, no key read, no file written
+PASS  dry run google/gemini-3.8-flash: shows max_tokens, worst case and the cap, never the prompt text
+PASS  dry run google/gemini-3.5-flash-lite: exit 0, no opener call, no key read, no file written
+PASS  dry run google/gemini-3.5-flash-lite: shows max_tokens, worst case and the cap, never the prompt text
+
+== rev1: --balance (one GET to the key's info page; no model call; nothing written)
+PASS  --balance: exit 0
+PASS  --balance: exactly 1 request, GET to the key's info page
+PASS  --balance: timeout 60 s
+PASS  --balance: no chat call (no model call, no cost)
+PASS  --balance: OpenRouter key only, in the Authorization header
+PASS  --balance: no file written (out folder and paid_test folder unchanged)
+PASS  --balance: prints exactly 4 lines
+PASS  --balance: every line starts with [balance]
+PASS  --balance: line 1 usage
+PASS  --balance: line 2 limit
+PASS  --balance: line 3 limit remaining
+PASS  --balance: line 4 free-tier key: no
+PASS  --balance: the label (a cut key) never printed; the word 'label' never printed
+PASS  --balance: no piece of the fake key (6+ characters) printed
+PASS  --balance: no ALARM_STOP.json and no logs written
+PASS  --balance: reads only OPENROUTER_API_KEY (never the Mistral key)
+PASS  --balance NO-LIMIT key: exit 0, 4 lines
+PASS  --balance NO-LIMIT key: 'limit: none set (our $1.25 cap is the guard)'
+PASS  --balance NO-LIMIT key: limit remaining 'none (no limit set)'
+PASS  --balance: is_free_tier true -> 'free-tier key: yes'
+PASS  --balance: is_free_tier missing -> 'free-tier key: unknown'
+PASS  --balance: OpenRouter key missing -> STOP (exit 1), 0 requests, one line, nothing written
+PASS  --balance: missing-key message never shows the Mistral key
+PASS  --balance HTTP 401 (body echoes the key): exit 1, exactly 1 request (no retry), no chat call
+PASS  --balance HTTP 401 (body echoes the key): exactly ONE error line, starts with [balance] STOP, names 401
+PASS  --balance HTTP 401 (body echoes the key): error line scrubbed (no key piece of 6+ characters)
+PASS  --balance HTTP 401 (body echoes the key): nothing written
+PASS  --balance HTTP 500: exit 1, exactly 1 request (no retry), no chat call
+PASS  --balance HTTP 500: exactly ONE error line, starts with [balance] STOP, names 500
+PASS  --balance HTTP 500: error line scrubbed (no key piece of 6+ characters)
+PASS  --balance HTTP 500: nothing written
+PASS  --balance timeout: exit 1, exactly 1 request (no retry), no chat call
+PASS  --balance timeout: exactly ONE error line, starts with [balance] STOP, names timeout
+PASS  --balance timeout: error line scrubbed (no key piece of 6+ characters)
+PASS  --balance timeout: nothing written
+PASS  --balance with --model -> REFUSED (exit 2), 0 requests
+PASS  --balance with --i-approve -> REFUSED (exit 2), 0 requests
+PASS  --run without --model -> REFUSED (exit 2), 0 requests
+PASS  --dry-run without --model -> REFUSED (exit 2), 0 requests
+PASS  --balance still works when ALARM_STOP.json exists (read only) and leaves it unchanged
+PASS  --balance: the pinned inputs are unchanged after the balance tests
+
+== key loader and Scrubber
+PASS  load_key reads only the named key from the key file
+PASS  401 body that echoes the key: STOP; no key piece of 6+ characters on screen or in any file
+PASS  balance read: the label field (holds a cut key) is never printed or saved
+PASS  balance read: only usage, usage_daily, limit, limit_remaining kept
+PASS  Mistral error that echoes the key: no key piece anywhere
+
+== copied-sentence check and v2 path
+PASS  copied: plain copy found; curly-quoted copy found; invented sentence not found
+PASS  copied: doubled spaces -> not found word for word, but loose match True
+PASS  copied: every split point at ' - ' is tried
+PASS  copied: NFC on both sides (NFD text matches NFC document)
+PASS  copied: a sentence that itself contains ' - ' is found by a later split point
+PASS  v2 path: judge input from the v3 reply equals the one from a v2-style reply (real DOC-14 flaws)
+PASS  flaws_for: 4 flaws per test document, in file order
+
+== safety
+PASS  old paid_test.py kept unchanged (sha 67f4f513...)
+PASS  old tests/test_paid_test.py kept unchanged (sha 3832a244...)
+PASS  script source: no temperature / reasoning / seed / top_p setting is sent
+PASS  script source: the key file path is named once (ROOT / ".env")
+PASS  script source: no retry loop around sending
+PASS  safety: prompt_v3_2026-12-21/prompt_v3.txt unchanged
+PASS  safety: prompt_v3_2026-12-21/marking_scheme_v3.txt unchanged
+PASS  safety: prompt_v3_2026-12-21/schema_v3.json unchanged
+PASS  safety: prompt_v3_2026-12-21/settings_v3.json unchanged
+PASS  safety: prompt_v3_2026-12-21/build_prompt_v3.py unchanged
+PASS  safety: prompt_v3_2026-12-21/parse_reply_v3.py unchanged
+PASS  safety: prompt_v3_2026-12-21/judge_input_v3.py unchanged
+PASS  safety: prompt_v3_2026-12-21/build_report_2026-12-21_rev1.txt unchanged
+PASS  safety: corpus_main/flaw_build/flawed/DOC-14/document.txt unchanged
+PASS  safety: corpus_main/flaw_build/flawed/DOC-08/document.txt unchanged
+PASS  safety: parser_fix_2026-12-16/parse_reply_2026-12-16.py unchanged
+PASS  safety: judge_2026-12-16/judge_inputs_2026-12-16.jsonl unchanged
+PASS  safety: mistral_check_2026-12-21/mistral_check.py unchanged
+PASS  safety: mistral_check_2026-12-21/check_C_log.jsonl unchanged
+PASS  safety: no __pycache__ created
+PASS  safety: tests/_tmp removed; no other file in the folder created or removed by the tests
+
+289/289 passed

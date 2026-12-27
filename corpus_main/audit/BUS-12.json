@@ -1,0 +1,22 @@
+{
+ "rounds": [
+  {
+   "inconsistencies": [],
+   "at": "2026-11-28T16:58:26"
+  }
+ ],
+ "earlier": {
+  "rounds": [
+   {
+    "inconsistencies": [],
+    "at": "2026-11-28T16:52:13"
+   }
+  ],
+  "inconsistencies": [],
+  "done": true,
+  "text_sha": "eb59c12b741b85c5"
+ },
+ "inconsistencies": [],
+ "done": true,
+ "text_sha": "169f2692156641c9"
+}

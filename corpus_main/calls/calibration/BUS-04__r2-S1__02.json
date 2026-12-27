@@ -1,0 +1,26 @@
+{
+ "doc": "BUS-04",
+ "variant": "r2-S1",
+ "k": 2,
+ "model": "gemma-4-31b-it",
+ "temperature": 0.7,
+ "n_messages_sent": 1,
+ "prompt_sha": "bc90811c11ea869e",
+ "timestamp": "2026-11-16T14:58:51",
+ "status": 200,
+ "content": "```json\n{\n  \"score\": 8,\n  \"strengths\": [\n    \"Provides a detailed breakdown of revenue by specific product and service lines\",\n    \"Includes a transparent assessment of the competitive landscape and weaknesses\",\n    \"Defines a clear metric for measuring success (90-day conversion rate)\",\n    \"Comprehensive financial reporting covering revenue, gross margin, net loss, and cash flow\"\n  ],\n  \"weaknesses\": [\n    {\n      \"weakness\": \"Lack of quality control for internally generated leads\",\n      \"evidence\": \"To keep costs down, we pass consumer details to dealers without checking them first.\"\n    },\n    {\n      \"weakness\": \"High customer attrition rates\",\n      \"evidence\": \"customer churn remains high due to short contract commitments.\"\n    },\n    {\n      \"weakness\": \"Significant competitive disadvantage in resources and brand awareness\",\n      \"evidence\": \"Many of our competitors have significantly larger financial resources, higher traffic volumes, and greater brand recognition among online shoppers.\"\n    },\n    {\n      \"weakness\": \"Declining total revenue\",\n      \"evidence\": \"Total revenue fell by about 9% to $118 million, from $130 million the year before.\"\n    },\n    {\n      \"weakness\": \"Ongoing net losses and depleting cash reserves\",\n      \"evidence\": \"Our net loss narrowed to $15.5 million, from $39 million the year before, when we also wrote down goodwill and other assets.\"\n    }\n  ]\n}\n```",
+ "finish_reason": "stop",
+ "usage": {
+  "completion_tokens": 340,
+  "prompt_tokens": 1188,
+  "total_tokens": 2801
+ },
+ "reported_model": "gemma-4-31b-it",
+ "attempts": [
+  503,
+  503,
+  503,
+  503,
+  200
+ ]
+}

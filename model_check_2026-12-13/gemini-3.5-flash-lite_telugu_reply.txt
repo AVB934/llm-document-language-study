@@ -1,0 +1,5 @@
+**English Translation:**
+"This company achieved a 12% growth last year. Revenue increased, but profit decreased."
+
+**List of Numbers in the Text:**
+* 12

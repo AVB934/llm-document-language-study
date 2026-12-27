@@ -1,0 +1,36 @@
+[PASS] by hand A: matched 2 of 5 (shared problem once), unmatched 3, found 2, P .4 R .5 F1 .4444
+[PASS] by hand B: L1 only is matched but not found; F1 0
+[PASS] by hand C: 0 listed: precision and F1 undefined, recall 0, unmatched 0
+[PASS] by hand A+B+C pooled: P 3/8, R 1/6, F1 3/13, unmatched 5
+[PASS] real open inputs, no --unseal: SEALED, judge file and model list not opened, nothing written
+[PASS] wrong unseal word: refused, nothing opened
+[PASS] seed 1: recall on 480, 4 models and all
+[PASS] seed 1: listed, matched, unmatched, precision on 462, 4 models and all
+[PASS] seed 1: F1 on 462, 4 models and all
+[PASS] seed 1: csv agrees
+[PASS] seed 1: replies with 0 problems counted (23)
+[PASS] seed 1: unmatched note there; no code or text shown
+[PASS] seed 2: recall on 480, 4 models and all
+[PASS] seed 2: listed, matched, unmatched, precision on 462, 4 models and all
+[PASS] seed 2: F1 on 462, 4 models and all
+[PASS] seed 2: csv agrees
+[PASS] seed 2: replies with 0 problems counted (23)
+[PASS] seed 2: unmatched note there; no code or text shown
+[PASS] seed 3: recall on 480, 4 models and all
+[PASS] seed 3: listed, matched, unmatched, precision on 462, 4 models and all
+[PASS] seed 3: F1 on 462, 4 models and all
+[PASS] seed 3: csv agrees
+[PASS] seed 3: replies with 0 problems counted (15)
+[PASS] seed 3: unmatched note there; no code or text shown
+[PASS] second run refused, out/ exists
+[PASS] stops: judge names a problem that is not listed
+[PASS] stops: found counts differ from the opened results
+[PASS] stops: problem count differs from its list
+[PASS] stops: a problem list missing
+[PASS] stops: a 19th unusable answer
+[PASS] stops: reply missing from the judge file
+[PASS] stops: hash differs (answers)
+[PASS] stops: hash differs (codes)
+[PASS] stops: hash differs (listed)
+[PASS] stops: hash differs (totals)
+35/35

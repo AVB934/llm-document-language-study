@@ -1,0 +1,40 @@
+{
+ "gemini-3.5-flash-lite": {
+  "parse": {
+   "status": "ok",
+   "total": 20,
+   "scores": {
+    "Company and products": 4,
+    "Customers and market": 4,
+    "Competition": 4,
+    "Strategy and outlook": 4,
+    "Financial summary": 4
+   },
+   "problems": [],
+   "n_problems": 0,
+   "issues": [],
+   "notes": []
+  },
+  "english_parse": {
+   "status": "ok",
+   "total": 16,
+   "scores": {
+    "Company and products": 4,
+    "Customers and market": 4,
+    "Competition": 3,
+    "Strategy and outlook": 3,
+    "Financial summary": 2
+   },
+   "problems": [
+    "\"In the year, casino and gaming products made up 39% of sales, kitchen and food service technology 28%, restaurant checkout printers 16% and supplies, service and legacy products 17%.\" - These percentages add up to 100%, but earlier the text states that \"PrepMate and its related hardware produced sales of $13.2 million in the year\", which is roughly 28% of the total revenue of $47.1 million reported later. However, the text lacks a clear, cohesive breakdown matching total company revenue to product lines in dollar values across the whole overview.",
+    "\"Operating expenses fell 8% to $21.3 million from $19.7 million, mainly because of spending on the PrepMate launch.\" - This sentence contains a logical contradiction and mathematical error: if operating expenses fell, the number should have decreased (e.g., from $21.3 million to $19.7 million), but a drop cannot be attributed to an increase in spending (spending on a launch would normally drive expenses up, not down). Furthermore, the prior-year figure of $19.7 million is lower than the current-year figure of $21.3 million, meaning operating expenses actually rose by about 8%, not fell."
+   ],
+   "n_problems": 2,
+   "issues": [],
+   "notes": []
+  },
+  "problems": [],
+  "numbers_not_in_doc": [],
+  "telugu_letters_outside": 0
+ }
+}

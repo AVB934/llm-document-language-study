@@ -1,0 +1,14 @@
+PASS 1 English reply: outcome ok, parser ok, total 15, 2 problems, language English
+PASS 2 Telugu copied + Telugu explanations: language Telugu (English score lines not counted), ok
+PASS 3 Telugu copied, English explanation: language English (copied parts and format words not counted), 1 problem
+PASS 4 mixed explanation (each script >= 20% of the letters used for the label): language mixed
+PASS 5 finish reason 'length': outcome cut_off even though the parser says ok
+PASS 6 unreadable reply: outcome parse_fail, parser 'needs a look', total None
+PASS 7 stated total 16 vs sum 15: total 15, stated 16, differs True, problems 0
+PASS 8 language(): none for 0 letters; English 100/0; Telugu 0/100; mixed 20/80
+PASS 9 folder: EN uses its last line (ok, total 15, English); TE 'not parsed (failed)'
+PASS 10 screen and parse_check.txt show no reply text; screen == parse_check.txt
+PASS 11 second run refuses to overwrite parse_check.txt
+PASS 12 parser file unchanged; no file written into flint_check_2026-12-20 by the test
+
+12/12 passed

@@ -1,0 +1,40 @@
+{
+ "doc": "BUS-01",
+ "variant": "clean",
+ "k": 2,
+ "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+ "temperature": 0.7,
+ "n_messages_sent": 1,
+ "prompt_sha": "b62c44824961d3ec",
+ "timestamp": "2026-11-16T13:49:10",
+ "status": 200,
+ "content": "{\n  \"score\": 7,\n  \"strengths\": [\n    \"Strong financial turnaround: 28% revenue growth, gross margin improvement from 42% to 45%, and shift from $40K net loss to $280K net profit\",\n    \"Positive operating cash flow of $360K and working capital growth over 50% to $590K\",\n    \"Diversified wholesale base of 600 accounts with no single customer exceeding 15% of sales (excluding the temporary arrangement)\",\n    \"Certified B Corporation with clear social/environmental mission and charity partnerships creating a distinctive niche\",\n    \"80% of sales from certified organic coffee sourced from small-scale farmer cooperatives in 10+ countries\",\n    \"Strategic importing partnership reduces interest costs and smooths cash flow for green coffee purchases\",\n    \"Planned capacity expansion (second roaster adding ~40% capacity) within existing facility\",\n    \"Growing specialty coffee market tailwinds, particularly among younger consumers\",\n    \"Multiple revenue streams: wholesale, online DTC, custom-branded charity coffees, private label, and equipment/accessories resale\",\n    \"No off-balance-sheet arrangements and steady repayment of long-term equipment debt (down from $370K to $310K)\"\n  ],\n  \"weaknesses\": [\n    {\n      \"weakness\": \"Revenue growth heavily dependent on a single temporary wholesale arrangement rather than organic growth\",\n      \"evidence\": \"Most of this growth came from a single wholesale customer whose own roasting facility was temporarily out of action; we roasted their coffee for them until it reopened.\"\n    },\n    {\n      \"weakness\": \"Extreme channel concentration with 92% of revenue from wholesale, creating vulnerability to buyer decisions\",\n      \"evidence\": \"Most of our revenue (about 92%) comes from wholesale customers: supermarkets, independent grocers, hotels, restaurants, cafes and offices.\"\n    },\n    {\n      \"weakness\": \"Supermarket shelf space can be lost at short notice due to infrequent buyer reviews\",\n      \"evidence\": \"Supermarket buyers review their coffee ranges once or twice a year, so shelf space can be lost at short notice.\"\n    },\n    {\n      \"weakness\": \"Significant resource disadvantage versus larger, private-equity-backed competitors\",\n      \"evidence\": \"Many competitors have far greater financial and marketing resources than we do.\"\n    },\n    {\n      \"weakness\": \"Supply chain concentration risk with a single importing partner for Central American and African coffees\",\n      \"evidence\": \"A long-standing importing partner buys much of our Central American and African coffee and lets us pay for it as we draw it from a warehouse\"\n    },\n    {\n      \"weakness\": \"Underdeveloped direct-to-consumer channel representing only 8% of sales\",\n      \"evidence\": \"By location, about 30% of sales come from customers within 150 miles of our roastery, 62% from wholesale customers further away, and 8% from online orders.\"\n    },\n    {\n      \"weakness\": \"Seasonal sales pattern creates cash flow variability\",\n      \"evidence\": \"Sales are seasonal, and the second half of the year is usually stronger than the first.\"\n    },\n    {\n      \"weakness\": \"Green coffee price volatility remains a significant uncontrolled cost risk\",\n      \"evidence\": \"Green coffee prices are likely to stay volatile, so we review our purchasing plan every quarter.\"\n    },\n    {\n      \"weakness\": \"Relatively thin cash position ($420K) for a business planning capacity expansion and carrying equipment debt\",\n      \"evidence\": \"year-end cash was about $420,000\"\n    },\n    {\n      \"weakness\": \"Small scale (25 employees, $4.3M revenue) limits ability to invest in marketing, technology, and brand building versus larger competitors\",\n      \"evidence\": \"We started as a family partnership several decades ago and now employ around 25 full-time staff.\"\n    }\n  ]\n}",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 1199,
+  "completion_tokens": 1710,
+  "total_tokens": 2909,
+  "cost": 0,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0,
+   "upstream_inference_prompt_cost": 0,
+   "upstream_inference_completions_cost": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 838,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "reported_model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+ "attempts": [
+  200
+ ]
+}

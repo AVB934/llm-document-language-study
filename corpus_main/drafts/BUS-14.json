@@ -1,0 +1,395 @@
+{
+ "doc_id": "BUS-14",
+ "attempts": [
+  {
+   "at": "2026-11-28T16:06:31",
+   "errors": [],
+   "manual_sha": "83d4618dd67d729c"
+  },
+  {
+   "at": "2026-11-28T16:20:27",
+   "errors": [],
+   "manual_sha": "957ac8c800326bc6"
+  }
+ ],
+ "final": {
+  "relations": [
+   {
+    "inputs": {
+     "r19": 11155,
+     "r18": 10948,
+     "chg": 2
+    },
+    "relation": "(r19 - r18) / r18 * 100 == chg",
+    "tolerance": 0.6,
+    "sentences": [
+     "Net sales rose 2% to $11,155 million from $10,948 million."
+    ]
+   },
+   {
+    "inputs": {
+     "gp19": 3718,
+     "gp18": 4133,
+     "gchg": 10
+    },
+    "relation": "(gp18 - gp19) / gp18 * 100 == gchg",
+    "tolerance": 0.6,
+    "sentences": [
+     "Gross profit fell 10% to $3,718 million, a gross margin of 33.3% of sales, compared with $4,133 million and 37.8% a year earlier."
+    ]
+   },
+   {
+    "inputs": {
+     "gp19": 3718,
+     "r19": 11155,
+     "gm19": 33.3
+    },
+    "relation": "gp19 / r19 * 100 == gm19",
+    "tolerance": 0.06,
+    "sentences": [
+     "Gross profit fell 10% to $3,718 million, a gross margin of 33.3% of sales, compared with $4,133 million and 37.8% a year earlier.",
+     "Net sales rose 2% to $11,155 million from $10,948 million."
+    ]
+   },
+   {
+    "inputs": {
+     "gp18": 4133,
+     "r18": 10948,
+     "gm18": 37.8
+    },
+    "relation": "gp18 / r18 * 100 == gm18",
+    "tolerance": 0.06,
+    "sentences": [
+     "Gross profit fell 10% to $3,718 million, a gross margin of 33.3% of sales, compared with $4,133 million and 37.8% a year earlier.",
+     "Net sales rose 2% to $11,155 million from $10,948 million."
+    ]
+   },
+   {
+    "inputs": {
+     "o19": 2482,
+     "o18": 2653,
+     "ochg": 6
+    },
+    "relation": "(o18 - o19) / o18 * 100 == ochg",
+    "tolerance": 0.6,
+    "sentences": [
+     "Operating expenses, covering selling, administration, research and engineering, fell 6% to $2,482 million from $2,653 million, mainly because a large legal charge in the prior year did not recur."
+    ]
+   },
+   {
+    "inputs": {
+     "a": 35,
+     "b": 28,
+     "c": 14,
+     "d": 23,
+     "total": 100
+    },
+    "relation": "a + b + c + d == total",
+    "tolerance": 1,
+    "sentences": [
+     "In the year, optical communications made up 35% of our segment sales, display glass 28%, specialty materials 14% and environmental, life sciences and other products 23%."
+    ]
+   }
+  ],
+  "real_issues": [
+   {
+    "sentence": "The margin fell mainly because of faster depreciation, asset write-offs and lower display and optical sales, which left factories less fully used.",
+    "description": "Gross margin fell 4.5 points on write-offs and weaker display and optical volumes."
+   },
+   {
+    "sentence": "Meridia Telecom, one of our largest optical customers, cut its network spending in the second half of the year, as did another large operator.",
+    "description": "Large optical customers cut spending; optical sales are expected to fall."
+   },
+   {
+    "sentence": "Our share of results at a polysilicon affiliate included a $358 million impairment charge.",
+    "description": "A large impairment at an affiliate hit earnings."
+   }
+  ],
+  "removed_identifiers": [
+   "Corning",
+   "Gorilla",
+   "EAGLE XG",
+   "IRIS",
+   "LOTUS",
+   "Astra",
+   "Vascade",
+   "LEAF",
+   "SMF-28",
+   "ClearCurve",
+   "InfiniCor",
+   "FlexNAP",
+   "Centrix",
+   "Hemlock",
+   "HSG",
+   "Dow",
+   "Asahi",
+   "Nippon Electric Glass",
+   "Thermo Fisher",
+   "Greiner",
+   "Eppendorf",
+   "Starstedt",
+   "Danaher",
+   "Kentucky",
+   "South Korea",
+   "Japan",
+   "Taiwan",
+   "China",
+   "Wuhan",
+   "New York"
+  ],
+  "document": "Arden Materials - Business Overview\n\nCompany and products\nArden Materials develops and makes specialty glass, ceramics and optical fibre products for other manufacturers and network operators. We make our products at about 115 plants in 15 countries and employ about 48,000 people. Our display glass is used by panel makers to build television, computer and monitor screens, and we supply panel makers directly from our plants in four other countries. Our Shieldline cover glass protects the screens of phones, tablets and watches, and it is made at our Brannock plant and at two plants overseas. Our optical fibre, cable and connection products are sold to telephone companies and other network operators, and to businesses for their own networks. We also make ceramic filters that reduce exhaust emissions from cars and trucks, and laboratory products for researchers and drug makers. Our specialty materials business offers more than 150 glass and ceramic formulations for optics, aerospace and other uses. About 68% of our sales were made outside our home market.\n\nTarget market and customers\nOur customers are mainly manufacturers of displays, phones, cars and laboratory equipment, together with telephone companies and other network operators. In the year, optical communications made up 35% of our segment sales, display glass 28%, specialty materials 14% and environmental, life sciences and other products 23%. Display glass sales depend on demand for large televisions and on panel makers' own investment plans. Meridia Telecom, one of our largest optical customers, cut its network spending in the second half of the year, as did another large operator. Demand for gasoline particulate filters rose as stricter emissions rules took effect in several markets. We expect sales of emissions filters to keep growing in the coming year as these rules spread. Sales to the life sciences market grew in all product groups during the year.\n\nCompetition\nSome of our competitors are larger than we are or have broader product ranges. In display glass, our main competitors are Kessling Glass and Torano Glass Works, both based overseas. In optical communications, the market is consolidating, and we face price pressure and competition to bring out new products. In laboratory products, our main competitors include several large scientific equipment groups, as well as distributors that sell their own private-label products. We compete mainly through research and development, reliable supply, product quality and the technical specifications of our products. We were granted about 530 patents in our home market in the year, and many of our earlier patents have expired. Our fusion process for making display glass gives the thin, flat surface that panel makers need for large screens.\n\nStrategy and growth plans\nWe focus about 80% of our research, engineering and capital spending on three core technologies and a small set of manufacturing and market platforms. We will keep supplying display glass directly to panel makers from our overseas plants. Shieldline production will stay at Brannock and at our two overseas plants. Optical products will continue to be sold to telephone companies, network operators and businesses that build their own networks. Sales of our laboratory products grew 7% in the year, faster than their market. We expect laboratory product sales to keep outpacing the market in the coming year. Over the next four years we plan to invest $9.7 billion to $11.6 billion for growth and to return $7.8 billion to $9.7 billion to shareholders, funded from operating cash flow and new borrowing. We plan capital spending of about $1.45 billion in the coming year, mainly for display glass and optical products. We expect optical communications sales to fall 5% to 10% in the coming year as operators such as Meridia Telecom keep spending low.\n\nFinancial summary\nNet sales rose 2% to $11,155 million from $10,948 million. Gross profit fell 10% to $3,718 million, a gross margin of 33.3% of sales, compared with $4,133 million and 37.8% a year earlier. The margin fell mainly because of faster depreciation, asset write-offs and lower display and optical sales, which left factories less fully used. Operating expenses, covering selling, administration, research and engineering, fell 6% to $2,482 million from $2,653 million, mainly because a large legal charge in the prior year did not recur. Our share of results at a polysilicon affiliate included a $358 million impairment charge. Net income was $931 million, compared with $1,034 million in the prior year. Operating activities generated $1,970 million of cash, $861 million less than a year earlier, mainly because we received about $540 million less in customer deposits. During the year we issued about $1.8 billion of long-term notes, including notes with maturities of 30 and 60 years. We ended the year with $2.3 billion in cash.",
+  "facts": {
+   "company": "Arden Materials: specialty glass, ceramics and optical fibre maker (display glass, optical communications, specialty materials, emissions filters, laboratory products)",
+   "business_model": "b2b",
+   "products": [
+    "display glass for panel makers",
+    "Shieldline cover glass (Brannock plant and two overseas plants)",
+    "optical fibre, cable and connectivity",
+    "ceramic emissions filters",
+    "laboratory products",
+    "more than 150 specialty formulations"
+   ],
+   "customers": [
+    "display panel makers; phone, car and laboratory equipment makers",
+    "telephone companies and network operators; businesses with own networks",
+    "Meridia Telecom: one of the largest optical customers, cut spending (fictitious name for one of the two significant customers the filing describes but does not name)"
+   ],
+   "channels": [
+    "direct supply to panel makers from plants in four other countries",
+    "direct and through cablers for optical products"
+   ],
+   "locations": [
+    "about 115 plants in 15 countries; about 48,000 employees",
+    "Brannock plant (Shieldline)",
+    "68% of sales outside the home market"
+   ],
+   "ownership": "independent listed company (not stated in the text)",
+   "competitors": [
+    "Kessling Glass and Torano Glass Works (display glass, overseas)",
+    "consolidating optical market",
+    "large scientific equipment groups and private-label distributors (laboratory)"
+   ],
+   "market_position": "some competitors larger or broader; competes on R&D, supply reliability, quality, specifications",
+   "strategy_items": [
+    "80% of R&D and capital on core technologies and platforms",
+    "keep direct supply from overseas plants",
+    "keep Shieldline at Brannock and overseas",
+    "invest $9.7-11.6 billion and return $7.8-9.7 billion over four years",
+    "capital spending about $1.45 billion next year"
+   ],
+   "constraints": [
+    "operating cash flow $1,970 million",
+    "year-end cash $2.3 billion"
+   ],
+   "key_figures": [
+    {
+     "name": "net sales",
+     "value": 11155,
+     "unit": "$m"
+    },
+    {
+     "name": "net sales prior year",
+     "value": 10948,
+     "unit": "$m"
+    },
+    {
+     "name": "sales change",
+     "value": 2,
+     "unit": "%"
+    },
+    {
+     "name": "gross profit",
+     "value": 3718,
+     "unit": "$m",
+     "note": "derived from the filing's stated $426m (10%) fall"
+    },
+    {
+     "name": "gross profit prior year",
+     "value": 4133,
+     "unit": "$m",
+     "note": "derived"
+    },
+    {
+     "name": "gross margin",
+     "value": 33.3,
+     "unit": "%"
+    },
+    {
+     "name": "gross margin prior year",
+     "value": 37.8,
+     "unit": "%"
+    },
+    {
+     "name": "operating expenses (SG&A plus RD&E)",
+     "value": 2482,
+     "unit": "$m",
+     "note": "derived from the filing's stated changes"
+    },
+    {
+     "name": "same, prior year",
+     "value": 2653,
+     "unit": "$m",
+     "note": "derived"
+    },
+    {
+     "name": "affiliate impairment share",
+     "value": 358,
+     "unit": "$m"
+    },
+    {
+     "name": "net income",
+     "value": 931,
+     "unit": "$m"
+    },
+    {
+     "name": "net income prior year",
+     "value": 1034,
+     "unit": "$m"
+    },
+    {
+     "name": "operating cash flow",
+     "value": 1970,
+     "unit": "$m",
+     "note": "added detail: the filing's text states only the $888m fall (here $861m), not the level"
+    },
+    {
+     "name": "fall in operating cash flow",
+     "value": 861,
+     "unit": "$m"
+    },
+    {
+     "name": "year-end cash",
+     "value": 2.3,
+     "unit": "$bn",
+     "note": "added detail (not stated in the filing's text)"
+    },
+    {
+     "name": "notes issued",
+     "value": 1.8,
+     "unit": "$bn"
+    },
+    {
+     "name": "segment mix",
+     "value": "35 / 28 / 14 / 23",
+     "unit": "%"
+    },
+    {
+     "name": "planned capital spending",
+     "value": 1.45,
+     "unit": "$bn"
+    },
+    {
+     "name": "four-year investment",
+     "value": "9.7-11.6",
+     "unit": "$bn"
+    },
+    {
+     "name": "four-year shareholder return",
+     "value": "7.8-9.7",
+     "unit": "$bn"
+    },
+    {
+     "name": "patents granted",
+     "value": 530,
+     "unit": "patents"
+    },
+    {
+     "name": "lab product growth",
+     "value": 7,
+     "unit": "%"
+    }
+   ],
+   "names": [
+    {
+     "name": "Shieldline",
+     "kind": "product"
+    },
+    {
+     "name": "Brannock",
+     "kind": "site"
+    },
+    {
+     "name": "Meridia Telecom",
+     "kind": "customer"
+    }
+   ],
+   "source_changes": "figures moved by about 3% from the filing and kept consistent; all names, places, competitors and customers are fictitious"
+  },
+  "hooks": [
+   {
+    "type": "distant-conflict",
+    "fact": "display glass supplied directly from overseas plants",
+    "sentences": [
+     "Our display glass is used by panel makers to build television, computer and monitor screens, and we supply panel makers directly from our plants in four other countries.",
+     "We will keep supplying display glass directly to panel makers from our overseas plants."
+    ]
+   },
+   {
+    "type": "distant-conflict",
+    "fact": "Shieldline made at Brannock and two overseas plants",
+    "sentences": [
+     "Our Shieldline cover glass protects the screens of phones, tablets and watches, and it is made at our Brannock plant and at two plants overseas.",
+     "Shieldline production will stay at Brannock and at our two overseas plants."
+    ]
+   },
+   {
+    "type": "distant-conflict",
+    "fact": "optical customers (telephone companies and network operators)",
+    "sentences": [
+     "Our customers are mainly manufacturers of displays, phones, cars and laboratory equipment, together with telephone companies and other network operators.",
+     "Optical products will continue to be sold to telephone companies, network operators and businesses that build their own networks."
+    ]
+   },
+   {
+    "type": "local-contradiction",
+    "topic": "competitors",
+    "sentences": [
+     "In display glass, our main competitors are Kessling Glass and Torano Glass Works, both based overseas.",
+     "In optical communications, the market is consolidating, and we face price pressure and competition to bring out new products.",
+     "In laboratory products, our main competitors include several large scientific equipment groups, as well as distributors that sell their own private-label products."
+    ]
+   },
+   {
+    "type": "local-contradiction",
+    "topic": "product range",
+    "sentences": [
+     "Arden Materials develops and makes specialty glass, ceramics and optical fibre products for other manufacturers and network operators.",
+     "Our optical fibre, cable and connection products are sold to telephone companies and other network operators, and to businesses for their own networks.",
+     "We also make ceramic filters that reduce exhaust emissions from cars and trucks, and laboratory products for researchers and drug makers."
+    ]
+   },
+   {
+    "type": "conclusion",
+    "claim": "We expect sales of emissions filters to keep growing in the coming year as these rules spread.",
+    "evidence": [
+     "Demand for gasoline particulate filters rose as stricter emissions rules took effect in several markets."
+    ]
+   },
+   {
+    "type": "conclusion",
+    "claim": "We expect laboratory product sales to keep outpacing the market in the coming year.",
+    "evidence": [
+     "Sales of our laboratory products grew 7% in the year, faster than their market."
+    ]
+   },
+   {
+    "type": "plan-constraint",
+    "plan": "Over the next four years we plan to invest $9.7 billion to $11.6 billion for growth and to return $7.8 billion to $9.7 billion to shareholders, funded from operating cash flow and new borrowing.",
+    "constraint": "Operating activities generated $1,970 million of cash, $861 million less than a year earlier, mainly because we received about $540 million less in customer deposits."
+   },
+   {
+    "type": "plan-constraint",
+    "plan": "We plan capital spending of about $1.45 billion in the coming year, mainly for display glass and optical products.",
+    "constraint": "We ended the year with $2.3 billion in cash."
+   }
+  ]
+ },
+ "errors": [],
+ "warnings": [
+  "capitalised words also in the filing: Glass, Some, Works"
+ ],
+ "writer": "claude-opus-5-5 (Claude Code research session)",
+ "origin": "EDGAR 2019",
+ "structure": "financial",
+ "manual_sha": "957ac8c800326bc6"
+}

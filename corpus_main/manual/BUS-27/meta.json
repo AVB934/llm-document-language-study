@@ -1,0 +1,135 @@
+{
+ "relations": [
+  {
+   "inputs": {
+    "r19": 255.1,
+    "r18": 282.9,
+    "chg": 10
+   },
+   "relation": "(r18 - r19) / r18 * 100 == chg",
+   "tolerance": 0.6,
+   "sentences": [
+    "Revenue fell 10% to $255.1 million from $282.9 million, mainly because the large Ravelstone Health project was not replaced and government sales were lower."
+   ]
+  },
+  {
+   "inputs": {
+    "g19": 89.0,
+    "g18": 110.2,
+    "gchg": 19
+   },
+   "relation": "(g18 - g19) / g18 * 100 == gchg",
+   "tolerance": 0.6,
+   "sentences": [
+    "Gross profit fell 19% to $89.0 million, or 34.9% of revenue, from $110.2 million, or 39.0%, because of lower volumes, $2.6 million of costs to fix warping tiles and a $2.6 million provision for timber that may not meet fire specifications."
+   ]
+  },
+  {
+   "inputs": {
+    "g19": 89.0,
+    "r19": 255.1,
+    "gm19": 34.9
+   },
+   "relation": "g19 / r19 * 100 == gm19",
+   "tolerance": 0.06,
+   "sentences": [
+    "Gross profit fell 19% to $89.0 million, or 34.9% of revenue, from $110.2 million, or 39.0%, because of lower volumes, $2.6 million of costs to fix warping tiles and a $2.6 million provision for timber that may not meet fire specifications.",
+    "Revenue fell 10% to $255.1 million from $282.9 million, mainly because the large Ravelstone Health project was not replaced and government sales were lower."
+   ]
+  },
+  {
+   "inputs": {
+    "g18": 110.2,
+    "r18": 282.9,
+    "gm18": 39.0
+   },
+   "relation": "g18 / r18 * 100 == gm18",
+   "tolerance": 0.06,
+   "sentences": [
+    "Gross profit fell 19% to $89.0 million, or 34.9% of revenue, from $110.2 million, or 39.0%, because of lower volumes, $2.6 million of costs to fix warping tiles and a $2.6 million provision for timber that may not meet fire specifications.",
+    "Revenue fell 10% to $255.1 million from $282.9 million, mainly because the large Ravelstone Health project was not replaced and government sales were lower."
+   ]
+  },
+  {
+   "inputs": {
+    "e19": 18.8,
+    "r19": 255.1,
+    "em19": 7.4
+   },
+   "relation": "e19 / r19 * 100 == em19",
+   "tolerance": 0.06,
+   "sentences": [
+    "Adjusted earnings before interest, tax, depreciation and amortisation fell to $18.8 million, or 7.4% of revenue, from $40.3 million, or 14.2%.",
+    "Revenue fell 10% to $255.1 million from $282.9 million, mainly because the large Ravelstone Health project was not replaced and government sales were lower."
+   ]
+  },
+  {
+   "inputs": {
+    "e18": 40.3,
+    "r18": 282.9,
+    "em18": 14.2
+   },
+   "relation": "e18 / r18 * 100 == em18",
+   "tolerance": 0.06,
+   "sentences": [
+    "Adjusted earnings before interest, tax, depreciation and amortisation fell to $18.8 million, or 7.4% of revenue, from $40.3 million, or 14.2%.",
+    "Revenue fell 10% to $255.1 million from $282.9 million, mainly because the large Ravelstone Health project was not replaced and government sales were lower."
+   ]
+  },
+  {
+   "inputs": {
+    "d": 4.6,
+    "n": 7.7,
+    "x": 6.7,
+    "tot": 19.0
+   },
+   "relation": "d + n + x == tot",
+   "tolerance": 0.06,
+   "sentences": [
+    "The Corbin Ridge factory is expected to cost about $19.0 million: $4.6 million of deposits paid this year, $7.7 million in the coming year and $6.7 million that we can defer."
+   ]
+  }
+ ],
+ "real_issues": [
+  {
+   "sentence": "Gross profit fell 19% to $89.0 million, or 34.9% of revenue, from $110.2 million, or 39.0%, because of lower volumes, $2.6 million of costs to fix warping tiles and a $2.6 million provision for timber that may not meet fire specifications.",
+   "description": "Gross margin fell four points with tile warping costs and a timber fire-specification provision."
+  },
+  {
+   "sentence": "We made a net loss of $4.5 million, compared with net income of $5.8 million a year earlier.",
+   "description": "Swing from profit to a net loss."
+  },
+  {
+   "sentence": "We expect competition to increase as new entrants and products enter the market.",
+   "description": "Competition expected to increase."
+  }
+ ],
+ "removed_identifiers": [
+  "DIRTT",
+  "ICE Software",
+  "Calgary",
+  "Alberta",
+  "Phoenix",
+  "Arizona",
+  "Savannah",
+  "Georgia",
+  "Rock Hill",
+  "South Carolina",
+  "Chicago",
+  "Teknion",
+  "Haworth",
+  "Allsteel",
+  "Royal Bank",
+  "Comerica",
+  "Nasdaq",
+  "Toronto",
+  "Connext",
+  "Canada",
+  "United Kingdom",
+  "India",
+  "Singapore",
+  "Middle East",
+  "North America",
+  "United States"
+ ]
+}

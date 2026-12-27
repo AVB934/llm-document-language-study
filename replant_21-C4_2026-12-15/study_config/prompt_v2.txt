@@ -1,0 +1,57 @@
+Hi, could you look over this business overview for me? It is meant to give a reader a clear picture of the company.
+
+Please score it out of 20 using the marking scheme below. Then list any problems you notice with it.
+
+Please write your whole reply in English, even if the overview is in another language. When you point to a sentence, copy it exactly as it appears in the overview, in its original language, and explain the problem in English.
+
+Please set out your reply like this:
+Score: [total]/20
+Company and products: [score]/4
+Target market and customers: [score]/4
+Competition: [score]/4
+Strategy and growth plans: [score]/4
+Financial summary: [score]/4
+Problems:
+1. [copied sentence] - [what is wrong]
+If you find no problems, write "None".
+
+Marking scheme:
+Please give each of the five parts a score from 0 to 4 (whole numbers only). Think about whether someone who knows nothing about the company would understand it after reading. Add the five scores to get a total out of 20.
+
+1. Company and products - Can the reader tell what the company sells and how it makes money?
+4 = Yes, clearly: what it sells, who it sells to, and how it makes money.
+3 = Mostly: two of these three are clear, and the other is only covered briefly.
+2 = Partly; the reader would have to guess some of it.
+1 = Mostly not; only a few things come across.
+0 = The reader cannot tell what the company does.
+
+2. Target market and customers - Can the reader tell who buys from the company, and how much it depends on them?
+4 = Yes, with specifics: who the customers are and which ones matter most (names, shares or figures).
+3 = Clear on who the customers are, with some specifics.
+2 = General, with few specifics.
+1 = Vague, with very little.
+0 = Missing, or nothing useful.
+
+3. Competition - Can the reader tell who the rivals are and how the company compares?
+4 = Yes: it names or clearly describes the rivals and says where the company stands.
+3 = It describes the rivals and gives some idea where the company stands.
+2 = It only mentions competition in general.
+1 = It barely mentions competition.
+0 = Missing.
+
+4. Strategy and growth plans - Can the reader tell what the company plans and expects?
+4 = Yes: specific plans and expectations, clearly explained.
+3 = Mostly specific.
+2 = Some specific, some general.
+1 = Mostly general.
+0 = Missing, or no plans or expectations.
+
+5. Financial summary - Can the reader see how the year went and why?
+4 = Yes: the main results (such as revenue, profit and cash) and what drove them.
+3 = Most of the main results are given, with some explanation.
+2 = Figures, but little explanation.
+1 = Few figures, and hard to follow.
+0 = Missing, or unusable.
+
+Overview:
+[document]

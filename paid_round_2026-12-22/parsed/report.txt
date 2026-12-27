@@ -1,0 +1,20 @@
+parse_round.py report (PILOT round 2026-12-22). Counts only; no scores.
+
+qwen/qwen4-35b-a3b: 120 replies (answered attempt used: try1 109, try2 11) | refused attempts skipped 11 | parse ok 120 | left out 0 | copied exact 1793/1838 | all quotes found TRUE 84 FALSE 36 n/a 0
+mistral-5-nano: 120 replies (answered attempt used: try1 120) | refused attempts skipped 0 | parse ok 120 | left out 0 | copied exact 460/480 | all quotes found TRUE 108 FALSE 12 n/a 0
+google/gemini-3.8-flash: 120 replies (answered attempt used: try1 120) | refused attempts skipped 0 | parse ok 120 | left out 0 | copied exact 458/458 | all quotes found TRUE 120 FALSE 0 n/a 0
+google/gemini-3.5-flash-lite: 120 replies (answered attempt used: try1 120) | refused attempts skipped 0 | parse ok 120 | left out 0 | copied exact 245/245 | all quotes found TRUE 114 FALSE 0 n/a 6
+total: 480 replies = 4 x 120, each id once: YES | judge inputs 480 | left out 0
+
+leak check: 0 hits (whole words: model ids, qwen, qwen4, mistral, nano, gemini, flash, lite, alibaba, DOC-xx|rN ids)
+blind codes: P-XXXX, seed 20261223 ('|codes'); judge order seed 20261223 ('|judge_order')
+
+inputs:
+  run_round_rev1.py  5761c5a945ca36b2c574a7d34a54990cbe75eca2746a4f7694c64ef2ed961cc8
+  round_config_rev1.json  b9674c7a15bc42e710200b49b3d8b63b3800c3e02a7583569e3ae6129cba67d7
+  run_order.json  0fc5605aecbde80612c3ac8bc0d3c130af3e755753efcb64a85b0553d9aec903
+  logs/qwen_qwen4-35b-a3b.jsonl  ed9f93b196c208284e2997d8e23af48656472496456583fce0df3a8114b25f7e
+  logs/mistral-5-nano.jsonl  9cf1f38b9657d327582e73f3b68807f4c54020136a4c22fffaef505124caf9e9
+  logs/google_gemini-3.8-flash.jsonl  3bdfeb4f47636584f63ac269045af7c45fd5a192bf8bd9b1c6abcbc8dfa7e541
+  logs/google_gemini-3.5-flash-lite.jsonl  c0e034360b8b93a1898ca0cf1b449ebbb329b316e3c7c63082cbc18305bebc49
+  raw/ (manifest: sorted 'path sha256' lines)  2c337472dd35933b03fdc60da50a6c0174bedcea515fb806274e699e546f286f

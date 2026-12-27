@@ -1,0 +1,81 @@
+[
+ {
+  "type": "distant-conflict",
+  "fact": "garments sewn in own plants",
+  "sentences": [
+   "More than 90% of the garments we sell are sewn in our own plants, mostly from fabric we make ourselves.",
+   "We will keep sewing most of our garments in our own plants and add internal capacity to meet Activewear demand."
+  ]
+ },
+ {
+  "type": "distant-conflict",
+  "fact": "direct sales through own websites and stores",
+  "sentences": [
+   "Our own websites, business ecommerce sites and stores also sell directly to customers and consumers.",
+   "Direct-to-consumer and business ecommerce and retail sales made up 8.1% of net sales, compared with 7.6% a year earlier."
+  ]
+ },
+ {
+  "type": "distant-conflict",
+  "fact": "plants close to the main market",
+  "sentences": [
+   "Our six sewing plants are in our home market and in nearby countries.",
+   "Our plants near our main market let customers cut delivery times and spread their sourcing."
+  ]
+ },
+ {
+  "type": "local-contradiction",
+  "topic": "basis of competition",
+  "sentences": [
+   "Competition in our Activewear business turns on price, service, delivery time and quality, with the weight of each depending on the customer and product.",
+   "In private label work, quality and service usually matter more to customers than price.",
+   "Competition in our Lifestyle segment depends mainly on brand recognition, design and consumer preference."
+  ]
+ },
+ {
+  "type": "local-contradiction",
+  "topic": "what Inkrun does",
+  "sentences": [
+   "Inkrun prints garments digitally on demand and ships them to consumers for our customers.",
+   "Inkrun runs a highly automated process using its own software.",
+   "Inkrun serves e-retailers, promotional products firms, screen printers and licensed apparel sellers."
+  ]
+ },
+ {
+  "type": "conclusion",
+  "claim": "We expect that growth to continue in the coming year across several sales channels.",
+  "evidence": [
+   "Sales of our fashion basics line have grown quickly over the last several years."
+  ]
+ },
+ {
+  "type": "conclusion",
+  "claim": "We expect sales through our own websites to keep growing as a result.",
+  "evidence": [
+   "We moved the Brinewave website to a new platform during the year.",
+   "Since the move, the site has had higher traffic and conversion, particularly on mobile devices."
+  ]
+ },
+ {
+  "type": "conclusion",
+  "claim": "We expect Inkrun to keep growing as these combined facilities let it ship to more consumers within one day.",
+  "evidence": [
+   "Inkrun opened two new facilities in the year that combine digital printing with our garment distribution centres."
+  ]
+ },
+ {
+  "type": "plan-constraint",
+  "plan": "We plan to spend about $26 million to $29 million on capital projects in the coming year, including new Brinewave stores.",
+  "constraint": "Operating cash flow was $9.7 million, compared with $21.8 million, as receivables and inventory rose."
+ },
+ {
+  "type": "plan-constraint",
+  "plan": "Inkrun's goal is compound sales growth of 20% a year with operating margins in double digits.",
+  "constraint": "Inkrun runs 7 fulfilment facilities, 3 of which share a site with our distribution centres."
+ },
+ {
+  "type": "plan-constraint",
+  "plan": "We may repurchase up to $9.8 million more of our shares under our existing authority.",
+  "constraint": "At year end, $16.6 million of retained earnings was free of credit facility limits on dividends and share repurchases."
+ }
+]

@@ -1,0 +1,41 @@
+{
+ "doc": "BUS-01",
+ "k": 4,
+ "round": 1,
+ "model": "dots-studio/dots-3-note-preview:free",
+ "temperature": 0.7,
+ "max_tokens": 4000,
+ "prompt_sha": "d2580e232ad1174d",
+ "timestamp": "2026-11-17T08:12:31",
+ "status": 200,
+ "content": "{\n  \"score\": 7,\n  \"strengths\": [\n    \"Strong sales growth with a 28% increase to $4.3 million\",\n    \"Improved profitability from a net loss to a net profit of $280,000\",\n    \"High gross margin of 45%\",\n    \"Efficient cost management with operating expenses falling as a share of sales\",\n    \"Strong cash position with $420,000 in year-end cash\",\n    \"Diversified customer base with no single account exceeding 15% of sales\",\n    \"Ethical certification as a B Corporation\",\n    \"Direct sourcing from farms without importers\",\n    \"Clear growth plans including a second roaster for 40% capacity increase\",\n    \"Effective purchasing strategy reducing interest costs\"\n  ],\n  \"weaknesses\": [\n    {\n      \"weakness\": \"High competition in the specialty coffee market\",\n      \"evidence\": \"The specialty coffee market is highly competitive.\"\n    },\n    {\n      \"weakness\": \"Limited financial and marketing resources compared to competitors\",\n      \"evidence\": \"Many competitors have far greater financial and marketing resources than we do.\"\n    },\n    {\n      \"weakness\": \"Dependency on a single wholesale customer for recent growth\",\n      \"evidence\": \"Most of this growth came from a single wholesale customer whose own roasting facility was temporarily out of action; we roasted their coffee for them until it reopened.\"\n    },\n    {\n      \"weakness\": \"Seasonal sales pattern with a stronger second half\",\n      \"evidence\": \"Sales",
+ "finish_reason": "length",
+ "usage": {
+  "prompt_tokens": 1199,
+  "completion_tokens": 4000,
+  "total_tokens": 5199,
+  "cost": 0,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 1024,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0,
+   "upstream_inference_prompt_cost": 0,
+   "upstream_inference_completions_cost": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 4253,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "reported_model": "dots-studio/dots-3-note-preview:free",
+ "attempts": [
+  200
+ ],
+ "outcome": "cut off"
+}

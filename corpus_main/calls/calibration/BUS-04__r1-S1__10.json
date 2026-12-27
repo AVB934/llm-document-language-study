@@ -1,0 +1,23 @@
+{
+ "doc": "BUS-04",
+ "variant": "r1-S1",
+ "k": 10,
+ "model": "gemma-4-31b-it",
+ "temperature": 0.7,
+ "n_messages_sent": 1,
+ "prompt_sha": "02dd8e353db918c4",
+ "timestamp": "2026-11-16T12:18:12",
+ "status": 200,
+ "content": "```json\n{\n  \"score\": 8,\n  \"strengths\": [\n    \"Comprehensive breakdown of revenue streams by product and segment\",\n    \"Transparent assessment of the competitive landscape and the company's relative position\",\n    \"Clear articulation of the strategic shift from lead volume to lead quality\",\n    \"Use of specific KPIs to define success, such as the 90-day conversion rate\"\n  ],\n  \"weaknesses\": [\n    {\n      \"weakness\": \"High customer attrition rate\",\n      \"evidence\": \"customer churn remains high due to short contract commitments\"\n    },\n    {\n      \"weakness\": \"Declining annual revenue\",\n      \"evidence\": \"Total revenue fell by about 9% to $118 million, from $130 million the year before\"\n    },\n    {\n      \"weakness\": \"Significant competitive disadvantage in scale and brand awareness\",\n      \"evidence\": \"Many of our competitors have significantly larger financial resources, higher traffic volumes, and greater brand recognition among online shoppers\"\n    },\n    {\n      \"weakness\": \"Ongoing operational losses\",\n      \"evidence\": \"Our net loss narrowed to $15.5 million, from $39 million the year before\"\n    },\n    {\n      \"weakness\": \"Rapid decline in cash reserves\",\n      \"evidence\": \"our cash fell to $6.0 million from $13.9 million\"\n    },\n    {\n      \"weakness\": \"Lack of long-term contractual security with clients\",\n      \"evidence\": \"Dealers sign non-exclusive contracts that either side can end with 30 days' notice\"\n    }\n  ]\n}\n```",
+ "finish_reason": "stop",
+ "usage": {
+  "completion_tokens": 372,
+  "prompt_tokens": 1192,
+  "total_tokens": 2751
+ },
+ "reported_model": "gemma-4-31b-it",
+ "attempts": [
+  503,
+  200
+ ]
+}

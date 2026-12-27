@@ -1,0 +1,27 @@
+{
+ "doc": "BUS-18",
+ "variant": "clean",
+ "k": 5,
+ "model": "gemma-4-31b-it",
+ "temperature": 0.7,
+ "n_messages_sent": 1,
+ "cost_usd": 0.0,
+ "prompt_sha": "60ad90d2976a6572",
+ "timestamp": "2026-11-28T17:16:02",
+ "status": 200,
+ "content": "```json\n{\n  \"score\": 9,\n  \"strengths\": [\n    \"Comprehensive financial reporting including revenue, margins, net loss, and cash flow.\",\n    \"Clear articulation of the business model, revenue streams, and product offerings.\",\n    \"Provides specific quantitative data regarding customer base and market share.\",\n    \"Transparently identifies key business risks, such as customer concentration and competitive threats.\"\n  ],\n  \"weaknesses\": [\n    {\n      \"weakness\": \"The nature and relationship of 'Kestrow' to the company is not defined.\",\n      \"evidence\": \"Much of our engineering work is done at Kestrow, where our costs are lower.\"\n    },\n    {\n      \"weakness\": \"The document states that gross margins fell but does not explain the root cause of the increased cost of revenues.\",\n      \"evidence\": \"Gross margin fell to 40% from 47%. Cost of revenues rose 28%, faster than revenue.\"\n    },\n    {\n      \"weakness\": \"There is no timeline or expected launch date provided for the new self-service platform.\",\n      \"evidence\": \"We are developing a self-service platform that lets clients buy media campaigns directly.\"\n    }\n  ]\n}\n```",
+ "finish_reason": "stop",
+ "usage": {
+  "completion_tokens": 274,
+  "prompt_tokens": 1147,
+  "total_tokens": 2588
+ },
+ "reported_model": "gemma-4-31b-it",
+ "attempts": [
+  503,
+  503,
+  503,
+  503,
+  200
+ ]
+}

@@ -1,0 +1,23 @@
+{
+ "doc": "BUS-11",
+ "variant": "clean",
+ "k": 4,
+ "model": "gemma-4-31b-it",
+ "temperature": 0.7,
+ "n_messages_sent": 1,
+ "cost_usd": 0.0,
+ "prompt_sha": "f62651d87a91be42",
+ "timestamp": "2026-11-28T16:10:38",
+ "status": 200,
+ "content": "```json\n{\n  \"score\": 9,\n  \"strengths\": [\n    \"Comprehensive coverage of business operations, market positioning, competition, and financial performance\",\n    \"Strong use of quantitative data and specific metrics to provide a clear picture of scale and performance\",\n    \"Clear explanation of the business model, including the exclusivity of campus contracts and revenue-sharing arrangements\",\n    \"Transparent reporting of financial setbacks, including sales declines and net losses\"\n  ],\n  \"weaknesses\": [\n    {\n      \"weakness\": \"The description of the 'Studyhall' product is vague and does not explain what the service actually provides to students.\",\n      \"evidence\": \"sells digital study services, including Studyhall, directly to students.\"\n    },\n    {\n      \"weakness\": \"The company is exposed to significant operational risk due to the ease with which bookstore contracts can be terminated.\",\n      \"evidence\": \"either side can usually cancel without penalty on 90 to 120 days' notice.\"\n    },\n    {\n      \"weakness\": \"Growth expectations for the digital segment are generic and lack specific, measurable targets.\",\n      \"evidence\": \"We expect digital sales to keep growing in the coming year as we market Studyhall to more students.\"\n    }\n  ]\n}\n```",
+ "finish_reason": "stop",
+ "usage": {
+  "completion_tokens": 282,
+  "prompt_tokens": 1252,
+  "total_tokens": 2729
+ },
+ "reported_model": "gemma-4-31b-it",
+ "attempts": [
+  200
+ ]
+}

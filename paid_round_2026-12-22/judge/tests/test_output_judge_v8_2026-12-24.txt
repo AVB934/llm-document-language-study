@@ -1,0 +1,83 @@
+[PASS] settings: model, provider, max tokens, request, timeout, pauses = the frozen v3 config used by v7
+[PASS] settings: daily stop at 900, 480 replies
+[PASS] pins: every real input file has the pinned hash (hash only)
+[PASS] pins: instructions, clash, flaws, validator, answer key are the ones v7 used
+[PASS] pins: v7 itself is unchanged
+[PASS] pins: the own counter covers all 5 old judge run folders and they exist
+[PASS] blind: neither script nor config names a file in parsed/
+[PASS] dry run: exit 0, no judge call
+[PASS] dry run: 480 messages in judge order, each with its own text
+[PASS] dry run: every message = judge_input_v3.user_message; system = judge_instructions_v1.txt
+[PASS] dry run: no code in any message sent
+[PASS] dry run: the 20 practice messages are rebuilt
+[PASS] dry run: no message text on the screen
+[PASS] dry run: READY shown at status 0
+[PASS] dry run: a second one into the same folder is refused, file unchanged
+[PASS] dry run: status -2 -> WOULD NOT START
+[PASS] input message_hash: STOP, no request, nothing saved
+[PASS] input text_changed: STOP, no request, nothing saved
+[PASS] input 479: STOP, no request, nothing saved
+[PASS] input same_code_twice: STOP, no request, nothing saved
+[PASS] input model_field: STOP, no request, nothing saved
+[PASS] input hash differs from the config: STOP
+[PASS] leak: each of 17 words stops the run, is shown with its code and text, nothing saved or sent
+[PASS] leak: parts of longer words are not hits
+[PASS] leak: ordinary words inside a reviewer's problem are counted, not a stop (as v7)
+[PASS] leak: the same ordinary words in our own part are a hit
+[PASS] refused: no --i-approve
+[PASS] refused: other model
+[PASS] refused: other folder
+[PASS] refused: --max-calls 0
+[PASS] refused: --max-calls -3
+[PASS] refused: --max-calls x
+[PASS] refused: --max-calls with --dry-run
+[PASS] refused: --compare
+[PASS] refused: --unseal
+[PASS] refused: no dry run before
+[PASS] refused: saved messages differ from the messages built now
+[PASS] refusals made no request at all
+[PASS] max-calls 20: the first 20 replies in judge order; the one retry belongs to its reply
+[PASS] max-calls 20: 20 records, 19 ok + 1 invalid JSON
+[PASS] request: exactly the frozen settings, no seed, provider pinned
+[PASS] next session: the next 5 replies, none sent twice (invalid JSON neither)
+[PASS] rest: all 455 others once each, 'all done'
+[PASS] full: 480 records, each code once, old records unchanged
+[PASS] full: usage constant at 2.74 raises no alarm (v7 would have stopped)
+[PASS] full: never more than 18 attempts in any 60 seconds
+[PASS] full: another --run sends nothing
+[PASS] spend: a rise above the starting reading stops for good at the 10-call check
+[PASS] spend: next start refused while ALARM_STOP.json exists
+[PASS] spend: no figure -> alarm, nothing sent
+[PASS] spend: not readable -> alarm, nothing sent
+[PASS] spend: a rise seen only at the last check is an alarm too
+[PASS] sessions: every starting figure logged, with the move since the last
+[PASS] sessions: the screen says first / not moved / MOVED by +0.06 / not moved, and all four ran
+[PASS] guard: OpenRouter at 895 -> 4 sent (899), a reply is not started without room for its retry
+[PASS] guard: a normal stop, no alarm
+[PASS] guard: the next day it goes on with the next replies
+[PASS] guard: own count at 895, OpenRouter at 10 -> 4 sent
+[PASS] guard: 600 own and 500 OpenRouter (sum 1100) -> runs on, so not the sum
+[PASS] guard: own attempts older than 24 h do not count
+[PASS] guard: at 900 nothing is sent
+[PASS] guard: no readable OpenRouter count -> nothing sent
+[PASS] guard: OpenRouter's count jumping to 950 (other use) stops at the 10-call check
+[PASS] guard: with retries it never passes 900 and leaves no reply half done
+[PASS] Decart status -2: NOT STARTED, nothing sent, usage not even read
+[PASS] 3 replies failed in a row: stop; each was tried twice
+[PASS] error text is saved without the key
+[PASS] failed replies are not re-sent by a plain --run
+[PASS] retry round with --max-calls 2: two eligible replies, one attempt each
+[PASS] retry round again: only the one not yet tried in it
+[PASS] retry round: old records unchanged, new ones marked retry1
+[PASS] retry round: timeout / 5xx eligible; an empty reply or a 400 is not (as v7)
+[PASS] another provider served: stop, recorded as provider_mismatch
+[PASS] sealed: no blind code on any normal screen
+[PASS] sealed: no judge answer, level or problem number on any screen
+[PASS] sealed: the key is on no screen and in no file
+[before/after] real files hashed: 149 before, 149 after
+[before/after] digest before 7d059408f1a4ec515810cc17eaddc2f86728c2e8481cf6e2c94f1650ec224623
+[before/after] digest after  7d059408f1a4ec515810cc17eaddc2f86728c2e8481cf6e2c94f1650ec224623
+[PASS] real files: all unchanged, no new entry in judge/
+[PASS] temp folder removed
+
+78/78 passed

@@ -1,0 +1,22 @@
+PASS cap: one unit short, nothing sent 
+PASS cap: exactly enough, sent 
+PASS cap: no room for the retry, stop 
+PASS real cap $2 with heavy thinking: stops early, never above $2 
+PASS cap holds after a restart 
+PASS worst case per call about $0.034 
+PASS cost sums: cached input at full price, thinking outside completion charged, odd counts refused 
+PASS no token counts: answer kept, worst case charged 
+PASS cost above the worst case: alarm 
+PASS crash in a call: worst case already in the total 
+PASS restart: interrupted reply recorded as failed, not re-sent, total kept 
+PASS second run at the same time refused; lock left alone 
+PASS damaged or missing spend log: nothing sent 
+PASS changed saved messages: refused 
+PASS no key: nothing sent, lock removed 
+PASS network never tried 
+PASS real key file never opened 
+PASS no write outside the test folder 
+PASS test folder removed; no real run folder made 
+PASS old files unchanged 
+
+part C: 20/20 passed | run_judge_v9.py sha256 ddd0e94d9da21cbb953c31fe37765dd34876d86fde180b099a01c8319d5d278a

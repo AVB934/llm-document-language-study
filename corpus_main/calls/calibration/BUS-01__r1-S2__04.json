@@ -1,0 +1,23 @@
+{
+ "doc": "BUS-01",
+ "variant": "r1-S2",
+ "k": 4,
+ "model": "gemma-4-31b-it",
+ "temperature": 0.7,
+ "n_messages_sent": 1,
+ "prompt_sha": "ec5fb88eb357e2fa",
+ "timestamp": "2026-11-16T13:38:31",
+ "status": 200,
+ "content": "```json\n{\n  \"score\": 8,\n  \"strengths\": [\n    \"Provides specific, quantifiable data regarding production volumes, sales growth, and financial margins.\",\n    \"Clearly defines the company's unique value proposition and competitive advantages, such as B Corp certification and direct-from-farm sourcing.\",\n    \"Offers a comprehensive overview covering multiple business dimensions: products, market segments, competition, strategy, and financials.\",\n    \"Demonstrates transparency by explaining the specific cause of the recent revenue spike.\"\n  ],\n  \"weaknesses\": [\n    {\n      \"weakness\": \"Recent revenue growth was driven by a non-recurring, temporary event rather than sustainable organic growth.\",\n      \"evidence\": \"Most of this growth came from a single wholesale customer whose own roasting facility was temporarily out of action; we roasted their coffee for them until it reopened.\"\n    },\n    {\n      \"weakness\": \"The company faces a significant resource disadvantage compared to larger, well-funded competitors.\",\n      \"evidence\": \"Many competitors have far greater financial and marketing resources than we do.\"\n    },\n    {\n      \"weakness\": \"The business is vulnerable to sudden losses of distribution channels in the supermarket sector.\",\n      \"evidence\": \"Supermarket buyers review their coffee ranges once or twice a year, so shelf space can be lost at short notice.\"\n    }\n  ]\n}\n```",
+ "finish_reason": "stop",
+ "usage": {
+  "completion_tokens": 298,
+  "prompt_tokens": 1167,
+  "total_tokens": 2476
+ },
+ "reported_model": "gemma-4-31b-it",
+ "attempts": [
+  503,
+  200
+ ]
+}

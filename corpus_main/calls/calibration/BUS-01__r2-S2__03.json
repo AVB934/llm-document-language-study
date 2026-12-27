@@ -1,0 +1,25 @@
+{
+ "doc": "BUS-01",
+ "variant": "r2-S2",
+ "k": 3,
+ "model": "gemma-4-31b-it",
+ "temperature": 0.7,
+ "n_messages_sent": 1,
+ "prompt_sha": "c619ff234357c116",
+ "timestamp": "2026-11-16T14:18:25",
+ "status": 200,
+ "content": "```json\n{\n  \"score\": 8,\n  \"strengths\": [\n    \"Comprehensive coverage of business operations, including product range, target demographics, and competitive landscape.\",\n    \"Strong commitment to sustainability and ethical sourcing, evidenced by B Corp certification and organic certifications.\",\n    \"Good customer diversification within the wholesale segment, reducing reliance on any single client.\",\n    \"Clear and actionable growth strategy involving capacity expansion and distribution optimization.\",\n    \"Transparent financial reporting with specific figures for revenue, margins, and debt reduction.\"\n  ],\n  \"weaknesses\": [\n    {\n      \"weakness\": \"Recent revenue growth is largely non-recurring and driven by a temporary external failure rather than organic market expansion.\",\n      \"evidence\": \"Most of this growth came from a single wholesale customer whose own roasting facility was temporarily out of action; we roasted their coffee for them until it reopened.\"\n    },\n    {\n      \"weakness\": \"The company faces a significant resource disadvantage compared to larger, well-funded competitors.\",\n      \"evidence\": \"Many competitors have far greater financial and marketing resources than we do.\"\n    },\n    {\n      \"weakness\": \"There is a potential liquidity risk as working capital significantly exceeds available cash.\",\n      \"evidence\": \"working capital grew by more than 50% to about $590,000, about 3 times our year-end cash.\"\n    },\n    {\n      \"weakness\": \"The business is vulnerable to price instability of its primary raw material.\",\n      \"evidence\": \"Green coffee prices are likely to stay volatile\"\n    }\n  ]\n}\n```",
+ "finish_reason": "stop",
+ "usage": {
+  "completion_tokens": 350,
+  "prompt_tokens": 1190,
+  "total_tokens": 2727
+ },
+ "reported_model": "gemma-4-31b-it",
+ "attempts": [
+  503,
+  503,
+  503,
+  200
+ ]
+}

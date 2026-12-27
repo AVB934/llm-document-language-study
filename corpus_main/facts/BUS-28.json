@@ -1,0 +1,183 @@
+{
+ "doc_id": "BUS-28",
+ "writer": "claude-opus-5-5 (Claude Code research session)",
+ "saved_at": "2026-11-28T20:17:46",
+ "facts": {
+  "company": "Copperleaf Grill: full-service casual restaurant chain (gourmet burgers), owned and franchised",
+  "business_model": "consumer",
+  "products": [
+   "gourmet burgers with all-you-can-eat fries; other entrees, drinks",
+   "Ember Rewards: fictitious name for the filing's loyalty programme (relaunched next year)",
+   "Vellini Pizza: fictitious name for the filing's licensed partner pizza brand (Donatos)"
+  ],
+  "customers": [
+   "middle-income, multi-generational families and groups; average check $13.86"
+  ],
+  "channels": [
+   "468 owned and 105 franchised restaurants",
+   "off-premise: takeaway, catering, delivery"
+  ],
+  "locations": [
+   "Arvenia: fictitious name for the home country (the filing's U.S.); one province of a neighbouring country"
+  ],
+  "ownership": "independent listed company (not stated in the text)",
+  "competitors": [
+   "casual dining chains; quick-service and fast-casual; supermarkets (names removed)"
+  ],
+  "market_position": "larger national chains have more marketing resources",
+  "strategy_items": [
+   "simplify menu around core burgers",
+   "new brand campaign",
+   "new loyalty programme, digital ordering and delivery",
+   "Vellini Pizza in about 103 restaurants next year and 155 in each of the two years after",
+   "at least 50% of cash flows to reduce debt",
+   "term loan repaid at 7% a year"
+  ],
+  "constraints": [
+   "about 25,320 team members",
+   "total debt $213.1 million",
+   "operating cash flow $59.6 million"
+  ],
+  "key_figures": [
+   {
+    "name": "restaurant revenue",
+    "value": 1340,
+    "unit": "$m",
+    "note": "DERIVED: filing states '$1.3 billion' (rounded); moved by 3% = about 1.34 billion; the fall 26.7 moved = 27.5 gives 27.5 / 1,367.5 = 2.0% as stated"
+   },
+   {
+    "name": "revenue change",
+    "value": "-27.5 (-2.0%)",
+    "unit": "$m"
+   },
+   {
+    "name": "bridge",
+    "value": "-20.8 closed, -7.9 comparable, +1.2 new",
+    "unit": "$m",
+    "note": "filing -20.2, -7.7, +1.2, moved by 3%"
+   },
+   {
+    "name": "comparable guest count",
+    "value": -4.7,
+    "unit": "%"
+   },
+   {
+    "name": "franchise revenue",
+    "value": "+0.5% (comparable franchise sales +0.8%)",
+    "unit": "%"
+   },
+   {
+    "name": "restaurant operating costs",
+    "value": "82.1 (81.0 prior)",
+    "unit": "% of restaurant revenue"
+   },
+   {
+    "name": "SG&A change",
+    "value": 6.5,
+    "unit": "%"
+   },
+   {
+    "name": "impairment",
+    "value": "15.6 on 29 restaurants",
+    "unit": "$m",
+    "note": "filing 15.1, moved by 3%"
+   },
+   {
+    "name": "net loss",
+    "value": "8.1 (6.6 prior)",
+    "unit": "$m"
+   },
+   {
+    "name": "tax benefit",
+    "value": 14.7,
+    "unit": "$m"
+   },
+   {
+    "name": "total debt",
+    "value": "213.1 (199.2 prior)",
+    "unit": "$m"
+   },
+   {
+    "name": "operating cash flow",
+    "value": "59.6 (130.1 prior)",
+    "unit": "$m",
+    "note": "filing 57.9; prior DERIVED 57.9 + stated decrease 68.4 = 126.3, moved by 3%"
+   },
+   {
+    "name": "cash",
+    "value": "31.0 (19.2 prior)",
+    "unit": "$m"
+   },
+   {
+    "name": "unused borrowing capacity",
+    "value": 192.1,
+    "unit": "$m"
+   },
+   {
+    "name": "restaurants",
+    "value": "573 = 468 + 105",
+    "unit": "count",
+    "note": "filing 556 = 454 + 102, moved by 3%"
+   },
+   {
+    "name": "two largest franchisees",
+    "value": 44,
+    "unit": "restaurants",
+    "note": "filing 43, moved by 3%"
+   },
+   {
+    "name": "average check",
+    "value": 13.86,
+    "unit": "$",
+    "note": "filing 13.46, moved by 3%"
+   },
+   {
+    "name": "burger share of entree sales",
+    "value": 66,
+    "unit": "%"
+   },
+   {
+    "name": "food cost shares",
+    "value": "beef 14, potatoes 13, poultry 9; 60% fixed-price",
+    "unit": "%"
+   },
+   {
+    "name": "team members",
+    "value": "25,320; about 57 per restaurant",
+    "unit": "people",
+    "note": "filing 24,586 and about 55, moved by 3%"
+   },
+   {
+    "name": "pizza roll-out",
+    "value": "103 / 155 / 155",
+    "unit": "restaurants",
+    "note": "filing about 100 / 150 / 150, moved by 3%"
+   },
+   {
+    "name": "debt reduction share",
+    "value": 50,
+    "unit": "% of available cash flows"
+   },
+   {
+    "name": "term loan amortisation",
+    "value": 7,
+    "unit": "% a year"
+   }
+  ],
+  "names": [
+   {
+    "name": "Ember Rewards",
+    "kind": "product"
+   },
+   {
+    "name": "Arvenia",
+    "kind": "place"
+   },
+   {
+    "name": "Vellini Pizza",
+    "kind": "brand"
+   }
+  ],
+  "source_changes": "money figures and counts moved by about 3% and kept consistent; shares and rates kept; all names and places fictitious; the average-check rise (4.1%) is not given as a number because 0.953 x 1.041 implies -0.8%, not the filing's stated -0.6% comparable change"
+ }
+}

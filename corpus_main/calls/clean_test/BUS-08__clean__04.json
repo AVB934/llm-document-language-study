@@ -1,0 +1,23 @@
+{
+ "doc": "BUS-08",
+ "variant": "clean",
+ "k": 4,
+ "model": "gemma-4-31b-it",
+ "temperature": 0.7,
+ "n_messages_sent": 1,
+ "cost_usd": 0.0,
+ "prompt_sha": "e53148289f19c67f",
+ "timestamp": "2026-11-28T15:35:42",
+ "status": 200,
+ "content": "```json\n{\n  \"score\": 8,\n  \"strengths\": [\n    \"Comprehensive coverage of key business areas including products, target markets, competition, strategy, and financials.\",\n    \"Provides specific quantitative data such as revenue figures, gross margins, and capital expenditure plans.\",\n    \"Clearly identifies customer concentration risks and market dependencies.\",\n    \"Effective analysis of competitive advantages and barriers to entry (e.g., equipment lock-in).\"\n  ],\n  \"weaknesses\": [\n    {\n      \"weakness\": \"Lack of specificity regarding the location of international operations.\",\n      \"evidence\": \"About 31% of our roughly 810 employees work at our plant abroad.\"\n    },\n    {\n      \"weakness\": \"Fails to provide details or names of the acquired companies that impacted operating expenses.\",\n      \"evidence\": \"mainly because of the costs of two businesses we acquired.\"\n    },\n    {\n      \"weakness\": \"The document lacks specific calendar years, making the timeframe of the 'current' and 'coming' years ambiguous.\",\n      \"evidence\": \"In the year, oil and gas products made up 70% of revenue\"\n    }\n  ]\n}\n```",
+ "finish_reason": "stop",
+ "usage": {
+  "completion_tokens": 264,
+  "prompt_tokens": 1214,
+  "total_tokens": 2639
+ },
+ "reported_model": "gemma-4-31b-it",
+ "attempts": [
+  200
+ ]
+}

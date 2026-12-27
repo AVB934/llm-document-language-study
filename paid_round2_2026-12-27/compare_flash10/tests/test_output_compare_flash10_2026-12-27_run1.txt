@@ -1,0 +1,27 @@
+PASS without --unseal: SEALED, nothing written 
+PASS wrong unseal word refused 
+PASS L1, L2, L3: agreement, one-sided counts and kappa equal a separate calculation 
+PASS kappa shown for all three levels 
+PASS kappa 0.900 at L2: PASS 
+PASS judge higher 2, lower 2, equal 36 
+PASS table of mark against level adds up to 40 
+PASS 4 disagreements, the right pairs, 2 of them at L2 
+PASS other replies in the judge file are not counted 
+PASS a second run never overwrites 
+PASS pass rule: 0.700: PASS 
+PASS pass rule: 0.600: NOT PASSED 
+PASS pass rule: not defined: NOT PASSED 
+PASS kappa 0.6939, below 0.70: NOT PASSED 
+PASS empty mark: STOP 
+PASS mark 4: STOP 
+PASS 39 marks: STOP 
+PASS missing judge answer: STOP 
+PASS another judge model: STOP 
+PASS unusable judge answer: STOP 
+PASS double judge answer: STOP 
+PASS changed sheet: STOP before any answer 
+PASS changed judge file: STOP 
+PASS nothing forbidden touched so far 
+PASS REAL sheet and inputs, no --unseal: 40 of 40 marks, SEALED, judge file not opened 
+PASS the pass rule in the script is 0.70 
+26/26 passed

@@ -1,0 +1,27 @@
+HAND MARKS AGAINST THE JUDGE (PILOT round 2, Mistral 5 Flash): 10 replies, 40 flaws
+
+1. AGREEMENT
+level         agree       %        kappa  hand only  judge only
+L1         40 of 40  100.0%        1.000          0           0
+L2         36 of 40   90.0%        0.459          4           0
+L3         35 of 40   87.5%        0.398          5           0
+
+PASS RULE: L2 kappa at least 0.70. L2 kappa 0.459: NOT PASSED
+
+2. JUDGE LEVEL AGAINST HAND MARK (0 to 3)
+Judge higher: 0
+Judge lower:  5
+Equal:        35
+
+            judge 0  judge 1  judge 2  judge 3
+hand 0            2        0        0        0
+hand 1            0        0        0        0
+hand 2            0        0        0        0
+hand 3            0        4        1       33
+
+3. DISAGREEMENTS: 5
+  Q-79Z9  19-L1    hand 3  judge 1  judge lower  L2 DIFFERS
+  Q-VQ6R  05-C1    hand 3  judge 1  judge lower  L2 DIFFERS
+  Q-6MG8  21-D2    hand 3  judge 2  judge lower
+  Q-6MG8  21-C4    hand 3  judge 1  judge lower  L2 DIFFERS
+  Q-MGCA  08-C1    hand 3  judge 1  judge lower  L2 DIFFERS

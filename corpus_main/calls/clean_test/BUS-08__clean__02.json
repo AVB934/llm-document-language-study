@@ -1,0 +1,23 @@
+{
+ "doc": "BUS-08",
+ "variant": "clean",
+ "k": 2,
+ "model": "gemma-4-31b-it",
+ "temperature": 0.7,
+ "n_messages_sent": 1,
+ "cost_usd": 0.0,
+ "prompt_sha": "e53148289f19c67f",
+ "timestamp": "2026-11-28T15:35:58",
+ "status": 200,
+ "content": "```json\n{\n  \"score\": 8,\n  \"strengths\": [\n    \"Provides comprehensive coverage across five key business dimensions: products, market, competition, strategy, and financials.\",\n    \"Includes specific, quantifiable data such as revenue growth percentages, gross margins, and investment figures.\",\n    \"Transparently identifies significant business risks, including customer concentration and operating losses.\",\n    \"Clearly outlines the competitive landscape and the specific factors (price, durability, loyalty) that drive market share.\"\n  ],\n  \"weaknesses\": [\n    {\n      \"weakness\": \"High customer concentration risk, with nearly half of the revenue coming from only three entities.\",\n      \"evidence\": \"Kestrel Marine Surveys, which rents a large part of our SeaNode fleet, and a sister company together accounted for about 26% of revenue, and another contractor for about 20%.\"\n    },\n    {\n      \"weakness\": \"The company is still not operationally profitable.\",\n      \"evidence\": \"The operating loss narrowed to $6.2 million from $21.4 million.\"\n    },\n    {\n      \"weakness\": \"The net loss was only minimized by a non-recurring asset sale rather than core business profitability.\",\n      \"evidence\": \"A one-time gain of $7.2 million on the sale of a building leased to a tenant more than covered this loss before income tax.\"\n    },\n    {\n      \"weakness\": \"Heavy revenue reliance on the volatile oil and gas sector.\",\n      \"evidence\": \"In the year, oil and gas products made up 70% of revenue\"\n    }\n  ]\n}\n```",
+ "finish_reason": "stop",
+ "usage": {
+  "completion_tokens": 359,
+  "prompt_tokens": 1214,
+  "total_tokens": 2437
+ },
+ "reported_model": "gemma-4-31b-it",
+ "attempts": [
+  200
+ ]
+}

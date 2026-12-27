@@ -1,0 +1,23 @@
+{
+ "doc": "BUS-11",
+ "variant": "clean",
+ "k": 3,
+ "model": "gemma-4-31b-it",
+ "temperature": 0.7,
+ "n_messages_sent": 1,
+ "cost_usd": 0.0,
+ "prompt_sha": "f62651d87a91be42",
+ "timestamp": "2026-11-28T16:13:28",
+ "status": 200,
+ "content": "```json\n{\n  \"score\": 8,\n  \"strengths\": [\n    \"Provides a comprehensive overview covering products, target markets, competition, strategy, and financial performance.\",\n    \"Includes a high level of quantitative detail, such as specific store counts, revenue figures, and employee numbers.\",\n    \"Clearly explains the company's competitive advantage and business model regarding exclusive campus contracts.\",\n    \"Offers a transparent breakdown of revenue streams and financial trends.\"\n  ],\n  \"weaknesses\": [\n    {\n      \"weakness\": \"The company is currently unprofitable.\",\n      \"evidence\": \"Net loss was $23.7 million, compared with $245.0 million in the prior year.\"\n    },\n    {\n      \"weakness\": \"Overall sales are experiencing a downward trend.\",\n      \"evidence\": \"Sales fell 7.7% to $1,974 million from $2,138 million.\"\n    },\n    {\n      \"weakness\": \"High vulnerability to contract termination due to short notice periods.\",\n      \"evidence\": \"Bookstore contracts usually run for five years, but either side can usually cancel without penalty on 90 to 120 days' notice.\"\n    },\n    {\n      \"weakness\": \"Digital services, despite being a strategic focus, represent a negligible portion of total sales.\",\n      \"evidence\": \"In the year, before sales between our own businesses, retail made up 89% of sales, wholesale 10% and digital services 1%.\"\n    }\n  ]\n}\n```",
+ "finish_reason": "stop",
+ "usage": {
+  "completion_tokens": 343,
+  "prompt_tokens": 1252,
+  "total_tokens": 2456
+ },
+ "reported_model": "gemma-4-31b-it",
+ "attempts": [
+  200
+ ]
+}

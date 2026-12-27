@@ -1,0 +1,23 @@
+{
+ "doc": "BUS-23",
+ "variant": "clean",
+ "k": 5,
+ "model": "gemma-4-31b-it",
+ "temperature": 0.7,
+ "n_messages_sent": 1,
+ "cost_usd": 0.0,
+ "prompt_sha": "cbed7451b66d347d",
+ "timestamp": "2026-11-28T19:45:39",
+ "status": 200,
+ "content": "```json\n{\n  \"score\": 8,\n  \"strengths\": [\n    \"Comprehensive coverage of diverse product lines and their specific applications.\",\n    \"Clear identification of target customer segments and market drivers.\",\n    \"Transparent financial reporting that distinguishes between operational results and one-time gains.\",\n    \"Detailed competitive analysis across different business units.\"\n  ],\n  \"weaknesses\": [\n    {\n      \"weakness\": \"High customer concentration risk in the wind segment.\",\n      \"evidence\": \"Corvanta Wind, our largest customer, provided 34% of revenue in the year, and another turbine maker provided 15%.\"\n    },\n    {\n      \"weakness\": \"Negative core operational profitability despite reported net income.\",\n      \"evidence\": \"Net income was $27.6 million, but excluding the gain and other items we made a loss of $13.4 million, compared with $33.2 million.\"\n    },\n    {\n      \"weakness\": \"Significant historical financial instability and accumulated losses.\",\n      \"evidence\": \"Our accumulated deficit was $990.3 million at year end, after many years of operating losses.\"\n    },\n    {\n      \"weakness\": \"Potential intellectual property and licensing risks.\",\n      \"evidence\": \"Patents held by others cover some of our products and processes, and we may need licences or have to design around them.\"\n    }\n  ]\n}\n```",
+ "finish_reason": "stop",
+ "usage": {
+  "completion_tokens": 315,
+  "prompt_tokens": 1156,
+  "total_tokens": 2612
+ },
+ "reported_model": "gemma-4-31b-it",
+ "attempts": [
+  200
+ ]
+}

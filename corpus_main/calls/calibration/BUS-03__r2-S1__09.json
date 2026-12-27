@@ -1,0 +1,25 @@
+{
+ "doc": "BUS-03",
+ "variant": "r2-S1",
+ "k": 9,
+ "model": "gemma-4-31b-it",
+ "temperature": 0.7,
+ "n_messages_sent": 1,
+ "prompt_sha": "27a5f3e056d0bec8",
+ "timestamp": "2026-11-16T15:46:16",
+ "status": 200,
+ "content": "```json\n{\n  \"score\": 6,\n  \"strengths\": [\n    \"Clear value proposition regarding the technical advantage of bidirectional current flow and energy efficiency.\",\n    \"Strong intellectual property position with a detailed account of issued and pending patents.\",\n    \"Prudent manufacturing strategy by utilizing established foundries to reduce execution risk and capital expenditure.\",\n    \"Transparent financial reporting regarding burn rate, cash reserves, and the necessity for future funding.\"\n  ],\n  \"weaknesses\": [\n    {\n      \"weakness\": \"Fundamentally flawed go-to-market strategy regarding the target customer; semiconductor components are not sold directly to individual vehicle owners.\",\n      \"evidence\": \"Our customers will be end users such as utilities and vehicle owners, who will buy our switches directly from us.\"\n    },\n    {\n      \"weakness\": \"The company currently has no operational income from its core business activities.\",\n      \"evidence\": \"We do not yet earn any revenue from our continuing business.\"\n    },\n    {\n      \"weakness\": \"High financial risk due to a limited cash runway and the immediate need for additional capital.\",\n      \"evidence\": \"we will need to raise more money within the next twelve to fifteen months to continue developing and commercialising the technology.\"\n    }\n  ]\n}\n```",
+ "finish_reason": "stop",
+ "usage": {
+  "completion_tokens": 281,
+  "prompt_tokens": 1142,
+  "total_tokens": 2290
+ },
+ "reported_model": "gemma-4-31b-it",
+ "attempts": [
+  503,
+  503,
+  503,
+  200
+ ]
+}

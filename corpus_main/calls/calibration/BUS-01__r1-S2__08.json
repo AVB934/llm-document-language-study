@@ -1,0 +1,23 @@
+{
+ "doc": "BUS-01",
+ "variant": "r1-S2",
+ "k": 8,
+ "model": "gemma-4-31b-it",
+ "temperature": 0.7,
+ "n_messages_sent": 1,
+ "prompt_sha": "ec5fb88eb357e2fa",
+ "timestamp": "2026-11-16T11:20:02",
+ "status": 200,
+ "content": "```json\n{\n  \"score\": 7,\n  \"strengths\": [\n    \"Provides detailed financial metrics including gross margin, net profit, and working capital.\",\n    \"Demonstrates a well-diversified customer base with no single account exceeding 5% of sales.\",\n    \"Clearly defines the company's value proposition as a certified B Corporation with a social and environmental mission.\",\n    \"Outlines specific, measurable growth plans, such as increasing roasting capacity by 40%.\"\n  ],\n  \"weaknesses\": [\n    {\n      \"weakness\": \"There is a direct contradiction regarding how the company sources its green coffee beans.\",\n      \"evidence\": \"Unlike other ethical coffee companies, we buy all our green beans directly from farms, without importers. ... A long-standing importing partner buys much of our Central American and African coffee\"\n    },\n    {\n      \"weakness\": \"The recent significant growth in sales was driven by a temporary, non-recurring event rather than sustainable organic growth.\",\n      \"evidence\": \"Most of this growth came from a single wholesale customer whose own roasting facility was temporarily out of action; we roasted their coffee for them until it reopened.\"\n    }\n  ]\n}\n```",
+ "finish_reason": "stop",
+ "usage": {
+  "completion_tokens": 263,
+  "prompt_tokens": 1167,
+  "total_tokens": 2461
+ },
+ "reported_model": "gemma-4-31b-it",
+ "attempts": [
+  500,
+  200
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "doc": "BUS-25",
+ "variant": "clean",
+ "k": 5,
+ "model": "gemma-4-31b-it",
+ "temperature": 0.7,
+ "n_messages_sent": 1,
+ "cost_usd": 0.0,
+ "prompt_sha": "831682e69b9dc2a7",
+ "timestamp": "2026-11-28T20:13:47",
+ "status": 200,
+ "content": "```json\n{\n  \"score\": 9,\n  \"strengths\": [\n    \"Provides highly specific financial data, including net sales, margins, and exact dollar amounts for capital projects and cost savings.\",\n    \"Clearly defines business segments and the strategic rationale for divestments to focus on core operations.\",\n    \"Includes transparent data on customer concentration and the impact of the largest clients on net sales.\",\n    \"Outlines a concrete plan for debt reduction and capital expenditure.\"\n  ],\n  \"weaknesses\": [\n    {\n      \"weakness\": \"Fails to provide specific details regarding the nature of the new marketing and innovation strategy.\",\n      \"evidence\": \"support our core brands with a revised marketing and innovation model.\"\n    },\n    {\n      \"weakness\": \"Unable to quantify the scale of the competitive landscape.\",\n      \"evidence\": \"The number of competitors cannot be reliably estimated.\"\n    },\n    {\n      \"weakness\": \"Mentions shifts in consumer behavior without specifying what those changes are.\",\n      \"evidence\": \"Consumer preferences are changing\"\n    }\n  ]\n}\n```",
+ "finish_reason": "stop",
+ "usage": {
+  "completion_tokens": 240,
+  "prompt_tokens": 1230,
+  "total_tokens": 2371
+ },
+ "reported_model": "gemma-4-31b-it",
+ "attempts": [
+  503,
+  503,
+  200
+ ]
+}

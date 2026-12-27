@@ -1,0 +1,73 @@
+[
+ {
+  "type": "distant-conflict",
+  "fact": "main sales channel (own sales staff, home delivery)",
+  "sentences": [
+   "We sell the Tidewell system mainly through our own sales staff, who work with lung specialists to obtain referrals, and we deliver it to patients in their homes.",
+   "Our own sales force will remain the main channel for home care sales, while two equipment dealers, one national and one regional, began selling the Tidewell system in selected regions after the year end."
+  ]
+ },
+ {
+  "type": "distant-conflict",
+  "fact": "assembly location (Halden Prairie)",
+  "sentences": [
+   "Each Tidewell system is assembled, tested and approved for shipment at our Halden Prairie site.",
+   "We spent $1.4 million on property and equipment, mainly to expand the assembly and engineering building at Halden Prairie."
+  ]
+ },
+ {
+  "type": "distant-conflict",
+  "fact": "patient type (bronchiectasis)",
+  "sentences": [
+   "Our patients mainly have bronchiectasis, cystic fibrosis or neuromuscular conditions, and each needs a physician's prescription to obtain the system.",
+   "Our main growth target is adult patients with bronchiectasis, referred by lung specialists."
+  ]
+ },
+ {
+  "type": "local-contradiction",
+  "topic": "competitors",
+  "sentences": [
+   "Calloway Medical, part of a large hospital equipment group, introduced the first chest wall oscillation vest and also sells a portable system that uses oscillating discs.",
+   "Brenner Health, owned by a large electronics company, sells a competing vest and, like Calloway Medical, sells directly to patients.",
+   "Ostergaard Devices sells its vest mainly through home medical equipment dealers rather than through its own sales force."
+  ]
+ },
+ {
+  "type": "local-contradiction",
+  "topic": "the Tidewell product",
+  "sentences": [
+   "Our main product is the Tidewell system, a vest worn over the upper body and linked by a single hose to a programmable air pulse generator that shakes the chest wall to loosen mucus.",
+   "The current Tidewell Q model is smaller, quieter and lighter than the older model, and most patients can run their daily treatment with little or no help.",
+   "It is about 25% smaller and 30% lighter than the older model, which we are phasing out while continuing to service it under warranty."
+  ]
+ },
+ {
+  "type": "conclusion",
+  "claim": "We expect referrals for adult bronchiectasis patients to keep growing as more lung specialists diagnose the condition.",
+  "evidence": [
+   "Studies suggest that bronchiectasis is often undiagnosed, and only about 15% of diagnosed patients have been prescribed chest wall oscillation."
+  ]
+ },
+ {
+  "type": "conclusion",
+  "claim": "We expect home care revenue to keep growing in the coming year as these trends continue.",
+  "evidence": [
+   "The number of referrals per salesperson rose during the year, and a higher share of referrals was approved for payment."
+  ]
+ },
+ {
+  "type": "plan-constraint",
+  "plan": "We plan to complete the expansion of our Halden Prairie building in the first quarter of the coming year, at a total cost of about $1.6 million, and to pay for it from operating cash flow or our credit line.",
+  "constraint": "Operating activities generated $2.7 million of cash."
+ },
+ {
+  "type": "plan-constraint",
+  "plan": "We plan to add about six clinical area managers in the coming year, raising the field sales team to about 47 people.",
+  "constraint": "Our field sales team of 41 people, including 35 clinical area managers, works with physicians in defined territories."
+ },
+ {
+  "type": "plan-constraint",
+  "plan": "We plan to keep research and development spending at about 2% of revenue as we add phone-based connection features to Tidewell Link.",
+  "constraint": "Research and development spending rose to $0.6 million, about 1.9% of revenue, from $0.26 million."
+ }
+]

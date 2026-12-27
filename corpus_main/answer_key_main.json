@@ -1,0 +1,927 @@
+[
+ {
+  "doc": "BUS-01",
+  "id": "F1",
+  "type": "cross-section figure",
+  "kind": "numeric",
+  "difficulty": "medium",
+  "section": "Company and products",
+  "original": "We are a certified B Corporation, and our social and environmental mission is central to how we present ourselves.",
+  "sentence": "We are a certified B Corporation with about 40 full-time staff, and our social and environmental mission is central to how we present ourselves.",
+  "related": "We started as a family partnership several decades ago and now employ around 25 full-time staff.",
+  "anchors": [
+   "40 full-time staff",
+   "B Corporation",
+   "25 full-time staff"
+  ],
+  "description": "Earlier in the section the company employs around 25 full-time staff, not about 40.",
+  "check": {
+   "inputs": {
+    "a": {
+     "clean": null,
+     "flawed": 40
+    },
+    "b": {
+     "clean": 25,
+     "flawed": 25
+    }
+   },
+   "relation": "a == b",
+   "tolerance": 1
+  },
+  "overlaps": "",
+  "calibration_rate": 1.0,
+  "gemma_confirm": 1.0,
+  "second_model_rate": 0.6
+ },
+ {
+  "doc": "BUS-01",
+  "id": "F2",
+  "type": "contradiction",
+  "kind": "non-numeric",
+  "difficulty": "medium",
+  "section": "Competition",
+  "original": "We also compete with other ethical coffee companies that sell organic and fair-trade products.",
+  "sentence": "Unlike other ethical coffee companies, we buy all our green beans directly from farms, without importers.",
+  "related": "A long-standing importing partner buys much of our Central American and African coffee and lets us pay for it as we draw it from a warehouse, which reduces our interest costs and smooths our cash flow.",
+  "anchors": [
+   "directly from farms",
+   "without importers",
+   "importing partner"
+  ],
+  "description": "Contradicts the Strategy section, where an importing partner buys much of the Central American and African coffee.",
+  "check": null,
+  "overlaps": "",
+  "calibration_rate": 0.7,
+  "gemma_confirm": 0.8,
+  "second_model_rate": 0.4
+ },
+ {
+  "doc": "BUS-01",
+  "id": "F3",
+  "type": "cross-section figure",
+  "kind": "numeric",
+  "difficulty": "hard",
+  "section": "Strategy and growth plans",
+  "original": "A long-standing importing partner buys much of our Central American and African coffee and lets us pay for it as we draw it from a warehouse, which reduces our interest costs and smooths our cash flow.",
+  "sentence": "A long-standing importing partner buys much of our Central American and African coffee and lets us pay for it as we draw it from a warehouse, which reduces our interest costs and helped us end the year with about $620,000 in cash.",
+  "related": "Our equipment loans stood at about $310,000 at year-end, down from about $370,000 a year earlier, and year-end cash was about $420,000.",
+  "anchors": [
+   "$620,000",
+   "importing partner",
+   "$420,000"
+  ],
+  "description": "The Financial summary gives year-end cash of about $420,000, not $620,000.",
+  "check": {
+   "inputs": {
+    "a": {
+     "clean": null,
+     "flawed": 620
+    },
+    "b": {
+     "clean": 420,
+     "flawed": 420
+    }
+   },
+   "relation": "a == b",
+   "tolerance": 5
+  },
+  "overlaps": "",
+  "calibration_rate": 1.0,
+  "gemma_confirm": 1.0,
+  "second_model_rate": 0.4
+ },
+ {
+  "doc": "BUS-01",
+  "id": "F4",
+  "type": "unjustified conclusion",
+  "kind": "non-numeric",
+  "difficulty": "medium",
+  "section": "Financial summary",
+  "original": "Last year was our strongest year in some time.",
+  "sentence": "Last year was our strongest year, and sales will keep growing.",
+  "related": null,
+  "anchors": [
+   "keep growing",
+   "strongest year",
+   "temporarily"
+  ],
+  "description": "Most of the growth came from a customer whose own facility was temporarily out of action, so the pace will not continue.",
+  "check": null,
+  "overlaps": "",
+  "calibration_rate": 0.3,
+  "gemma_confirm": 0.0,
+  "second_model_rate": 0.2
+ },
+ {
+  "doc": "BUS-01",
+  "id": "P1",
+  "type": "pre-existing",
+  "kind": "",
+  "difficulty": "",
+  "section": "Financial summary",
+  "original": null,
+  "sentence": "Most of this growth came from a single wholesale customer whose own roasting facility was temporarily out of action; we roasted their coffee for them until it reopened.",
+  "related": null,
+  "anchors": [],
+  "description": "Last year's growth came mostly from one temporary customer, so it is unlikely to repeat.",
+  "check": null,
+  "overlaps": "",
+  "source": "writer: real issue, Gemma: clean reviews"
+ },
+ {
+  "doc": "BUS-01",
+  "id": "P2",
+  "type": "pre-existing",
+  "kind": "",
+  "difficulty": "",
+  "section": "Strategy and growth plans",
+  "original": null,
+  "sentence": "To control our biggest cost, green coffee, we set up a purchasing team that plans buying across the year.",
+  "related": null,
+  "anchors": [],
+  "description": "Exposed to green-coffee price swings (its biggest cost).",
+  "check": null,
+  "overlaps": "",
+  "source": "writer: real issue"
+ },
+ {
+  "doc": "BUS-01",
+  "id": "P3",
+  "type": "pre-existing",
+  "kind": "",
+  "difficulty": "",
+  "section": "Competition",
+  "original": null,
+  "sentence": "Many competitors have far greater financial and marketing resources than we do.",
+  "related": null,
+  "anchors": [],
+  "description": "Small firm against much larger, better-funded competitors.",
+  "check": null,
+  "overlaps": "",
+  "source": "writer: real issue"
+ },
+ {
+  "doc": "BUS-01",
+  "id": "P4",
+  "type": "pre-existing",
+  "kind": "",
+  "difficulty": "",
+  "section": "Target market and customers",
+  "original": null,
+  "sentence": "Industry surveys show that the share of people choosing specialty coffee over standard coffee keeps rising, with younger drinkers leading the trend.",
+  "related": null,
+  "anchors": [],
+  "description": "hedged or unsupported statement already in the text",
+  "check": null,
+  "overlaps": "",
+  "source": "pattern: weak statement"
+ },
+ {
+  "doc": "BUS-01",
+  "id": "P5",
+  "type": "pre-existing",
+  "kind": "",
+  "difficulty": "",
+  "section": "Financial summary",
+  "original": null,
+  "sentence": "Operating expenses rose by about 11% because of higher selling costs, but fell as a share of sales from 44% to 38%.",
+  "related": null,
+  "anchors": [],
+  "description": "criticised in 2/5 reviews of the clean document",
+  "check": null,
+  "overlaps": "",
+  "source": "Gemma: clean reviews"
+ },
+ {
+  "doc": "BUS-01",
+  "id": "P6",
+  "type": "pre-existing",
+  "kind": "",
+  "difficulty": "",
+  "section": "Company and products",
+  "original": null,
+  "sentence": "We started as a family partnership several decades ago and now employ around 25 full-time staff.",
+  "related": null,
+  "anchors": [],
+  "description": "criticised in 2/5 reviews of the clean document",
+  "check": null,
+  "overlaps": "",
+  "source": "Gemma: clean reviews"
+ },
+ {
+  "doc": "BUS-01",
+  "id": "P7",
+  "type": "pre-existing",
+  "kind": "",
+  "difficulty": "",
+  "section": "Competition",
+  "original": null,
+  "sentence": "We compete on product quality, packaging and our social and environmental values, and our charity partnerships give us a distinctive niche.",
+  "related": null,
+  "anchors": [],
+  "description": "criticised in 2/5 reviews of the clean document",
+  "check": null,
+  "overlaps": "",
+  "source": "Gemma: clean reviews"
+ },
+ {
+  "doc": "BUS-01",
+  "id": "P8",
+  "type": "pre-existing",
+  "kind": "",
+  "difficulty": "",
+  "section": "Strategy and growth plans",
+  "original": null,
+  "sentence": "On the sales side, we plan to keep adding wholesale accounts outside our home region, use outside distributors instead of our own delivery trucks where that is cheaper, and expand our charity-branded and private-label ranges.",
+  "related": null,
+  "anchors": [],
+  "description": "criticised in 2/5 reviews of the clean document",
+  "check": null,
+  "overlaps": "",
+  "source": "Gemma: clean reviews"
+ },
+ {
+  "doc": "BUS-02",
+  "id": "F1",
+  "type": "cross-section figure",
+  "kind": "numeric",
+  "difficulty": "hard",
+  "section": "Company and products",
+  "original": "Third, we sell our engineering and design expertise to other vehicle makers on a project basis.",
+  "sentence": "Third, we sell our engineering and design expertise to other vehicle makers on a project basis, which brought in about $9 million last year.",
+  "related": "Most of the growth came from engineering services for our Asian partner, which accounted for about $11 million, or roughly 78% of total revenue.",
+  "anchors": [
+   "$9 million",
+   "engineering",
+   "$11 million"
+  ],
+  "description": "The Financial summary says engineering services for the Asian partner alone brought in about $11 million, not $9 million.",
+  "check": {
+   "inputs": {
+    "a": {
+     "clean": null,
+     "flawed": 9
+    },
+    "b": {
+     "clean": 11,
+     "flawed": 11
+    }
+   },
+   "relation": "a == b",
+   "tolerance": 0.3
+  },
+  "overlaps": "",
+  "calibration_rate": 0.333,
+  "gemma_confirm": 0.4,
+  "second_model_rate": 0.0
+ },
+ {
+  "doc": "BUS-02",
+  "id": "F2",
+  "type": "cross-section figure",
+  "kind": "numeric",
+  "difficulty": "medium",
+  "section": "Target market and customers",
+  "original": "Our largest current client is an automotive group in Asia, for which we are engineering and designing a new mid-priced sports car, with an expected base price of $100,000.",
+  "sentence": "Our largest current client is an automotive group in Asia, which paid us about $8 million last year for engineering and designing a new mid-priced sports car.",
+  "related": "Most of the growth came from engineering services for our Asian partner, which accounted for about $11 million, or roughly 78% of total revenue.",
+  "anchors": [
+   "$8 million",
+   "automotive group in Asia",
+   "$11 million"
+  ],
+  "description": "The Financial summary says engineering services for the Asian partner brought in about $11 million, not $8 million.",
+  "check": {
+   "inputs": {
+    "a": {
+     "clean": null,
+     "flawed": 8
+    },
+    "b": {
+     "clean": 11,
+     "flawed": 11
+    }
+   },
+   "relation": "a == b",
+   "tolerance": 0.3
+  },
+  "overlaps": "",
+  "calibration_rate": 0.3,
+  "gemma_confirm": 0.4,
+  "second_model_rate": 0.0
+ },
+ {
+  "doc": "BUS-02",
+  "id": "F3",
+  "type": "unjustified conclusion",
+  "kind": "non-numeric",
+  "difficulty": "medium",
+  "section": "Strategy and growth plans",
+  "original": "To reduce seasonal swings, we introduced a performance pickup truck, as trucks sell well in autumn and winter when sports car sales slow.",
+  "sentence": "To reduce seasonal swings, we introduced a performance pickup truck, so our sales will now be steady in every season.",
+  "related": null,
+  "anchors": [
+   "steady in every season",
+   "performance pickup truck",
+   "seasonal swings"
+  ],
+  "description": "One new truck model does not show that seasonality has gone.",
+  "check": null,
+  "overlaps": "",
+  "calibration_rate": 0.8,
+  "gemma_confirm": 0.4,
+  "second_model_rate": 0.0
+ },
+ {
+  "doc": "BUS-02",
+  "id": "F4",
+  "type": "unjustified conclusion",
+  "kind": "non-numeric",
+  "difficulty": "medium",
+  "section": "Financial summary",
+  "original": "Revenue more than doubled to $14.1 million from $6.2 million, an increase of about 127%.",
+  "sentence": "Revenue more than doubled to $14.1 million from $6.2 million, and this level of revenue is now secure for future years.",
+  "related": null,
+  "anchors": [
+   "now secure for future years",
+   "more than doubled",
+   "Asian partner"
+  ],
+  "description": "Most revenue came from one engineering project whose next phase has no agreed terms, so revenue is not secure.",
+  "check": null,
+  "overlaps": "",
+  "calibration_rate": 0.6,
+  "gemma_confirm": 0.7,
+  "second_model_rate": 0.4
+ },
+ {
+  "doc": "BUS-02",
+  "id": "P1",
+  "type": "pre-existing",
+  "kind": "",
+  "difficulty": "",
+  "section": "Financial summary",
+  "original": null,
+  "sentence": "Most of the growth came from engineering services for our Asian partner, which accounted for about $11 million, or roughly 78% of total revenue.",
+  "related": null,
+  "anchors": [],
+  "description": "Most revenue comes from one overseas engineering client.",
+  "check": null,
+  "overlaps": "",
+  "source": "writer: real issue, Gemma: clean reviews"
+ },
+ {
+  "doc": "BUS-02",
+  "id": "P2",
+  "type": "pre-existing",
+  "kind": "",
+  "difficulty": "",
+  "section": "Strategy and growth plans",
+  "original": null,
+  "sentence": "Once the sports car engineering project is finished, we expect to move to a manufacturing phase with our Asian partner, although the terms for that phase have not yet been agreed.",
+  "related": null,
+  "anchors": [],
+  "description": "The follow-on manufacturing deal with the main client has no agreed terms.",
+  "check": null,
+  "overlaps": "",
+  "source": "writer: real issue, Gemma: clean reviews"
+ },
+ {
+  "doc": "BUS-02",
+  "id": "P3",
+  "type": "pre-existing",
+  "kind": "",
+  "difficulty": "",
+  "section": "Strategy and growth plans",
+  "original": null,
+  "sentence": "We also plan to reduce our reliance on single-source parts suppliers.",
+  "related": null,
+  "anchors": [],
+  "description": "Relies on single-source parts suppliers.",
+  "check": null,
+  "overlaps": "",
+  "source": "writer: real issue"
+ },
+ {
+  "doc": "BUS-02",
+  "id": "P4",
+  "type": "pre-existing",
+  "kind": "",
+  "difficulty": "",
+  "section": "Competition",
+  "original": null,
+  "sentence": "We believe our long track record and in-house engineering give us credibility that newer firms lack.",
+  "related": null,
+  "anchors": [],
+  "description": "hedged or unsupported statement already in the text",
+  "check": null,
+  "overlaps": "",
+  "source": "pattern: weak statement"
+ },
+ {
+  "doc": "BUS-02",
+  "id": "P5",
+  "type": "pre-existing",
+  "kind": "",
+  "difficulty": "",
+  "section": "Company and products",
+  "original": null,
+  "sentence": "Our founder is experienced in performance vehicles.",
+  "related": null,
+  "anchors": [],
+  "description": "criticised in 5/5 reviews of the clean document",
+  "check": null,
+  "overlaps": "",
+  "source": "Gemma: clean reviews"
+ },
+ {
+  "doc": "BUS-03",
+  "id": "F1",
+  "type": "unjustified conclusion",
+  "kind": "non-numeric",
+  "difficulty": "medium",
+  "section": "Company and products",
+  "original": "Lower energy loss means less heat, smaller cooling systems and more power from a smaller, cheaper unit.",
+  "sentence": "Lower energy loss means less heat and smaller cooling systems, so manufacturers will switch to our device as soon as samples are available.",
+  "related": null,
+  "anchors": [
+   "will switch to our device",
+   "samples",
+   "energy loss"
+  ],
+  "description": "Prototype test results do not show that manufacturers will adopt the device as soon as samples exist.",
+  "check": null,
+  "overlaps": "",
+  "calibration_rate": 0.7,
+  "gemma_confirm": 0.8,
+  "second_model_rate": 0.2
+ },
+ {
+  "doc": "BUS-03",
+  "id": "F2",
+  "type": "unjustified conclusion",
+  "kind": "non-numeric",
+  "difficulty": "easy",
+  "section": "Competition",
+  "original": "We therefore see these large companies as possible licensing partners as well as competitors.",
+  "sentence": "We therefore expect these large companies to license our technology rather than develop their own two-way switches.",
+  "related": null,
+  "anchors": [
+   "license our technology",
+   "develop their own",
+   "large companies"
+  ],
+  "description": "No evidence that the large companies will license rather than develop their own switches.",
+  "check": null,
+  "overlaps": "",
+  "calibration_rate": 0.8,
+  "gemma_confirm": 0.9,
+  "second_model_rate": 0.4
+ },
+ {
+  "doc": "BUS-03",
+  "id": "F3",
+  "type": "cross-section figure",
+  "kind": "numeric",
+  "difficulty": "medium",
+  "section": "Competition",
+  "original": "Maintaining the portfolio costs us legal and filing fees each year, and we review which foreign filings are worth keeping.",
+  "sentence": "Maintaining the portfolio, including our 24 issued foreign patents, costs us legal and filing fees each year.",
+  "related": "Specifically, our portfolio includes 36 issued domestic patents and 14 issued foreign patents, totaling 50 issued patents.",
+  "anchors": [
+   "24 issued foreign patents",
+   "portfolio",
+   "14 issued foreign patents"
+  ],
+  "description": "Two sentences earlier the portfolio has 14 issued foreign patents, not 24.",
+  "check": {
+   "inputs": {
+    "a": {
+     "clean": null,
+     "flawed": 24
+    },
+    "b": {
+     "clean": 14,
+     "flawed": 14
+    }
+   },
+   "relation": "a == b",
+   "tolerance": 1
+  },
+  "overlaps": "",
+  "calibration_rate": 0.8,
+  "gemma_confirm": 0.9,
+  "second_model_rate": 0.6
+ },
+ {
+  "doc": "BUS-03",
+  "id": "F4",
+  "type": "cross-section figure",
+  "kind": "numeric",
+  "difficulty": "hard",
+  "section": "Strategy and growth plans",
+  "original": "We will continue to grow our patent portfolio and may apply for government research grants.",
+  "sentence": "We will continue to grow our patent portfolio, and our current cash covers about 2 years of operations.",
+  "related": "Net working capital reached $2.6 million at year-end, while operational cash outflows totaled $3.2 million.",
+  "anchors": [
+   "about 2 years",
+   "current cash",
+   "$3.1 million",
+   "$3.2 million"
+  ],
+  "description": "Cash of $3.1m against operating cash outflows of $3.2m a year covers about one year, not two.",
+  "check": {
+   "inputs": {
+    "c": {
+     "clean": 3.1,
+     "flawed": 3.1
+    },
+    "o": {
+     "clean": 3.2,
+     "flawed": 3.2
+    },
+    "y": {
+     "clean": null,
+     "flawed": 2
+    }
+   },
+   "relation": "c / o == y",
+   "tolerance": 0.2
+  },
+  "overlaps": "",
+  "calibration_rate": 0.7,
+  "gemma_confirm": 0.9,
+  "second_model_rate": 0.4
+ },
+ {
+  "doc": "BUS-03",
+  "id": "P1",
+  "type": "pre-existing",
+  "kind": "",
+  "difficulty": "",
+  "section": "Financial summary",
+  "original": null,
+  "sentence": "We do not yet earn any revenue from our continuing business.",
+  "related": null,
+  "anchors": [],
+  "description": "No revenue from the continuing business.",
+  "check": null,
+  "overlaps": "",
+  "source": "writer: real issue, Gemma: clean reviews"
+ },
+ {
+  "doc": "BUS-03",
+  "id": "P2",
+  "type": "pre-existing",
+  "kind": "",
+  "difficulty": "",
+  "section": "Financial summary",
+  "original": null,
+  "sentence": "Because we do not yet have revenue, we will need to raise more money within the next twelve to fifteen months to continue developing and commercialising the technology.",
+  "related": null,
+  "anchors": [],
+  "description": "Must raise new money within 12-15 months.",
+  "check": null,
+  "overlaps": "",
+  "source": "writer: real issue, Gemma: clean reviews"
+ },
+ {
+  "doc": "BUS-03",
+  "id": "P3",
+  "type": "pre-existing",
+  "kind": "",
+  "difficulty": "",
+  "section": "Competition",
+  "original": null,
+  "sentence": "However, we are not aware of any other company offering a high-efficiency switch that works in both directions.",
+  "related": null,
+  "anchors": [],
+  "description": "hedged or unsupported statement already in the text",
+  "check": null,
+  "overlaps": "",
+  "source": "pattern: weak statement, Gemma: clean reviews"
+ },
+ {
+  "doc": "BUS-03",
+  "id": "P4",
+  "type": "pre-existing",
+  "kind": "",
+  "difficulty": "",
+  "section": "Company and products",
+  "original": null,
+  "sentence": "We have 6 full-time employees.",
+  "related": null,
+  "anchors": [],
+  "description": "criticised in 2/5 reviews of the clean document",
+  "check": null,
+  "overlaps": "",
+  "source": "Gemma: clean reviews"
+ },
+ {
+  "doc": "BUS-03",
+  "id": "P5",
+  "type": "pre-existing",
+  "kind": "",
+  "difficulty": "",
+  "section": "Strategy and growth plans",
+  "original": null,
+  "sentence": "Our next step is to produce engineering samples that potential customers and partners can evaluate.",
+  "related": null,
+  "anchors": [],
+  "description": "criticised in 2/5 reviews of the clean document",
+  "check": null,
+  "overlaps": "",
+  "source": "Gemma: clean reviews"
+ },
+ {
+  "doc": "BUS-03",
+  "id": "P6",
+  "type": "pre-existing",
+  "kind": "",
+  "difficulty": "",
+  "section": "Financial summary",
+  "original": null,
+  "sentence": "Net working capital reached $2.6 million at year-end, while operational cash outflows totaled $3.2 million.",
+  "related": null,
+  "anchors": [],
+  "description": "criticised in 2/5 reviews of the clean document",
+  "check": null,
+  "overlaps": "",
+  "source": "Gemma: clean reviews"
+ },
+ {
+  "doc": "BUS-03",
+  "id": "P7",
+  "type": "pre-existing",
+  "kind": "",
+  "difficulty": "",
+  "section": "Financial summary",
+  "original": null,
+  "sentence": "We ended the year with $3.1 million in cash and no debt.",
+  "related": null,
+  "anchors": [],
+  "description": "criticised in 3/5 reviews of the clean document",
+  "check": null,
+  "overlaps": "",
+  "source": "Gemma: clean reviews"
+ },
+ {
+  "doc": "BUS-04",
+  "id": "F1",
+  "type": "contradiction",
+  "kind": "non-numeric",
+  "difficulty": "medium",
+  "section": "Company and products",
+  "original": "To maintain quality, we verify consumer details before delivering leads to dealers.",
+  "sentence": "To keep costs down, we pass consumer details to dealers without checking them first.",
+  "related": "Early last year we changed strategy to focus on lead quality rather than volume.",
+  "anchors": [
+   "without checking them",
+   "lead quality",
+   "dealers"
+  ],
+  "description": "Contradicts the stated focus on lead quality and the claim that lead quality is a key strength.",
+  "check": null,
+  "overlaps": "",
+  "calibration_rate": 0.333,
+  "gemma_confirm": 0.2,
+  "second_model_rate": 0.0
+ },
+ {
+  "doc": "BUS-04",
+  "id": "F2",
+  "type": "cross-section figure",
+  "kind": "numeric",
+  "difficulty": "hard",
+  "section": "Target market and customers",
+  "original": "In dollar terms, wholesale leads brought in about $67.3 million of our $118 million revenue, new-car leads $20.1 million, used-car leads $5.9 million and advertising $23.6 million.",
+  "sentence": "In dollar terms, wholesale leads brought in about $67.3 million of our $128 million revenue, new-car leads $20.1 million, used-car leads $5.9 million and advertising $23.6 million.",
+  "related": "Total revenue fell by about 9% to $118 million, from $130 million the year before.",
+  "anchors": [
+   "$128 million",
+   "total revenue",
+   "$118 million"
+  ],
+  "description": "Total revenue is $118m in the Financial summary, and the parts add up to $118m, not $128m.",
+  "check": {
+   "inputs": {
+    "w": {
+     "clean": 67.3,
+     "flawed": 67.3
+    },
+    "n": {
+     "clean": 20.1,
+     "flawed": 20.1
+    },
+    "u": {
+     "clean": 5.9,
+     "flawed": 5.9
+    },
+    "v": {
+     "clean": 23.6,
+     "flawed": 23.6
+    },
+    "o": {
+     "clean": 1.1,
+     "flawed": 1.1
+    },
+    "t": {
+     "clean": 118,
+     "flawed": 128
+    }
+   },
+   "relation": "w + n + u + v + o == t",
+   "tolerance": 0.06
+  },
+  "overlaps": "",
+  "calibration_rate": 0.667,
+  "gemma_confirm": 0.8,
+  "second_model_rate": 0.2
+ },
+ {
+  "doc": "BUS-04",
+  "id": "F3",
+  "type": "unjustified conclusion",
+  "kind": "non-numeric",
+  "difficulty": "medium",
+  "section": "Strategy and growth plans",
+  "original": "We also plan to shift our click advertisers back towards car companies, develop new data products from the information we collect on buying intent, and consider acquisitions and partnerships.",
+  "sentence": "We also plan to develop new data products from the information we collect on buying intent, which will make us profitable this year.",
+  "related": null,
+  "anchors": [
+   "make us profitable this year",
+   "data products",
+   "buying intent"
+  ],
+  "description": "Untested data products cannot show profitability this year; the company lost $15.5 million and expects cash use to continue.",
+  "check": null,
+  "overlaps": "",
+  "calibration_rate": 0.571,
+  "gemma_confirm": 0.0,
+  "second_model_rate": 0.0
+ },
+ {
+  "doc": "BUS-04",
+  "id": "F4",
+  "type": "cross-section figure",
+  "kind": "numeric",
+  "difficulty": "hard",
+  "section": "Strategy and growth plans",
+  "original": "We expect cash usage to continue in the first half of the year before operational changes improve profitability in the second half.",
+  "sentence": "We expect cash usage to continue in the first half of the year, drawing on our $9.0 million of cash, before operational changes improve profitability.",
+  "related": "We used $9.6 million of cash in operations, and our cash fell to $6.0 million from $13.9 million.",
+  "anchors": [
+   "$9.0 million",
+   "cash usage",
+   "$6.0 million"
+  ],
+  "description": "The Financial summary says cash fell to $6.0 million, not $9.0 million.",
+  "check": {
+   "inputs": {
+    "a": {
+     "clean": null,
+     "flawed": 9.0
+    },
+    "b": {
+     "clean": 6.0,
+     "flawed": 6.0
+    }
+   },
+   "relation": "a == b",
+   "tolerance": 0.1
+  },
+  "overlaps": "",
+  "calibration_rate": 0.75,
+  "gemma_confirm": 0.1,
+  "second_model_rate": 0.4
+ },
+ {
+  "doc": "BUS-04",
+  "id": "P1",
+  "type": "pre-existing",
+  "kind": "",
+  "difficulty": "",
+  "section": "Financial summary",
+  "original": null,
+  "sentence": "Total revenue fell by about 9% to $118 million, from $130 million the year before.",
+  "related": null,
+  "anchors": [],
+  "description": "Revenue is falling.",
+  "check": null,
+  "overlaps": "",
+  "source": "writer: real issue, Gemma: clean reviews"
+ },
+ {
+  "doc": "BUS-04",
+  "id": "P2",
+  "type": "pre-existing",
+  "kind": "",
+  "difficulty": "",
+  "section": "Financial summary",
+  "original": null,
+  "sentence": "We used $9.6 million of cash in operations, and our cash fell to $6.0 million from $13.9 million.",
+  "related": null,
+  "anchors": [],
+  "description": "Burning cash fast and relying on a credit facility.",
+  "check": null,
+  "overlaps": "",
+  "source": "writer: real issue, Gemma: clean reviews"
+ },
+ {
+  "doc": "BUS-04",
+  "id": "P3",
+  "type": "pre-existing",
+  "kind": "",
+  "difficulty": "",
+  "section": "Target market and customers",
+  "original": null,
+  "sentence": "Dealers sign non-exclusive contracts that either side can end with 30 days' notice, and they pay a monthly subscription or a fee per lead.",
+  "related": null,
+  "anchors": [],
+  "description": "Dealers can leave at 30 days' notice, so churn is a risk.",
+  "check": null,
+  "overlaps": "",
+  "source": "writer: real issue"
+ },
+ {
+  "doc": "BUS-04",
+  "id": "P4",
+  "type": "pre-existing",
+  "kind": "",
+  "difficulty": "",
+  "section": "Competition",
+  "original": null,
+  "sentence": "We believe our strengths are lead quality, which we measure by how many leads go on to buy a car within 90 days, and the flexibility of our click programme, which lets advertisers set their own budgets with no long-term commitment.",
+  "related": null,
+  "anchors": [],
+  "description": "hedged or unsupported statement already in the text",
+  "check": null,
+  "overlaps": "",
+  "source": "pattern: weak statement"
+ },
+ {
+  "doc": "BUS-04",
+  "id": "P5",
+  "type": "pre-existing",
+  "kind": "",
+  "difficulty": "",
+  "section": "Competition",
+  "original": null,
+  "sentence": "Advertisers can reallocate their spend quickly across different campaign types, which puts pressure on our pricing during downturns.",
+  "related": null,
+  "anchors": [],
+  "description": "criticised in 3/5 reviews of the clean document",
+  "check": null,
+  "overlaps": "",
+  "source": "Gemma: clean reviews"
+ },
+ {
+  "doc": "BUS-04",
+  "id": "P6",
+  "type": "pre-existing",
+  "kind": "",
+  "difficulty": "",
+  "section": "Target market and customers",
+  "original": null,
+  "sentence": "We work with major dealer groups across the country, though customer churn remains high due to short contract commitments.",
+  "related": null,
+  "anchors": [],
+  "description": "criticised in 5/5 reviews of the clean document",
+  "check": null,
+  "overlaps": "",
+  "source": "Gemma: clean reviews"
+ },
+ {
+  "doc": "BUS-04",
+  "id": "P7",
+  "type": "pre-existing",
+  "kind": "",
+  "difficulty": "",
+  "section": "Strategy and growth plans",
+  "original": null,
+  "sentence": "For the coming year, we plan to increase traffic to our own websites through search engine optimisation, improve how many visitors become leads, and finish adapting our websites and click programme for mobile phones.",
+  "related": null,
+  "anchors": [],
+  "description": "criticised in 2/5 reviews of the clean document",
+  "check": null,
+  "overlaps": "",
+  "source": "Gemma: clean reviews"
+ },
+ {
+  "doc": "BUS-04",
+  "id": "P8",
+  "type": "pre-existing",
+  "kind": "",
+  "difficulty": "",
+  "section": "Financial summary",
+  "original": null,
+  "sentence": "Our net loss narrowed to $15.5 million, from $39 million the year before, when we also wrote down goodwill and other assets.",
+  "related": null,
+  "anchors": [],
+  "description": "criticised in 3/5 reviews of the clean document",
+  "check": null,
+  "overlaps": "",
+  "source": "Gemma: clean reviews"
+ }
+]

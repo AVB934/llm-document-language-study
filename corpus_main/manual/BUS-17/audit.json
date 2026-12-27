@@ -1,0 +1,13 @@
+{
+ "text_sha": "f831b4be357305f5",
+ "version": "v1.1 (hook-only fix after Gemma: competition hook uses three unflagged sentences (the excess-capacity sentence is a real issue); text unchanged)",
+ "auditor": "claude-opus-5-5 (Claude Code research session), separate pass after drafting, AUDIT_PROMPT instructions",
+ "inconsistencies": [],
+ "checked": [
+  "sales -7.71%; products 4,964.1 + services 1,123.8 = 6,087.9; margins 19.0% and 18.5%; SG&A -6.5%, 12.4% and 12.2% of sales",
+  "mix 34 + 16 + 13 + 37 = 100; Business Services about 80%, Marketing Solutions about 20%",
+  "reworded the census client from 'a major client' to 'holds a contract with' (the filing does not say major); renamed it National Statistics Office ('Census' is a capitalised word in the filing)",
+  "Lianport plant (Company, Strategy); outside carriers (Company, Strategy); census contract (Target, Financial): consistent",
+  "hook-only fix after Gemma: competition hook uses three unflagged sentences (the excess-capacity sentence is a real issue); text unchanged"
+ ]
+}

@@ -1,0 +1,12 @@
+PASS projection warns when 120 replies would not fit 
+PASS GLM stops BEFORE a call that could pass $10 
+PASS the word GLM in a reply: STOP and shown, nothing written 
+== safety
+PASS the key, or any 6 characters of it, is in no screen line and no file 
+PASS the real key file was never opened 
+PASS no network was tried 
+PASS nothing was written outside the test folder 
+PASS no existing project file was changed, added or removed 
+PASS this folder is unchanged too (no logs, no raw files) 
+
+part C: 9/9 passed

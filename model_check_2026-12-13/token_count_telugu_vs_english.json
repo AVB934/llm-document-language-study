@@ -1,0 +1,8 @@
+{
+ "model": "gemini-3.5-flash",
+ "english_text": "This company achieved 12% growth last year. Revenue increased, but profit decreased.",
+ "telugu_request": 53,
+ "english_request": 41,
+ "telugu_sentence": 31,
+ "english_sentence": 19
+}

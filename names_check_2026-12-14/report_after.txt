@@ -1,0 +1,27 @@
+doc      prompt chars  document chars  placeholder
+DOC-01           7827            5155  filled
+DOC-02           7489            4817  filled
+DOC-03           7704            5032  filled
+DOC-04           7742            5070  filled
+DOC-05           7655            4983  filled
+DOC-06           7742            5070  filled
+DOC-07           7683            5011  filled
+DOC-08           8036            5364  filled
+DOC-09           7572            4900  filled
+DOC-10           7615            4943  filled
+DOC-11           7542            4870  filled
+DOC-12           7600            4928  filled
+DOC-13           7630            4958  filled
+DOC-14           7453            4781  filled
+DOC-15           7822            5150  filled
+DOC-16           7802            5130  filled
+DOC-17           7613            4941  filled
+DOC-18           7636            4964  filled
+DOC-19           7592            4920  filled
+DOC-20           7770            5098  filled
+DOC-21           7854            5182  filled
+DOC-22           7524            4852  filled
+DOC-23           7848            5176  filled
+DOC-24           7724            5052  filled
+24 documents
+Marking scheme in prompt_v2.txt vs marking_scheme_v2.txt: identical (1910 characters)

@@ -1,0 +1,6 @@
+model_id,reason
+~recursive/flint-latest:free,no free endpoint / no provider serving it (router alias)
+~z-ai/glm-latest:free,no free endpoint / no provider serving it (router alias)
+liquid/lfm-3-1.7b:free,small: 1.7B parameters (shown in its description)
+meta/muse-ember-1.1:free,no free endpoint / no provider serving it (not in the public model list)
+openrouter/free,no free endpoint / no provider serving it (router alias)

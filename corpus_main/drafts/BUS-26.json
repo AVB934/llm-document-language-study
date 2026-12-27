@@ -1,0 +1,464 @@
+{
+ "doc_id": "BUS-26",
+ "attempts": [
+  {
+   "at": "2026-11-28T19:30:06",
+   "errors": [],
+   "manual_sha": "5b81ce6a5c6e05e5"
+  }
+ ],
+ "final": {
+  "relations": [
+   {
+    "inputs": {
+     "r19": 35.05,
+     "r18": 22.68,
+     "chg": 55
+    },
+    "relation": "(r19 - r18) / r18 * 100 == chg",
+    "tolerance": 0.6,
+    "sentences": [
+     "Revenue rose 55% to $35.05 million from $22.68 million."
+    ]
+   },
+   {
+    "inputs": {
+     "g19": 17.82,
+     "r19": 35.05,
+     "gm": 51
+    },
+    "relation": "g19 / r19 * 100 == gm",
+    "tolerance": 0.6,
+    "sentences": [
+     "Gross profit rose to $17.82 million, but the gross margin fell to 51% from 53%.",
+     "Revenue rose 55% to $35.05 million from $22.68 million."
+    ]
+   },
+   {
+    "inputs": {
+     "m19": 9.37,
+     "m18": 5.59,
+     "mg": 68
+    },
+    "relation": "(m19 - m18) / m18 * 100 == mg",
+    "tolerance": 0.6,
+    "sentences": [
+     "Marketing and promotional costs rose 68% to $9.37 million from $5.59 million, and general and administrative costs rose 53% to $25.74 million from $16.82 million."
+    ]
+   },
+   {
+    "inputs": {
+     "a19": 25.74,
+     "a18": 16.82,
+     "ag": 53
+    },
+    "relation": "(a19 - a18) / a18 * 100 == ag",
+    "tolerance": 0.6,
+    "sentences": [
+     "Marketing and promotional costs rose 68% to $9.37 million from $5.59 million, and general and administrative costs rose 53% to $25.74 million from $16.82 million."
+    ]
+   },
+   {
+    "inputs": {
+     "s19": 9200,
+     "s18": 7269,
+     "sg": 27
+    },
+    "relation": "(s19 - s18) / s18 * 100 == sg",
+    "tolerance": 0.6,
+    "sentences": [
+     "About 81% of our 9,200 active students are studying for nursing degrees.",
+     "Active students rose 27% from 7,269, and Brennor University's student body rose 20% to 8,018."
+    ]
+   },
+   {
+    "inputs": {
+     "p": 5566,
+     "s": 8018,
+     "x": 69
+    },
+    "relation": "p / s * 100 == x",
+    "tolerance": 0.6,
+    "sentences": [
+     "Brennor University students paying through the monthly plan rose 19% to 5,566.",
+     "Active students rose 27% from 7,269, and Brennor University's student body rose 20% to 8,018.",
+     "About 69% of Brennor University students pay through a monthly payment plan of $260, $335 or $385 a month, depending on the degree level."
+    ]
+   }
+  ],
+  "real_issues": [
+   {
+    "sentence": "Our net loss widened to $9.56 million from $7.27 million.",
+    "description": "Net loss widened despite 55% revenue growth."
+   },
+   {
+    "sentence": "Operating cash outflow widened to $10.53 million from $5.78 million, mainly because receivables rose.",
+    "description": "Operating cash outflow nearly doubled as receivables grew."
+   },
+   {
+    "sentence": "Brennor University made net income of about $2.0 million, while our second university lost about $3.88 million.",
+    "description": "The second university is loss-making."
+   }
+  ],
+  "removed_identifiers": [
+   "Aspen",
+   "Aspen Group",
+   "Aspen University",
+   "Aspen Nursing",
+   "United States University",
+   "USU",
+   "HonorHealth",
+   "Phoenix",
+   "Arizona",
+   "Colorado",
+   "California",
+   "Florida",
+   "Delaware",
+   "DEAC",
+   "WSCUC",
+   "CHEA",
+   "AACN",
+   "Babson",
+   "American Public Education",
+   "Adtalem",
+   "Grand Canyon",
+   "Strategic Education",
+   "Apollo",
+   "University of Phoenix",
+   "Runway Growth",
+   "Mathews",
+   "United States"
+  ],
+  "document": "Brennor Education - Business Overview\n\nCompany and products\nBrennor Education is an education technology company that runs two universities, Brennor University and a smaller second university, aiming to make degrees affordable. Apart from a few hybrid programmes, our courses are designed only for online delivery, and we recruit and train faculty to teach online. We offer among the lowest tuition rates in our sector, which has allowed most students to avoid federal student loans. At our Sallow Creek campus, a hybrid bachelor's nursing programme lets students complete 83 of its 120 credits online. Online general education credits cost $155 per credit hour and core nursing credits $335. For a student with no prior college credits, the total cost is below $51,500. We generate all prospective student leads through our own internet marketing rather than buying them from lead generation firms. We have 239 full-time employees and 417 adjunct professors. Brennor University's national accreditation was renewed for five years during the year.\n\nTarget market and customers\nMost of our students are working adults across Norland who study alongside their jobs. About 81% of our 9,200 active students are studying for nursing degrees. Active students rose 27% from 7,269, and Brennor University's student body rose 20% to 8,018. About 69% of Brennor University students pay through a monthly payment plan of $260, $335 or $385 a month, depending on the degree level. Many public universities have long waiting lists for bachelor's nursing places, and about 58,000 qualified applicants were turned away in one recent year. We expect strong demand for our campus nursing programme to continue. In its first full year, the Sallow Creek programme enrolled 446 new students and ended the year with 408 active students. Most students at our second university are in its nurse practitioner master's programme, which has 84% of them.\n\nCompetition\nThere are more than 4,700 colleges and universities in Norland serving traditional and adult students. Competition is highly fragmented and varies by location, programmes, delivery method, ownership, quality and selectivity. No single institution has a large share of the market. Our main competitors are universities that mainly enrol online students, with between about 39,000 and 93,000 degree students each. Public and private universities are also adding online programmes for working learners. We compete on curriculum, flexible access, cost, course quality, student support, breadth of programmes, time to degree, faculty, reputation and name recognition. Total enrolments in Norland fell 4% over a recent four-year period, while enrolments at for-profit institutions fell about 34%. Most traditional four-year universities serve full-time students and research, while most online universities serve working adults.\n\nStrategy and growth plans\nOur main growth focus remains the nursing profession. We have no plans to use lead generation firms and will keep generating our own leads, adding local radio advertising near the Sallow Creek campus. Of the first 127 students who entered the final two-year nursing core at Sallow Creek, 123 remain enrolled three semesters later. We expect this programme to bring the highest lifetime value per enrolment of all our degrees, about $30,900. We plan to increase enrolment adviser staff in our main nursing unit by 10% to 20% from the summer. We plan to open a second nursing campus with Alderwood Care, a hospital system, about 5 months after year end. From the coming year, new nurse practitioner students on the monthly plan will pay $385 a month for 24 months, covering only the first year's courses.\n\nFinancial summary\nRevenue rose 55% to $35.05 million from $22.68 million. Our second university provided about 20% of revenue and the Sallow Creek programme about 4%. Gross profit rose to $17.82 million, but the gross margin fell to 51% from 53%. Marketing and promotional costs rose 68% to $9.37 million from $5.59 million, and general and administrative costs rose 53% to $25.74 million from $16.82 million. Our net loss widened to $9.56 million from $7.27 million. Brennor University made net income of about $2.0 million, while our second university lost about $3.88 million. Operating cash outflow widened to $10.53 million from $5.78 million, mainly because receivables rose. Net receivables rose to $14.15 million, after an allowance of $1.28 million, mainly because more students pay through the monthly payment plan. Shortly after year end we had cash of about $5.67 million, and our $5.15 million revolving credit facility was unused. Fourth-quarter revenue rose 41% to $10.52 million. We expect revenue of at least $10.3 million in the first quarter of the coming year. Brennor University students paying through the monthly plan rose 19% to 5,566.",
+  "facts": {
+   "company": "Brennor Education: education technology company running two mainly online universities focused on nursing",
+   "business_model": "consumer",
+   "products": [
+    "Brennor University: fictitious name for the filing's main university (Aspen University)",
+    "a smaller second university (USU in the filing; not named)",
+    "hybrid pre-licensure nursing programme at the Sallow Creek campus",
+    "monthly payment plans ($260 / $335 / $385 a month)"
+   ],
+   "customers": [
+    "students, mostly working adults; 81% in nursing degrees; 9,200 active students"
+   ],
+   "channels": [
+    "own internet marketing (no lead generation firms)",
+    "local radio near the campus"
+   ],
+   "locations": [
+    "Sallow Creek: fictitious name for the filing's first campus city (Phoenix)",
+    "Norland: fictitious name for the home country"
+   ],
+   "ownership": "independent listed company (not stated in the text)",
+   "competitors": [
+    "online universities with 39,000-93,000 students each; public and private universities (names removed)"
+   ],
+   "market_position": "low tuition; fragmented market",
+   "strategy_items": [
+    "nursing focus",
+    "own lead generation plus local radio",
+    "enrolment advisers +10-20%",
+    "second campus with Alderwood Care about 5 months after year end",
+    "new nurse practitioner plan $385 x 24 months"
+   ],
+   "constraints": [
+    "239 full-time employees and 417 adjuncts",
+    "cash about $5.67 million and unused $5.15 million revolving facility",
+    "net receivables $14.15 million"
+   ],
+   "partners": [
+    "Alderwood Care: fictitious name for the filing's hospital-system partner for the second campus (HonorHealth)"
+   ],
+   "key_figures": [
+    {
+     "name": "revenue",
+     "value": 35.05,
+     "unit": "$m",
+     "note": "filing 34.03, moved by 3%"
+    },
+    {
+     "name": "revenue prior year",
+     "value": 22.68,
+     "unit": "$m",
+     "note": "filing 22.02, moved by 3%"
+    },
+    {
+     "name": "revenue change",
+     "value": 55,
+     "unit": "%"
+    },
+    {
+     "name": "revenue shares",
+     "value": "second university 20, campus programme 4",
+     "unit": "%"
+    },
+    {
+     "name": "gross profit",
+     "value": 17.82,
+     "unit": "$m",
+     "note": "filing 17.30, moved by 3%"
+    },
+    {
+     "name": "gross margin",
+     "value": "51 (53 prior)",
+     "unit": "%"
+    },
+    {
+     "name": "marketing",
+     "value": "9.37 (5.59 prior), +68%",
+     "unit": "$m"
+    },
+    {
+     "name": "G&A",
+     "value": "25.74 (16.82 prior), +53%",
+     "unit": "$m"
+    },
+    {
+     "name": "net loss",
+     "value": "9.56 (7.27 prior)",
+     "unit": "$m"
+    },
+    {
+     "name": "university results",
+     "value": "Brennor +2.0, second university -3.88",
+     "unit": "$m"
+    },
+    {
+     "name": "operating cash outflow",
+     "value": "10.53 (5.78 prior)",
+     "unit": "$m"
+    },
+    {
+     "name": "net receivables",
+     "value": 14.15,
+     "unit": "$m"
+    },
+    {
+     "name": "allowance",
+     "value": 1.28,
+     "unit": "$m"
+    },
+    {
+     "name": "cash after year end",
+     "value": 5.67,
+     "unit": "$m"
+    },
+    {
+     "name": "revolving facility",
+     "value": 5.15,
+     "unit": "$m"
+    },
+    {
+     "name": "Q4 revenue",
+     "value": 10.52,
+     "unit": "$m",
+     "note": "filing 10.21, moved by 3%"
+    },
+    {
+     "name": "Q1 revenue guidance",
+     "value": 10.3,
+     "unit": "$m",
+     "note": "filing 'at least $10 million', moved by 3%"
+    },
+    {
+     "name": "active students",
+     "value": "9,200 (7,269 prior), +27%",
+     "unit": "students",
+     "note": "filing 8,932 (7,057), moved by 3%"
+    },
+    {
+     "name": "Brennor University students",
+     "value": "8,018, +20%",
+     "unit": "students"
+    },
+    {
+     "name": "nursing share",
+     "value": 81,
+     "unit": "%"
+    },
+    {
+     "name": "monthly plan students",
+     "value": "5,566, +19%",
+     "unit": "students",
+     "note": "filing 5,404, moved by 3%"
+    },
+    {
+     "name": "second university FNP share",
+     "value": 84,
+     "unit": "%"
+    },
+    {
+     "name": "monthly plan share",
+     "value": 69,
+     "unit": "%"
+    },
+    {
+     "name": "campus credits online",
+     "value": "83 of 120 (69%)",
+     "unit": "credits"
+    },
+    {
+     "name": "credit prices",
+     "value": "155 / 335",
+     "unit": "$ per credit hour",
+     "note": "filing 150 / 325, moved by 3%"
+    },
+    {
+     "name": "total programme cost",
+     "value": 51500,
+     "unit": "$",
+     "note": "filing below $50,000, moved by 3%"
+    },
+    {
+     "name": "campus enrolments",
+     "value": "446 new, 408 active",
+     "unit": "students"
+    },
+    {
+     "name": "first cohort",
+     "value": "123 of 127 still enrolled",
+     "unit": "students",
+     "note": "kept"
+    },
+    {
+     "name": "lifetime value",
+     "value": 30900,
+     "unit": "$",
+     "note": "filing about $30,000, moved by 3%"
+    },
+    {
+     "name": "monthly plan prices",
+     "value": "260 / 335 / 385",
+     "unit": "$ a month",
+     "note": "filing 250 / 325 / 375, moved by 3%"
+    },
+    {
+     "name": "applicants turned away",
+     "value": 58000,
+     "unit": "applicants",
+     "note": "filing 56,397, moved by 3%"
+    },
+    {
+     "name": "institutions",
+     "value": 4700,
+     "unit": "count",
+     "note": "filing more than 4,600, moved by 3%"
+    },
+    {
+     "name": "employees",
+     "value": "239 full-time, 417 adjuncts",
+     "unit": "people"
+    },
+    {
+     "name": "adviser staffing increase",
+     "value": "10-20",
+     "unit": "%"
+    }
+   ],
+   "names": [
+    {
+     "name": "Brennor University",
+     "kind": "product"
+    },
+    {
+     "name": "Sallow Creek",
+     "kind": "site"
+    },
+    {
+     "name": "Norland",
+     "kind": "place"
+    }
+   ],
+   "source_changes": "money figures and counts moved by about 3% and kept consistent; shares, margins and rates kept; all names and places fictitious; instructional costs and depreciation left out because the filing's gross profit does not equal revenue less its listed cost lines"
+  },
+  "hooks": [
+   {
+    "type": "distant-conflict",
+    "fact": "own internet marketing, no lead generation firms",
+    "sentences": [
+     "We generate all prospective student leads through our own internet marketing rather than buying them from lead generation firms.",
+     "We have no plans to use lead generation firms and will keep generating our own leads, adding local radio advertising near the Sallow Creek campus."
+    ]
+   },
+   {
+    "type": "distant-conflict",
+    "fact": "students pay through the monthly payment plan",
+    "sentences": [
+     "About 69% of Brennor University students pay through a monthly payment plan of $260, $335 or $385 a month, depending on the degree level.",
+     "Brennor University students paying through the monthly plan rose 19% to 5,566."
+    ]
+   },
+   {
+    "type": "distant-conflict",
+    "fact": "nursing is the main focus",
+    "sentences": [
+     "About 81% of our 9,200 active students are studying for nursing degrees.",
+     "Our main growth focus remains the nursing profession."
+    ]
+   },
+   {
+    "type": "local-contradiction",
+    "topic": "structure of the market",
+    "sentences": [
+     "Competition is highly fragmented and varies by location, programmes, delivery method, ownership, quality and selectivity.",
+     "No single institution has a large share of the market.",
+     "Our main competitors are universities that mainly enrol online students, with between about 39,000 and 93,000 degree students each."
+    ]
+   },
+   {
+    "type": "local-contradiction",
+    "topic": "campus nursing programme",
+    "sentences": [
+     "At our Sallow Creek campus, a hybrid bachelor's nursing programme lets students complete 83 of its 120 credits online.",
+     "Online general education credits cost $155 per credit hour and core nursing credits $335.",
+     "For a student with no prior college credits, the total cost is below $51,500."
+    ]
+   },
+   {
+    "type": "conclusion",
+    "claim": "We expect strong demand for our campus nursing programme to continue.",
+    "evidence": [
+     "Many public universities have long waiting lists for bachelor's nursing places, and about 58,000 qualified applicants were turned away in one recent year."
+    ]
+   },
+   {
+    "type": "conclusion",
+    "claim": "We expect this programme to bring the highest lifetime value per enrolment of all our degrees, about $30,900.",
+    "evidence": [
+     "Of the first 127 students who entered the final two-year nursing core at Sallow Creek, 123 remain enrolled three semesters later."
+    ]
+   },
+   {
+    "type": "conclusion",
+    "claim": "We expect revenue of at least $10.3 million in the first quarter of the coming year.",
+    "evidence": [
+     "Fourth-quarter revenue rose 41% to $10.52 million."
+    ]
+   },
+   {
+    "type": "plan-constraint",
+    "plan": "We plan to increase enrolment adviser staff in our main nursing unit by 10% to 20% from the summer.",
+    "constraint": "We have 239 full-time employees and 417 adjunct professors."
+   },
+   {
+    "type": "plan-constraint",
+    "plan": "We plan to open a second nursing campus with Alderwood Care, a hospital system, about 5 months after year end.",
+    "constraint": "Shortly after year end we had cash of about $5.67 million, and our $5.15 million revolving credit facility was unused."
+   },
+   {
+    "type": "plan-constraint",
+    "plan": "From the coming year, new nurse practitioner students on the monthly plan will pay $385 a month for 24 months, covering only the first year's courses.",
+    "constraint": "Net receivables rose to $14.15 million, after an allowance of $1.28 million, mainly because more students pay through the monthly payment plan."
+   }
+  ]
+ },
+ "errors": [],
+ "warnings": [
+  "capitalised words also in the filing: There, University"
+ ],
+ "writer": "claude-opus-5-5 (Claude Code research session)",
+ "origin": "EDGAR 2019",
+ "structure": "financial",
+ "manual_sha": "5b81ce6a5c6e05e5"
+}

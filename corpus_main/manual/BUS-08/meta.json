@@ -1,0 +1,144 @@
+{
+ "relations": [
+  {
+   "inputs": {
+    "rev19": 98.8,
+    "rev18": 78.1,
+    "chg": 26.5
+   },
+   "relation": "(rev19 - rev18) / rev18 * 100 == chg",
+   "tolerance": 0.06,
+   "sentences": [
+    "Revenue rose 26.5% to $98.8 million from $78.1 million."
+   ]
+  },
+  {
+   "inputs": {
+    "gp19": 32.3,
+    "rev19": 98.8,
+    "gm19": 32.7
+   },
+   "relation": "gp19 / rev19 * 100 == gm19",
+   "tolerance": 0.06,
+   "sentences": [
+    "Gross profit was $32.3 million, a gross margin of 32.7% of revenue, compared with $11.3 million and 14.5% a year earlier.",
+    "Revenue rose 26.5% to $98.8 million from $78.1 million."
+   ]
+  },
+  {
+   "inputs": {
+    "gp18": 11.3,
+    "rev18": 78.1,
+    "gm18": 14.5
+   },
+   "relation": "gp18 / rev18 * 100 == gm18",
+   "tolerance": 0.06,
+   "sentences": [
+    "Gross profit was $32.3 million, a gross margin of 32.7% of revenue, compared with $11.3 million and 14.5% a year earlier.",
+    "Revenue rose 26.5% to $98.8 million from $78.1 million."
+   ]
+  },
+  {
+   "inputs": {
+    "opex19": 38.5,
+    "opex18": 32.7,
+    "ochg": 18
+   },
+   "relation": "(opex19 - opex18) / opex18 * 100 == ochg",
+   "tolerance": 0.6,
+   "sentences": [
+    "Operating expenses rose 18% to $38.5 million from $32.7 million, mainly because of the costs of two businesses we acquired."
+   ]
+  },
+  {
+   "inputs": {
+    "opex19": 38.5,
+    "gp19": 32.3,
+    "ol19": 6.2
+   },
+   "relation": "opex19 - gp19 == ol19",
+   "tolerance": 0.06,
+   "sentences": [
+    "Operating expenses rose 18% to $38.5 million from $32.7 million, mainly because of the costs of two businesses we acquired.",
+    "Gross profit was $32.3 million, a gross margin of 32.7% of revenue, compared with $11.3 million and 14.5% a year earlier.",
+    "The operating loss narrowed to $6.2 million from $21.4 million."
+   ]
+  },
+  {
+   "inputs": {
+    "opex18": 32.7,
+    "gp18": 11.3,
+    "ol18": 21.4
+   },
+   "relation": "opex18 - gp18 == ol18",
+   "tolerance": 0.06,
+   "sentences": [
+    "Operating expenses rose 18% to $38.5 million from $32.7 million, mainly because of the costs of two businesses we acquired.",
+    "Gross profit was $32.3 million, a gross margin of 32.7% of revenue, compared with $11.3 million and 14.5% a year earlier.",
+    "The operating loss narrowed to $6.2 million from $21.4 million."
+   ]
+  },
+  {
+   "inputs": {
+    "og": 70,
+    "ind": 15,
+    "img": 15,
+    "total": 100
+   },
+   "relation": "og + ind + img == total",
+   "tolerance": 1,
+   "sentences": [
+    "In the year, oil and gas products made up 70% of revenue, industrial products 15% and imaging and security products 15%."
+   ]
+  }
+ ],
+ "real_issues": [
+  {
+   "sentence": "Kestrel Marine Surveys, which rents a large part of our SeaNode fleet, and a sister company together accounted for about 26% of revenue, and another contractor for about 20%.",
+   "description": "Two related customers and one other contractor account for almost half of revenue."
+  },
+  {
+   "sentence": "Many seismic contractors still hold under-used land equipment from earlier years and have limited capital for new purchases.",
+   "description": "Demand for land seismic equipment remains weak."
+  },
+  {
+   "sentence": "A one-time gain of $7.2 million on the sale of a building leased to a tenant more than covered this loss before income tax.",
+   "description": "The near break-even result depends on a one-time gain from a property sale; operations still lost $6.2 million."
+  }
+ ],
+ "removed_identifiers": [
+  "Geospace",
+  "OptoSeis",
+  "Quantum",
+  "SADAR",
+  "GSX",
+  "GCL",
+  "OBX",
+  "Houston",
+  "Texas",
+  "Gessner",
+  "Sercel",
+  "INOVA",
+  "CGG",
+  "ION Geophysical",
+  "Magseis",
+  "Fairfield",
+  "Seabed Geosolutions",
+  "Fugro",
+  "Mitcham",
+  "Seismic Equipment Solutions",
+  "Alcatel",
+  "Avalon",
+  "Boeing",
+  "General Dynamics",
+  "Lockheed",
+  "Raytheon",
+  "Elbit",
+  "OptaSense",
+  "Fibersensys",
+  "Future Fiber",
+  "Russian Federation",
+  "West Texas Intermediate",
+  "WTI"
+ ]
+}

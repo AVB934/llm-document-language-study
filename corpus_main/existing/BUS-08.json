@@ -1,0 +1,32 @@
+[
+ {
+  "sentence": "Kestrel Marine Surveys, which rents a large part of our SeaNode fleet, and a sister company together accounted for about 26% of revenue, and another contractor for about 20%.",
+  "description": "Two related customers and one other contractor account for almost half of revenue.",
+  "source": "writer: real issue, Gemma: clean reviews"
+ },
+ {
+  "sentence": "Many seismic contractors still hold under-used land equipment from earlier years and have limited capital for new purchases.",
+  "description": "Demand for land seismic equipment remains weak.",
+  "source": "writer: real issue"
+ },
+ {
+  "sentence": "A one-time gain of $7.2 million on the sale of a building leased to a tenant more than covered this loss before income tax.",
+  "description": "The near break-even result depends on a one-time gain from a property sale; operations still lost $6.2 million.",
+  "source": "writer: real issue"
+ },
+ {
+  "sentence": "In the year, oil and gas products made up 70% of revenue, industrial products 15% and imaging and security products 15%.",
+  "description": "criticised in 3/5 reviews of the clean document",
+  "source": "Gemma: clean reviews"
+ },
+ {
+  "sentence": "The operating loss narrowed to $6.2 million from $21.4 million.",
+  "description": "criticised in 3/5 reviews of the clean document",
+  "source": "Gemma: clean reviews"
+ },
+ {
+  "sentence": "About 31% of our roughly 810 employees work at our plant abroad.",
+  "description": "criticised in 2/5 reviews of the clean document",
+  "source": "Gemma: clean reviews"
+ }
+]

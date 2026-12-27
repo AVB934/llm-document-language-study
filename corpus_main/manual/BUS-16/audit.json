@@ -1,0 +1,13 @@
+{
+ "text_sha": "8aa95975c6d5d43c",
+ "version": "v1.1 (hook-only fix after Gemma: competition hook uses three unflagged sentences (one earlier sentence was a real issue, one Gemma-flagged); text unchanged)",
+ "auditor": "claude-opus-5-5 (Claude Code research session), separate pass after drafting, AUDIT_PROMPT instructions",
+ "inconsistencies": [],
+ "checked": [
+  "revenue +11.98%; gross profit +9.17%; margins 46.8% and 48.0%; opex 112.2 - 109.4 = 2.8; operating income 10.4 and 2.9",
+  "channel mix 46 + 54 and 51 + 49; foreign revenue 72.3 / 261.8 = 27.6%",
+  "removed my invented sentence that Corbel Networks remains a customer for other products; second mention now the filing's own point that lower terminal-server sales held back growth",
+  "channels (Company, Strategy); contract manufacturers (Company, Financial); Sentrix markets (Target, Strategy): consistent; no year-end cash or operating cash level stated (not in the filing's text)",
+  "hook-only fix after Gemma: competition hook uses three unflagged sentences (one earlier sentence was a real issue, one Gemma-flagged); text unchanged"
+ ]
+}

@@ -1,0 +1,80 @@
+[
+ {
+  "type": "distant-conflict",
+  "fact": "revenue mainly from subcontracts with prime contractors",
+  "sentences": [
+   "Most of our revenue comes from subcontracts with original equipment makers, the prime contractors at the top of the aerospace supply chain.",
+   "We will keep earning most of our revenue as a subcontractor to prime contractors."
+  ]
+ },
+ {
+  "type": "distant-conflict",
+  "fact": "Corvex acquisition",
+  "sentences": [
+   "During the year we bought Corvex, a maker of ammunition handling systems for military aircraft, ground vehicles and ships, for $79.3 million.",
+   "The Corvex purchase supports our aim of offering more customised engineered products with aftermarket opportunities."
+  ]
+ },
+ {
+  "type": "distant-conflict",
+  "fact": "aerospace and defence markets provide most revenue",
+  "sentences": [
+   "Aerospace and defence markets provided 93% of net revenue in the year: commercial aerospace 48% and military and space 45%.",
+   "Military and space revenue rose by $47.6 million, commercial aerospace by $46.4 million and industrial by $0.5 million, mainly on higher build rates."
+  ]
+ },
+ {
+  "type": "local-contradiction",
+  "topic": "supplier tiers",
+  "sentences": [
+   "Third-tier suppliers mainly provide components and detailed parts.",
+   "Second-tier suppliers provide more complex parts and take on more design, manufacturing, supply chain and project risk.",
+   "First-tier suppliers make aircraft sections and buy in assemblies."
+  ]
+ },
+ {
+  "type": "local-contradiction",
+  "topic": "Electronic Systems products",
+  "sentences": [
+   "Electronic Systems makes cable assemblies, circuit board assemblies, electromechanical assemblies and lightning protection products.",
+   "Its products include radar enclosures, avionics racks and shipboard communication and control enclosures.",
+   "It also supplies engineered products such as illuminated switch panels, microwave switches and motion-control motors."
+  ]
+ },
+ {
+  "type": "conclusion",
+  "claim": "We expect this long-term growth to support demand for our commercial aerospace products.",
+  "evidence": [
+   "Air passenger traffic grew about 4% in the year, close to its long-term average of about 5%."
+  ]
+ },
+ {
+  "type": "conclusion",
+  "claim": "We expect this to give more stability to our military and space work over that period.",
+  "evidence": [
+   "A recent budget law in Ostmere raised defence spending limits for the next two years, reducing the risk of automatic cuts."
+  ]
+ },
+ {
+  "type": "conclusion",
+  "claim": "We expect them to meet our obligations over the next 12 months.",
+  "evidence": [
+   "Cash from operations and our unused borrowing capacity are our main sources of short-term liquidity."
+  ]
+ },
+ {
+  "type": "plan-constraint",
+  "plan": "We plan to spend about $16.5 million to $18.5 million on capital projects in the coming year, mainly for new contract awards, funded from operations.",
+  "constraint": "Operating cash flow rose to $52.5 million from $47.6 million."
+ },
+ {
+  "type": "plan-constraint",
+  "plan": "We will repay 1.25% of our new $144.2 million term loan each quarter.",
+  "constraint": "Net income rose to $33.5 million from $9.3 million."
+ },
+ {
+  "type": "plan-constraint",
+  "plan": "We will keep pursuing acquisitions funded mainly by borrowing, as we did for the $79.3 million Corvex purchase.",
+  "constraint": "Our credit facilities total $494.4 million: a $103.0 million revolving facility and two term loans of $144.2 million and $247.2 million."
+ }
+]

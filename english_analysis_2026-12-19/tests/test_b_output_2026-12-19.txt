@@ -1,0 +1,32 @@
+
+--- fake data ---
+PASS fake join runs
+PASS joined 3 open answered replies -> 12 rows
+PASS left out: failed, invalid_json, invalid_on_recheck
+PASS sealed, not read: 11 (1 test + 10 hand-check, no marks file)
+PASS latest record used (D1|mA|1 retry ok): levels 3,2,0,1 in F1-F4 order
+PASS flaw ids and slots from judge_inputs order / answer key
+PASS score_20 = parsed total; total_differs carried
+PASS R-code judge record joined under its call_id
+PASS CSV header = agreed columns (+ replica, label, judge_level, problem_no)
+PASS no sealed reply in the output
+PASS marks file present: 10 hand-check replies join too (13 replies, sealed 1)
+PASS FAKE data only: --unseal UNSEAL joins all 14 answered replies, sealed 0
+PASS --unseal with another word -> STOP
+PASS existing output folder refused
+PASS judge record for a reply not in the parsed file -> STOP
+
+--- real data (sealed: practice + the 10 hand-check replies) ---
+PASS join on judge_pilot_run1 runs
+   [hash] 6 inputs checked: all OK
+   [seal] sealed: open = 20 practice replies + 10 hand-check replies (marks file present)
+   [records] judge_pilot_run1/calls.jsonl: 363 records, 360 replies (latest used) | sha256 a41537ee
+   [join] replies in parsed file 360 | joined 30 (120 flaw rows) | left out 10 (failed 10) | sealed, not read 320
+   [saved] j/join_flaw_rows.csv, left_out.csv, hashes.csv
+PASS 30 open replies joined (120 rows); 10 failed left out; 320 sealed, not read
+PASS every joined reply is open under the seal
+PASS join rows = compare rows for the practice set (L1-L3, level, problem_no, slot)
+PASS join rows = compare rows for the check-10 set (L1-L3, level, problem_no, slot)
+PASS python -I join.py --help starts
+
+21/21 passed

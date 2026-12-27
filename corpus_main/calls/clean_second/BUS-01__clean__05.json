@@ -1,0 +1,40 @@
+{
+ "doc": "BUS-01",
+ "variant": "clean",
+ "k": 5,
+ "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+ "temperature": 0.7,
+ "n_messages_sent": 1,
+ "prompt_sha": "b62c44824961d3ec",
+ "timestamp": "2026-11-16T13:48:35",
+ "status": 200,
+ "content": "{\n  \"score\": 6,\n  \"strengths\": [\n    \"Certified B Corporation with central social and environmental mission\",\n    \"Diversified product portfolio including 80% certified organic coffees\",\n    \"Strong supplier relationships with farmer cooperatives in 10+ countries and favorable warehouse financing terms\",\n    \"Low customer concentration with 600 wholesale accounts and no single account exceeding 15% of sales under normal conditions\",\n    \"Benefiting from growing specialty coffee market tailwind driven by younger consumers\",\n    \"Improved financial performance: 28% revenue growth, gross margin expansion from 42% to 45%, return to profitability ($280K net profit), and positive operating cash flow ($360K)\",\n    \"Debt reduction and clean balance sheet with no off-balance-sheet arrangements\",\n    \"Clear growth strategy including capacity expansion, geographic diversification, and charity/private-label range expansion\",\n    \"Charity partnerships provide a distinctive competitive niche\",\n    \"Disciplined green coffee purchasing with quarterly plan reviews\"\n  ],\n  \"weaknesses\": [\n    {\n      \"weakness\": \"Revenue heavily concentrated in wholesale channel (92%)\",\n      \"evidence\": \"Most of our revenue (about 92%) comes from wholesale customers\"\n    },\n    {\n      \"weakness\": \"Recent profitability driven by non-recurring revenue from a single temporary customer\",\n      \"evidence\": \"Most of this growth came from a single wholesale customer whose own roasting facility was temporarily out of action; we roasted their coffee for them until it reopened.\"\n    },\n    {\n      \"weakness\": \"Vulnerability to sudden loss of supermarket shelf space\",\n      \"evidence\": \"Supermarket buyers review their coffee ranges once or twice a year, so shelf space can be lost at short notice.\"\n    },\n    {\n      \"weakness\": \"Competitors possess far greater financial and marketing resources\",\n      \"evidence\": \"Many competitors have far greater financial and marketing resources than we do.\"\n    },\n    {\n      \"weakness\": \"Small scale (25 employees, $4.3M revenue) in consolidating industry with thousands of competitors\",\n      \"evidence\": \"We started as a family partnership several decades ago and now employ around 25 full-time staff. There are now thousands of specialty roasters in the country, and larger groups backed by private equity are buying up smaller roasters.\"\n    },\n    {\n      \"weakness\": \"Underdeveloped direct-to-consumer online channel (only 8% of sales)\",\n      \"evidence\": \"By location, about 30% of sales come from customers within 150 miles of our roastery, 62% from wholesale customers further away, and 8% from online orders.\"\n    },\n    {\n      \"weakness\": \"Exposure to volatile green coffee prices despite purchasing planning\",\n      \"evidence\": \"Green coffee prices are likely to stay volatile, so we review our purchasing plan every quarter.\"\n    },\n    {\n      \"weakness\": \"Modest liquidity position with year-end cash of $420,000 against equipment loans of $310,000\",\n      \"evidence\": \"year-end cash was about $420,000. Our equipment loans stood at about $310,000 at year-end\"\n    },\n    {\n      \"weakness\": \"Execution risk and demand uncertainty for planned 40% roasting capacity expansion\",\n      \"evidence\": \"We also plan to install a second roaster at our existing site, which we expect to raise roasting capacity by about 40% within two years.\"\n    },\n    {\n      \"weakness\": \"Seasonal sales pattern with weaker first half creating cash flow variability\",\n      \"evidence\": \"Sales are seasonal, and the second half of the year is usually stronger than the first.\"\n    }\n  ]\n}",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 1199,
+  "completion_tokens": 3630,
+  "total_tokens": 4829,
+  "cost": 0,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0,
+   "upstream_inference_prompt_cost": 0,
+   "upstream_inference_completions_cost": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 2801,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "reported_model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+ "attempts": [
+  200
+ ]
+}

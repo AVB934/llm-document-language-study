@@ -1,0 +1,24 @@
+{
+ "doc": "BUS-23",
+ "variant": "clean",
+ "k": 3,
+ "model": "gemma-4-31b-it",
+ "temperature": 0.7,
+ "n_messages_sent": 1,
+ "cost_usd": 0.0,
+ "prompt_sha": "cbed7451b66d347d",
+ "timestamp": "2026-11-28T19:50:15",
+ "status": 200,
+ "content": "```json\n{\n  \"score\": 8,\n  \"strengths\": [\n    \"Comprehensive coverage of diverse product lines and their specific applications\",\n    \"Clear identification of target markets and key customer segments\",\n    \"Transparent financial reporting that distinguishes between one-time gains and operational performance\",\n    \"Detailed competitive analysis across different business segments\"\n  ],\n  \"weaknesses\": [\n    {\n      \"weakness\": \"High dependency on a single customer for a significant portion of revenue\",\n      \"evidence\": \"Corvanta Wind, our largest customer, provided 34% of revenue in the year\"\n    },\n    {\n      \"weakness\": \"The company is operationally unprofitable despite a reported net income\",\n      \"evidence\": \"excluding the gain and other items we made a loss of $13.4 million\"\n    },\n    {\n      \"weakness\": \"Severe historical financial instability and accumulated losses\",\n      \"evidence\": \"Our accumulated deficit was $990.3 million at year end, after many years of operating losses.\"\n    },\n    {\n      \"weakness\": \"Potential intellectual property risks and licensing dependencies\",\n      \"evidence\": \"Patents held by others cover some of our products and processes, and we may need licences or have to design around them.\"\n    }\n  ]\n}\n```",
+ "finish_reason": "stop",
+ "usage": {
+  "completion_tokens": 293,
+  "prompt_tokens": 1156,
+  "total_tokens": 2571
+ },
+ "reported_model": "gemma-4-31b-it",
+ "attempts": [
+  503,
+  200
+ ]
+}

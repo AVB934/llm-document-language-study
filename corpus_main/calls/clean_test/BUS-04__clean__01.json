@@ -1,0 +1,26 @@
+{
+ "doc": "BUS-04",
+ "variant": "clean",
+ "k": 1,
+ "model": "gemma-4-31b-it",
+ "temperature": 0.7,
+ "n_messages_sent": 1,
+ "prompt_sha": "d4a4ef0e44a2ef93",
+ "timestamp": "2026-11-16T10:48:27",
+ "status": 200,
+ "content": "```json\n{\n  \"score\": 8,\n  \"strengths\": [\n    \"Provides a detailed breakdown of revenue streams by product and customer type.\",\n    \"Candidly addresses competitive disadvantages regarding financial resources and brand recognition.\",\n    \"Clearly defines the key performance indicator (KPI) used to measure lead quality.\",\n    \"Outlines a specific, multi-pronged growth strategy including mobile optimization and SEO.\",\n    \"Includes a comprehensive financial summary covering revenue, gross margin, net loss, and cash flow.\"\n  ],\n  \"weaknesses\": [\n    {\n      \"weakness\": \"High customer instability due to flexible contract terms.\",\n      \"evidence\": \"customer churn remains high due to short contract commitments.\"\n    },\n    {\n      \"weakness\": \"Negative revenue growth trend across primary business segments.\",\n      \"evidence\": \"Total revenue fell by about 9% to $118 million, from $130 million the year before.\"\n    },\n    {\n      \"weakness\": \"Precarious liquidity position with low cash reserves relative to operational losses.\",\n      \"evidence\": \"our cash fell to $6.0 million from $13.9 million.\"\n    },\n    {\n      \"weakness\": \"Vulnerability to pricing volatility during economic downturns.\",\n      \"evidence\": \"Advertisers can reallocate their spend quickly across different campaign types, which puts pressure on our pricing during downturns.\"\n    },\n    {\n      \"weakness\": \"Existing issues with the integrity of third-party lead data.\",\n      \"evidence\": \"We also plan to tighten fraud checks on purchased leads before we resell them to dealers and manufacturers.\"\n    }\n  ]\n}\n```",
+ "finish_reason": "stop",
+ "usage": {
+  "completion_tokens": 368,
+  "prompt_tokens": 1173,
+  "total_tokens": 2401
+ },
+ "reported_model": "gemma-4-31b-it",
+ "attempts": [
+  503,
+  500,
+  500,
+  500,
+  200
+ ]
+}

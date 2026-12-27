@@ -1,0 +1,15 @@
+{
+ "text_sha": "da10fdd2ee0394d7",
+ "version": "v1 (batch BUS-23 to BUS-28)",
+ "auditor": "claude-opus-5-5 (Claude Code research session), separate pass after drafting, AUDIT_PROMPT instructions",
+ "inconsistencies": [],
+ "checked": [
+  "revenue -10% (255.1 vs 282.9); gross profit -19%, 34.9% and 39.0%; adjusted earnings 18.8 / 255.1 = 7.4% and 40.3 / 282.9 = 14.2%; factory 4.6 + 7.7 + 6.7 = 19.0: consistent",
+  "net loss 4.5 vs gross profit 89.0 - S&M 34.9 - G&A 28.4 = 25.7: other operating costs (operations, technology, share pay, reorganisation, FX) are not stated, so no false sum appears",
+  "Ravelstone Health project completed in the prior year (Target) and not replaced (Financial): consistent with the filing's 'major healthcare project'",
+  "fixed: 'One of our cost initiatives cost about $1.9 million' was vague -> the filing's in-house tile priming line that addresses the warping (cost 1.8, moved 1.9; payback 18-24 months)",
+  "fixed during drafting: 'EBITDA' and 'Once' are capitalised-only words in the filing (leak check) -> written out / 'After'",
+  "plans: capex $12.4-15.5 million vs cash $48.6 million and no debt; factory spending vs operating cash flow $13.8 million; four-year targets vs 90 partners and 73 representatives: no conflict stated",
+  "trimmed for length: removed the optional '30 days from design to move-in' sentence"
+ ]
+}

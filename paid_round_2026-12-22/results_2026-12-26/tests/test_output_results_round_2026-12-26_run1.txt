@@ -1,0 +1,52 @@
+[PASS] real judge file and model list have the pinned hashes (hashed only)
+[PASS] flaw order is the one the judge saw
+[PASS] hand marks: 17 replies from the 18 sheet, P-ZDVF from the 24 sheet (09-D2 = 3, not 0)
+[PASS] without --unseal: SEALED, judge file and model list not opened, nothing written
+[PASS] wrong unseal word: refused, nothing opened
+[PASS] seed 1: study models, with and without the 18
+[PASS] seed 1: flaw types, with and without the 18
+[PASS] seed 1: study model for each flaw type
+[PASS] seed 1: 96 flaws, out of 15 and Flash-Lite
+[PASS] seed 1: swap list
+[PASS] seed 1: below 30% / above 80%
+[PASS] seed 1: csv files agree
+[PASS] seed 1: no blind code or secret on screen or in files
+[PASS] seed 2: study models, with and without the 18
+[PASS] seed 2: flaw types, with and without the 18
+[PASS] seed 2: study model for each flaw type
+[PASS] seed 2: 96 flaws, out of 15 and Flash-Lite
+[PASS] seed 2: swap list
+[PASS] seed 2: below 30% / above 80%
+[PASS] seed 2: csv files agree
+[PASS] seed 2: no blind code or secret on screen or in files
+[PASS] seed 3: study models, with and without the 18
+[PASS] seed 3: flaw types, with and without the 18
+[PASS] seed 3: study model for each flaw type
+[PASS] seed 3: 96 flaws, out of 15 and Flash-Lite
+[PASS] seed 3: swap list
+[PASS] seed 3: below 30% / above 80%
+[PASS] seed 3: csv files agree
+[PASS] seed 3: no blind code or secret on screen or in files
+[PASS] seed 4: study models, with and without the 18
+[PASS] seed 4: flaw types, with and without the 18
+[PASS] seed 4: study model for each flaw type
+[PASS] seed 4: 96 flaws, out of 15 and Flash-Lite
+[PASS] seed 4: swap list
+[PASS] seed 4: below 30% / above 80%
+[PASS] seed 4: csv files agree
+[PASS] seed 4: no blind code or secret on screen or in files
+[PASS] made-up data reached the edges 0, 1, 2, 4, 5, 12, 13, 14, 15
+[PASS] second run refused, out/ exists
+[PASS] preliminary totals equal: runs
+[PASS] preliminary totals differ (S3): stops, nothing shown or written
+[PASS] preliminary totals differ (mistral-5-nano): stops, nothing shown or written
+[PASS] stops: reply missing
+[PASS] stops: reply twice
+[PASS] stops: a 19th unusable answer
+[PASS] stops: a hand-marked reply marked usable
+[PASS] stops: other judge
+[PASS] stops: broken answer
+[PASS] stops: model list not 5 per model and document
+[PASS] stops: hash differs
+[PASS] stops: unfinished 18 sheet
+51/51

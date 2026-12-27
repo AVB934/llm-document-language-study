@@ -1,0 +1,23 @@
+{
+ "doc": "BUS-02",
+ "variant": "r3-S2",
+ "k": 9,
+ "model": "gemma-4-31b-it",
+ "temperature": 0.7,
+ "n_messages_sent": 1,
+ "prompt_sha": "c78de28f3a6f755e",
+ "timestamp": "2026-11-16T18:09:33",
+ "status": 200,
+ "content": "```json\n{\n  \"score\": 7,\n  \"strengths\": [\n    \"Comprehensive overview of business lines, distribution channels, and target demographics.\",\n    \"Detailed financial reporting showing a clear transition from operating loss to profit.\",\n    \"Honest assessment of competitive disadvantages regarding financial resources and marketing budgets.\",\n    \"Specific strategic initiatives to mitigate risks, such as seasonal product diversification and supply chain redundancy.\"\n  ],\n  \"weaknesses\": [\n    {\n      \"weakness\": \"Contradictory financial data regarding total annual revenue.\",\n      \"evidence\": \"Operations generated $3.2 million in cash on revenue of $16.1 million\"\n    },\n    {\n      \"weakness\": \"Significant revenue concentration risk with a single client.\",\n      \"evidence\": \"Most of the growth came from engineering services for our Asian partner, which accounted for about $11 million, or roughly 78% of total revenue.\"\n    },\n    {\n      \"weakness\": \"Lack of finalized agreements for a critical future expansion phase.\",\n      \"evidence\": \"the terms for that phase have not yet been agreed.\"\n    },\n    {\n      \"weakness\": \"Vague and unsubstantiated claim regarding the founder's expertise.\",\n      \"evidence\": \"Our founder is experienced in performance vehicles.\"\n    }\n  ]\n}\n```",
+ "finish_reason": "stop",
+ "usage": {
+  "completion_tokens": 295,
+  "prompt_tokens": 1197,
+  "total_tokens": 3091
+ },
+ "reported_model": "gemma-4-31b-it",
+ "attempts": [
+  503,
+  200
+ ]
+}

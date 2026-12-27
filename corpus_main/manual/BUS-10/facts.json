@@ -1,0 +1,225 @@
+{
+ "company": "Marlowe Beverage Company: develops and markets premium sodas and other drinks, made by contract bottlers",
+ "business_model": "consumer",
+ "products": [
+  "Marlowe Soda (cane sugar soda in glass bottles and cans, consumer photo labels; also on fountain)",
+  "Citrella (non-carbonated lemon and coconut drink)",
+  "personalised photo packs (labelled at Port Ellery)",
+  "own-brand sodas supplied to Daybreak Stores"
+ ],
+ "customers": [
+  "younger consumers (end users)",
+  "Brisette Foods: exclusive northern-market distributor, 25% of revenue (fictitious name for the filing's named distributor)",
+  "Daybreak Stores: convenience chain, own-brand sodas, about 11% of revenue (fictitious name for the chain the filing names)",
+  "three largest accounts about 42%"
+ ],
+ "channels": [
+  "independent distributors delivering to stores and restaurants",
+  "direct sales to national and regional retail chains",
+  "fountain distributors",
+  "website (personalised packs)"
+ ],
+ "locations": [
+  "Port Ellery headquarters (personalised pack labelling)",
+  "home market 74%, northern market 25%, other 1%",
+  "contract bottlers in both main markets"
+ ],
+ "ownership": "independent listed company (not stated in the text)",
+ "competitors": [
+  "large soft drink makers / national cola brands",
+  "Hollin Craft Sodas and regional premium soda makers",
+  "private-label sodas"
+ ],
+ "market_position": "small craft soda brand; competitors far better funded",
+ "strategy_items": [
+  "glass bottles, fountain and Citrella distribution",
+  "keep combining distributor and direct channels",
+  "add about 40 fountain restaurant locations",
+  "bring Citrella to about 1,500 more northern-market stores through Brisette Foods",
+  "keep operating expenses near $4.6 million; shift marketing to Marlowe Soda",
+  "keep using contract bottlers"
+ ],
+ "constraints": [
+  "30 employees, 19 in sales and marketing",
+  "Brisette agreement renews yearly; 90 days' notice",
+  "net cash used in operations $3.2 million",
+  "new financing needed; credit line expired"
+ ],
+ "key_figures": [
+  {
+   "name": "revenue",
+   "value": 11.2,
+   "unit": "$m"
+  },
+  {
+   "name": "revenue prior year",
+   "value": 12.2,
+   "unit": "$m"
+  },
+  {
+   "name": "revenue change",
+   "value": -8,
+   "unit": "%"
+  },
+  {
+   "name": "promotion allowances and slotting fees",
+   "value": 1.65,
+   "unit": "$m"
+  },
+  {
+   "name": "same, prior year",
+   "value": 1.41,
+   "unit": "$m"
+  },
+  {
+   "name": "gross profit",
+   "value": 2.3,
+   "unit": "$m"
+  },
+  {
+   "name": "gross profit prior year",
+   "value": 2.7,
+   "unit": "$m"
+  },
+  {
+   "name": "gross margin",
+   "value": 20.5,
+   "unit": "%"
+  },
+  {
+   "name": "gross margin prior year",
+   "value": 22.1,
+   "unit": "%"
+  },
+  {
+   "name": "operating expenses",
+   "value": 4.6,
+   "unit": "$m"
+  },
+  {
+   "name": "operating expenses prior year",
+   "value": 4.4,
+   "unit": "$m"
+  },
+  {
+   "name": "operating loss",
+   "value": 2.3,
+   "unit": "$m"
+  },
+  {
+   "name": "operating loss prior year",
+   "value": 1.7,
+   "unit": "$m"
+  },
+  {
+   "name": "net loss",
+   "value": 2.7,
+   "unit": "$m"
+  },
+  {
+   "name": "net loss prior year",
+   "value": 2.0,
+   "unit": "$m"
+  },
+  {
+   "name": "accumulated deficit",
+   "value": 65.0,
+   "unit": "$m"
+  },
+  {
+   "name": "accumulated deficit prior year",
+   "value": 62.3,
+   "unit": "$m"
+  },
+  {
+   "name": "net cash used in operations",
+   "value": 3.2,
+   "unit": "$m"
+  },
+  {
+   "name": "same, prior year",
+   "value": 1.65,
+   "unit": "$m"
+  },
+  {
+   "name": "year-end cash",
+   "value": 5.8,
+   "unit": "$m"
+  },
+  {
+   "name": "cash prior year",
+   "value": 0.96,
+   "unit": "$m"
+  },
+  {
+   "name": "revenue by market home / northern / other",
+   "value": "74 / 25 / 1",
+   "unit": "%"
+  },
+  {
+   "name": "three largest accounts",
+   "value": 42,
+   "unit": "%"
+  },
+  {
+   "name": "employees",
+   "value": 30,
+   "unit": "people"
+  },
+  {
+   "name": "sales and marketing staff",
+   "value": 19,
+   "unit": "people"
+  },
+  {
+   "name": "craft soda market growth",
+   "value": 3.5,
+   "unit": "% a year"
+  },
+  {
+   "name": "craft soda market size",
+   "value": 750,
+   "unit": "$m"
+  },
+  {
+   "name": "pizza chain restaurants",
+   "value": 18,
+   "unit": "restaurants"
+  },
+  {
+   "name": "planned new fountain locations",
+   "value": 40,
+   "unit": "locations",
+   "note": "added detail (the filing plans to expand fountain without a number)"
+  },
+  {
+   "name": "planned new Citrella stores",
+   "value": 1500,
+   "unit": "stores",
+   "note": "added detail (the filing plans wider distribution without a number)"
+  }
+ ],
+ "names": [
+  {
+   "name": "Marlowe Soda",
+   "kind": "product"
+  },
+  {
+   "name": "Citrella",
+   "kind": "product line"
+  },
+  {
+   "name": "Port Ellery",
+   "kind": "site"
+  },
+  {
+   "name": "Daybreak Stores",
+   "kind": "customer"
+  },
+  {
+   "name": "Brisette Foods",
+   "kind": "customer"
+  }
+ ],
+ "source_changes": "figures moved by about 3% from the filing and kept consistent; all names, places, competitors and customers are fictitious"
+}

@@ -1,0 +1,95 @@
+PASS python -I compare.py --help starts (imports work under -I)
+
+--- fake data ---
+PASS latest record wins (failed then ok -> ok; ok then failed -> failed)
+PASS R-code records mapped to call_id; other judge model ignored
+PASS kappa() equals v7 kappa() on 20 random pair sets
+PASS fake compare runs
+PASS L2 pooled: n 12, agree 11, both TRUE 5, hand only 1, judge only 0
+PASS L2 TRUE agreement 0.909 and kappa 0.833 (worked by hand)
+PASS L1 pooled agree 10/12; L3 pooled agree 11/12
+PASS per study model: mA L2 n 8 agree 7; mB L2 n 4 agree 4
+PASS 3 disagreements (mark != judge level)
+PASS left out: failed, invalid_json, invalid_on_recheck (one each)
+PASS blank slot filled from the answer key; L1-L3 filled from mark
+PASS output files written + hashes.csv
+PASS existing output folder refused
+PASS doc not matching the answer key -> listed, STOP, nothing written
+PASS slot given but wrong -> STOP
+PASS L column not matching mark -> STOP
+PASS mark outside 0-3 -> STOP
+PASS a reply missing one of its 4 flaws -> STOP
+PASS wrong header -> STOP
+PASS SEALED: a test reply in the hand file -> refused, nothing written
+PASS SEALED: a hand-check reply while no marks file exists
+PASS hand-check reply opens once the marks file exists (and agrees 4/4 on L2)
+PASS no --unseal flag: a test reply stays sealed
+PASS --unseal with any other word -> STOP
+PASS FAKE data only: --unseal UNSEAL opens a test reply
+PASS Seal.require refuses and prints no code
+PASS Records.answer asks the seal first (sealed reply refused)
+
+--- real data (practice set only; nothing unsealed) ---
+PASS real inputs: all hashes OK
+PASS F1-F4 mapping = v7 build_pilot_jobs for all 360 replies
+PASS judge_pilot_run1: 363 records, 360 replies, latest: ok 350, failed 10, invalid_json 0
+PASS check-10 pick recomputed with seed 20261216 = the 10 codes given on 19 Dec
+FAIL marks file for the 10 not present yet (hand-check replies closed)
+PASS practice_run_4 + practice hand levels: compare runs
+PASS reproduces 17 Dec: L1 80/80 = 100%
+PASS reproduces 17 Dec: L2 79/80 = 98.8%, kappa 0.971
+PASS reproduces 17 Dec: L3 98.8%
+PASS reproduces 17 Dec: 1 disagreement, nothing left out
+   [screen, practice_run_4]
+   [hash] 6 inputs checked: all OK
+   [seal] sealed: open = 20 practice replies + 10 hand-check replies (marks file present)
+   [hand] handmarks_practice_levels.csv: 80 rows, 20 replies, slot filled/checked from the answer key, docs match
+   [records] practice_run_4/calls.jsonl: 20 records, 20 replies (latest record used) | sha256 7eb58f15
+   === pooled ===
+     L1: n 80 | agreement 80/80 = 100.0% | both TRUE 59, hand only 0, judge only 0 | TRUE agreement 1.000
+     L2: n 80 | agreement 79/80 = 98.8% | both TRUE 55, hand only 0, judge only 1 | TRUE agreement 0.991 | Cohen's kappa 0.971
+     L3: n 80 | agreement 79/80 = 98.8% | both TRUE 55, hand only 0, judge only 1 | TRUE agreement 0.991
+   === gemini-3.5-flash-lite ===
+     L1: n 28 | agreement 28/28 = 100.0% | both TRUE 18, hand only 0, judge only 0 | TRUE agreement 1.000
+     L2: n 28 | agreement 28/28 = 100.0% | both TRUE 16, hand only 0, judge only 0 | TRUE agreement 1.000 | Cohen's kappa 1.000
+     L3: n 28 | agreement 28/28 = 100.0% | both TRUE 16, hand only 0, judge only 0 | TRUE agreement 1.000
+   === meta/muse-ember-1.1:free ===
+     L1: n 24 | agreement 24/24 = 100.0% | both TRUE 23, hand only 0, judge only 0 | TRUE agreement 1.000
+     L2: n 24 | agreement 23/24 = 95.8% | both TRUE 21, hand only 0, judge only 1 | TRUE agreement 0.977 | Cohen's kappa 0.778
+     L3: n 24 | agreement 23/24 = 95.8% | both TRUE 21, hand only 0, judge only 1 | TRUE agreement 0.977
+   === nvidia/nemotron-3-ultra-550b-a55b:free ===
+     L1: n 28 | agreement 28/28 = 100.0% | both TRUE 18, hand only 0, judge only 0 | TRUE agreement 1.000
+     L2: n 28 | agreement 28/28 = 100.0% | both TRUE 18, hand only 0, judge only 0 | TRUE agreement 1.000 | Cohen's kappa 1.000
+     L3: n 28 | agreement 28/28 = 100.0% | both TRUE 18, hand only 0, judge only 0 | TRUE agreement 1.000
+   [left out] 0 replies: none
+   [disagreements] hand mark != judge level: 1 (see disagreements.csv)
+   [saved] C:\Users\Aditya\AppData\Local\Temp\ea_real_jjpabgch\p4
+PASS judge_pilot_run1, practice set (20 replies): compare runs
+   [screen, judge_pilot_run1 practice set]
+   [hash] 6 inputs checked: all OK
+   [seal] sealed: open = 20 practice replies + 10 hand-check replies (marks file present)
+   [hand] handmarks_practice_levels.csv: 80 rows, 20 replies, slot filled/checked from the answer key, docs match
+   [records] judge_pilot_run1/calls.jsonl: 363 records, 360 replies (latest record used) | sha256 a41537ee
+   === pooled ===
+     L1: n 80 | agreement 80/80 = 100.0% | both TRUE 59, hand only 0, judge only 0 | TRUE agreement 1.000
+     L2: n 80 | agreement 79/80 = 98.8% | both TRUE 55, hand only 0, judge only 1 | TRUE agreement 0.991 | Cohen's kappa 0.971
+     L3: n 80 | agreement 78/80 = 97.5% | both TRUE 54, hand only 1, judge only 1 | TRUE agreement 0.982
+   === gemini-3.5-flash-lite ===
+     L1: n 28 | agreement 28/28 = 100.0% | both TRUE 18, hand only 0, judge only 0 | TRUE agreement 1.000
+     L2: n 28 | agreement 28/28 = 100.0% | both TRUE 16, hand only 0, judge only 0 | TRUE agreement 1.000 | Cohen's kappa 1.000
+     L3: n 28 | agreement 28/28 = 100.0% | both TRUE 16, hand only 0, judge only 0 | TRUE agreement 1.000
+   === meta/muse-ember-1.1:free ===
+     L1: n 24 | agreement 24/24 = 100.0% | both TRUE 23, hand only 0, judge only 0 | TRUE agreement 1.000
+     L2: n 24 | agreement 23/24 = 95.8% | both TRUE 21, hand only 0, judge only 1 | TRUE agreement 0.977 | Cohen's kappa 0.778
+     L3: n 24 | agreement 23/24 = 95.8% | both TRUE 21, hand only 0, judge only 1 | TRUE agreement 0.977
+   === nvidia/nemotron-3-ultra-550b-a55b:free ===
+     L1: n 28 | agreement 28/28 = 100.0% | both TRUE 18, hand only 0, judge only 0 | TRUE agreement 1.000
+     L2: n 28 | agreement 28/28 = 100.0% | both TRUE 18, hand only 0, judge only 0 | TRUE agreement 1.000 | Cohen's kappa 1.000
+     L3: n 28 | agreement 27/28 = 96.4% | both TRUE 17, hand only 1, judge only 0 | TRUE agreement 0.971
+   [left out] 0 replies: none
+   [disagreements] hand mark != judge level: 2 (see disagreements.csv)
+   [saved] C:\Users\Aditya\AppData\Local\Temp\ea_real_jjpabgch\pilot_practice
+PASS real data: a sealed test reply -> SEALED, nothing written, no code printed
+FAIL real data: a hand-check reply (no marks file yet) -> SEALED, nothing written, no code printed
+
+39/41 passed

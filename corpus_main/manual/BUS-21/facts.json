@@ -1,0 +1,230 @@
+{
+ "company": "Corrigan Live: television, online and mobile video shopping retailer",
+ "business_model": "consumer",
+ "products": [
+  "jewellery and watches (largest), home and electronics, beauty and wellness, fashion and accessories",
+  "Brightwell: fictitious name for the filing's 24-hour TV shopping network, website and credit card brand",
+  "EasySplit: fictitious name for the filing's interest-free instalment programme (65-72% of net sales)"
+ ],
+ "customers": [
+  "consumers; core customers mainly women aged 45 to 70",
+  "about 1,241,000 customers in the last 12 months (-7%)"
+ ],
+ "channels": [
+  "television (about 90 million homes)",
+  "website and mobile apps (53.1% of net sales)",
+  "social media and streaming platforms"
+ ],
+ "locations": [
+  "Calder Fields: fictitious name for the filing's owned distribution centre (about 600,000 sq ft, moved to 620,000)"
+ ],
+ "ownership": "independent listed company; share price below $1.00 (out of listing compliance)",
+ "competitors": [
+  "two much larger rival networks under common ownership; a jewellery shopping channel; online retailers and stores (names removed)"
+ ],
+ "market_position": "smaller than its two main TV-shopping rivals; fixed carriage fees",
+ "strategy_items": [
+  "balanced proprietary, exclusive and name-brand range",
+  "television as main channel plus digital growth",
+  "grow repeat customers (women 45 to 70)",
+  "new beauty brand to replace a departed one",
+  "profit improvement plan saving about $5.2 million a year",
+  "cut capex below $9.1 million",
+  "keep EasySplit"
+ ],
+ "constraints": [
+  "cash plus unused borrowing capacity $37.3 million vs required minimum $10.3 million",
+  "operating cash flow $7.4 million",
+  "EasySplit receivables $77.0 million"
+ ],
+ "suppliers": [
+  "one vendor about 14% of sales (not stated in the text)",
+  "partner bank issuing the credit card (unnamed)"
+ ],
+ "key_figures": [
+  {
+   "name": "net sales",
+   "value": 614.5,
+   "unit": "$m",
+   "note": "filing 596.6, moved by 3%"
+  },
+  {
+   "name": "net sales prior year",
+   "value": 667.6,
+   "unit": "$m",
+   "note": "filing 648.2, moved by 3%"
+  },
+  {
+   "name": "net sales change",
+   "value": -8,
+   "unit": "%"
+  },
+  {
+   "name": "comparable-week change",
+   "value": -6,
+   "unit": "%"
+  },
+  {
+   "name": "digital share",
+   "value": "53.1 (51.9 prior)",
+   "unit": "%"
+  },
+  {
+   "name": "mobile share of online",
+   "value": "54.0 (49.9 prior)",
+   "unit": "%"
+  },
+  {
+   "name": "gross profit",
+   "value": 213.0,
+   "unit": "$m",
+   "note": "filing 206.8, moved by 3%"
+  },
+  {
+   "name": "gross profit prior year",
+   "value": 242.2,
+   "unit": "$m",
+   "note": "filing 235.1, moved by 3%"
+  },
+  {
+   "name": "gross margin",
+   "value": "34.7 (36.3 prior)",
+   "unit": "%"
+  },
+  {
+   "name": "operating expenses",
+   "value": 232.2,
+   "unit": "$m",
+   "note": "filing 225.5, moved by 3% = 232.27; rounded down to 232.2 (not up to 232.3) so that the stated operating loss of 19.2 works out: 213.0 - 232.2 = -19.2"
+  },
+  {
+   "name": "operating expenses prior year",
+   "value": 238.9,
+   "unit": "$m",
+   "note": "filing 231.9, moved by 3%"
+  },
+  {
+   "name": "opex share of sales",
+   "value": "37.8 (35.8 prior)",
+   "unit": "%"
+  },
+  {
+   "name": "operating loss",
+   "value": 19.2,
+   "unit": "$m",
+   "note": "filing 18.6, moved by 3%"
+  },
+  {
+   "name": "operating income prior year",
+   "value": 3.3,
+   "unit": "$m"
+  },
+  {
+   "name": "net loss",
+   "value": 22.9,
+   "unit": "$m",
+   "note": "filing 22.2, moved by 3%"
+  },
+  {
+   "name": "net income prior year",
+   "value": 0.1,
+   "unit": "$m",
+   "note": "filing $143,000"
+  },
+  {
+   "name": "operating cash flow",
+   "value": "7.4 (3.4 prior)",
+   "unit": "$m"
+  },
+  {
+   "name": "EasySplit receivables",
+   "value": "77.0 (91.2 prior)",
+   "unit": "$m"
+  },
+  {
+   "name": "cash plus availability",
+   "value": 37.3,
+   "unit": "$m",
+   "note": "filing 36.2 (cash 20.5 + availability 15.7), moved by 3%"
+  },
+  {
+   "name": "required minimum liquidity",
+   "value": 10.3,
+   "unit": "$m",
+   "note": "filing 10.0, moved by 3%"
+  },
+  {
+   "name": "profit improvement savings",
+   "value": 5.2,
+   "unit": "$m a year",
+   "note": "filing about $5 million, moved by 3%"
+  },
+  {
+   "name": "capex",
+   "value": 9.1,
+   "unit": "$m",
+   "note": "filing 8.8, moved by 3%"
+  },
+  {
+   "name": "customers",
+   "value": 1241000,
+   "unit": "count"
+  },
+  {
+   "name": "customer change",
+   "value": -7,
+   "unit": "%"
+  },
+  {
+   "name": "homes reached",
+   "value": 90,
+   "unit": "million"
+  },
+  {
+   "name": "credit card share",
+   "value": 21,
+   "unit": "%"
+  },
+  {
+   "name": "EasySplit share range",
+   "value": "65-72",
+   "unit": "%"
+  },
+  {
+   "name": "term loan",
+   "value": 18.1,
+   "unit": "$m",
+   "note": "filing 17.6, moved by 3%"
+  },
+  {
+   "name": "employees",
+   "value": 1160,
+   "unit": "people"
+  },
+  {
+   "name": "part-time share",
+   "value": 12,
+   "unit": "%"
+  },
+  {
+   "name": "distribution centre size",
+   "value": 620000,
+   "unit": "sq ft"
+  }
+ ],
+ "names": [
+  {
+   "name": "Brightwell",
+   "kind": "product"
+  },
+  {
+   "name": "Calder Fields",
+   "kind": "site"
+  },
+  {
+   "name": "EasySplit",
+   "kind": "product line"
+  }
+ ],
+ "source_changes": "money figures and counts moved by about 3% and kept consistent; shares, margins and rates kept; all names and places fictitious"
+}

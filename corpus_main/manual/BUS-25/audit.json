@@ -1,0 +1,15 @@
+{
+ "text_sha": "cbb399097d4777fd",
+ "version": "v1 (batch BUS-23 to BUS-28)",
+ "auditor": "claude-opus-5-5 (Claude Code research session), separate pass after drafting, AUDIT_PROMPT instructions",
+ "inconsistencies": [],
+ "checked": [
+  "net sales +23% (8.35 vs 6.807 derived); marketing and selling 10.4% x 8.35 vs 11.0% x 6.807 = +16.0%; administrative 7.5% x 8.35 vs 8.5% x 6.807 = +8.2%: consistent",
+  "gross profit implied 2.772 vs 2.444 billion = +0.329 (filing +319 million, moved 328.6): consistent with the derived prior-year sales",
+  "customers: Halcott 20% and second-largest 9% within top five 43%; both segments sell to both (Competition): consistent",
+  "divestitures: international biscuits and other operations agreed, fresh foods sold (Company) vs discontinued operations loss after fresh foods impairments (Financial): consistent",
+  "plans: sale proceeds to reduce debt vs $1.651 billion due within a year; capex $360.5 million vs operating cash flow $1.44 billion; programme cash costs $556-608 million vs dividends $435.7 million: no conflict stated",
+  "no changes needed after the audit",
+  "renamed 2026-11-28: home country 'Norland' -> 'Selvany' (Norland is BUS-26's place name); 2 sentences changed (Company c5 = local hook, Target t7); no other change"
+ ]
+}

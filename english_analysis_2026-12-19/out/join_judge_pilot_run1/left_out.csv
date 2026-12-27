@@ -1,0 +1,11 @@
+call_id,reason
+DOC-02|nvidia/nemotron-3-ultra-550b-a55b:free|3,failed
+DOC-03|nvidia/nemotron-3-ultra-550b-a55b:free|2,failed
+DOC-09|meta/muse-ember-1.1:free|5,failed
+DOC-10|nvidia/nemotron-3-ultra-550b-a55b:free|5,failed
+DOC-11|nvidia/nemotron-3-ultra-550b-a55b:free|4,failed
+DOC-15|meta/muse-ember-1.1:free|2,failed
+DOC-15|nvidia/nemotron-3-ultra-550b-a55b:free|4,failed
+DOC-15|nvidia/nemotron-3-ultra-550b-a55b:free|5,failed
+DOC-18|meta/muse-ember-1.1:free|2,failed
+DOC-21|meta/muse-ember-1.1:free|4,failed

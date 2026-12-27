@@ -1,0 +1,4 @@
+level,n,agree,pct_agree,both_true,hand_only,judge_only,kappa
+L1,96,96,100.0,90,0,0,1.0000
+L2,96,90,93.8,84,6,0,0.6364
+L3,96,90,93.8,84,6,0,0.6364

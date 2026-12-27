@@ -1,0 +1,34 @@
+PASS B3 log is check_B3_log.jsonl (separate from B and B2)
+PASS nano present: status, count, nano names, new-name count and names (sorted), exit 0
+PASS exactly one request: GET, models URL, no body, timeout 60
+PASS no other field printed
+PASS log: one record with only the agreed fields
+PASS B2 log left byte-identical
+PASS rerun after success: REFUSED, exit 2, nothing sent, refusal logged
+PASS nano absent: 'nano names: none', 0 new names, exit 0
+PASS missing B2 log: says so, count + nano names only, no new names, exit 0
+PASS missing B2 log: log says b2_log_found false, no new names
+PASS B3 created no B2 log
+PASS B2 log with no successful record: treated as not found
+PASS two successful B2 records: the LATEST one is used (m3 not new)
+PASS 401: status, scrubbed error, STOP, exit 1
+PASS rerun after 401 allowed; timeout: no response, STOP, exit 1
+PASS 200 with a non-text name: unreadable list, STOP, exit 1
+PASS after 3 failures a run is still allowed and succeeds
+PASS odd names: safe one-line names (same rule as B2), 'nano' matched in any case, sorted
+PASS odd names: no printed line can pose as another line
+PASS a nano name holding a 10-char key piece is scrubbed (screen)
+PASS ... and in the log
+PASS no key: STOP, nothing sent, exit 1
+PASS successful B and B2 runs do not block B3
+PASS B2 guard unchanged: B2 still refuses after its own success
+PASS allowlist unchanged (exactly mistral-5-nano)
+PASS CLI --check B3 runs B3
+PASS CLI --model with B3 -> REFUSED
+PASS every B3 screen line has one of the fixed B3 formats
+PASS no B3 screen line holds the fake key or any 6-character piece of it
+PASS no B3 log or file holds the key or any 6-character piece of it
+PASS the real urlopen was never used
+PASS source: still one print(), key file path named once, no chat URL in run_b3, B3 never writes the B2 log
+
+32/32 passed

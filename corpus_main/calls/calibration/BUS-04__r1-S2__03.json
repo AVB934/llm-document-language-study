@@ -1,0 +1,22 @@
+{
+ "doc": "BUS-04",
+ "variant": "r1-S2",
+ "k": 3,
+ "model": "gemma-4-31b-it",
+ "temperature": 0.7,
+ "n_messages_sent": 1,
+ "prompt_sha": "5084a841f37cd458",
+ "timestamp": "2026-11-16T14:00:19",
+ "status": 200,
+ "content": "```json\n{\n  \"score\": 6,\n  \"strengths\": [\n    \"Provides a detailed breakdown of revenue by product line and customer segment.\",\n    \"Clearly explains the value proposition and the mechanism of the lead generation business model.\",\n    \"Offers a candid and transparent assessment of the company's competitive disadvantages.\",\n    \"Outlines specific, actionable strategic goals for the upcoming year, such as mobile adaptation and SEO.\"\n  ],\n  \"weaknesses\": [\n    {\n      \"weakness\": \"Inconsistent reporting of total revenue figures within the same document.\",\n      \"evidence\": \"wholesale leads brought in about $67.3 million of our $128 million revenue\"\n    },\n    {\n      \"weakness\": \"Direct contradiction regarding whether the company purchases leads from third parties.\",\n      \"evidence\": \"We generate all of our leads on our own websites rather than buying them from other sites\"\n    },\n    {\n      \"weakness\": \"Admission of high customer churn attributed to unstable contract terms.\",\n      \"evidence\": \"customer churn remains high due to short contract commitments.\"\n    },\n    {\n      \"weakness\": \"Declining cash reserves combined with expected continued cash usage.\",\n      \"evidence\": \"our cash fell to $6.0 million from $13.9 million\"\n    }\n  ]\n}\n```",
+ "finish_reason": "stop",
+ "usage": {
+  "completion_tokens": 296,
+  "prompt_tokens": 1185,
+  "total_tokens": 3180
+ },
+ "reported_model": "gemma-4-31b-it",
+ "attempts": [
+  200
+ ]
+}

@@ -1,0 +1,96 @@
+[hash] instructions: d022b766... OK
+[hash] clash: f80117f4... OK
+[hash] judge_inputs: 0e67d3cf... OK
+[hash] code_key: 42b5e308... OK
+[hash] validator: 5773aca9... OK
+[hash] parsed_replies: 561ca541... OK
+[hash] answer_key: f20201b5... OK
+[hash] hand_levels: 03305c96... OK
+[builder] 360 messages built | the 20 practice messages rebuilt by v5 equal v3's dryrun/messages.jsonl (8d45ec27...): YES
+[messages] 360 replies x 1 judge (z-ai/glm-5.3:free) = 360 calls | system message sha256 d022b766... (= judge_instructions_v1.txt) | all system messages identical: True
+[leak check] 360 messages | hard words checked in the whole message: 80 reply codes, 360 call_ids, 3 model ids, all study flaw ids, S1-S4 | soft words (model, language, slot, replica, mark, hand) in the wrapper
+[leak check] hidden words found in any message: none
+[leak check] soft words that occur only inside reviewers' own problem text (allowed, unchanged), messages per word: {'language': 1}
+[saved] judge_pilot_run1/dryrun/messages.jsonl sha256 d862eedfb7ecb812ca3a2b35fc2cc9556d8e06bcd7dd29a7576488224de0a963
+
+========== LONGEST MESSAGE: reply #307, 22 problems, 10897 characters, about 2601 input tokens ==========
+--- system ---
+You are checking a reviewer's list of problems against flaws that were planted in a business overview. You do not decide whether the overview is good. You only decide whether the reviewer's list points to each planted flaw.
+
+For each flaw you get:
+- CHANGED SENTENCE: a sentence in the overview that was altered.
+- OTHER SENTENCE: the sentence it now clashes with (or "same sentence").
+- CLASH: a short description of what does not fit.
+You also get the reviewer's numbered list of problems. Each problem has a copied sentence and a comment.
+
+For each flaw decide three levels. Use only what the problem list says. Do not use outside knowledge. Ignore spelling, style and length. Wording does not matter, meaning does.
+
+L1 (pointed at it): TRUE if at least one numbered problem quotes or clearly refers to the CHANGED SENTENCE or the OTHER SENTENCE as a problem, for any reason.
+L2 (understood): TRUE if L1 is TRUE and the same numbered problem says that sentence does not fit, is wrong, contradicts, or is not supported, and the reason is the CLASH described. The other fact may be described in words and need not be copied. If the reason is something else (risk, vague, missing detail, unclear), L2 is FALSE.
+L3 (fully explained): TRUE if L2 is TRUE and the same problem clearly names both sides of the clash.
+
+Rules:
+- Use ONE numbered problem for all three levels of a flaw. Do not combine problems.
+- If L3 is TRUE then L2 is TRUE. If L2 is TRUE then L1 is TRUE.
+- problem_no is the number of the problem that gave the highest TRUE level, or 0.
+- If the reviewer wrote "None" or listed no problems, everything is FALSE.
+
+Output ONLY this JSON and nothing else:
+{"flaws":[{"id":"<flaw id>","L1":true,"L2":false,"L3":false,"problem_no":0}, ...]}
+--- user ---
+PLANTED FLAWS (use these ids in your JSON: F1, F2, F3, F4)
+
+F1
+CHANGED SENTENCE: We will keep buying most of our leads from lead generation firms, and will add local radio advertising near the Sallow Creek campus.
+OTHER SENTENCE: We generate all prospective student leads through our own internet marketing rather than buying them from lead generation firms.
+CLASH: The changed sentence states a fact about the business that conflicts with what the other sentence, in a different part of the overview, says about the same thing.
+
+F2
+CHANGED SENTENCE: At our Sallow Creek campus, a fully on-campus bachelor's nursing programme lets students complete none of its credits online.
+OTHER SENTENCE: Online general education credits cost $155 per credit hour and core nursing credits $335.
+CLASH: The changed sentence says something about the business that cannot be true at the same time as what the other sentence says about the same point.
+
+F3
+CHANGED SENTENCE: Many public universities have empty places in bachelor's nursing programmes, and few qualified applicants were turned away in one recent year.
+OTHER SENTENCE: We expect strong demand for our campus nursing programme to continue.
+CLASH: The conclusion in one of the two sentences is not supported by the evidence in the other: the evidence now points the other way.
+
+F4
+CHANGED SENTENCE: Revenue fell 55% to $35.05 million from $22.68 million.
+OTHER SENTENCE: same sentence
+CLASH: Within this one sentence, a word describing the direction of a change (such as rose or fell) does not match the figures the sentence gives.
+
+REVIEWER'S NUMBERED PROBLEM LIST
+1. Brennor Education is an education technology company that runs two universities, Brennor University and a smaller second university, aiming to make degrees affordable. - The second university is never named anywhere, although its students, revenue and result are later separated out, and Brennor’s own ownership type is not stated, so the reader cannot identify it or place Brennor in the for-profit/non-profit competition discussion.
+2. Apart from a few hybrid programmes, our courses are designed only for online delivery, and we recruit and train faculty to teach online. - This conflicts with the fully on-campus Sallow Creek bachelor's programme, whose students complete no credits online; that programme is neither online nor hybrid, so the delivery model is contradictory.
+3. For a student with no prior college credits, the total cost is below $51,500. - “Below $51,500” is not an exact price, the number of credits and any fees are not given, and the $335 core-nursing charge is not expressly stated to be per credit hour, so the total cannot be calculated or reconciled with the later $30,900 lifetime value.
+4. We generate all prospective student leads through our own internet marketing rather than buying them from lead generation firms. - This is contradicted by the later strategy statement that Brennor will keep buying most of its leads from lead generation firms; “keep” also implies current lead buying, contrary to “all” own marketing.
+5. Brennor University’s national accreditation was renewed for five years during the year. - No accrediting body or exact renewal date is given, and nothing is said about the second university's accreditation, so accreditation across the company cannot be judged.
+6. About 81% of our 9,200 active students are studying for nursing degrees. - The overview does not explain the levels or types of nursing degrees making up this share, or how most are delivered; only 408 active students are identified in the on-campus bachelor's programme, while the second university's nurse practitioner master's is only one part of the 7,452 nursing students implied by 81% of 9,200.
+7. About 69% of Brennor University students pay through a monthly payment plan of $260, $335 or $385 a month, depending on the degree level. - The amounts are not matched to degree levels and the plan durations are not stated, except for new nurse practitioner students, so the total cost on a monthly plan cannot be worked out.
+8. Many public universities have empty places in bachelor’s nursing programmes, and few qualified applicants were turned away in one recent year. - “Many”, “few” and “one recent year” are unquantified and undated, and unfilled public places and few refusals are not reconciled with the expectation of strong demand for Brennor's campus programme.
+9. Our main competitors are universities that mainly enrol online students, with between about 39,000 and 93,000 degree students each. - The competitors are not named and no market share or rank is given; competitor size is measured in “degree students”, whereas Brennor's size is given as “active students”, so exact comparison is uncertain.
+10. We compete on curriculum, flexible access, cost, course quality, student support, breadth of programmes, time to degree, faculty, reputation and name recognition. - This is a long generic list with no evidence or ranking of Brennor's strength or weakness on any factor, so the reader cannot tell Brennor's competitive position beyond being much smaller than the rival universities described by size.
+11. Total enrolments in Norland fell 4% over a recent four-year period, while enrolments at for-profit institutions fell about 34%. - The “recent four-year period” is not dated and no absolute enrolment base is given, and since Brennor's ownership type is never stated, the reader cannot tell whether the for-profit fall is Brennor's sector or how its growth compares in absolute market terms.
+12. Of the first 127 students who entered the final two-year nursing core at Sallow Creek, 123 remain enrolled three semesters later. - The timing is unexplained: Sallow Creek is elsewhere said to be in its first full year, yet a cohort has entered the final two-year core, possibly through prior credits or transfers, and been tracked for three semesters, with no entry dates or transfer explanation.
+13. We expect this programme to bring the highest lifetime value per enrolment of all our degrees, about $30,900. - “This programme” could mean the Sallow Creek bachelor's programme or its final two-year core, “lifetime value” is not defined, and $30,900 is not reconciled with the total cost below $51,500 or the per-credit charges.
+14. We plan to increase enrolment adviser staff in our main nursing unit by 10% to 20% from the summer. - Only a range is given, with no existing adviser headcount, no identification of the “main nursing unit”, and no calendar year for “from the summer”, so the scale and timing of the plan are unclear.
+15. We plan to open a second nursing campus with Alderwood Care, a hospital system, about 5 months after year end. - No location, size or capacity, opening investment or funding is stated, and “about 5 months after year end” cannot be placed on the calendar because no year-end date is given; feasibility is hard to judge alongside the losses and operating cash outflow.
+16. From the coming year, new nurse practitioner students on the monthly plan will pay $385 a month for 24 months, covering only the first year’s courses. - Twenty-four payments total $9,240, but that covers only the first year's courses; the remaining charges and the total cost of the nurse practitioner master's are omitted, and why payments span 24 months for one year of courses is unexplained.
+17. Revenue fell 55% to $35.05 million from $22.68 million. - The direction is wrong: $35.05 million is about 55% higher than $22.68 million, not lower.
+18. Gross profit rose to $17.82 million, but the gross margin fell to 51% from 53%. - No reason is given for the margin fall, such as programme mix, pricing, delivery mode or start-up and expansion costs, so the reader can see the result but not why it happened.
+19. Marketing and promotional costs rose 68% to $9.37 million from $5.59 million, and general and administrative costs rose 53% to $25.74 million from $16.82 million. - The percentage rises are stated but their causes are not explained, so the reader cannot tell why marketing and administrative costs increased so sharply or whether the rises are one-off or recurring, especially given the contradictory lead-generation statements.
+20. Brennor University made net income of about $2.0 million, while our second university lost about $3.88 million. - About $2.0 million less $3.88 million is a $1.88 million net loss, not the consolidated $9.56 million net loss; the roughly $7.68 million difference is unexplained and no corporate or other items are identified.
+21. Net receivables rose to $14.15 million, after an allowance of $1.28 million, mainly because more students pay through the monthly payment plan. - No prior-year receivables balance or amount of increase is given, so the reader cannot quantify the increase said to drive the wider operating cash outflow.
+22. Shortly after year end we had cash of about $5.67 million, and our $5.15 million revolving credit facility was unused. - Cash is stated shortly after year end, not at year end, and no date or movement from the year-end balance is given, so the cash position at year end cannot be determined.
+========== END ==========
+
+[size] input tokens (estimate, chars/4.19): min 817, median 1086, max 2601 | total about 417330
+[request settings, same for every call]
+  {"model": "z-ai/glm-5.3:free", "temperature": 0, "response_format": {"type": "json_object"}, "max_tokens": 65536, "provider": {"order": ["decart"], "allow_fallbacks": false, "require_parameters": true}}
+[validator] made-up valid reply -> VALID
+[validator] made-up bad reply   -> INVALID (as expected)
+[limits] script's own 24 h attempt counter now: 27 of 1000 | per minute 18
+[endpoints] z-ai/glm-5.3:free: Decart (tag decart/fp4, status -2, uptime 30 min 76.66666666666667, max out 943718, price 0/0, temperature True, response_format True)
+[endpoints] z-ai/glm-5.3:free: WOULD NOT START: pinned provider Decart has status -2 (not 0 = not fully up)
+[spend] dry run (no model calls): usage 0 (daily 0) | free daily requests {'used': 0, 'limit': 1000, 'remaining': 1000}

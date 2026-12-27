@@ -1,0 +1,24 @@
+{
+ "doc": "BUS-04",
+ "variant": "r1-S2",
+ "k": 2,
+ "model": "gemma-4-31b-it",
+ "temperature": 0.7,
+ "n_messages_sent": 1,
+ "prompt_sha": "5084a841f37cd458",
+ "timestamp": "2026-11-16T15:24:33",
+ "status": 200,
+ "content": "```json\n{\n  \"score\": 6,\n  \"strengths\": [\n    \"Comprehensive structure covering products, market, competition, strategy, and financials\",\n    \"Detailed breakdown of revenue streams by product and customer segment\",\n    \"Transparent acknowledgment of competitive disadvantages and high customer churn\",\n    \"Clear explanation of the value proposition regarding lead quality and verification\"\n  ],\n  \"weaknesses\": [\n    {\n      \"weakness\": \"Direct contradiction regarding whether the company purchases leads from third parties\",\n      \"evidence\": \"We generate all of our leads on our own websites rather than buying them from other sites.\"\n    },\n    {\n      \"weakness\": \"Direct contradiction regarding whether the company purchases leads from third parties\",\n      \"evidence\": \"We also plan to tighten fraud checks on purchased leads before we resell them to dealers and manufacturers.\"\n    },\n    {\n      \"weakness\": \"Inconsistency in reported total revenue figures between the Target Market and Financial Summary sections\",\n      \"evidence\": \"wholesale leads brought in about $67.3 million of our $128 million revenue\"\n    },\n    {\n      \"weakness\": \"Inconsistency in reported total revenue figures between the Target Market and Financial Summary sections\",\n      \"evidence\": \"Total revenue fell by about 9% to $118 million, from $130 million the year before.\"\n    },\n    {\n      \"weakness\": \"Lack of quantifiable metrics or KPIs for growth and retention objectives\",\n      \"evidence\": \"We want more dealers in our network, lower dealer churn, and closer relationships with the largest dealer groups in the country.\"\n    }\n  ]\n}\n```",
+ "finish_reason": "stop",
+ "usage": {
+  "completion_tokens": 364,
+  "prompt_tokens": 1185,
+  "total_tokens": 2813
+ },
+ "reported_model": "gemma-4-31b-it",
+ "attempts": [
+  503,
+  503,
+  200
+ ]
+}

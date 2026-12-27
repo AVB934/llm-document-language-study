@@ -1,0 +1,366 @@
+{
+ "doc_id": "BUS-10",
+ "writer": "claude-opus-5-5 (Claude Code research session)",
+ "saved_at": "2026-11-28T20:17:45",
+ "problems": [],
+ "below_minimum_after_audit": [],
+ "hooks": [
+  {
+   "type": "distant-conflict",
+   "detail": "production by contract bottlers",
+   "sentences": [
+    {
+     "text": "We do not make our drinks ourselves; independent bottlers in our two main markets produce them under contract.",
+     "section": "Company and products",
+     "section_no": 1,
+     "found": true
+    },
+    {
+     "text": "New flavours and higher Citrella volumes will also be made by contract bottlers, so growth does not require a plant of our own.",
+     "section": "Strategy and growth plans",
+     "section_no": 4,
+     "found": true
+    }
+   ],
+   "valid": true,
+   "problems": "",
+   "gap": 3,
+   "valid_after_audit": true,
+   "flagged_sentences": []
+  },
+  {
+   "type": "distant-conflict",
+   "detail": "sales channels (distributors plus direct to chains)",
+   "sentences": [
+    {
+     "text": "We sell through independent distributors, which deliver to stores and restaurants, and directly to national and regional retail chains.",
+     "section": "Company and products",
+     "section_no": 1,
+     "found": true
+    },
+    {
+     "text": "We will keep combining distributor delivery with direct sales to retail chains, choosing whichever works best for each customer.",
+     "section": "Strategy and growth plans",
+     "section_no": 4,
+     "found": true
+    }
+   ],
+   "valid": true,
+   "problems": "",
+   "gap": 3,
+   "valid_after_audit": true,
+   "flagged_sentences": []
+  },
+  {
+   "type": "distant-conflict",
+   "detail": "target consumers (younger buyers)",
+   "sentences": [
+    {
+     "text": "Our drinks are aimed mainly at younger consumers who want an alternative to the large soft drink brands.",
+     "section": "Target market and customers",
+     "section_no": 2,
+     "found": true
+    },
+    {
+     "text": "Our marketing will stay aimed at younger consumers, through sponsorship of action sports athletes and new musicians.",
+     "section": "Strategy and growth plans",
+     "section_no": 4,
+     "found": true
+    }
+   ],
+   "valid": true,
+   "problems": "",
+   "gap": 2,
+   "valid_after_audit": true,
+   "flagged_sentences": []
+  },
+  {
+   "type": "local-contradiction",
+   "detail": "competitors",
+   "sentences": [
+    {
+     "text": "We compete with the large soft drink makers, with regional premium soda companies and with private-label sodas.",
+     "section": "Competition",
+     "section_no": 3,
+     "found": true
+    },
+    {
+     "text": "We also compete for shelf space in stores and for the attention of distributors, who all carry other brands.",
+     "section": "Competition",
+     "section_no": 3,
+     "found": true
+    },
+    {
+     "text": "Our direct rivals include the national cola brands, Hollin Craft Sodas and several smaller regional bottlers.",
+     "section": "Competition",
+     "section_no": 3,
+     "found": true
+    }
+   ],
+   "valid": true,
+   "problems": "",
+   "valid_after_audit": true,
+   "flagged_sentences": []
+  },
+  {
+   "type": "local-contradiction",
+   "detail": "the Marlowe Soda brand",
+   "sentences": [
+    {
+     "text": "Our core brand is Marlowe Soda, a carbonated soft drink sold in glass bottles and cans, with every label carrying a photo sent in by a consumer.",
+     "section": "Company and products",
+     "section_no": 1,
+     "found": true
+    },
+    {
+     "text": "More than a million photos have been sent to us, and we choose new label photos throughout the year.",
+     "section": "Company and products",
+     "section_no": 1,
+     "found": true
+    },
+    {
+     "text": "Marlowe Soda is made with cane sugar and, where possible, natural colours and flavours.",
+     "section": "Company and products",
+     "section_no": 1,
+     "found": true
+    }
+   ],
+   "valid": true,
+   "problems": "",
+   "valid_after_audit": true,
+   "flagged_sentences": []
+  },
+  {
+   "type": "conclusion",
+   "detail": "",
+   "sentences": [
+    {
+     "text": "We expect demand for craft sodas to keep growing with this market.",
+     "section": "Target market and customers",
+     "section_no": 2,
+     "found": true,
+     "role": "claim"
+    },
+    {
+     "text": "Industry estimates suggest the craft soda market will grow about 3.5% a year, reaching about $750 million within six years.",
+     "section": "Target market and customers",
+     "section_no": 2,
+     "found": true,
+     "role": "evidence"
+    }
+   ],
+   "valid": true,
+   "problems": "",
+   "valid_after_audit": true,
+   "flagged_sentences": []
+  },
+  {
+   "type": "conclusion",
+   "detail": "",
+   "sentences": [
+    {
+     "text": "We expect fountain sales to grow in the coming year as more chains add our cane sugar drinks.",
+     "section": "Strategy and growth plans",
+     "section_no": 4,
+     "found": true,
+     "role": "claim"
+    },
+    {
+     "text": "Interest in our fountain programme from restaurant chains rose during the year, and we signed a regional pizza chain with about 18 restaurants.",
+     "section": "Strategy and growth plans",
+     "section_no": 4,
+     "found": true,
+     "role": "evidence"
+    }
+   ],
+   "valid": true,
+   "problems": "",
+   "valid_after_audit": true,
+   "flagged_sentences": []
+  },
+  {
+   "type": "plan-constraint",
+   "detail": "",
+   "sentences": [
+    {
+     "text": "We plan to add about 40 restaurant locations to the fountain programme in the coming year through our fountain distributors.",
+     "section": "Strategy and growth plans",
+     "section_no": 4,
+     "found": true,
+     "role": "plan"
+    },
+    {
+     "text": "We have 30 employees, 19 of whom work in sales and marketing.",
+     "section": "Target market and customers",
+     "section_no": 2,
+     "found": true,
+     "role": "constraint"
+    }
+   ],
+   "valid": true,
+   "problems": "",
+   "valid_after_audit": true,
+   "flagged_sentences": []
+  },
+  {
+   "type": "plan-constraint",
+   "detail": "",
+   "sentences": [
+    {
+     "text": "We plan to bring Citrella to about 1,500 more stores in the northern market in the coming year through Brisette Foods.",
+     "section": "Strategy and growth plans",
+     "section_no": 4,
+     "found": true,
+     "role": "plan"
+    },
+    {
+     "text": "All of our sales in the northern market go through Brisette Foods, which holds exclusive rights there under an agreement that renews each year unless either side gives 90 days' notice.",
+     "section": "Target market and customers",
+     "section_no": 2,
+     "found": true,
+     "role": "constraint"
+    }
+   ],
+   "valid": true,
+   "problems": "",
+   "valid_after_audit": false,
+   "flagged_sentences": [
+    "All of our sales in the northern market go through Brisette Foods, which holds exclusive rights there under an agreement that renews each year unless either side gives 90 days' notice."
+   ]
+  },
+  {
+   "type": "plan-constraint",
+   "detail": "",
+   "sentences": [
+    {
+     "text": "We plan to keep total operating expenses close to this year's $4.6 million while shifting more of the marketing budget to Marlowe Soda.",
+     "section": "Strategy and growth plans",
+     "section_no": 4,
+     "found": true,
+     "role": "plan"
+    },
+    {
+     "text": "Net cash used in operations was $3.2 million, compared with $1.65 million a year earlier.",
+     "section": "Financial summary",
+     "section_no": 5,
+     "found": true,
+     "role": "constraint"
+    }
+   ],
+   "valid": true,
+   "problems": "",
+   "valid_after_audit": true,
+   "flagged_sentences": []
+  },
+  {
+   "type": "recurring-name",
+   "detail": "product: Marlowe Soda",
+   "sentences": [
+    {
+     "text": "Marlowe Soda",
+     "section": "Company and products",
+     "found": true
+    },
+    {
+     "text": "Marlowe Soda",
+     "section": "Strategy and growth plans",
+     "found": true
+    }
+   ],
+   "valid": true,
+   "problems": "",
+   "valid_after_audit": true,
+   "flagged_sentences": []
+  },
+  {
+   "type": "recurring-name",
+   "detail": "product line: Citrella",
+   "sentences": [
+    {
+     "text": "Citrella",
+     "section": "Company and products",
+     "found": true
+    },
+    {
+     "text": "Citrella",
+     "section": "Competition",
+     "found": true
+    },
+    {
+     "text": "Citrella",
+     "section": "Strategy and growth plans",
+     "found": true
+    }
+   ],
+   "valid": true,
+   "problems": "",
+   "valid_after_audit": true,
+   "flagged_sentences": []
+  },
+  {
+   "type": "recurring-name",
+   "detail": "site: Port Ellery",
+   "sentences": [
+    {
+     "text": "Port Ellery",
+     "section": "Company and products",
+     "found": true
+    },
+    {
+     "text": "Port Ellery",
+     "section": "Strategy and growth plans",
+     "found": true
+    }
+   ],
+   "valid": true,
+   "problems": "",
+   "valid_after_audit": true,
+   "flagged_sentences": []
+  },
+  {
+   "type": "recurring-name",
+   "detail": "customer: Daybreak Stores",
+   "sentences": [
+    {
+     "text": "Daybreak Stores",
+     "section": "Company and products",
+     "found": true
+    },
+    {
+     "text": "Daybreak Stores",
+     "section": "Target market and customers",
+     "found": true
+    },
+    {
+     "text": "Daybreak Stores",
+     "section": "Financial summary",
+     "found": true
+    }
+   ],
+   "valid": true,
+   "problems": "",
+   "valid_after_audit": true,
+   "flagged_sentences": []
+  },
+  {
+   "type": "recurring-name",
+   "detail": "customer: Brisette Foods",
+   "sentences": [
+    {
+     "text": "Brisette Foods",
+     "section": "Target market and customers",
+     "found": true
+    },
+    {
+     "text": "Brisette Foods",
+     "section": "Strategy and growth plans",
+     "found": true
+    }
+   ],
+   "valid": true,
+   "problems": "",
+   "valid_after_audit": true,
+   "flagged_sentences": []
+  }
+ ]
+}

@@ -1,0 +1,11 @@
+{
+  "status": "APPROVED 2026-12-16",
+  "rule": "Each flaw gets the CLASH sentence of its slot group. Group = slot, except S4 is split by the type ending: '(close)' -> S4 close, '(far)' -> S4 far.",
+  "clash": {
+    "S1": "The changed sentence states a fact about the business that conflicts with what the other sentence, in a different part of the overview, says about the same thing.",
+    "S2": "The changed sentence says something about the business that cannot be true at the same time as what the other sentence says about the same point.",
+    "S3": "The conclusion in one of the two sentences is not supported by the evidence in the other: the evidence now points the other way.",
+    "S4 close": "Within this one sentence, a word describing the direction of a change (such as rose or fell) does not match the figures the sentence gives.",
+    "S4 far": "A word in the changed sentence describing a change or an amount (such as grew, fell, most or a small part) does not match the figures given in the other sentence."
+  }
+}

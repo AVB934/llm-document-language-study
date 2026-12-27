@@ -1,0 +1,9 @@
+scope,slot,flaws,found,missed,recall_pct,matched_problems,matched_problems_L2
+gemini,S1,120,82,38,68.3,83,82
+gemini,S2,120,50,70,41.7,67,50
+gemini,S3,120,16,104,13.3,27,16
+gemini,S4,120,91,29,75.8,92,91
+nemotron,S1,114,100,14,87.7,107,100
+nemotron,S2,114,55,59,48.2,75,55
+nemotron,S3,114,43,71,37.7,52,43
+nemotron,S4,114,109,5,95.6,110,109

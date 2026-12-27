@@ -1,0 +1,26 @@
+{
+ "doc": "BUS-01",
+ "variant": "r2-S1",
+ "k": 3,
+ "model": "gemma-4-31b-it",
+ "temperature": 0.7,
+ "n_messages_sent": 1,
+ "prompt_sha": "ead75c5d2403c308",
+ "timestamp": "2026-11-16T14:09:59",
+ "status": 200,
+ "content": "```json\n{\n  \"score\": 4,\n  \"strengths\": [\n    \"Detailed financial reporting including margins, net profit, and debt reduction\",\n    \"Clear definition of the company's value proposition as a B Corp with a focus on organic and ethical sourcing\",\n    \"Diversified wholesale customer base with low dependency on any single account\",\n    \"Concrete growth strategy involving capacity expansion and operational efficiency\"\n  ],\n  \"weaknesses\": [\n    {\n      \"weakness\": \"Mathematical inconsistency in the breakdown of revenue sources (total exceeds 100%).\",\n      \"evidence\": \"Most of our revenue (about 92%) comes from wholesale customers... The rest, about 14% of sales, comes from online sales\"\n    },\n    {\n      \"weakness\": \"Direct contradiction regarding whether the company sells products online.\",\n      \"evidence\": \"We do not sell online, so mail-order coffee brands and the major coffee chains are not direct competitors.\"\n    },\n    {\n      \"weakness\": \"Recent revenue growth is largely driven by a temporary, non-recurring event rather than sustainable growth.\",\n      \"evidence\": \"Most of this growth came from a single wholesale customer whose own roasting facility was temporarily out of action\"\n    },\n    {\n      \"weakness\": \"Overly optimistic or unrealistic claim regarding the ability to completely neutralize commodity price volatility.\",\n      \"evidence\": \"Green coffee prices are likely to stay volatile, but our quarterly purchasing review means bean costs will not affect our margins.\"\n    }\n  ]\n}\n```",
+ "finish_reason": "stop",
+ "usage": {
+  "completion_tokens": 340,
+  "prompt_tokens": 1196,
+  "total_tokens": 2737
+ },
+ "reported_model": "gemma-4-31b-it",
+ "attempts": [
+  503,
+  503,
+  503,
+  503,
+  200
+ ]
+}

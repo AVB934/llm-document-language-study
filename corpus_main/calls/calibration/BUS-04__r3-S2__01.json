@@ -1,0 +1,23 @@
+{
+ "doc": "BUS-04",
+ "variant": "r3-S2",
+ "k": 1,
+ "model": "gemma-4-31b-it",
+ "temperature": 0.7,
+ "n_messages_sent": 1,
+ "prompt_sha": "cfb47cea62c1bbe1",
+ "timestamp": "2026-11-16T18:58:29",
+ "status": 200,
+ "content": "```json\n{\n  \"score\": 4,\n  \"strengths\": [\n    \"Provides a detailed financial breakdown of revenue by product stream\",\n    \"Clearly defines the business model and the value proposition for both consumers and dealers\",\n    \"Offers a candid assessment of the competitive landscape and the company's disadvantages\"\n  ],\n  \"weaknesses\": [\n    {\n      \"weakness\": \"Direct contradiction regarding contract terms and customer churn\",\n      \"evidence\": \"Dealers sign non-exclusive contracts that either side can end with 30 days' notice... since dealers sign multi-year contracts, churn is no longer a concern.\"\n    },\n    {\n      \"weakness\": \"Inconsistent statements regarding the timeline for achieving profitability\",\n      \"evidence\": \"which will make us profitable this year... We expect cash usage to continue in the first half of the year before operational changes improve profitability in the second half.\"\n    },\n    {\n      \"weakness\": \"Financial instability indicated by high losses relative to remaining cash reserves\",\n      \"evidence\": \"Our net loss narrowed to $15.5 million... and our cash fell to $6.0 million from $13.9 million.\"\n    }\n  ]\n}\n```",
+ "finish_reason": "stop",
+ "usage": {
+  "completion_tokens": 270,
+  "prompt_tokens": 1166,
+  "total_tokens": 2882
+ },
+ "reported_model": "gemma-4-31b-it",
+ "attempts": [
+  503,
+  200
+ ]
+}

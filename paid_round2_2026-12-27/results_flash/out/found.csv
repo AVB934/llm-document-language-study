@@ -1,0 +1,6 @@
+study_model,flaw_type,found,judged
+mistral-5-flash,S1,117,120
+mistral-5-flash,S2,94,120
+mistral-5-flash,S3,86,120
+mistral-5-flash,S4,120,120
+mistral-5-flash,all,417,480

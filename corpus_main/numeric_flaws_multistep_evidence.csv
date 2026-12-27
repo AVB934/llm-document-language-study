@@ -1,0 +1,17 @@
+doc,cand,type,relation,sentences_needed,other_sentences
+BUS-01,r1-C1,growth rate,(s2 * b - s1 * a) / (s1 * a) * 100 == g,2,"We started as a family partnership several decades ago and now employ  | Total sales rose to $4.3 million from $3.35 million the year before, a"
+BUS-01,r1-C2,parts and total,x + y == w,2,"By location, about 30% of sales come from customers within 150 miles o"
+BUS-01,r1-C3,derived figure,(g - o) / 100 * s * 1000000 == n,2,"Total sales rose to $4.3 million from $3.35 million the year before, a | Gross margin improved from 42% to 45% of sales."
+BUS-01,r1-C4,cross-section figure,(abs((b - a) / 2 / b * 100 - c) + ((b - a) / 2 / b * 100 - c)) / 2 <= 0,2,"Total sales rose to $4.3 million from $3.35 million the year before, a"
+BUS-02,r1-C1,growth rate,p2 - p1 == d,2,"Product sales of converted cars, supercars and accessories contributed | We moved from an operating loss of $2.9 million to operating income of"
+BUS-02,r1-C2,cross-section figure,p + e == t,2,"Revenue more than doubled to $14.1 million from $6.2 million, an incre | Most of the growth came from engineering services for our Asian partne"
+BUS-02,r1-C3,parts and total,m1 - m2 == d,2,The overall domestic auto market contracted slightly to 17.3 million v
+BUS-02,r1-C4,derived figure,a == b,2,"Operations generated $3.2 million in cash, and our working capital def"
+BUS-03,r1-C1,derived figure,(abs(m - u) + (m - u)) / 2 <= 0,2,"In testing, our prototypes lost less than 40% as much energy as conven | Specifically, our portfolio includes 36 issued domestic patents and 14"
+BUS-03,r1-C2,parts and total,r + g == l,2,"Research and development spending rose by about 20% to $1.1 million, m | Our loss from continuing operations fell by 27% to $3.2 million, from "
+BUS-03,r1-C3,derived figure,g - f == n,2,"Our loss from continuing operations fell by 27% to $3.2 million, from  | Late last year we raised $3.2 million, after fees, by selling shares t"
+BUS-03,r1-C4,cross-section figure,c / o == y,2,"Since inception, cumulative revenue totals $15.2 million, including $1 | General and administrative costs fell by about 40% to $2.1 million as "
+BUS-04,r1-C1,parts and total,w + n + u + v + o == 100,2,"In dollar terms, wholesale leads brought in about $67.3 million of our | Last year, leads sold wholesale to manufacturers and other lead compan"
+BUS-04,r1-C2,cross-section figure,w + n + u + v + o == t,2,"The remaining 1%, about $1.1 million, came from website tools and othe"
+BUS-04,r1-C3,derived figure,c / u == y,2,"Lead revenue fell by 6%, mainly because we removed poor-quality traffi | We used $9.6 million of cash in operations, and our cash fell to $6.0 "
+BUS-04,r1-C4,growth rate,a == b,2,"In dollar terms, wholesale leads brought in about $67.3 million of our"

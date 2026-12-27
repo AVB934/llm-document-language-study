@@ -1,0 +1,26 @@
+{
+ "doc": "BUS-07",
+ "variant": "clean",
+ "k": 2,
+ "model": "gemma-4-31b-it",
+ "temperature": 0.7,
+ "n_messages_sent": 1,
+ "cost_usd": 0.0,
+ "prompt_sha": "00ebfb2cb64d7858",
+ "timestamp": "2026-11-28T15:42:04",
+ "status": 200,
+ "content": "```json\n{\n  \"score\": 8,\n  \"strengths\": [\n    \"Comprehensive coverage of key business areas including product specifications, market segmentation, competitive analysis, and financial performance.\",\n    \"Provides specific, quantifiable data such as revenue figures, growth percentages, and precise headcounts.\",\n    \"Clearly identifies the target patient profile and the specific medical conditions the product addresses.\",\n    \"Offers a realistic assessment of the competitive landscape, acknowledging the superior financial resources of competitors.\"\n  ],\n  \"weaknesses\": [\n    {\n      \"weakness\": \"Low investment in research and development relative to industry standards for medical devices.\",\n      \"evidence\": \"We plan to keep research and development spending at about 2% of revenue\"\n    },\n    {\n      \"weakness\": \"Net income and operating income are nearly stagnant despite a 10% increase in revenue.\",\n      \"evidence\": \"Operating income was $2.8 million, compared with $2.7 million a year earlier, and net income was $2.0 million, compared with $1.9 million.\"\n    },\n    {\n      \"weakness\": \"High concentration of revenue in a single segment with very limited international diversification.\",\n      \"evidence\": \"In the year, home care made up 92% of our revenue, sales to hospitals and other institutions 5% and international sales 3%.\"\n    }\n  ]\n}\n```",
+ "finish_reason": "stop",
+ "usage": {
+  "completion_tokens": 307,
+  "prompt_tokens": 1197,
+  "total_tokens": 2643
+ },
+ "reported_model": "gemma-4-31b-it",
+ "attempts": [
+  503,
+  503,
+  503,
+  200
+ ]
+}

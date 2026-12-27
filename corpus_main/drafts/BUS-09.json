@@ -1,0 +1,440 @@
+{
+ "doc_id": "BUS-09",
+ "attempts": [
+  {
+   "at": "2026-11-28T15:30:13",
+   "errors": [],
+   "manual_sha": "dc3d96eafc066b74"
+  }
+ ],
+ "final": {
+  "relations": [
+   {
+    "inputs": {
+     "rev19": 38.9,
+     "rev18": 29.7,
+     "chg": 31
+    },
+    "relation": "(rev19 - rev18) / rev18 * 100 == chg",
+    "tolerance": 0.6,
+    "sentences": [
+     "Revenue rose 31% to $38.9 million from $29.7 million."
+    ]
+   },
+   {
+    "inputs": {
+     "gp19": 9.2,
+     "rev19": 38.9,
+     "gm19": 23.7
+    },
+    "relation": "gp19 / rev19 * 100 == gm19",
+    "tolerance": 0.06,
+    "sentences": [
+     "Gross profit was $9.2 million, a gross margin of 23.7% of revenue, compared with $8.3 million and 27.9% a year earlier.",
+     "Revenue rose 31% to $38.9 million from $29.7 million."
+    ]
+   },
+   {
+    "inputs": {
+     "gp18": 8.3,
+     "rev18": 29.7,
+     "gm18": 27.9
+    },
+    "relation": "gp18 / rev18 * 100 == gm18",
+    "tolerance": 0.06,
+    "sentences": [
+     "Gross profit was $9.2 million, a gross margin of 23.7% of revenue, compared with $8.3 million and 27.9% a year earlier.",
+     "Revenue rose 31% to $38.9 million from $29.7 million."
+    ]
+   },
+   {
+    "inputs": {
+     "opex19": 4.5,
+     "opex18": 5.5,
+     "ochg": 18
+    },
+    "relation": "(opex18 - opex19) / opex18 * 100 == ochg",
+    "tolerance": 0.6,
+    "sentences": [
+     "Operating expenses fell 18% to $4.5 million from $5.5 million, mainly because of lower salaries and rent."
+    ]
+   },
+   {
+    "inputs": {
+     "gp19": 9.2,
+     "prov": 2.3,
+     "opex19": 4.5,
+     "oi19": 2.4
+    },
+    "relation": "gp19 - prov - opex19 == oi19",
+    "tolerance": 0.06,
+    "sentences": [
+     "Gross profit was $9.2 million, a gross margin of 23.7% of revenue, compared with $8.3 million and 27.9% a year earlier.",
+     "We also set aside $2.3 million for shipments whose payment is now doubtful.",
+     "Operating expenses fell 18% to $4.5 million from $5.5 million, mainly because of lower salaries and rent.",
+     "Operating profit, after the provision, was $2.4 million."
+    ]
+   },
+   {
+    "inputs": {
+     "oi19": 2.4,
+     "disp": 3.4,
+     "int19": 3.8,
+     "tax19": 1.6,
+     "nl19": 6.4
+    },
+    "relation": "oi19 - disp - int19 - tax19 + nl19 == 0",
+    "tolerance": 0.06,
+    "sentences": [
+     "Operating profit, after the provision, was $2.4 million.",
+     "We recorded a loss of $3.4 million on selling four inactive subsidiaries.",
+     "Interest expense rose to $3.8 million, mostly non-cash charges linked to the convertible notes, and income tax was $1.6 million.",
+     "We made a net loss of $6.4 million, compared with net income of $0.3 million in the prior year."
+    ]
+   },
+   {
+    "inputs": {
+     "a": 45,
+     "b": 32,
+     "c": 23,
+     "total": 100
+    },
+    "relation": "a + b + c == total",
+    "tolerance": 1,
+    "sentences": [
+     "All of our sales in the year were made to three distributors: Harbourline Agri Supply took 45%, Westmere Farm Services 32% and Copperleaf Trading 23%."
+    ]
+   }
+  ],
+  "real_issues": [
+   {
+    "sentence": "At the year end we held less than $10,000 in cash and will need new financing to meet our obligations over the next 12 months.",
+    "description": "Almost no cash; the company needs new financing to meet its obligations (going-concern doubt)."
+   },
+   {
+    "sentence": "All of our sales in the year were made to three distributors: Harbourline Agri Supply took 45%, Westmere Farm Services 32% and Copperleaf Trading 23%.",
+    "description": "All sales go to three distributors."
+   },
+   {
+    "sentence": "One supplier provided about 93% of our purchased materials in the year.",
+    "description": "One supplier provides about 93% of purchased materials."
+   },
+   {
+    "sentence": "We made a net loss of $6.4 million, compared with net income of $0.3 million in the prior year.",
+    "description": "Large net loss driven by a disposal loss and high interest on convertible notes."
+   }
+  ],
+  "removed_identifiers": [
+   "Kiwa",
+   "Tintic",
+   "Yangling",
+   "Shandong",
+   "Hebei",
+   "Shenzhen",
+   "Beijing",
+   "Xian",
+   "Hong Kong",
+   "Sano",
+   "Qingdao",
+   "Lanhai",
+   "Hanrui",
+   "Shaotao",
+   "Mingke",
+   "Ronghua",
+   "China Green Agriculture",
+   "Genliduo",
+   "Baitan",
+   "Hunan",
+   "Taigu",
+   "Shanxi",
+   "Quantum",
+   "KANGTAN",
+   "ZHIGUANGYOU",
+   "PUGUANGFU",
+   "JINWA",
+   "KANGGUAN",
+   "China Agricultural University",
+   "Tsinghua",
+   "Harbin",
+   "Zhongpin",
+   "KETS",
+   "Utah",
+   "Nevada",
+   "Delaware",
+   "British Virgin Islands",
+   "China",
+   "RMB"
+  ],
+  "document": "Larkfield Biotech - Business Overview\n\nCompany and products\nLarkfield Biotech develops, makes and sells biological fertilisers that use beneficial bacteria to improve soil health and crop yields while reducing the use of chemicals. Our products are sold under the Rootwell name. Rootwell Base supplies living microorganisms and nutrients to the soil and helps prevent soil-borne crop diseases. Rootwell Plus adds nitrogen, phosphorus and potassium to the organic base, so that plants absorb more of these nutrients. Rootwell Drip is a powder that dissolves in water for drip irrigation, and it sells at a higher average price than Rootwell Base. We sell our products through agricultural distributors, which resell them to farms and farm supply stores. A contract manufacturer now produces Rootwell Drip for us. One supplier provided about 93% of our purchased materials in the year. Our new plant is being built on about 9 acres at Ashgrove Valley, in a local agricultural technology zone. The zone has approved the land for the plant and agreed to give us incentives of about $420,000 and tax relief for the first three years of production.\n\nTarget market and customers\nOur end users are farmers growing vegetables, fruit, tea and field crops who want to improve their soil and use fewer chemicals. All of our sales in the year were made to three distributors: Harbourline Agri Supply took 45%, Westmere Farm Services 32% and Copperleaf Trading 23%. In the year, these distributors paid their own shipping costs. Government policies continue to encourage farmers to replace chemical fertilisers with organic and biological products on vegetables, fruit and tea. We expect demand for biological fertilisers to keep growing as these policies take effect. The quantity of products our distributors bought rose strongly during the year, which more than offset average selling prices that were 2% to 5% lower. Lower average prices mainly reflected a fall of about 4% in our local currency against the dollar. We expect sales volumes to keep rising in the coming year as more farms adopt biological fertilisers.\n\nCompetition\nWe compete mainly on product quality, technical innovation and price. Our main competitors include Greenhollow Farm Products, Tanbrook Agritech and several smaller makers of microbial fertilisers. Some of these competitors have reached more farms than we have, often because they started as makers of chemical fertilisers. Other competitors entered the market more recently than we did and have fewer financial resources. Many competitors are still moving from chemical to biological products, while our range has been built around beneficial bacteria from the start. Our earliest product patent has expired, and two later patents for crop-specific bacteria strains run for about nine more years. Our three fertiliser registrations must be renewed every five years, and we are applying again for one of them.\n\nStrategy and growth plans\nOur priority is to complete our new plant and to expand sales of our higher-priced products. We plan to complete the first phase of the Ashgrove Valley plant in the coming year, giving us capacity for about 58,000 tons of core microbes a year. The Ashgrove Valley plant will also house our research institute and storage for finished products. Our sales effort will stay focused on large distributors such as Harbourline Agri Supply, which place large recurring orders. We plan to relaunch Rootwell Restore, which we did not sell this year, with a new formula and new packaging. Our research institute, set up with several universities, is developing a wider mix of soil microorganisms for polluted and heavily farmed land. We plan to fund the rest of the plant's cost, beyond incentives of about $420,000, through new share sales, bank loans and support from our largest shareholder.\n\nFinancial summary\nRevenue rose 31% to $38.9 million from $29.7 million. Gross profit was $9.2 million, a gross margin of 23.7% of revenue, compared with $8.3 million and 27.9% a year earlier. The margin fell because selling prices dropped more than unit costs. We also set aside $2.3 million for shipments whose payment is now doubtful. The unit cost of Rootwell Drip fell 3%, partly because it is now made for us by a contract manufacturer. Operating expenses fell 18% to $4.5 million from $5.5 million, mainly because of lower salaries and rent. Operating profit, after the provision, was $2.4 million. We recorded a loss of $3.4 million on selling four inactive subsidiaries. Interest expense rose to $3.8 million, mostly non-cash charges linked to the convertible notes, and income tax was $1.6 million. We made a net loss of $6.4 million, compared with net income of $0.3 million in the prior year. During the year we sold 12% convertible notes with a total face value of $1.85 million. Operating activities generated $0.2 million of cash. At the year end we held less than $10,000 in cash and will need new financing to meet our obligations over the next 12 months.",
+  "facts": {
+   "company": "Larkfield Biotech: develops, makes and sells bacteria-based biological fertilisers",
+   "business_model": "b2b",
+   "products": [
+    "Rootwell Base",
+    "Rootwell Plus (adds nitrogen, phosphorus, potassium)",
+    "Rootwell Drip (water-soluble powder; higher price; made by a contract manufacturer)",
+    "Rootwell Restore (not sold this year; to be relaunched)"
+   ],
+   "customers": [
+    "three agricultural distributors: Harbourline Agri Supply 45%, Westmere Farm Services 32%, Copperleaf Trading 23% (fictitious names for the filing's three named customers)",
+    "end users: farmers (vegetables, fruit, tea, field crops)"
+   ],
+   "channels": [
+    "agricultural distributors that resell to farms and farm supply stores; distributors pay their own shipping"
+   ],
+   "locations": [
+    "Ashgrove Valley: new plant on about 9 acres in a local agricultural technology zone; will house the research institute and storage"
+   ],
+   "ownership": "listed company with a largest shareholder that gives financial support (as in the filing)",
+   "competitors": [
+    "Greenhollow Farm Products",
+    "Tanbrook Agritech",
+    "smaller microbial fertiliser makers"
+   ],
+   "market_position": "some rivals reach more farms; others are newer with fewer resources",
+   "strategy_items": [
+    "complete the first phase of Ashgrove Valley next year (about 58,000 tons of core microbes a year)",
+    "stay focused on large distributors",
+    "relaunch Rootwell Restore",
+    "research institute develops a wider microorganism mix",
+    "fund the plant through share sales, bank loans and shareholder support, beyond about $420,000 of incentives"
+   ],
+   "constraints": [
+    "zone approval of land; incentives about $420,000; tax relief for three years",
+    "cash under $10,000; new financing needed",
+    "$1.85 million of 12% convertible notes",
+    "one supplier about 93% of purchases"
+   ],
+   "key_figures": [
+    {
+     "name": "revenue",
+     "value": 38.9,
+     "unit": "$m"
+    },
+    {
+     "name": "revenue prior year",
+     "value": 29.7,
+     "unit": "$m"
+    },
+    {
+     "name": "revenue change",
+     "value": 31,
+     "unit": "%"
+    },
+    {
+     "name": "gross profit",
+     "value": 9.2,
+     "unit": "$m",
+     "note": "derived from the filing's cost lines (no total stated in the text)"
+    },
+    {
+     "name": "gross profit prior year",
+     "value": 8.3,
+     "unit": "$m",
+     "note": "derived"
+    },
+    {
+     "name": "gross margin",
+     "value": 23.7,
+     "unit": "%"
+    },
+    {
+     "name": "gross margin prior year",
+     "value": 27.9,
+     "unit": "%"
+    },
+    {
+     "name": "provision for doubtful shipments",
+     "value": 2.3,
+     "unit": "$m"
+    },
+    {
+     "name": "operating expenses (selling, G&A, R&D)",
+     "value": 4.5,
+     "unit": "$m"
+    },
+    {
+     "name": "operating expenses prior year",
+     "value": 5.5,
+     "unit": "$m"
+    },
+    {
+     "name": "operating profit",
+     "value": 2.4,
+     "unit": "$m"
+    },
+    {
+     "name": "loss on sale of subsidiaries",
+     "value": 3.4,
+     "unit": "$m"
+    },
+    {
+     "name": "interest expense",
+     "value": 3.8,
+     "unit": "$m"
+    },
+    {
+     "name": "income tax",
+     "value": 1.6,
+     "unit": "$m"
+    },
+    {
+     "name": "net loss",
+     "value": 6.4,
+     "unit": "$m"
+    },
+    {
+     "name": "net income prior year",
+     "value": 0.3,
+     "unit": "$m"
+    },
+    {
+     "name": "convertible notes sold",
+     "value": 1.85,
+     "unit": "$m"
+    },
+    {
+     "name": "operating cash flow",
+     "value": 0.2,
+     "unit": "$m"
+    },
+    {
+     "name": "year-end cash",
+     "value": "under 10,000",
+     "unit": "$"
+    },
+    {
+     "name": "customer shares",
+     "value": "45 / 32 / 23",
+     "unit": "%"
+    },
+    {
+     "name": "main supplier share",
+     "value": 93,
+     "unit": "%"
+    },
+    {
+     "name": "plant site",
+     "value": 9,
+     "unit": "acres"
+    },
+    {
+     "name": "plant capacity",
+     "value": 58000,
+     "unit": "tons a year"
+    },
+    {
+     "name": "zone incentives",
+     "value": 420000,
+     "unit": "$"
+    },
+    {
+     "name": "price falls",
+     "value": "2-5",
+     "unit": "%"
+    },
+    {
+     "name": "currency fall",
+     "value": 4,
+     "unit": "%"
+    },
+    {
+     "name": "Rootwell Drip unit cost change",
+     "value": -3,
+     "unit": "%"
+    }
+   ],
+   "names": [
+    {
+     "name": "Rootwell",
+     "kind": "product"
+    },
+    {
+     "name": "Ashgrove Valley",
+     "kind": "site"
+    },
+    {
+     "name": "Harbourline Agri Supply",
+     "kind": "customer"
+    }
+   ],
+   "source_changes": "figures moved by about 3% from the filing and kept consistent; all names, places, competitors, customers and suppliers are fictitious"
+  },
+  "hooks": [
+   {
+    "type": "distant-conflict",
+    "fact": "sales channel (agricultural distributors)",
+    "sentences": [
+     "We sell our products through agricultural distributors, which resell them to farms and farm supply stores.",
+     "Our sales effort will stay focused on large distributors such as Harbourline Agri Supply, which place large recurring orders."
+    ]
+   },
+   {
+    "type": "distant-conflict",
+    "fact": "new plant location (Ashgrove Valley)",
+    "sentences": [
+     "Our new plant is being built on about 9 acres at Ashgrove Valley, in a local agricultural technology zone.",
+     "The Ashgrove Valley plant will also house our research institute and storage for finished products."
+    ]
+   },
+   {
+    "type": "distant-conflict",
+    "fact": "Rootwell Drip made by a contract manufacturer",
+    "sentences": [
+     "A contract manufacturer now produces Rootwell Drip for us.",
+     "The unit cost of Rootwell Drip fell 3%, partly because it is now made for us by a contract manufacturer."
+    ]
+   },
+   {
+    "type": "local-contradiction",
+    "topic": "competitors",
+    "sentences": [
+     "Our main competitors include Greenhollow Farm Products, Tanbrook Agritech and several smaller makers of microbial fertilisers.",
+     "Some of these competitors have reached more farms than we have, often because they started as makers of chemical fertilisers.",
+     "Other competitors entered the market more recently than we did and have fewer financial resources."
+    ]
+   },
+   {
+    "type": "local-contradiction",
+    "topic": "the Rootwell product range",
+    "sentences": [
+     "Rootwell Base supplies living microorganisms and nutrients to the soil and helps prevent soil-borne crop diseases.",
+     "Rootwell Plus adds nitrogen, phosphorus and potassium to the organic base, so that plants absorb more of these nutrients.",
+     "Rootwell Drip is a powder that dissolves in water for drip irrigation, and it sells at a higher average price than Rootwell Base."
+    ]
+   },
+   {
+    "type": "conclusion",
+    "claim": "We expect demand for biological fertilisers to keep growing as these policies take effect.",
+    "evidence": [
+     "Government policies continue to encourage farmers to replace chemical fertilisers with organic and biological products on vegetables, fruit and tea."
+    ]
+   },
+   {
+    "type": "conclusion",
+    "claim": "We expect sales volumes to keep rising in the coming year as more farms adopt biological fertilisers.",
+    "evidence": [
+     "The quantity of products our distributors bought rose strongly during the year, which more than offset average selling prices that were 2% to 5% lower."
+    ]
+   },
+   {
+    "type": "plan-constraint",
+    "plan": "We plan to complete the first phase of the Ashgrove Valley plant in the coming year, giving us capacity for about 58,000 tons of core microbes a year.",
+    "constraint": "The zone has approved the land for the plant and agreed to give us incentives of about $420,000 and tax relief for the first three years of production."
+   },
+   {
+    "type": "plan-constraint",
+    "plan": "We plan to fund the rest of the plant's cost, beyond incentives of about $420,000, through new share sales, bank loans and support from our largest shareholder.",
+    "constraint": "During the year we sold 12% convertible notes with a total face value of $1.85 million."
+   }
+  ]
+ },
+ "errors": [],
+ "warnings": [
+  "capitalised words also in the filing: Products"
+ ],
+ "writer": "claude-opus-5-5 (Claude Code research session)",
+ "origin": "EDGAR 2019",
+ "structure": "financial",
+ "manual_sha": "dc3d96eafc066b74"
+}

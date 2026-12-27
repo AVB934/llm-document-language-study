@@ -1,0 +1,40 @@
+{
+ "doc": "BUS-04",
+ "variant": "final",
+ "k": 4,
+ "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+ "temperature": 0.7,
+ "n_messages_sent": 1,
+ "prompt_sha": "716365baddb48e34",
+ "timestamp": "2026-11-17T06:51:30",
+ "status": 200,
+ "content": "{\n  \"score\": 4,\n  \"strengths\": [\n    \"Multiple revenue streams including wholesale leads, direct leads, advertising, and website tools\",\n    \"Strategic shift to focus on lead quality over volume with measurable conversion tracking (90-day purchase rate)\",\n    \"Flexible pay-per-click advertising model with no long-term commitments and quick budget reallocation\",\n    \"Direct access to manufacturer sales data and third-party registration databases for conversion tracking\",\n    \"Significant cost reductions achieved through headcount cuts and removal of low-quality traffic sources\",\n    \"Gross margin improvement from 12% to 20% year-over-year\",\n    \"Established relationships with major dealer groups across the United States\",\n    \"Owned consumer car-research websites with comprehensive vehicle data and comparison tools\",\n    \"Publisher network for pay-per-click advertising extending reach beyond owned sites\",\n    \"Clear growth plans including SEO, mobile optimization, publisher network expansion, and fraud prevention\"\n  ],\n  \"weaknesses\": [\n    {\n      \"weakness\": \"High dealer churn due to short contract commitments\",\n      \"evidence\": \"customer churn remains high due to short contract commitments\"\n    },\n    {\n      \"weakness\": \"Declining total revenue\",\n      \"evidence\": \"Total revenue fell by about 9% to $118 million, from $130 million the year before\"\n    },\n    {\n      \"weakness\": \"Lead revenue decline driven by dealer loss and traffic quality cuts\",\n      \"evidence\": \"Lead revenue fell by 6%, mainly because we removed poor-quality traffic and lost some dealers\"\n    },\n    {\n      \"weakness\": \"Sharp advertising revenue decline\",\n      \"evidence\": \"Advertising revenue fell by 18% because of fewer clicks and lower prices per click\"\n    },\n    {\n      \"weakness\": \"Continued net losses\",\n      \"evidence\": \"Our net loss narrowed to $15.5 million, from $39 million the year before\"\n    },\n    {\n      \"weakness\": \"Significant cash burn and declining cash reserves\",\n      \"evidence\": \"We used $9.6 million of cash in operations, and our cash fell to $6.0 million from $13.9 million\"\n    },\n    {\n      \"weakness\": \"Low cash reserves relative to ongoing cash usage\",\n      \"evidence\": \"drawing on our $9.0 million of cash\"\n    },\n    {\n      \"weakness\": \"Competitors have significantly larger resources and brand recognition\",\n      \"evidence\": \"Many of our competitors have significantly larger financial resources, higher traffic volumes, and greater brand recognition among online shoppers\"\n    },\n    {\n      \"weakness\": \"End users are mostly enthusiasts not actively planning to buy\",\n      \"evidence\": \"Our end users are mostly car enthusiasts browsing reviews, few of whom plan to buy a car soon\"\n    },\n    {\n      \"weakness\": \"No lead verification for direct dealer leads\",\n      \"evidence\": \"To keep costs down, we pass consumer details to dealers without checking them first\"\n    },\n    {\n      \"weakness\": \"High revenue concentration in wholesale leads (57%)\",\n      \"evidence\": \"leads sold wholesale to manufacturers and other lead companies made up about 57% of revenue\"\n    },\n    {\n      \"weakness\": \"Pricing pressure from advertisers' ability to quickly reallocate spend\",\n      \"evidence\": \"Advertisers can reallocate their spend quickly across different campaign types, which puts pressure on our pricing during downturns\"\n    },\n    {\n      \"weakness\": \"Mobile adaptation not yet complete\",\n      \"evidence\": \"finish adapting our websites and click programme for mobile phones\"\n    },\n    {\n      \"weakness\": \"Fraud checks on purchased leads not yet tightened\",\n      \"evidence\": \"We also plan to tighten fraud checks on purchased leads before we resell them to dealers and manufacturers\"\n    },\n    {\n      \"weakness\": \"Not yet profitable; sustainable profitability only a future aim\",\n      \"evidence\": \"our aim is to return to sustainable profitability during the coming year\"\n    },\n    {\n      \"weakness\": \"Previous goodwill and asset write-downs indicate past acquisition issues\",\n      \"evidence\": \"when we also wrote down goodwill and other assets\"\n    },\n    {\n      \"weakness\": \"Non-exclusive contracts with 30-day termination notice create low switching costs\",\n      \"evidence\": \"Dealers sign non-exclusive contracts that either side can end with 30 days' notice\"\n    },\n    {\n      \"weakness\": \"Minimal revenue from website tools and other services (1%)\",\n      \"evidence\": \"The remaining 1%, about $1.1 million, came from website tools and other services\"\n    },\n    {\n      \"weakness\": \"Expected continued cash usage in first half of year\",\n      \"evidence\": \"We expect cash usage to continue in the first half of the year\"\n    }\n  ]\n}",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 1206,
+  "completion_tokens": 2052,
+  "total_tokens": 3258,
+  "cost": 0,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0,
+   "upstream_inference_prompt_cost": 0,
+   "upstream_inference_completions_cost": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 993,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "reported_model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+ "attempts": [
+  200
+ ]
+}

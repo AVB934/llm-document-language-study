@@ -1,0 +1,37 @@
+[
+ {
+  "sentence": "Restaurant operating costs rose to 82.1% of restaurant revenue from 81.0%, mainly because of higher labour and other operating costs.",
+  "description": "Restaurant operating costs rose 1.1 points of revenue.",
+  "source": "writer: real issue"
+ },
+ {
+  "sentence": "Net loss widened to $8.1 million from $6.6 million, after a tax benefit of $14.7 million.",
+  "description": "Net loss widened.",
+  "source": "writer: real issue, Gemma: clean reviews"
+ },
+ {
+  "sentence": "At comparable restaurants, a 4.7% fall in guest numbers was partly offset by a higher average check from price rises and a richer menu mix.",
+  "description": "Guest numbers fell 4.7% at comparable restaurants.",
+  "source": "writer: real issue"
+ },
+ {
+  "sentence": "Our competitors include well-established national chains with much larger marketing resources.",
+  "description": "Larger national chains with more marketing resources.",
+  "source": "writer: real issue, Gemma: clean reviews"
+ },
+ {
+  "sentence": "Copperleaf Grill operates and franchises full-service casual restaurants known for gourmet burgers, with 573 restaurants across Arvenia and one province of a neighbouring country.",
+  "description": "criticised in 5/5 reviews of the clean document",
+  "source": "Gemma: clean reviews"
+ },
+ {
+  "sentence": "Under our new credit agreement, signed after year end, we will repay the term loan at 7% of its original amount a year.",
+  "description": "criticised in 2/5 reviews of the clean document",
+  "source": "Gemma: clean reviews"
+ },
+ {
+  "sentence": "Burgers made up 66% of our entree sales in the year.",
+  "description": "criticised in 3/5 reviews of the clean document",
+  "source": "Gemma: clean reviews"
+ }
+]

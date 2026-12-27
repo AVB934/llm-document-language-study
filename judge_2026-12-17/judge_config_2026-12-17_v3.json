@@ -1,0 +1,48 @@
+{
+  "_about": "Settings for run_judge_2026-12-17_v3.py. Judge test on the 20 practice replies. Written 2026-12-17 (v3: adds the direct Google AI Studio entry for gemma-4-31b-it and google_limits).",
+  "inputs": {
+    "instructions": {"path": "../judge_2026-12-16/judge_instructions_v1.txt", "sha256": "d022b766b202ea6ddd2900d9ba324fd1519172cd2aee341deb01c1254b216969"},
+    "clash": {"path": "../judge_2026-12-16/clash_sentences_v1_APPROVED.json", "sha256": "f80117f41ba974d5bc4113bcb8fced3f837ea63af40dd463484f03a4f32c23f8"},
+    "judge_inputs": {"path": "../judge_2026-12-16/judge_inputs_2026-12-16.jsonl", "sha256": "0e67d3cf76db53a50d8f0b3f50c7b0e628f8873dc93587abbd1f2f7afdc7664c"},
+    "code_key": {"path": "../judge_2026-12-16/handmark_code_key_2026-12-16.csv", "sha256": "42b5e308266f91dd52edf8e650d9e6adf2f2c22aa617bca9b9dcb1429aaa5273"},
+    "validator": {"path": "../judge_2026-12-16/validate_judge_output.py", "sha256": "5773aca974820088854f6a3c58ad0dfd656bee8d195d41a33d0d235f15973cf6"},
+    "parsed_replies": {"path": "../pilot5_results_2026-12-16/parsed_pilot_2026-12-16.jsonl", "sha256": "561ca541f5a3424c78cace5f35ff0fb49029f2669fcfb4eb02eb0b57d764d50f"},
+    "answer_key": {"path": "../corpus_main/flaw_build/answer_key_study.json", "sha256": "f20201b521c315b147d5b0509a962798627cc901802ae56c17faca8b4ec3d19a"},
+    "hand_levels": {"path": "handmarks_practice_levels.csv", "sha256": "03305c96f4677ef40ee7244a7c80e3051e9d55cd4a796f9900ca5e2494ba5972"}
+  },
+  "models": {
+    "z-ai/glm-5.3:free": {
+      "provider_slug": "decart",
+      "provider_name": "Decart",
+      "max_output_tokens": 65536,
+      "_note": "Only provider listed on 2026-12-17 (fp4). 65,536 leaves room for GLM reasoning; provider limit is 943,718."
+    },
+    "google/gemma-4-31b-it:free": {
+      "provider_slug": "google-ai-studio",
+      "provider_name": "Google AI Studio",
+      "max_output_tokens": 32768,
+      "_note": "Only provider listed on 2026-12-17. 32,768 is that provider's output limit."
+    },
+    "gemma-4-31b-it": {
+      "api": "google",
+      "expected_model_version": "gemma-4-31b-it",
+      "served_by": "Google AI Studio (direct, GEMINI_API_KEY)",
+      "max_output_tokens": 32768,
+      "_note": "Direct Google AI Studio route (as the Gemma screen reviews and pilot 4). temperature 0, JSON output (responseMimeType application/json), no seed. One call at a time. User confirmed 2026-12-17: no billing on this AI Studio project."
+    }
+  },
+  "request": {
+    "temperature": 0,
+    "response_format": {"type": "json_object"},
+    "require_parameters": true,
+    "seed": null,
+    "_note": "Everything else default (no top_p, no reasoning setting, no seed). Fallbacks off, provider pinned."
+  },
+  "openrouter_limits": {"per_minute": 18, "per_day": 1000, "_note": "Shared by all OpenRouter free models. Every attempt counts. Rolling 24 h."},
+  "google_limits": {"per_minute": 4, "per_day": 100, "_note": "Set by the user 2026-12-17; Google does not publish Gemma 4 free limits. Every attempt counts. Rolling 24 h."},
+  "spend_check_every_n_calls": 10,
+  "request_timeout_seconds": 1800,
+  "retry_pause_seconds": 20,
+  "max_rate_limit_waits_per_call": 8,
+  "stop_model_after_failed_calls_in_a_row": 3
+}

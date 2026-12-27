@@ -1,0 +1,14 @@
+PASS spearman() equals statistics.correlation(method='ranked') with ties
+PASS spearman(): constant side -> nan
+PASS fake run works (sealed mode, open practice replies only)
+PASS Gemini: n 5, rho 0.9, found 2.0, score 13.2, bins 0-1 2/11.0, 2 1/11.0, 3-4 2/16.5, differs 1
+PASS Nemotron: rho blank (found constant), only bin 2 filled (5 / 16.0), empty bins blank
+PASS Muse: rho -1.0 with ties, bins 0-1 2/18.0, 2 0/blank, 3-4 3/13.33
+PASS all 3 pooled: n 15, rho -0.003, bins 4/14.5, 6/15.17, 5/14.6
+PASS output files written
+PASS score differs across one reply's rows -> STOP, nothing written
+PASS score not a number -> STOP, nothing written
+PASS SEALED: a sealed reply in the join file -> STOP, nothing written
+PASS python -I score_vs_found.py --help starts
+
+12/12 passed

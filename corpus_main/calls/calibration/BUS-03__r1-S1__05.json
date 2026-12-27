@@ -1,0 +1,23 @@
+{
+ "doc": "BUS-03",
+ "variant": "r1-S1",
+ "k": 5,
+ "model": "gemma-4-31b-it",
+ "temperature": 0.7,
+ "n_messages_sent": 1,
+ "prompt_sha": "70e00aa679770475",
+ "timestamp": "2026-11-16T11:57:39",
+ "status": 200,
+ "content": "```json\n{\n  \"score\": 7,\n  \"strengths\": [\n    \"Clear and compelling technical value proposition regarding energy efficiency and component reduction.\",\n    \"Strong intellectual property position with a significant number of issued patents.\",\n    \"Well-defined target markets and specific application areas for the technology.\",\n    \"Low-risk operational strategy by utilizing external foundries and licensing instead of building own manufacturing plants.\"\n  ],\n  \"weaknesses\": [\n    {\n      \"weakness\": \"General and administrative expenses are disproportionately high compared to research and development spending.\",\n      \"evidence\": \"Research and development spending rose by about 20% to $1.1 million, mainly because of higher staff costs. General and administrative costs fell by about 40% to $2.7 million as a result of cost cutting and lower legal fees.\"\n    },\n    {\n      \"weakness\": \"The company currently generates no revenue from its primary continuing operations.\",\n      \"evidence\": \"We do not yet earn any revenue from our continuing business.\"\n    },\n    {\n      \"weakness\": \"The workforce is extremely small given the global scale of the target market and the complexity of the product.\",\n      \"evidence\": \"We have 6 full-time employees.\"\n    },\n    {\n      \"weakness\": \"The company has a limited cash runway and requires additional funding to survive beyond a year.\",\n      \"evidence\": \"we will need to raise more money within the next twelve to fifteen months to continue developing and commercialising the technology.\"\n    }\n  ]\n}\n```",
+ "finish_reason": "stop",
+ "usage": {
+  "completion_tokens": 342,
+  "prompt_tokens": 1130,
+  "total_tokens": 3115
+ },
+ "reported_model": "gemma-4-31b-it",
+ "attempts": [
+  503,
+  200
+ ]
+}

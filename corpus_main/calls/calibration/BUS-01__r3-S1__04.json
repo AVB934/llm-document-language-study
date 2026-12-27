@@ -1,0 +1,23 @@
+{
+ "doc": "BUS-01",
+ "variant": "r3-S1",
+ "k": 4,
+ "model": "gemma-4-31b-it",
+ "temperature": 0.7,
+ "n_messages_sent": 1,
+ "prompt_sha": "512b79e23b5450ee",
+ "timestamp": "2026-11-16T17:38:29",
+ "status": 200,
+ "content": "```json\n{\n  \"score\": 3,\n  \"strengths\": [\n    \"Clear articulation of the company's social and environmental mission and B Corp status.\",\n    \"Well-defined target market and detailed breakdown of revenue streams and customer geography.\",\n    \"Strategic approach to managing green coffee costs and cash flow through a long-standing importing partner.\",\n    \"Concrete growth plans, including the installation of a second roaster to increase capacity.\"\n  ],\n  \"weaknesses\": [\n    {\n      \"weakness\": \"Contradictory reporting of annual sales revenue.\",\n      \"evidence\": \"annual sales of about $5.3 million\"\n    },\n    {\n      \"weakness\": \"Contradictory reporting of annual sales revenue in the financial summary.\",\n      \"evidence\": \"Total sales rose to $4.3 million from $3.35 million the year before\"\n    },\n    {\n      \"weakness\": \"Contradictory reporting of the amount of coffee roasted last year.\",\n      \"evidence\": \"We roasted about 1.1 million pounds of coffee last year\"\n    },\n    {\n      \"weakness\": \"Contradictory reporting of the amount of coffee roasted in the financial summary.\",\n      \"evidence\": \"on about 1.4 million pounds of coffee roasted\"\n    },\n    {\n      \"weakness\": \"Contradictory reporting of the number of wholesale accounts.\",\n      \"evidence\": \"We serve about 600 wholesale accounts\"\n    },\n    {\n      \"weakness\": \"Contradictory reporting of the number of wholesale accounts in the competition section.\",\n      \"evidence\": \"with about 900 wholesale accounts we are one of the larger independents in our region\"\n    },\n    {\n      \"weakness\": \"Recent revenue growth is based on a temporary, non-sustainable event.\",\n      \"evidence\": \"Most of this growth came from a single wholesale customer whose own roasting facility was temporarily out of action\"\n    }\n  ]\n}\n```",
+ "finish_reason": "stop",
+ "usage": {
+  "completion_tokens": 447,
+  "prompt_tokens": 1198,
+  "total_tokens": 3089
+ },
+ "reported_model": "gemma-4-31b-it",
+ "attempts": [
+  503,
+  200
+ ]
+}

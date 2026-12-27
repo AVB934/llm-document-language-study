@@ -1,0 +1,357 @@
+{
+ "doc_id": "BUS-20",
+ "writer": "claude-opus-5-5 (Claude Code research session)",
+ "saved_at": "2026-11-28T20:17:46",
+ "problems": [],
+ "below_minimum_after_audit": [],
+ "hooks": [
+  {
+   "type": "distant-conflict",
+   "detail": "direct sales with separate teams",
+   "sentences": [
+    {
+     "text": "We sell through our own direct sales force, with separate teams for research and commercial buyers.",
+     "section": "Company and products",
+     "section_no": 1,
+     "found": true
+    },
+    {
+     "text": "We will keep selling directly, with separate teams for large and smaller life sciences companies and for customers outside life sciences.",
+     "section": "Strategy and growth plans",
+     "section_no": 4,
+     "found": true
+    }
+   ],
+   "valid": true,
+   "problems": "",
+   "gap": 3,
+   "valid_after_audit": true,
+   "flagged_sentences": []
+  },
+  {
+   "type": "distant-conflict",
+   "detail": "Halvex Medicines is one of many customers",
+   "sentences": [
+    {
+     "text": "Our customers range from large global drug makers such as Halvex Medicines to smaller biotechnology firms, contract sales organisations and contract research organisations.",
+     "section": "Target market and customers",
+     "section_no": 2,
+     "found": true
+    },
+    {
+     "text": "No single customer, including large drug makers such as Halvex Medicines, accounted for more than 10% of revenue.",
+     "section": "Financial summary",
+     "section_no": 5,
+     "found": true
+    }
+   ],
+   "valid": true,
+   "problems": "",
+   "gap": 3,
+   "valid_after_audit": true,
+   "flagged_sentences": []
+  },
+  {
+   "type": "distant-conflict",
+   "detail": "Reachline built on Cumulo's platform",
+   "sentences": [
+    {
+     "text": "Reachline runs on a platform and hosting service supplied by Cumulo, an outside technology company.",
+     "section": "Company and products",
+     "section_no": 1,
+     "found": true
+    },
+    {
+     "text": "Our main competitor in commercial software also builds its customer relationship application on Cumulo's platform and sells health data.",
+     "section": "Competition",
+     "section_no": 3,
+     "found": true
+    }
+   ],
+   "valid": true,
+   "problems": "",
+   "gap": 2,
+   "valid_after_audit": false,
+   "flagged_sentences": [
+    "Our main competitor in commercial software also builds its customer relationship application on Cumulo's platform and sells health data."
+   ]
+  },
+  {
+   "type": "local-contradiction",
+   "detail": "competitors",
+   "sentences": [
+    {
+     "text": "In new sales we usually compete with other cloud software makers that focus on life sciences.",
+     "section": "Competition",
+     "section_no": 3,
+     "found": true
+    },
+    {
+     "text": "No single vendor competes with all of our Tessera applications, but several offer rival products for some of them.",
+     "section": "Competition",
+     "section_no": 3,
+     "found": true
+    },
+    {
+     "text": "Our products also compete to replace older on-premises systems and general-purpose cloud tools.",
+     "section": "Competition",
+     "section_no": 3,
+     "found": true
+    }
+   ],
+   "valid": true,
+   "problems": "",
+   "valid_after_audit": true,
+   "flagged_sentences": []
+  },
+  {
+   "type": "local-contradiction",
+   "detail": "Tessera",
+   "sentences": [
+    {
+     "text": "Tessera is a suite of content and data applications built on our own platform.",
+     "section": "Company and products",
+     "section_no": 1,
+     "found": true
+    },
+    {
+     "text": "Tessera applications serve clinical, regulatory, quality and marketing content teams.",
+     "section": "Company and products",
+     "section_no": 1,
+     "found": true
+    },
+    {
+     "text": "Customers can deploy Tessera one application at a time or as a combined system.",
+     "section": "Company and products",
+     "section_no": 1,
+     "found": true
+    }
+   ],
+   "valid": true,
+   "problems": "",
+   "valid_after_audit": true,
+   "flagged_sentences": []
+  },
+  {
+   "type": "conclusion",
+   "detail": "",
+   "sentences": [
+    {
+     "text": "We expect its design for strict life sciences rules to suit other regulated industries as well.",
+     "section": "Company and products",
+     "section_no": 1,
+     "found": true,
+     "role": "claim"
+    },
+    {
+     "text": "Tessera already offers quality and regulatory applications to consumer goods, chemicals and cosmetics companies.",
+     "section": "Company and products",
+     "section_no": 1,
+     "found": true,
+     "role": "evidence"
+    }
+   ],
+   "valid": true,
+   "problems": "",
+   "valid_after_audit": true,
+   "flagged_sentences": []
+  },
+  {
+   "type": "conclusion",
+   "detail": "",
+   "sentences": [
+    {
+     "text": "We expect Tessera's share of our revenue to keep rising.",
+     "section": "Target market and customers",
+     "section_no": 2,
+     "found": true,
+     "role": "claim"
+    },
+    {
+     "text": "Tessera had about 589 customers and Reachline about 345, and some customers use both.",
+     "section": "Target market and customers",
+     "section_no": 2,
+     "found": true,
+     "role": "evidence"
+    },
+    {
+     "text": "Many Tessera customers are smaller, earlier-stage companies, so far more companies could use Tessera than Reachline.",
+     "section": "Target market and customers",
+     "section_no": 2,
+     "found": true,
+     "role": "evidence"
+    }
+   ],
+   "valid": true,
+   "problems": "",
+   "valid_after_audit": true,
+   "flagged_sentences": []
+  },
+  {
+   "type": "conclusion",
+   "detail": "",
+   "sentences": [
+    {
+     "text": "We expect existing customers to keep expanding their use of our products.",
+     "section": "Strategy and growth plans",
+     "section_no": 4,
+     "found": true,
+     "role": "claim"
+    },
+    {
+     "text": "Our subscription revenue retention rate was 122%, compared with 121% a year earlier.",
+     "section": "Strategy and growth plans",
+     "section_no": 4,
+     "found": true,
+     "role": "evidence"
+    }
+   ],
+   "valid": true,
+   "problems": "",
+   "valid_after_audit": true,
+   "flagged_sentences": []
+  },
+  {
+   "type": "plan-constraint",
+   "detail": "",
+   "sentences": [
+    {
+     "text": "We will keep running Reachline on Cumulo's platform, where we must still place about $222.9 million of orders before the agreement ends in about six years.",
+     "section": "Strategy and growth plans",
+     "section_no": 4,
+     "found": true,
+     "role": "plan"
+    },
+    {
+     "text": "Cumulo charges us fees that rise with the number of Reachline users, and these fees rose by $3.8 million in the year.",
+     "section": "Company and products",
+     "section_no": 1,
+     "found": true,
+     "role": "constraint"
+    }
+   ],
+   "valid": true,
+   "problems": "",
+   "valid_after_audit": true,
+   "flagged_sentences": []
+  },
+  {
+   "type": "plan-constraint",
+   "detail": "",
+   "sentences": [
+    {
+     "text": "We plan to make a safety application available to customers within the next 12 months and to add a claims application for companies outside life sciences.",
+     "section": "Strategy and growth plans",
+     "section_no": 4,
+     "found": true,
+     "role": "plan"
+    },
+    {
+     "text": "Research and development spending rose by $27.6 million, mainly because headcount in that team grew 15%.",
+     "section": "Financial summary",
+     "section_no": 5,
+     "found": true,
+     "role": "constraint"
+    }
+   ],
+   "valid": true,
+   "problems": "",
+   "valid_after_audit": true,
+   "flagged_sentences": []
+  },
+  {
+   "type": "plan-constraint",
+   "detail": "",
+   "sentences": [
+    {
+     "text": "We expect our headcount of about 2,630 to keep rising as we invest in product development, sales and services.",
+     "section": "Strategy and growth plans",
+     "section_no": 4,
+     "found": true,
+     "role": "plan"
+    },
+    {
+     "text": "At year end, cash, cash equivalents and short-term investments were about $1.13 billion.",
+     "section": "Financial summary",
+     "section_no": 5,
+     "found": true,
+     "role": "constraint"
+    }
+   ],
+   "valid": true,
+   "problems": "",
+   "valid_after_audit": true,
+   "flagged_sentences": []
+  },
+  {
+   "type": "recurring-name",
+   "detail": "product: Tessera",
+   "sentences": [
+    {
+     "text": "Tessera",
+     "section": "Company and products",
+     "found": true
+    },
+    {
+     "text": "Tessera",
+     "section": "Target market and customers",
+     "found": true
+    },
+    {
+     "text": "Tessera",
+     "section": "Competition",
+     "found": true
+    },
+    {
+     "text": "Tessera",
+     "section": "Financial summary",
+     "found": true
+    }
+   ],
+   "valid": true,
+   "problems": "",
+   "valid_after_audit": true,
+   "flagged_sentences": []
+  },
+  {
+   "type": "recurring-name",
+   "detail": "site: Marrin Hill",
+   "sentences": [
+    {
+     "text": "Marrin Hill",
+     "section": "Company and products",
+     "found": true
+    },
+    {
+     "text": "Marrin Hill",
+     "section": "Financial summary",
+     "found": true
+    }
+   ],
+   "valid": true,
+   "problems": "",
+   "valid_after_audit": true,
+   "flagged_sentences": []
+  },
+  {
+   "type": "recurring-name",
+   "detail": "customer: Halvex Medicines",
+   "sentences": [
+    {
+     "text": "Halvex Medicines",
+     "section": "Target market and customers",
+     "found": true
+    },
+    {
+     "text": "Halvex Medicines",
+     "section": "Financial summary",
+     "found": true
+    }
+   ],
+   "valid": true,
+   "problems": "",
+   "valid_after_audit": true,
+   "flagged_sentences": []
+  }
+ ]
+}

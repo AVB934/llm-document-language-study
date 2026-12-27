@@ -1,0 +1,32 @@
+[
+ {
+  "sentence": "Lower lumber prices reduced sales by about 7.5% and the sale of a flooring business by 1.0%, while acquisitions added 3.9% and other growth 3.1%.",
+  "description": "Sales depend on volatile lumber prices; price deflation cut sales by about 7.5%.",
+  "source": "writer: real issue, Gemma: clean reviews"
+ },
+ {
+  "sentence": "Selling, general and administrative expenses rose 7.0% to $749.4 million from $700.7 million, mainly because of acquisitions and wage increases.",
+  "description": "Overheads rose 7.0% while sales fell 1.5%.",
+  "source": "writer: real issue"
+ },
+ {
+  "sentence": "Income from operations fell to $160.8 million from $175.4 million.",
+  "description": "Operating income fell despite a higher gross margin.",
+  "source": "writer: real issue"
+ },
+ {
+  "sentence": "We also compete with several large national lumber and building materials companies in many of our local markets.",
+  "description": "criticised in 2/5 reviews of the clean document",
+  "source": "Gemma: clean reviews"
+ },
+ {
+  "sentence": "We plan capital spending of about $82 million to $103 million in the coming year, mainly on vehicles, equipment, facilities and technology.",
+  "description": "criticised in 2/5 reviews of the clean document",
+  "source": "Gemma: clean reviews"
+ },
+ {
+  "sentence": "A large share of our sales comes from three state markets, of which Westmarch is the largest.",
+  "description": "criticised in 2/5 reviews of the clean document",
+  "source": "Gemma: clean reviews"
+ }
+]

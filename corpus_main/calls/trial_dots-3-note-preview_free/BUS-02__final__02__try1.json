@@ -1,0 +1,41 @@
+{
+ "doc": "BUS-02",
+ "k": 2,
+ "round": 1,
+ "model": "dots-studio/dots-3-note-preview:free",
+ "temperature": 0.7,
+ "max_tokens": 4000,
+ "prompt_sha": "812d55f1dcb0ec2f",
+ "timestamp": "2026-11-17T08:14:56",
+ "status": 200,
+ "content": "{\"score\": 7, \"strengths\": [\"Revenue more than doubled to $14.1 million from $6.2 million\", \"Gross margin rose from 40% to 66%\", \"Diversified business lines include supercars, converted models, engineering services, and branded merchandise\", \"Experienced founder and in-house engineering capabilities\", \"Expanding dealer network with over 40 franchised dealers\", \"Strong cash flow from operations of $3.2 million\"], \"weaknesses\": [{\"weakness\": \"Heavy reliance on a single client\", \"evidence\": \"Most of the growth came from engineering services for our Asian partner, which accounted for about $11 million, or roughly 78% of total revenue.\"}, {\"weakness\": \"Small workforce\", \"evidence\": \"We employ about 35 full-time staff.\"}, {\"weakness\": \"Limited warranty coverage for flagship supercar\", \"evidence\": \"Our converted models carry a 36,000-mile or 3-year limited warranty, whereas our flagship supercar includes a 12,000-mile or 12-month limited warranty.\"}, {\"weakness\": \"Supply chain complexity and risk\", \"evidence\": \"To reduce supply risk, we rely on over 1,000 components from more than 100 suppliers and are actively adding secondary sources.\"}, {\"weakness\": \"Future manufacturing terms not yet agreed\", \"evidence\": \"Once the sports car engineering project is finished, we expect to move to a manufacturing phase with our Asian partner, although the terms for that phase have not yet been agreed.\"}]}",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 1185,
+  "completion_tokens": 3776,
+  "total_tokens": 4961,
+  "cost": 0,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0,
+   "upstream_inference_prompt_cost": 0,
+   "upstream_inference_completions_cost": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 3899,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "reported_model": "dots-studio/dots-3-note-preview:free",
+ "attempts": [
+  200
+ ],
+ "outcome": "ok"
+}

@@ -1,0 +1,38 @@
+[PASS] real inputs have the pinned hashes (hashed only)
+[PASS] one: every type total and the overall total equal the counts kept while making the data
+[PASS] one: each model line is only the name and the right whole-number percentage
+[PASS] one: no model name on any other line; left-out replies only as '18 of 480'
+[PASS] one: no code, document, flaw or text on the screen
+[PASS] one: exactly 9 result lines (4 models, 4 types, all)
+[PASS] two: every type total and the overall total equal the counts kept while making the data
+[PASS] two: each model line is only the name and the right whole-number percentage
+[PASS] two: no model name on any other line; left-out replies only as '18 of 480'
+[PASS] two: no code, document, flaw or text on the screen
+[PASS] two: exactly 9 result lines (4 models, 4 types, all)
+[PASS] three: every type total and the overall total equal the counts kept while making the data
+[PASS] three: each model line is only the name and the right whole-number percentage
+[PASS] three: no model name on any other line; left-out replies only as '18 of 480'
+[PASS] three: no code, document, flaw or text on the screen
+[PASS] three: exactly 9 result lines (4 models, 4 types, all)
+[PASS] rounding: 0, 100, 50.5 -> 51, 50
+[PASS] no file written next to the data
+[PASS] sealed with (): refused before any file is opened
+[PASS] sealed with ('--unseal', 'yes'): refused before any file is opened
+[PASS] sealed with ('--unseal', 'unseal'): refused before any file is opened
+[PASS] missing file: stopped, no totals
+[PASS] other_judge: stopped, no totals, nothing leaked
+[PASS] reply_twice: stopped, no totals, nothing leaked
+[PASS] reply_missing: stopped, no totals, nothing leaked
+[PASS] too_many_unusable: stopped, no totals, nothing leaked
+[PASS] odd_status: stopped, no totals, nothing leaked
+[PASS] broken_answer: stopped, no totals, nothing leaked
+[PASS] wrong_labels: stopped, no totals, nothing leaked
+[PASS] levels_contradict: stopped, no totals, nothing leaked
+[PASS] model_count_wrong: stopped, no totals, nothing leaked
+[PASS] flaw_list_wrong: stopped, no totals, nothing leaked
+[PASS] changed answers file: stopped
+[PASS] changed codes file: stopped
+[PASS] changed flaws file: stopped
+[PASS] no other file written or changed, temp folder removed
+
+36/36 passed

@@ -1,0 +1,227 @@
+
+== config, run order, pins
+PASS  real config: phase pilot, label says PILOT and not main-study data
+PASS  real config: caps Qwen $1, Nano $2, Gemini 3.8 Flash $6, Flash-Lite $1, round $10
+PASS  real config: balance every 10 calls, wait 60 s then 120 s, tolerance $0.001
+PASS  real config rev1: stop limits 3 in a row / 10 total errors, 2 cut-offs, 3 empty, 5 unreadable, 20 x 429 in total
+PASS  real config rev1: re-sends 3 after a 429, 1 after any other refusal
+PASS  real config rev1 = old config + only those two additions
+PASS  real config: Flash-Lite role 'baseline', the other three 'study'
+PASS  load_config accepts the real config
+PASS  make_order: same seed -> identical order (fixed seed)
+PASS  make_order: 4 models x 120 ids, each (document, reply) exactly once
+PASS  make_order: shuffled (not file order) and different per model
+PASS  make_order: another seed -> another order
+PASS  real run_order.json exists and equals make_order(seed 20261222)
+PASS  24 built prompt hashes pinned = build report rev1
+PASS  runner imports paid_test_rev1.py pinned by hash (1eb21bd7...)
+PASS  all inherited pins match
+PASS  --make-order writes run_order.json = make_order(seed), exit 0
+PASS  --make-order a second time -> REFUSED (never overwrites)
+PASS  --run without run_order.json -> REFUSED, nothing sent
+PASS  --run with a changed run_order.json -> REFUSED, nothing sent
+PASS  config with a cap missing -> REFUSED, nothing sent
+
+== full run: Flash-Lite, 120 calls
+PASS  Flash-Lite full run: exit 0, 120 chat calls
+PASS  each document sent exactly 5 times
+PASS  calls sent in run_order.json order
+PASS  each request body = paid_test_rev1 build_body (strict schema, pin, no temperature), timeout 1800
+PASS  Authorization uses the OpenRouter key only
+PASS  balance read before, after every 10 calls (12x) and at the end = 14 reads, all printed
+PASS  every spend check matches (no lag), no wait
+PASS  every log record says phase 'pilot'
+PASS  run_start carries the PILOT label, config sha and runner sha
+PASS  screen says PILOT
+PASS  120 raw replies saved, one per call
+PASS  result records id, doc, reply, attempt, HTTP 200, outcome ok, category answered, cost, tokens, raw sha
+PASS  checks record: parse ok, scores, copied 2 of 2, no_separator 0, judge input built, same as v2
+PASS  model spent = 120 x $0.001
+PASS  screen never shows reply text (no copied sentence on screen)
+PASS  second run after all 120 are done: nothing to send, exit 0, no network at all
+
+== kill and restart (no call ever sent twice)
+PASS  killed 3 times, then the 4th session finishes (exit 0)
+PASS  server got exactly 120 chat calls over all sessions
+PASS  each document reached the server exactly 5 times (nothing sent twice)
+PASS  each id has exactly one 'started' record, in run order
+PASS  the 3 killed calls are 'unclear' (sent, no recorded answer) = run-order positions 7, 23, 58
+PASS  117 done, 3 unclear, 0 new
+PASS  unclear calls counted at their worst case in the model spend
+PASS  no ALARM: the killed calls' real cost is covered by their worst case
+PASS  another run: unclear calls are NOT re-sent (0 chat calls)
+PASS  --retry-rejected does not re-send unclear calls either
+PASS  order rule: Qwen has every id attempted (3 unclear) -> Nano allowed
+
+== recovery from a raw file (killed after the reply was saved)
+PASS  recovery: result rebuilt from the raw file (recovered True, outcome ok, cost 0.0013), id not sent
+PASS  recovery: the one new call is the next id in order
+PASS  recovery: raw file unchanged
+PASS  raw file with an error body (no answer): stays unclear, not re-sent
+
+== --max-calls
+PASS  --max-calls 10: exactly 10 calls = first 10 in order, exit 0
+PASS  --max-calls 10: balance before, at 10, at the end
+PASS  second --max-calls 10: the next 10 in order, none repeated
+PASS  --max-calls 0 -> REFUSED
+
+== stop rules
+PASS  schema refused on call 1 -> STOP at once (exit 1), 1 call, rule schema_refused
+PASS  schema refused: the id is 'rejected' (no answer, retry possible only with --retry-rejected)
+PASS  provider mismatch on call 3 -> STOP (exit 1), 3 calls, rule pin_mismatch
+PASS  Nano: other model returned on call 2 -> STOP, rule pin_mismatch
+PASS  HTTP 401 on call 2 -> STOP (exit 1), rule auth
+PASS  HTTP 401 body echoing the key in use: no key piece anywhere on screen or in any file
+PASS  3 no-answer errors in a row (429) -> STOP after call 4, rule no_answer_errors_in_a_row
+PASS  restart after that stop: continues with new ids, the 3 rejected ids are not re-sent
+PASS  errors not in a row (1, 3, 5 of 8) -> no stop, exit 0, 8 calls
+PASS  10 no-answer errors (HTTP 500) in total (not in a row) -> STOP at the 10th (call 19), rule no_answer_errors_total
+PASS  after 10 errors in total: a new run is REFUSED (exit 2), nothing sent
+PASS  1 cut-off reply -> recorded, no stop (exit 0, 5 calls)
+PASS  2 cut-off replies in total -> STOP at call 4, rule cut_off_total
+PASS  after 2 cut-offs: a new run is REFUSED (exit 2), nothing sent
+PASS  3 empty replies in a row -> STOP at call 3, rule empty_in_a_row
+PASS  2 empty then normal -> no stop (exit 0, 5 calls)
+PASS  5 unreadable JSON replies in a row -> STOP at call 5, rule unreadable_json_in_a_row
+PASS  4 unreadable then normal -> no stop (exit 0, 6 calls)
+PASS  COPY CHECK ONLY RECORDED: changed sentence, missing ' - ', a score of 5 -> no stop (exit 0, 6 calls, no stop record)
+PASS  recorded: call 1 copied_found 1 of 2, copied_all_found False
+PASS  recorded: call 2 no_separator_n 1
+PASS  recorded: call 3 parse 'needs a look', category still answered
+PASS  timeout -> no-answer error, the run goes on (exit 0, 4 calls)
+PASS  timeout -> id 'unclear', counted at worst case
+
+== caps (model, round, OpenRouter limit remaining)
+PASS  model cap $1 with $0.10 calls: 10 sent (0.9 + 0.047 fits; 1.0 + 0.047 does not) -> STOP, scope model
+PASS  round cap $0.50 with $0.10 calls: 5 sent -> STOP, scope round
+PASS  round cap counts every model's log: $0.45 already spent -> 3 Qwen calls fit under $0.50
+PASS  OpenRouter limit remaining $0.20 < Gemini worst case $0.249 -> STOP before call 1, scope openrouter_limit
+PASS  limit remaining minus costs not yet shown (lag): $0.30 -> 2 calls of $0.03, then STOP
+PASS  Nano: no OpenRouter read at all, the OpenRouter limit does not apply (exit 0, 2 calls)
+PASS  Nano: request to Mistral, Mistral key, body = build_body, cost computed from tokens
+
+== balance every 10 calls; usage lag
+PASS  30 calls, no lag: reads before, at 10, 20, 30, end; all match; no wait
+PASS  lag of 1 call: at 10 and 20 'smaller' -> note only, no wait; end: wait 60, re-read matches; exit 0
+PASS  lag that does not clear: end waits 60 then 120, note only, exit 0, no ALARM
+PASS  next session after a lagging end: the lagged cost shows up, but no false 'bigger' (round-wide baseline)
+PASS  round baseline written once (round_baseline.json) with the first usage read
+PASS  someone else spends $0.05 on the key: at call 10 'bigger' -> wait 60 -> still bigger -> ALARM, exit 1
+PASS  after an ALARM every later run (any model) is REFUSED
+PASS  --status shows the ALARM
+PASS  balance read fails once at call 10, the re-read works -> go on (exit 0), waits [60]
+PASS  balance read fails twice at call 10 -> ALARM, exit 1, no more calls
+PASS  balance read before the run fails -> STOP, nothing sent, no ALARM
+PASS  key with no limit: runs (exit 0) and prints 'limit: none set (our $10 round cap is the guard)'
+
+== --retry-rejected
+PASS  429 on call 2 of 5: exit 0, id is 'rejected'
+PASS  normal resume does not re-send the rejected id
+PASS  --retry-rejected sends ONLY the rejected id, once, attempt 2, with a rerun_allowed note
+PASS  after the retry the id is 'done'
+PASS  --retry-rejected again: nothing to send
+PASS  an id refused twice with HTTP 500 is never sent a third time (only ONE re-send after a non-429 refusal)
+PASS  a timed-out (unclear) id is never retried
+PASS  --retry-rejected without --run -> REFUSED
+
+== --status, --dry-run, --balance, order rule, --close
+PASS  --status: exit 0, no network, no key read, nothing written
+PASS  --status: says PILOT; Qwen done 117, unclear 3, new 0
+PASS  --status: lists the 3 unclear ids
+PASS  --status: Nano new 119, Flash-Lite role baseline, round cap $10
+PASS  --dry-run qwen/qwen4-35b-a3b: exit 0, no network, no key read, nothing written
+PASS  --dry-run qwen/qwen4-35b-a3b: shows PILOT, max_tokens, worst case, the model cap, 120 left
+PASS  --dry-run mistral-5-nano: exit 0, no network, no key read, nothing written
+PASS  --dry-run mistral-5-nano: shows PILOT, max_tokens, worst case, the model cap, 120 left
+PASS  --dry-run google/gemini-3.8-flash: exit 0, no network, no key read, nothing written
+PASS  --dry-run google/gemini-3.8-flash: shows PILOT, max_tokens, worst case, the model cap, 120 left
+PASS  --dry-run google/gemini-3.5-flash-lite: exit 0, no network, no key read, nothing written
+PASS  --dry-run google/gemini-3.5-flash-lite: shows PILOT, max_tokens, worst case, the model cap, 120 left
+PASS  --balance: 1 GET to /key, 4 lines, nothing written
+PASS  --balance no-limit key: 'limit: none set (our $10 round cap is the guard)', free-tier yes, no label, no key piece
+PASS  ANY ORDER (rev1): Nano first in a fresh round -> allowed (exit 0, 1 call)
+PASS  --close without --i-approve -> REFUSED
+PASS  --close --i-approve: writes one model_closed record, exit 0
+PASS  after Qwen is closed, Nano is allowed
+PASS  ANY ORDER (rev1): Flash-Lite first in a fresh round -> allowed
+PASS  --run without --i-approve -> REFUSED
+PASS  a model not in the round -> REFUSED
+PASS  OpenRouter key missing -> STOP, nothing sent
+
+== rev1: round.lock
+PASS  lock: round.lock exists during the run and names the model
+PASS  lock: a second run started while the first one runs is REFUSED (exit 2), nothing sent
+PASS  lock: removed at the end of the run (exit 0)
+PASS  lock: removed even when the run is killed by Ctrl-C (KeyboardInterrupt)
+PASS  lock: removed after a stop rule (exit 1)
+PASS  stale lock: --run REFUSED (exit 2), nothing sent, lock left as it was
+PASS  stale lock: --status shows it (LOCK, model, time) and says to remove it by hand
+PASS  stale lock: --close REFUSED
+PASS  stale lock: --dry-run still works (read only) and mentions the lock
+PASS  after the stale lock is removed by hand: --run works
+
+== rev1: any order; baseline and round cap do not depend on the order
+PASS  Nano first: runs, and writes NO balance baseline (Mistral route)
+PASS  Gemini 3.8 Flash next: writes the baseline (model gemini, usage 5.0)
+PASS  Flash-Lite then Qwen on the same key: every spend check matches, no ALARM
+PASS  round spent counts all four logs whatever the order
+PASS  round cap with Gemini run first ($0.30 spent): Qwen at $0.05 a call sends 4 (0.45 + 0.047 fits, 0.50 + 0.047 not) -> STOP, scope round
+
+== rev1: HTTP 429 counted apart
+PASS  429, 500, 429 in a row -> STOP at call 3, rule no_answer_errors_in_a_row (429 still in the row)
+PASS  10 scattered 429s -> NO stop (not in the 10-in-total), exit 0, 20 calls
+PASS  counts: no-answer errors 0, rate-limited 10
+PASS  --status shows 'no-answer errors 0/10' and '429s 10/20' for Qwen
+PASS  20 x 429 in total (scattered) -> STOP at the 20th (call 39), rule rate_limited_total
+PASS  after 20 x 429 in total: a new run is REFUSED (exit 2), nothing sent
+PASS  mixed: three 500s + one 429 -> no-answer errors 3, rate-limited 1
+PASS  HTTP 200 with an error body code 429: counted as rate-limited (not in the 10), category no_answer_error
+PASS  HTTP 200 error body: NOT re-sendable (check C rule: only HTTP >= 400 counts as refused before an answer)
+
+== rev1: re-sends (3 after a 429, 1 after any other refusal)
+PASS  an id refused with 429: re-sent 3 times (each refused again), then never again
+PASS  each 429 re-send counts toward the 429 total (4)
+PASS  its attempts are 1, 2, 3, 4 and each re-send has a rerun_allowed note
+PASS  429, 429, then answered on the 2nd re-send -> done, 3 attempts
+PASS  429 then 500 (a non-429 refusal) -> no further re-send (only ids refused ONLY with 429 get 3)
+PASS  schema refused twice -> no third send (one re-send)
+
+== rev1: a copy of the REAL current Qwen log carries over
+PASS  real log: the 6 refused ids are the first 6 in run order
+PASS  real log: those 6 are 'rejected' with 1 attempt each, all others new
+PASS  real log --status: new 114, rejected 6 (re-send allowed 6), no-answer errors 0/10, 429s 6/20, spent $0
+PASS  real log: a normal run sends the NEXT new ids (positions 7, 8), never the 6 refused ones
+PASS  real log: the baseline carries over (first spend check of the session: match)
+PASS  real log: --retry-rejected sends exactly the 6 refused ids, in run order, attempt 2, then all done
+PASS  real log: costs carry over (8 calls x $0.001)
+PASS  real log, Alibaba still limited: --retry-rejected stops after 3 x 429 in a row; those 3 keep 2 more re-sends
+PASS  real log and baseline files themselves unchanged (only copies used)
+
+== safety
+PASS  safety: old run_round.py unchanged
+PASS  safety: old round_config.json unchanged
+PASS  safety: old run_order.json unchanged
+PASS  safety: old tests/test_run_round.py unchanged
+PASS  source: no temperature / reasoning / seed / top_p setting is sent
+PASS  source: the key file path is named once
+PASS  source: no retry loop around sending
+PASS  safety: paid_test_2026-12-21/paid_test_rev1.py unchanged
+PASS  safety: paid_test_2026-12-21/paid_test.py unchanged
+PASS  safety: prompt_v3_2026-12-21/prompt_v3.txt unchanged
+PASS  safety: prompt_v3_2026-12-21/marking_scheme_v3.txt unchanged
+PASS  safety: prompt_v3_2026-12-21/schema_v3.json unchanged
+PASS  safety: prompt_v3_2026-12-21/settings_v3.json unchanged
+PASS  safety: prompt_v3_2026-12-21/build_prompt_v3.py unchanged
+PASS  safety: prompt_v3_2026-12-21/parse_reply_v3.py unchanged
+PASS  safety: prompt_v3_2026-12-21/judge_input_v3.py unchanged
+PASS  safety: prompt_v3_2026-12-21/build_report_2026-12-21_rev1.txt unchanged
+PASS  safety: judge_2026-12-16/judge_inputs_2026-12-16.jsonl unchanged
+PASS  safety: parser_fix_2026-12-16/parse_reply_2026-12-16.py unchanged
+PASS  safety: mistral_check_2026-12-21/mistral_check.py unchanged
+PASS  safety: pilot5_english_free/run_pilot.py unchanged
+PASS  safety: paid_test_2026-12-21/ folder unchanged (every file)
+PASS  safety: prompt_v3_2026-12-21/ folder unchanged (every file)
+PASS  safety: no __pycache__ created
+PASS  safety: tests/_tmp removed; no other file created or removed
+
+193/193 passed

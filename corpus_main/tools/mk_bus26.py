@@ -1,0 +1,123 @@
+# mk_bus26.py: text and audit facts of the clean document BUS-26 (no model calls).
+# Record only: do not re-run. The output path in mk_common.py is the original project folder, not this copy.
+from mk_common import *
+S = dict(
+# 1 Company
+c1="Brennor Education is an education technology company that runs two universities, Brennor University and a smaller second university, aiming to make degrees affordable.",
+c2="Apart from a few hybrid programmes, our courses are designed only for online delivery, and we recruit and train faculty to teach online.",
+c3="We offer among the lowest tuition rates in our sector, which has allowed most students to avoid federal student loans.",
+c4="At our Sallow Creek campus, a hybrid bachelor's nursing programme lets students complete 83 of its 120 credits online.",
+c5="Online general education credits cost $155 per credit hour and core nursing credits $335.",
+c6="For a student with no prior college credits, the total cost is below $51,500.",
+c7="We generate all prospective student leads through our own internet marketing rather than buying them from lead generation firms.",
+c8="We have 239 full-time employees and 417 adjunct professors.",
+c9="Brennor University's national accreditation was renewed for five years during the year.",
+# 2 Target
+t1="Most of our students are working adults across Norland who study alongside their jobs.",
+t2="About 81% of our 9,200 active students are studying for nursing degrees.",
+t3="Active students rose 27% from 7,269, and Brennor University's student body rose 20% to 8,018.",
+t4="About 69% of Brennor University students pay through a monthly payment plan of $260, $335 or $385 a month, depending on the degree level.",
+t5="Many public universities have long waiting lists for bachelor's nursing places, and about 58,000 qualified applicants were turned away in one recent year.",
+t6="We expect strong demand for our campus nursing programme to continue.",
+t8="Most students at our second university are in its nurse practitioner master's programme, which has 84% of them.",
+t7="In its first full year, the Sallow Creek programme enrolled 446 new students and ended the year with 408 active students.",
+# 3 Competition
+k1="There are more than 4,700 colleges and universities in Norland serving traditional and adult students.",
+k2="Competition is highly fragmented and varies by location, programmes, delivery method, ownership, quality and selectivity.",
+k3="No single institution has a large share of the market.",
+k4="Our main competitors are universities that mainly enrol online students, with between about 39,000 and 93,000 degree students each.",
+k5="Public and private universities are also adding online programmes for working learners.",
+k6="We compete on curriculum, flexible access, cost, course quality, student support, breadth of programmes, time to degree, faculty, reputation and name recognition.",
+k8="Most traditional four-year universities serve full-time students and research, while most online universities serve working adults.",
+k7="Total enrolments in Norland fell 4% over a recent four-year period, while enrolments at for-profit institutions fell about 34%.",
+# 4 Strategy
+s1="Our main growth focus remains the nursing profession.",
+s2="We have no plans to use lead generation firms and will keep generating our own leads, adding local radio advertising near the Sallow Creek campus.",
+s3="Of the first 127 students who entered the final two-year nursing core at Sallow Creek, 123 remain enrolled three semesters later.",
+s4="We expect this programme to bring the highest lifetime value per enrolment of all our degrees, about $30,900.",
+s5="We plan to increase enrolment adviser staff in our main nursing unit by 10% to 20% from the summer.",
+s6="We plan to open a second nursing campus with Alderwood Care, a hospital system, about 5 months after year end.",
+s7="From the coming year, new nurse practitioner students on the monthly plan will pay $385 a month for 24 months, covering only the first year's courses.",
+# 5 Financial
+f1="Revenue rose 55% to $35.05 million from $22.68 million.",
+f2="Our second university provided about 20% of revenue and the Sallow Creek programme about 4%.",
+f3="Gross profit rose to $17.82 million, but the gross margin fell to 51% from 53%.",
+f4="Marketing and promotional costs rose 68% to $9.37 million from $5.59 million, and general and administrative costs rose 53% to $25.74 million from $16.82 million.",
+f5="Our net loss widened to $9.56 million from $7.27 million.",
+f6="Brennor University made net income of about $2.0 million, while our second university lost about $3.88 million.",
+f7="Operating cash outflow widened to $10.53 million from $5.78 million, mainly because receivables rose.",
+f8="Net receivables rose to $14.15 million, after an allowance of $1.28 million, mainly because more students pay through the monthly payment plan.",
+f12="Brennor University students paying through the monthly plan rose 19% to 5,566.",
+f9="Shortly after year end we had cash of about $5.67 million, and our $5.15 million revolving credit facility was unused.",
+f10="Fourth-quarter revenue rose 41% to $10.52 million.",
+f11="We expect revenue of at least $10.3 million in the first quarter of the coming year.",
+)
+secs = [("Company and products", "c", 9), ("Target market and customers", "t", 8), ("Competition", "k", 8),
+        ("Strategy and growth plans", "s", 7), ("Financial summary", "f", 12)]
+text = "Brennor Education - Business Overview\n\n" + "\n\n".join(h + "\n" + " ".join(S[f"{p}{i}"] for i in range(1, n + 1)) for h, p, n in secs)
+relations = [
+ rel({"r19": 35.05, "r18": 22.68, "chg": 55}, "(r19 - r18) / r18 * 100 == chg", 0.6, S["f1"]),
+ rel({"g19": 17.82, "r19": 35.05, "gm": 51}, "g19 / r19 * 100 == gm", 0.6, S["f3"], S["f1"]),
+ rel({"m19": 9.37, "m18": 5.59, "mg": 68}, "(m19 - m18) / m18 * 100 == mg", 0.6, S["f4"]),
+ rel({"a19": 25.74, "a18": 16.82, "ag": 53}, "(a19 - a18) / a18 * 100 == ag", 0.6, S["f4"]),
+ rel({"s19": 9200, "s18": 7269, "sg": 27}, "(s19 - s18) / s18 * 100 == sg", 0.6, S["t2"], S["t3"]),
+ rel({"p": 5566, "s": 8018, "x": 69}, "p / s * 100 == x", 0.6, S["f12"], S["t3"], S["t4"]),
+]
+real_issues = [
+ {"sentence": S["f5"], "description": "Net loss widened despite 55% revenue growth."},
+ {"sentence": S["f7"], "description": "Operating cash outflow nearly doubled as receivables grew."},
+ {"sentence": S["f6"], "description": "The second university is loss-making."},
+]
+removed = ["Aspen", "Aspen Group", "Aspen University", "Aspen Nursing", "United States University", "USU", "HonorHealth", "Phoenix", "Arizona",
+ "Colorado", "California", "Florida", "Delaware", "DEAC", "WSCUC", "CHEA", "AACN", "Babson", "American Public Education", "Adtalem",
+ "Grand Canyon", "Strategic Education", "Apollo", "University of Phoenix", "Runway Growth", "Mathews", "United States"]
+facts = {
+ "company": "Brennor Education: education technology company running two mainly online universities focused on nursing",
+ "business_model": "consumer",
+ "products": ["Brennor University: fictitious name for the filing's main university (Aspen University)",
+              "a smaller second university (USU in the filing; not named)", "hybrid pre-licensure nursing programme at the Sallow Creek campus",
+              "monthly payment plans ($260 / $335 / $385 a month)"],
+ "customers": ["students, mostly working adults; 81% in nursing degrees; 9,200 active students"],
+ "channels": ["own internet marketing (no lead generation firms)", "local radio near the campus"],
+ "locations": ["Sallow Creek: fictitious name for the filing's first campus city (Phoenix)", "Norland: fictitious name for the home country"],
+ "ownership": "independent listed company (not stated in the text)",
+ "competitors": ["online universities with 39,000-93,000 students each; public and private universities (names removed)"],
+ "market_position": "low tuition; fragmented market",
+ "strategy_items": ["nursing focus", "own lead generation plus local radio", "enrolment advisers +10-20%",
+                    "second campus with Alderwood Care about 5 months after year end", "new nurse practitioner plan $385 x 24 months"],
+ "constraints": ["239 full-time employees and 417 adjuncts", "cash about $5.67 million and unused $5.15 million revolving facility", "net receivables $14.15 million"],
+ "partners": ["Alderwood Care: fictitious name for the filing's hospital-system partner for the second campus (HonorHealth)"],
+ "key_figures": [
+  kf("revenue", 35.05, "$m", "filing 34.03, moved by 3%"), kf("revenue prior year", 22.68, "$m", "filing 22.02, moved by 3%"), kf("revenue change", 55, "%"),
+  kf("revenue shares", "second university 20, campus programme 4", "%"),
+  kf("gross profit", 17.82, "$m", "filing 17.30, moved by 3%"), kf("gross margin", "51 (53 prior)", "%"),
+  kf("marketing", "9.37 (5.59 prior), +68%", "$m"), kf("G&A", "25.74 (16.82 prior), +53%", "$m"),
+  kf("net loss", "9.56 (7.27 prior)", "$m"), kf("university results", "Brennor +2.0, second university -3.88", "$m"),
+  kf("operating cash outflow", "10.53 (5.78 prior)", "$m"), kf("net receivables", 14.15, "$m"), kf("allowance", 1.28, "$m"),
+  kf("cash after year end", 5.67, "$m"), kf("revolving facility", 5.15, "$m"),
+  kf("Q4 revenue", 10.52, "$m", "filing 10.21, moved by 3%"), kf("Q1 revenue guidance", 10.3, "$m", "filing 'at least $10 million', moved by 3%"),
+  kf("active students", "9,200 (7,269 prior), +27%", "students", "filing 8,932 (7,057), moved by 3%"),
+  kf("Brennor University students", "8,018, +20%", "students"), kf("nursing share", 81, "%"), kf("monthly plan students", "5,566, +19%", "students", "filing 5,404, moved by 3%"), kf("second university FNP share", 84, "%"), kf("monthly plan share", 69, "%"),
+  kf("campus credits online", "83 of 120 (69%)", "credits"), kf("credit prices", "155 / 335", "$ per credit hour", "filing 150 / 325, moved by 3%"),
+  kf("total programme cost", 51500, "$", "filing below $50,000, moved by 3%"), kf("campus enrolments", "446 new, 408 active", "students"),
+  kf("first cohort", "123 of 127 still enrolled", "students", "kept"), kf("lifetime value", 30900, "$", "filing about $30,000, moved by 3%"),
+  kf("monthly plan prices", "260 / 335 / 385", "$ a month", "filing 250 / 325 / 375, moved by 3%"),
+  kf("applicants turned away", 58000, "applicants", "filing 56,397, moved by 3%"), kf("institutions", 4700, "count", "filing more than 4,600, moved by 3%"),
+  kf("employees", "239 full-time, 417 adjuncts", "people"), kf("adviser staffing increase", "10-20", "%")],
+ "names": [{"name": "Brennor University", "kind": "product"}, {"name": "Sallow Creek", "kind": "site"}, {"name": "Norland", "kind": "place"}],
+ "source_changes": "money figures and counts moved by about 3% and kept consistent; shares, margins and rates kept; all names and places fictitious; instructional costs and depreciation left out because the filing's gross profit does not equal revenue less its listed cost lines",
+}
+hooks = [
+ {"type": "distant-conflict", "fact": "own internet marketing, no lead generation firms", "sentences": [S["c7"], S["s2"]]},
+ {"type": "distant-conflict", "fact": "students pay through the monthly payment plan", "sentences": [S["t4"], S["f12"]]},
+ {"type": "distant-conflict", "fact": "nursing is the main focus", "sentences": [S["t2"], S["s1"]]},
+ {"type": "local-contradiction", "topic": "structure of the market", "sentences": [S["k2"], S["k3"], S["k4"]]},
+ {"type": "local-contradiction", "topic": "campus nursing programme", "sentences": [S["c4"], S["c5"], S["c6"]]},
+ {"type": "conclusion", "claim": S["t6"], "evidence": [S["t5"]]},
+ {"type": "conclusion", "claim": S["s4"], "evidence": [S["s3"]]},
+ {"type": "conclusion", "claim": S["f11"], "evidence": [S["f10"]]},
+ {"type": "plan-constraint", "plan": S["s5"], "constraint": S["c8"]},
+ {"type": "plan-constraint", "plan": S["s6"], "constraint": S["f9"]},
+ {"type": "plan-constraint", "plan": S["s7"], "constraint": S["f8"]},
+]
+write_doc("BUS-26", text, relations, real_issues, removed, facts, hooks)

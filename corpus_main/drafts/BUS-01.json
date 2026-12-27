@@ -1,0 +1,112 @@
+{
+ "doc_id": "BUS-01",
+ "attempts": [
+  {
+   "at": "2026-11-16T09:17:29",
+   "errors": [
+    "number 59.46 of relation (wc_current - wc_prior) / wc_prior * 100 == wc_growth_pct not found in the text"
+   ]
+  },
+  {
+   "at": "2026-11-16T09:18:42",
+   "errors": []
+  },
+  {
+   "at": "audit-repair",
+   "errors": []
+  },
+  {
+   "at": "2026-11-16T10:39:43",
+   "errors": [],
+   "by": "Claude (Opus 5.5), research session 2026-11-16"
+  }
+ ],
+ "final": {
+  "document": "Driftwood Roasting Company - Business Overview\n\nCompany and products\nDriftwood Roasting Company is a specialty coffee roaster based in a small coastal town in the Pacific Northwest. We started as a family partnership several decades ago and now employ around 25 full-time staff. We roast a wide range of whole-bean coffees, including single-origin coffees, blends, decaffeinated and flavoured coffees, using high-grade Arabica beans. We roasted about 1.1 million pounds of coffee last year, up from about 0.86 million pounds the year before. About 80% of what we sell is certified organic, and we buy most of our green beans from small-scale farmer cooperatives in more than ten countries. Alongside our own range, we produce custom-branded coffees for wildlife and environmental charities, which they sell as fundraising products, and private-label coffee for retailers and food-service clients. We also resell brewing equipment, mugs, cups and other accessories that our wholesale customers need to serve coffee. We are a certified B Corporation, and our social and environmental mission is central to how we present ourselves.\n\nTarget market and customers\nMost of our revenue (about 92%) comes from wholesale customers: supermarkets, independent grocers, hotels, restaurants, cafes and offices. We serve about 600 wholesale accounts, and no single account made up more than 15% of sales last year. The rest comes from online sales directly to consumers across the country. Wholesale customers usually reorder every two to four weeks, while online customers can subscribe to regular deliveries. By location, about 30% of sales come from customers within 150 miles of our roastery, 62% from wholesale customers further away, and 8% from online orders. Our typical end customer drinks coffee every day, cares about quality, and is willing to pay more for organic and fairly traded products. Industry surveys show that the share of people choosing specialty coffee over standard coffee keeps rising, with younger drinkers leading the trend.\n\nCompetition\nThe specialty coffee market is highly competitive. In supermarkets we compete with national premium brands and store brands, and in our region with other established specialty roasters for shelf space. Supermarket buyers review their coffee ranges once or twice a year, so shelf space can be lost at short notice. Online we compete with large mail-order coffee brands and the major coffee chains. We also compete with other ethical coffee companies that sell organic and fair-trade products. There are now thousands of specialty roasters in the country, and larger groups backed by private equity are buying up smaller roasters. Many competitors have far greater financial and marketing resources than we do. We compete on product quality, packaging and our social and environmental values, and our charity partnerships give us a distinctive niche.\n\nStrategy and growth plans\nOur management goals are to keep generating positive cash flow from operations and to stay profitable across the whole company. To control our biggest cost, green coffee, we set up a purchasing team that plans buying across the year. A long-standing importing partner buys much of our Central American and African coffee and lets us pay for it as we draw it from a warehouse, which reduces our interest costs and smooths our cash flow. On the sales side, we plan to keep adding wholesale accounts outside our home region, use outside distributors instead of our own delivery trucks where that is cheaper, and expand our charity-branded and private-label ranges. We also plan to install a second roaster at our existing site, which we expect to raise roasting capacity by about 40% within two years. Sales are seasonal, and the second half of the year is usually stronger than the first. Green coffee prices are likely to stay volatile, so we review our purchasing plan every quarter.\n\nFinancial summary\nLast year was our strongest year in some time. Total sales rose to $4.3 million from $3.35 million the year before, an increase of about 28%. Most of this growth came from a single wholesale customer whose own roasting facility was temporarily out of action; we roasted their coffee for them until it reopened. Gross margin improved from 42% to 45% of sales. Operating expenses rose by about 11% because of higher selling costs, but fell as a share of sales from 44% to 38%. As a result, we moved from a net loss of about $40,000 to a net profit of about $280,000. Cash generated from operations was roughly $360,000, and working capital grew by more than 50% to about $590,000. We have no off-balance-sheet arrangements and are steadily repaying our long-term equipment loans. Our equipment loans stood at about $310,000 at year-end, down from about $370,000 a year earlier, and year-end cash was about $420,000.",
+  "relations": [
+   {
+    "inputs": {
+     "a": 3.35,
+     "b": 4.3,
+     "g": 28
+    },
+    "relation": "(b - a) / a * 100 == g",
+    "tolerance": 0.6,
+    "sentences": [
+     "Total sales rose to $4.3 million from $3.35 million the year before, an increase of about 28%."
+    ]
+   },
+   {
+    "inputs": {
+     "x": 30,
+     "y": 62,
+     "z": 8
+    },
+    "relation": "x + y + z == 100",
+    "tolerance": 1,
+    "sentences": [
+     "By location, about 30% of sales come from customers within 150 miles of our roastery, 62% from wholesale customers further away, and 8% from online orders."
+    ]
+   },
+   {
+    "inputs": {
+     "w": 92,
+     "z": 8
+    },
+    "relation": "w + z == 100",
+    "tolerance": 1,
+    "sentences": []
+   },
+   {
+    "inputs": {
+     "s1": 44,
+     "s2": 38,
+     "a": 3.35,
+     "b": 4.3,
+     "g": 11
+    },
+    "relation": "(s2 * b - s1 * a) / (s1 * a) * 100 == g",
+    "tolerance": 0.6,
+    "sentences": [
+     "Operating expenses rose by about 11% because of higher selling costs, but fell as a share of sales from 44% to 38%."
+    ]
+   },
+   {
+    "inputs": {
+     "x": 30,
+     "y": 62,
+     "w": 92
+    },
+    "relation": "x + y == w",
+    "tolerance": 1,
+    "sentences": []
+   }
+  ],
+  "real_issues": [
+   {
+    "sentence": "Most of this growth came from a single wholesale customer whose own roasting facility was temporarily out of action; we roasted their coffee for them until it reopened.",
+    "description": "Last year's growth came mostly from one temporary customer, so it is unlikely to repeat."
+   },
+   {
+    "sentence": "To control our biggest cost, green coffee, we set up a purchasing team that plans buying across the year.",
+    "description": "Exposed to green-coffee price swings (its biggest cost)."
+   },
+   {
+    "sentence": "Many competitors have far greater financial and marketing resources than we do.",
+    "description": "Small firm against much larger, better-funded competitors."
+   }
+  ],
+  "removed_identifiers": []
+ },
+ "errors": [],
+ "warnings": [],
+ "writer": "Claude (Opus 5.5), research session 2026-11-16",
+ "origin": "extended pilot document",
+ "structure": "financial",
+ "history": [
+  {
+   "replaced_at": "2026-11-16T10:39:43",
+   "previous_document": "Driftwood Roasting Company - Business Overview\n\nCompany and products\nDriftwood Roasting Company is a specialty coffee roaster based in a small coastal town in the Pacific Northwest. We started as a family partnership several decades ago and now employ around 25 full-time staff. We roast a wide range of whole-bean coffees, including single-origin coffees, blends, decaffeinated and flavoured coffees, using high-grade Arabica beans. About 80% of what we sell is certified organic, and we buy most of our green beans from small-scale farmer cooperatives in more than ten countries. We purchase our green coffee beans through six main importers to maintain a steady inventory flow. Alongside our own range, we produce custom-branded coffees for wildlife and environmental charities, which they sell as fundraising products, and private-label coffee for retailers and food-service clients. We also resell brewing equipment, mugs, cups and other accessories that our wholesale customers need to serve coffee. We are a certified B Corporation, and our social and environmental mission is central to how we present ourselves. Outside investors hold approximately 22% of our outstanding equity shares following an earlier public offering.\n\nTarget market and customers\nMost of our revenue (about 92%) comes from wholesale customers: supermarkets, independent grocers, hotels, restaurants, cafes and offices. The rest comes from online sales directly to consumers across the country. By location, about 30% of sales come from customers within 150 miles of our roastery, 62% from wholesale customers further away, and 8% from online orders. National surveys indicate that 64% of adult consumers drink coffee daily, averaging 3 cups each day. Our typical end customer drinks coffee every day, cares about quality, and is willing to pay more for organic and fairly traded products. In recent survey data, gourmet coffee consumption among key demographics rose from 33% to 40% over the past year. Industry surveys show that the share of people choosing specialty coffee over standard coffee keeps rising, with younger drinkers leading the trend.\n\nCompetition\nThe specialty coffee market is highly competitive. In supermarkets we compete with national premium brands and store brands, and in our region with other established specialty roasters for shelf space. Online we compete with large mail-order coffee brands and the major coffee chains. We also compete with other ethical coffee companies that sell organic and fair-trade products. While our market once contained fewer than 15 roasters, today more than 3,000 specialty roasters compete nationwide. There are now thousands of specialty roasters in the country, and larger groups backed by private equity are buying up smaller roasters. Industry consolidation has increased as investment funds acquire independent roasting operations. Many competitors have far greater financial and marketing resources than we do. We compete on product quality, packaging and our social and environmental values, and our charity partnerships give us a distinctive niche. We also sell ancillary equipment to wholesale accounts to increase revenue per distribution stop.\n\nStrategy and growth plans\nOur management goals are to keep generating positive cash flow from operations and to stay profitable across the whole company. To control our biggest cost, green coffee, we set up a purchasing team that plans buying across the year. A long-standing importing partner buys much of our Central American and African coffee and lets us pay for it as we draw it from a warehouse, which reduces our interest costs and smooths our cash flow. Last year, our key importer supplied 39% of our green coffee requirements, with the remaining 61% sourced through other channels for special orders. On the sales side, we plan to keep adding wholesale accounts outside our home region, use outside distributors instead of our own delivery trucks where that is cheaper, and expand our charity-branded and private-label ranges. We also aim to restrict direct delivery routes to a 100-mile radius to reduce operating fleet expenses. Sales are seasonal, and the second half of the year is usually stronger than the first.\n\nFinancial summary\nLast year was our strongest year in some time. Total sales rose to $4.3 million from $3.35 million the year before, an increase of about 28%. Most of this growth came from a single wholesale customer whose own roasting facility was temporarily out of action; we roasted their coffee for them until it reopened. Gross margin improved from 42% to 45% of sales. Operating expenses rose by about 11% because of higher selling costs, but fell as a share of sales from 44% to 38%. As a result, we moved from a net loss of about $40,000 to a net profit of about $280,000. Cash generated from operations was roughly $360,000, and working capital grew by more than 50% to about $590,000. Net cash increased by $265,000 after investing $46,000 in fixed assets and paying $49,000 toward long-term debt. We have no off-balance-sheet arrangements and are steadily repaying our long-term equipment loans."
+  }
+ ]
+}

@@ -1,0 +1,26 @@
+{
+ "doc": "BUS-26",
+ "variant": "clean",
+ "k": 1,
+ "model": "gemma-4-31b-it",
+ "temperature": 0.7,
+ "n_messages_sent": 1,
+ "cost_usd": 0.0,
+ "prompt_sha": "90783f1bb54e6bfc",
+ "timestamp": "2026-11-28T19:41:59",
+ "status": 200,
+ "content": "```json\n{\n  \"score\": 8,\n  \"strengths\": [\n    \"Provides detailed quantitative data on pricing, enrollment, and financial performance.\",\n    \"Clearly defines the target market and the specific demand within the nursing sector.\",\n    \"Outlines a concrete growth strategy, including staffing increases and physical expansion.\",\n    \"Transparently addresses both the profitability of the main university and the losses of the second university.\",\n    \"Explains the competitive landscape and the company's specific positioning against public and private institutions.\"\n  ],\n  \"weaknesses\": [\n    {\n      \"weakness\": \"The company is experiencing widening net losses.\",\n      \"evidence\": \"Our net loss widened to $9.56 million from $7.27 million.\"\n    },\n    {\n      \"weakness\": \"Operating cash flow is deteriorating.\",\n      \"evidence\": \"Operating cash outflow widened to $10.53 million from $5.78 million\"\n    },\n    {\n      \"weakness\": \"The second university is a significant drag on overall profitability.\",\n      \"evidence\": \"our second university lost about $3.88 million.\"\n    },\n    {\n      \"weakness\": \"There is a high volume of outstanding receivables, increasing financial risk.\",\n      \"evidence\": \"Net receivables rose to $14.15 million, after an allowance of $1.28 million\"\n    },\n    {\n      \"weakness\": \"The broader sector for for-profit education is seeing a sharp decline in enrollment.\",\n      \"evidence\": \"enrolments at for-profit institutions fell about 34%.\"\n    }\n  ]\n}\n```",
+ "finish_reason": "stop",
+ "usage": {
+  "completion_tokens": 366,
+  "prompt_tokens": 1258,
+  "total_tokens": 2556
+ },
+ "reported_model": "gemma-4-31b-it",
+ "attempts": [
+  503,
+  503,
+  503,
+  200
+ ]
+}

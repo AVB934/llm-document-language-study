@@ -1,0 +1,30 @@
+PRECISION, RECALL, F1 AND UNMATCHED PROBLEMS (PILOT round). Same definitions as the free pilot. Pooled figures.
+
+1. RECALL, all 480 replies (judge 462, hand marks 18). Found = level 2 or 3.
+                         replies  flaws  found   recall
+Gemini 3.8 Flash             120    480    410    85.4%
+Mistral 5 Nano               120    480    369    76.9%
+Qwen4-35B-A3B                120    480    424    88.3%
+Gemini 3.5 Flash-Lite        120    480    223    46.5%
+All                          480   1920   1426    74.3%
+
+2. PRECISION AND UNMATCHED, only the 462 judged replies. Matched = linked by the judge to a planted flaw (level 1 or higher).
+                         replies  listed  matched  unmatched  precision
+Gemini 3.8 Flash             119     452      425         27      94.0%
+Mistral 5 Nano               120     480      395         85      82.3%
+Qwen4-35B-A3B                119    1826      469       1357      25.7%
+Gemini 3.5 Flash-Lite        104     229      201         28      87.8%
+All                          462    2987     1490       1497      49.9%
+
+UNMATCHED DOES NOT MEAN PROVEN FALSE. It only means the judge linked the problem to none of the 4 planted flaws in that document.
+An unmatched problem can still be a real weakness of the plan. So precision here is the share of listed problems that match a planted flaw.
+
+3. F1, only the 462 judged replies, so precision and recall come from the same replies (as in the free pilot).
+                         precision   recall      F1
+Gemini 3.8 Flash             94.0%    85.5%   89.6%
+Mistral 5 Nano               82.3%    76.9%   79.5%
+Qwen4-35B-A3B                25.7%    88.2%   39.8%
+Gemini 3.5 Flash-Lite        87.8%    44.5%   59.0%
+All                          49.9%    74.7%   59.8%
+
+Judged replies with 0 problems listed (precision undefined for that reply, nothing added to the totals): 6

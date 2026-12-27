@@ -1,0 +1,25 @@
+{
+ "doc": "BUS-18",
+ "variant": "clean",
+ "k": 2,
+ "model": "gemma-4-31b-it",
+ "temperature": 0.7,
+ "n_messages_sent": 1,
+ "cost_usd": 0.0,
+ "prompt_sha": "60ad90d2976a6572",
+ "timestamp": "2026-11-28T17:13:33",
+ "status": 200,
+ "content": "```json\n{\n  \"score\": 6,\n  \"strengths\": [\n    \"Consistent revenue growth\",\n    \"Strong liquidity and cash position\",\n    \"Clear competitive advantage through the use of shopper data and network effects\",\n    \"Diversified revenue streams between promotions and media\"\n  ],\n  \"weaknesses\": [\n    {\n      \"weakness\": \"Increasing client concentration risk\",\n      \"evidence\": \"One client, Harrowfield Brands, accounted for more than 10% of revenue this year, while no client did so a year earlier.\"\n    },\n    {\n      \"weakness\": \"Significant decline in gross margins\",\n      \"evidence\": \"Gross margin fell to 40% from 47%.\"\n    },\n    {\n      \"weakness\": \"Costs of revenue are increasing at a faster rate than total revenue\",\n      \"evidence\": \"Cost of revenues rose 28%, faster than revenue.\"\n    },\n    {\n      \"weakness\": \"Widening net losses\",\n      \"evidence\": \"Net loss was $38.2 million, compared with $29.1 million in the prior year.\"\n    }\n  ]\n}\n```",
+ "finish_reason": "stop",
+ "usage": {
+  "completion_tokens": 263,
+  "prompt_tokens": 1147,
+  "total_tokens": 3059
+ },
+ "reported_model": "gemma-4-31b-it",
+ "attempts": [
+  503,
+  503,
+  200
+ ]
+}

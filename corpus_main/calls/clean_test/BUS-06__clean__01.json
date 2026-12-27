@@ -1,0 +1,25 @@
+{
+ "doc": "BUS-06",
+ "variant": "clean",
+ "k": 1,
+ "model": "gemma-4-31b-it",
+ "temperature": 0.7,
+ "n_messages_sent": 1,
+ "cost_usd": 0.0,
+ "prompt_sha": "5241ae226ff9a999",
+ "timestamp": "2026-11-28T13:21:00",
+ "status": 200,
+ "content": "```json\n{\n  \"score\": 8,\n  \"strengths\": [\n    \"Detailed target market segmentation including demographics and income levels\",\n    \"Strong financial transparency with specific figures for sales, profit, and cash flow\",\n    \"Clear explanation of logistics and distribution center strategy\",\n    \"Comprehensive analysis of the competitive landscape and market positioning\"\n  ],\n  \"weaknesses\": [\n    {\n      \"weakness\": \"The strategy section conflates future growth plans with historical performance data.\",\n      \"evidence\": \"New and non-comparable stores added about $491 million of sales in the year and comparable stores about $191 million, while the extra week in the prior year accounted for about $107 million.\"\n    },\n    {\n      \"weakness\": \"There is a lack of strategic detail regarding e-commerce growth despite acknowledging online competition.\",\n      \"evidence\": \"our small online store mainly serves to bring shoppers into them.\"\n    }\n  ]\n}\n```",
+ "finish_reason": "stop",
+ "usage": {
+  "completion_tokens": 218,
+  "prompt_tokens": 1224,
+  "total_tokens": 2424
+ },
+ "reported_model": "gemma-4-31b-it",
+ "attempts": [
+  503,
+  503,
+  200
+ ]
+}

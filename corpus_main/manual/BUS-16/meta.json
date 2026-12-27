@@ -1,0 +1,159 @@
+{
+ "relations": [
+  {
+   "inputs": {
+    "r19": 261.8,
+    "r18": 233.8,
+    "chg": 12.0
+   },
+   "relation": "(r19 - r18) / r18 * 100 == chg",
+   "tolerance": 0.06,
+   "sentences": [
+    "Revenue rose 12.0% to $261.8 million from $233.8 million."
+   ]
+  },
+  {
+   "inputs": {
+    "g19": 122.6,
+    "g18": 112.3,
+    "gchg": 9.2
+   },
+   "relation": "(g19 - g18) / g18 * 100 == gchg",
+   "tolerance": 0.06,
+   "sentences": [
+    "Gross profit rose 9.2% to $122.6 million, a gross margin of 46.8% of revenue, compared with $112.3 million and 48.0% a year earlier."
+   ]
+  },
+  {
+   "inputs": {
+    "g19": 122.6,
+    "r19": 261.8,
+    "gm19": 46.8
+   },
+   "relation": "g19 / r19 * 100 == gm19",
+   "tolerance": 0.06,
+   "sentences": [
+    "Gross profit rose 9.2% to $122.6 million, a gross margin of 46.8% of revenue, compared with $112.3 million and 48.0% a year earlier.",
+    "Revenue rose 12.0% to $261.8 million from $233.8 million."
+   ]
+  },
+  {
+   "inputs": {
+    "g18": 112.3,
+    "r18": 233.8,
+    "gm18": 48.0
+   },
+   "relation": "g18 / r18 * 100 == gm18",
+   "tolerance": 0.06,
+   "sentences": [
+    "Gross profit rose 9.2% to $122.6 million, a gross margin of 46.8% of revenue, compared with $112.3 million and 48.0% a year earlier.",
+    "Revenue rose 12.0% to $261.8 million from $233.8 million."
+   ]
+  },
+  {
+   "inputs": {
+    "o19": 112.2,
+    "o18": 109.4,
+    "inc": 2.8
+   },
+   "relation": "o19 - o18 == inc",
+   "tolerance": 0.06,
+   "sentences": [
+    "Operating expenses rose by $2.8 million to $112.2 million from $109.4 million, mainly because of the acquired router business, more staff and higher occupancy costs."
+   ]
+  },
+  {
+   "inputs": {
+    "g19": 122.6,
+    "o19": 112.2,
+    "oi19": 10.4
+   },
+   "relation": "g19 - o19 == oi19",
+   "tolerance": 0.06,
+   "sentences": [
+    "Gross profit rose 9.2% to $122.6 million, a gross margin of 46.8% of revenue, compared with $112.3 million and 48.0% a year earlier.",
+    "Operating expenses rose by $2.8 million to $112.2 million from $109.4 million, mainly because of the acquired router business, more staff and higher occupancy costs.",
+    "Operating income was $10.4 million, compared with $2.9 million a year earlier."
+   ]
+  },
+  {
+   "inputs": {
+    "g18": 112.3,
+    "o18": 109.4,
+    "oi18": 2.9
+   },
+   "relation": "g18 - o18 == oi18",
+   "tolerance": 0.06,
+   "sentences": [
+    "Gross profit rose 9.2% to $122.6 million, a gross margin of 46.8% of revenue, compared with $112.3 million and 48.0% a year earlier.",
+    "Operating expenses rose by $2.8 million to $112.2 million from $109.4 million, mainly because of the acquired router business, more staff and higher occupancy costs.",
+    "Operating income was $10.4 million, compared with $2.9 million a year earlier."
+   ]
+  },
+  {
+   "inputs": {
+    "a": 46,
+    "b": 54,
+    "total": 100
+   },
+   "relation": "a + b == total",
+   "tolerance": 1,
+   "sentences": [
+    "In the year, distributors, integrators and resellers accounted for 46% of revenue and our own sales team for 54%, compared with 51% and 49% a year earlier."
+   ]
+  },
+  {
+   "inputs": {
+    "a18": 51,
+    "b18": 49,
+    "total": 100
+   },
+   "relation": "a18 + b18 == total",
+   "tolerance": 1,
+   "sentences": [
+    "In the year, distributors, integrators and resellers accounted for 46% of revenue and our own sales team for 54%, compared with 51% and 49% a year earlier."
+   ]
+  }
+ ],
+ "real_issues": [
+  {
+   "sentence": "Sales of terminal servers fell after Corbel Networks, a significant customer, stopped buying them.",
+   "description": "A significant customer stopped buying one product line."
+  },
+  {
+   "sentence": "Many of these competitors focus on fewer products and can spend more than we can on the markets where we meet them.",
+   "description": "Focused competitors can outspend the company in individual markets."
+  },
+  {
+   "sentence": "Operating expenses were reduced by a $4.5 million gain on the sale of our Hollins Ford headquarters building.",
+   "description": "Profit was helped by a one-time gain on a building sale."
+  }
+ ],
+ "removed_identifiers": [
+  "Digi",
+  "DGII",
+  "SmartSense",
+  "Remote Manager",
+  "Accelerated",
+  "Bluenica",
+  "FreshTemp",
+  "SMART Temps",
+  "TempAlert",
+  "Opengear",
+  "Etherios",
+  "West Monroe",
+  "Hopkins",
+  "Minnesota",
+  "Excelsior",
+  "Ontario",
+  "Pittsburgh",
+  "Indiana",
+  "Boston",
+  "Tampa",
+  "New Jersey",
+  "Thailand",
+  "China",
+  "Mexico",
+  "Taiwan"
+ ]
+}

@@ -1,0 +1,190 @@
+{
+ "doc_id": "BUS-27",
+ "writer": "claude-opus-5-5 (Claude Code research session)",
+ "saved_at": "2026-11-28T20:17:46",
+ "facts": {
+  "company": "Orrin Interiors: prefabricated, customised commercial interiors driven by its own design and manufacturing software",
+  "business_model": "b2b",
+  "products": [
+   "walls, ceilings, floors, millwork, power, data networks, timber",
+   "Plinth: fictitious name for the filing's design software (ICE)"
+  ],
+  "customers": [
+   "commercial clients across many industries; none above 10% of revenue",
+   "Ravelstone Health: fictitious name for the client of the filing's 'major healthcare project' completed in 2018 and not replaced in 2019 (client unnamed in the filing)"
+  ],
+  "channels": [
+   "90 independent distribution partners and 73 sales representatives; 78 partner and 6 own showrooms"
+  ],
+  "locations": [
+   "Corbin Ridge: fictitious name for the filing's new tile and millwork factory site (Rock Hill)",
+   "three existing factories (names removed)",
+   "home continent"
+  ],
+  "ownership": "independent listed company (not stated in the text)",
+  "competitors": [
+   "conventional construction firms, tradespeople, modular system makers, commercial furniture makers (names removed)"
+  ],
+  "market_position": "fragmented market; differentiated by software and prefabrication",
+  "strategy_items": [
+   "target client groups that gain most",
+   "support partners; four ended",
+   "factory headcount -14% and shutdowns",
+   "capex $12.4-15.5 million excluding new factory",
+   "new factory $19.0 million (4.6 + 7.7 + 6.7 deferrable)",
+   "four-year targets $463.5-566.5 million revenue, 18-22% margin"
+  ],
+  "constraints": [
+   "cash $48.6 million, no debt",
+   "operating cash flow $13.8 million",
+   "90 partners and 73 sales representatives"
+  ],
+  "key_figures": [
+   {
+    "name": "revenue",
+    "value": 255.1,
+    "unit": "$m",
+    "note": "filing 247.7, moved by 3%"
+   },
+   {
+    "name": "revenue prior year",
+    "value": 282.9,
+    "unit": "$m",
+    "note": "filing 274.7, moved by 3%"
+   },
+   {
+    "name": "revenue change",
+    "value": -10,
+    "unit": "%"
+   },
+   {
+    "name": "gross profit",
+    "value": "89.0 (110.2 prior), -19%",
+    "unit": "$m"
+   },
+   {
+    "name": "gross margin",
+    "value": "34.9 (39.0 prior)",
+    "unit": "%"
+   },
+   {
+    "name": "tile and timber costs",
+    "value": "2.6 + 2.6",
+    "unit": "$m",
+    "note": "filing 2.5 + 2.5, moved by 3%"
+   },
+   {
+    "name": "sales and marketing",
+    "value": "34.9 (41.8 prior)",
+    "unit": "$m"
+   },
+   {
+    "name": "G&A",
+    "value": "28.4 (29.6 prior)",
+    "unit": "$m"
+   },
+   {
+    "name": "plan consulting",
+    "value": 2.1,
+    "unit": "$m"
+   },
+   {
+    "name": "net result",
+    "value": "-4.5 (+5.8 prior)",
+    "unit": "$m"
+   },
+   {
+    "name": "adjusted EBITDA",
+    "value": 18.8,
+    "unit": "$m",
+    "note": "filing 18.2 at 7.4%; moved 18.75 rounded up to 18.8 so that 18.8 / 255.1 = 7.4% as stated"
+   },
+   {
+    "name": "adjusted EBITDA prior year",
+    "value": 40.3,
+    "unit": "$m",
+    "note": "filing 39.1 at 14.2%, moved by 3%"
+   },
+   {
+    "name": "operating cash flow",
+    "value": "13.8 (10.4 prior)",
+    "unit": "$m"
+   },
+   {
+    "name": "cash",
+    "value": 48.6,
+    "unit": "$m"
+   },
+   {
+    "name": "debt repaid",
+    "value": 5.8,
+    "unit": "$m"
+   },
+   {
+    "name": "capex plan",
+    "value": "12.4-15.5",
+    "unit": "$m",
+    "note": "filing 12-15, moved by 3%"
+   },
+   {
+    "name": "new factory cost",
+    "value": 19.0,
+    "unit": "$m",
+    "note": "filing 18.5 = 4.5 + 7.5 + 6.5; moved parts 4.6 + 7.7 + 6.7 = 19.0 (18.5 x 1.03 = 19.1; the sum of the moved parts is used)"
+   },
+   {
+    "name": "four-year targets",
+    "value": "463.5-566.5 revenue; 18-22% margin",
+    "unit": "$m / %",
+    "note": "filing 2023 targets $450-550 million, moved by 3%"
+   },
+   {
+    "name": "tile priming line",
+    "value": "1.9 cost, 18-24 months payback",
+    "unit": "$m / months",
+    "note": "filing 1.8, moved by 3%"
+   },
+   {
+    "name": "partners / reps / showrooms",
+    "value": "90 / 73 / 78 + 6",
+    "unit": "count",
+    "note": "filing 87 / 71 / 76 + 6, moved by 3% (own showrooms kept)"
+   },
+   {
+    "name": "ended partners' sales",
+    "value": 1.5,
+    "unit": "%"
+   },
+   {
+    "name": "factory headcount cut",
+    "value": 14,
+    "unit": "%"
+   },
+   {
+    "name": "materials",
+    "value": "aluminium 31.8%; 94% from home continent",
+    "unit": "%"
+   },
+   {
+    "name": "interior coverage",
+    "value": 90,
+    "unit": "%"
+   }
+  ],
+  "names": [
+   {
+    "name": "Plinth",
+    "kind": "product"
+   },
+   {
+    "name": "Corbin Ridge",
+    "kind": "site"
+   },
+   {
+    "name": "Ravelstone Health",
+    "kind": "customer"
+   }
+  ],
+  "source_changes": "money figures and counts moved by about 3% and kept consistent; shares, margins and rates kept; all names and places fictitious; the credit facility (in another currency) left out"
+ }
+}

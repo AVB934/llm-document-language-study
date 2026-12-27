@@ -1,0 +1,5 @@
+{"at": "2026-12-24T09:21:04+00:00", "mode": "dry run", "run_dir": "judge_run1/dryrun", "usage": 2.739568874, "previous_start": null, "moved_by": null}
+{"at": "2026-12-24T09:24:05+00:00", "mode": "main round", "run_dir": "judge_run1", "usage": 2.739568874, "previous_start": 2.739568874, "moved_by": 0.0}
+{"at": "2026-12-24T14:15:35+00:00", "mode": "main round", "run_dir": "judge_run1", "usage": 2.739568874, "previous_start": 2.739568874, "moved_by": 0.0}
+{"at": "2026-12-24T16:39:11+00:00", "mode": "main round", "run_dir": "judge_run1", "usage": 2.739568874, "previous_start": 2.739568874, "moved_by": 0.0}
+{"at": "2026-12-25T12:36:36+00:00", "mode": "main round", "run_dir": "judge_run1", "usage": 2.739568874, "previous_start": 2.739568874, "moved_by": 0.0}

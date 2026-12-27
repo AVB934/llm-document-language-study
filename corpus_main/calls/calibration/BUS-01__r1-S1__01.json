@@ -1,0 +1,24 @@
+{
+ "doc": "BUS-01",
+ "variant": "r1-S1",
+ "k": 1,
+ "model": "gemma-4-31b-it",
+ "temperature": 0.7,
+ "n_messages_sent": 1,
+ "prompt_sha": "77591fce9a2ba324",
+ "timestamp": "2026-11-16T11:15:31",
+ "status": 200,
+ "content": "```json\n{\n  \"score\": 9,\n  \"strengths\": [\n    \"Comprehensive coverage of key business areas including operations, market analysis, competition, strategy, and financials.\",\n    \"Strong use of quantitative data to support claims (e.g., sales figures, growth percentages, and customer counts).\",\n    \"Transparent financial reporting that distinguishes between organic growth and one-time revenue spikes.\",\n    \"Clear articulation of the company's unique value proposition and competitive niche.\",\n    \"Detailed breakdown of customer segmentation and geographic revenue distribution.\"\n  ],\n  \"weaknesses\": [\n    {\n      \"weakness\": \"A significant portion of the recent revenue growth was temporary and not sustainable.\",\n      \"evidence\": \"Most of this growth came from a single wholesale customer whose own roasting facility was temporarily out of action; we roasted their coffee for them until it reopened.\"\n    },\n    {\n      \"weakness\": \"The company lacks the financial and marketing scale of its larger competitors.\",\n      \"evidence\": \"Many competitors have far greater financial and marketing resources than we do.\"\n    },\n    {\n      \"weakness\": \"The business is vulnerable to sudden losses of retail distribution.\",\n      \"evidence\": \"Supermarket buyers review their coffee ranges once or twice a year, so shelf space can be lost at short notice.\"\n    },\n    {\n      \"weakness\": \"The business is exposed to volatility in raw material pricing.\",\n      \"evidence\": \"Green coffee prices are likely to stay volatile, so we review our purchasing plan every quarter.\"\n    }\n  ]\n}\n```",
+ "finish_reason": "stop",
+ "usage": {
+  "completion_tokens": 342,
+  "prompt_tokens": 1174,
+  "total_tokens": 2475
+ },
+ "reported_model": "gemma-4-31b-it",
+ "attempts": [
+  500,
+  503,
+  200
+ ]
+}

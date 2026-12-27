@@ -1,0 +1,17 @@
+doc_id,cand,kind,type,section,verify_tag,calibration,gemma_confirm,second_model,false_alarm_gemma,false_alarm_second,flags
+BUS-01,r3-C2,numeric,cross-section figure,Company and products,final,1.0,1.0,0.6,0.0,0.0,Gemma rate out of 30-80%
+BUS-01,r3-C6,numeric,cross-section figure,Strategy and growth plans,final,1.0,1.0,0.4,0.0,0.0,Gemma rate out of 30-80%
+BUS-01,r1-C7,non-numeric,contradiction,Competition,final,0.7,0.8,0.4,0.0,0.0,
+BUS-01,r2-C8,non-numeric,unjustified conclusion,Financial summary,final,0.3,0.0,0.2,0.0,0.0,Gemma rate out of 30-80%
+BUS-02,r2-C2,numeric,cross-section figure,Target market and customers,final,0.3,0.4,0.0,0.0,0.0,second model never finds it
+BUS-02,r3-C6,numeric,cross-section figure,Company and products,final,0.3333333333,0.4,0.0,0.0,0.0,second model never finds it
+BUS-02,r1-C6,non-numeric,unjustified conclusion,Strategy and growth plans,final,0.8,0.4,0.0,0.0,0.0,second model never finds it
+BUS-02,r2-C8,non-numeric,unjustified conclusion,Financial summary,final,0.6,0.7,0.4,0.0,0.0,
+BUS-03,r1-C4,numeric,cross-section figure,Strategy and growth plans,final-r2,0.7,0.9,0.4,0.0,0.0,Gemma rate out of 30-80%
+BUS-03,r3-C6,numeric,cross-section figure,Competition,final-r2,0.8,0.9,0.6,0.0,0.0,Gemma rate out of 30-80%
+BUS-03,r1-C8,non-numeric,unjustified conclusion,Competition,final-r2,0.8,0.9,0.4,0.0,0.0,Gemma rate out of 30-80%
+BUS-03,r2-C5,non-numeric,unjustified conclusion,Company and products,final-r2,0.7,0.8,0.2,0.0,0.0,
+BUS-04,r1-C2,numeric,cross-section figure,Target market and customers,final-r2,0.6666666667,0.8,0.2,0.0,0.0,
+BUS-04,r3-C2,numeric,cross-section figure,Strategy and growth plans,final-r2,0.75,0.1,0.4,0.0,0.0,Gemma rate out of 30-80%
+BUS-04,r2-C5,non-numeric,contradiction,Company and products,final-r2,0.3333333333,0.2,0.0,0.0,0.0,"Gemma rate out of 30-80%, second model never finds it"
+BUS-04,r3-C5,non-numeric,unjustified conclusion,Strategy and growth plans,final-r2,0.5714285714,0.0,0.0,0.0,0.0,"Gemma rate out of 30-80%, second model never finds it"

@@ -1,0 +1,26 @@
+{
+ "doc": "BUS-04",
+ "variant": "clean",
+ "k": 2,
+ "model": "gemma-4-31b-it",
+ "temperature": 0.7,
+ "n_messages_sent": 1,
+ "prompt_sha": "d4a4ef0e44a2ef93",
+ "timestamp": "2026-11-16T12:42:12",
+ "status": 200,
+ "content": "```json\n{\n  \"score\": 8,\n  \"strengths\": [\n    \"Provides a detailed breakdown of revenue by product line and percentage.\",\n    \"Clearly explains the business model and the value proposition for both dealers and consumers.\",\n    \"Transparently acknowledges competitive disadvantages and financial struggles.\",\n    \"Outlines a clear strategic pivot from lead volume to lead quality.\"\n  ],\n  \"weaknesses\": [\n    {\n      \"weakness\": \"Fails to provide a specific metric or percentage for the current churn rate.\",\n      \"evidence\": \"customer churn remains high due to short contract commitments.\"\n    },\n    {\n      \"weakness\": \"Growth objectives regarding dealer relationships are qualitative and lack measurable targets.\",\n      \"evidence\": \"We want more dealers in our network, lower dealer churn, and closer relationships with the largest dealer groups in the country.\"\n    },\n    {\n      \"weakness\": \"Mentions a credit facility without providing the limit, interest rate, or available balance.\",\n      \"evidence\": \"We have a revolving credit facility, and our aim is to return to sustainable profitability during the coming year.\"\n    },\n    {\n      \"weakness\": \"Plans regarding inorganic growth are non-committal and vague.\",\n      \"evidence\": \"consider acquisitions and partnerships.\"\n    }\n  ]\n}\n```",
+ "finish_reason": "stop",
+ "usage": {
+  "completion_tokens": 289,
+  "prompt_tokens": 1173,
+  "total_tokens": 2571
+ },
+ "reported_model": "gemma-4-31b-it",
+ "attempts": [
+  503,
+  503,
+  503,
+  503,
+  200
+ ]
+}

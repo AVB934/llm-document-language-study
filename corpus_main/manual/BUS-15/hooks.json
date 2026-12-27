@@ -1,0 +1,68 @@
+[
+ {
+  "type": "distant-conflict",
+  "fact": "Direct channel and its main brand (Corewave)",
+  "sentences": [
+   "Our Direct business sells mainly Corewave products to consumers through television and online advertising, our websites and call centres.",
+   "Corewave will remain the main brand of our Direct business, sold through our websites, call centres and advertising."
+  ]
+ },
+ {
+  "type": "distant-conflict",
+  "fact": "Retail customer types",
+  "sentences": [
+   "Our Retail business sells through sporting goods stores, online retailers, warehouse stores, specialty dealers and bike shops, and to commercial buyers for gyms.",
+   "In Retail, we aim to win more floor space with sporting goods and specialty retailers and to grow sales to gyms and other commercial users."
+  ]
+ },
+ {
+  "type": "distant-conflict",
+  "fact": "Pathmate platform investment",
+  "sentences": [
+   "Our Pathmate digital platform builds personalised home workouts for each user from an initial assessment and every workout that follows.",
+   "Capital spending of $8.7 million went mainly on information technology, the Pathmate platform and production tooling."
+  ]
+ },
+ {
+  "type": "local-contradiction",
+  "topic": "competitors",
+  "sentences": [
+   "Our main competitors include several large fitness equipment makers, such as Arcway Fitness and Strivelab, as well as makers of machines for gyms.",
+   "Connected-fitness companies that sell machines with live and on-demand classes compete with us for the same home users.",
+   "We also compete with fitness apps, home workout videos, fitness classes and gym memberships."
+  ]
+ },
+ {
+  "type": "local-contradiction",
+  "topic": "brands and product mix",
+  "sentences": [
+   "Our Corewave brand covers cardio machines, home gyms and adjustable dumbbells, and it is the main brand of our Direct business.",
+   "Our Glidepath brand focuses on low-impact cardio machines such as ellipticals and recumbent machines.",
+   "About 77% of our revenue in the year came from cardio products."
+  ]
+ },
+ {
+  "type": "conclusion",
+  "claim": "We expect Pathmate to support sales of our connected machines in the coming year.",
+  "evidence": [
+   "Our data show that Pathmate users work out for longer and keep exercising for longer."
+  ]
+ },
+ {
+  "type": "conclusion",
+  "claim": "We expect lower inventory to reduce our storage and handling costs in the coming year.",
+  "evidence": [
+   "Our inventories fell to $53.2 million from $66.4 million as we brought stock closer to sales."
+  ]
+ },
+ {
+  "type": "plan-constraint",
+  "plan": "We plan to spend about $7.8 million to $9.7 million in the coming year on the Pathmate platform and production tooling.",
+  "constraint": "At the year end we had $10.8 million in cash and $23.3 million available under our $38.8 million credit line."
+ },
+ {
+  "type": "plan-constraint",
+  "plan": "We plan to keep research and development spending close to this year's $13.9 million in the coming year.",
+  "constraint": "We made an operating loss of $97.5 million, compared with operating income of $20.0 million a year earlier."
+ }
+]

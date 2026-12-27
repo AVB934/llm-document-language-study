@@ -1,0 +1,195 @@
+{
+ "doc_id": "BUS-23",
+ "writer": "claude-opus-5-5 (Claude Code research session)",
+ "saved_at": "2026-11-28T20:17:46",
+ "facts": {
+  "company": "Strand Grid Systems: megawatt-scale grid, naval and wind power systems based on superconductor wire and power electronics",
+  "business_model": "b2b",
+  "products": [
+   "Varion: fictitious name for the filing's grid voltage-control system (power electronics)",
+   "superconductor cable systems for urban substations",
+   "ship protection (degaussing) systems for the navy",
+   "wind turbine designs, licences and electrical control systems"
+  ],
+  "customers": [
+   "utilities, industrial sites, renewable developers (100+ grid customers)",
+   "Corvanta Wind: fictitious name for the filing's named customer Inox (34% of revenue; 900+ MW of auction orders)",
+   "another turbine maker 15% (Vestas in the filing, not named here)",
+   "the navy",
+   "a utility for the Dunmere cable project"
+  ],
+  "channels": [
+   "own direct sales force with local staff",
+   "manufacturers' representatives in the home market"
+  ],
+  "locations": [
+   "Dunmere: fictitious name for the city grid (Chicago) where the filing's government-funded cable project is installed",
+   "main markets at home and abroad (country names removed)"
+  ],
+  "ownership": "independent listed company (not stated in the text)",
+  "competitors": [
+   "similar power control systems; traditional substations and lines; turbine makers and design firms; copper-based degaussing suppliers (names removed)"
+  ],
+  "market_position": "limited competition for control systems in turbines built to its designs",
+  "strategy_items": [
+   "systems from generation to delivery",
+   "local sales and service",
+   "fit ship protection across the surface fleet",
+   "Dunmere project revenue about $9.3-11.3 million",
+   "$5.2 million letter of credit",
+   "keep investing in products"
+  ],
+  "constraints": [
+   "about 240 employees",
+   "operating cash flow $44.0 million (settlement-driven)",
+   "cash $79.8 million, no debt"
+  ],
+  "key_figures": [
+   {
+    "name": "revenue",
+    "value": 57.9,
+    "unit": "$m",
+    "note": "filing 56.2, moved by 3%"
+   },
+   {
+    "name": "revenue prior year",
+    "value": 49.9,
+    "unit": "$m",
+    "note": "filing 48.4, moved by 3%"
+   },
+   {
+    "name": "revenue change",
+    "value": 16,
+    "unit": "%"
+   },
+   {
+    "name": "grid revenue",
+    "value": 35.3,
+    "unit": "$m",
+    "note": "filing 34.3, moved by 3%"
+   },
+   {
+    "name": "wind revenue",
+    "value": 22.6,
+    "unit": "$m",
+    "note": "filing 21.9, moved by 3%"
+   },
+   {
+    "name": "grid / wind share",
+    "value": "61 / 39 (70 / 30 prior)",
+    "unit": "%"
+   },
+   {
+    "name": "gross margin",
+    "value": "24.9 (7.8 prior)",
+    "unit": "%"
+   },
+   {
+    "name": "R&D",
+    "value": 10.2,
+    "unit": "$m",
+    "note": "filing 9.9, moved by 3%"
+   },
+   {
+    "name": "R&D prior year",
+    "value": 12.0,
+    "unit": "$m",
+    "note": "filing 11.6, moved by 3% = 11.95, rounded to 12.0 so that the stated 15% fall works out (10.2 vs 12.0)"
+   },
+   {
+    "name": "R&D share of revenue",
+    "value": "18 (24 prior)",
+    "unit": "%"
+   },
+   {
+    "name": "settlement gain",
+    "value": 54.3,
+    "unit": "$m",
+    "note": "filing 52.7 (net of costs), moved by 3%"
+   },
+   {
+    "name": "settlement paid",
+    "value": 59.3,
+    "unit": "$m",
+    "note": "filing 57.5 in two instalments (32.5 + 25.0), moved by 3% = 33.5 + 25.8 = 59.3 (57.5 x 1.03 = 59.2; the sum of the moved instalments is used)"
+   },
+   {
+    "name": "net income",
+    "value": 27.6,
+    "unit": "$m",
+    "note": "filing 26.8, moved by 3%"
+   },
+   {
+    "name": "loss excluding the gain and other items",
+    "value": "13.4 (33.2 prior)",
+    "unit": "$m",
+    "note": "filing non-GAAP net loss 13.0 (32.2 prior), moved by 3%; the filing's text gives no GAAP prior-year net result"
+   },
+   {
+    "name": "operating cash flow",
+    "value": "44.0 (-25.5 prior)",
+    "unit": "$m"
+   },
+   {
+    "name": "cash",
+    "value": 79.8,
+    "unit": "$m"
+   },
+   {
+    "name": "accumulated deficit",
+    "value": 990.3,
+    "unit": "$m"
+   },
+   {
+    "name": "customer shares",
+    "value": "34 / 15",
+    "unit": "% of revenue"
+   },
+   {
+    "name": "Corvanta auction orders",
+    "value": 930,
+    "unit": "MW",
+    "note": "filing over 900 MW, moved by 3%"
+   },
+   {
+    "name": "Dunmere project revenue",
+    "value": "9.3-11.3",
+    "unit": "$m",
+    "note": "filing 9.0-11.0, moved by 3%"
+   },
+   {
+    "name": "letter of credit",
+    "value": 5.2,
+    "unit": "$m",
+    "note": "filing 5.0, moved by 3%"
+   },
+   {
+    "name": "grid customers served",
+    "value": 100,
+    "unit": "count",
+    "note": "filing 'over 100', kept"
+   },
+   {
+    "name": "employees",
+    "value": 240,
+    "unit": "people",
+    "note": "filing 233, moved by 3%"
+   }
+  ],
+  "names": [
+   {
+    "name": "Varion",
+    "kind": "product"
+   },
+   {
+    "name": "Dunmere",
+    "kind": "site"
+   },
+   {
+    "name": "Corvanta Wind",
+    "kind": "customer"
+   }
+  ],
+  "source_changes": "money figures and counts moved by about 3% and kept consistent; shares, margins and growth rates kept; all names and places fictitious; SG&A left out for length"
+ }
+}

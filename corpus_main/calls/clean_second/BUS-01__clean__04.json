@@ -1,0 +1,40 @@
+{
+ "doc": "BUS-01",
+ "variant": "clean",
+ "k": 4,
+ "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+ "temperature": 0.7,
+ "n_messages_sent": 1,
+ "prompt_sha": "b62c44824961d3ec",
+ "timestamp": "2026-11-16T13:41:34",
+ "status": 200,
+ "content": "{\n  \"score\": 7,\n  \"strengths\": [\n    \"B Corporation certification demonstrates verified social and environmental commitment\",\n    \"Diversified product portfolio including single-origin, blends, decaf, flavored, charity-branded, and private-label coffees\",\n    \"Strong ethical sourcing with 80% certified organic and purchases from small-scale farmer cooperatives in 10+ countries\",\n    \"Significant revenue growth of 28% year-over-year reaching $4.3 million\",\n    \"Return to profitability with net profit of $280K after prior year loss of $40K\",\n    \"Improved gross margin from 42% to 45% and operating expense ratio from 44% to 38% of sales\",\n    \"Healthy cash generation with $360K from operations and working capital growth >50% to $590K\",\n    \"No off-balance-sheet arrangements and steady debt repayment reducing equipment loans from $370K to $310K\",\n    \"Well-diversified wholesale base of 600 accounts with no single customer exceeding 15% of sales\",\n    \"Distinctive charity partnerships creating a defensible niche in competitive market\",\n    \"Strategic purchasing team and importing partner relationship reducing interest costs and smoothing cash flow\",\n    \"Geographic diversification with 62% of sales from beyond 150-mile radius and growing online channel\",\n    \"Capacity expansion plans with second roaster expected to increase output by 40% within two years\"\n  ],\n  \"weaknesses\": [\n    {\n      \"weakness\": \"Revenue growth heavily dependent on non-recurring event from single wholesale customer\",\n      \"evidence\": \"Most of this growth came from a single wholesale customer whose own roasting facility was temporarily out of action; we roasted their coffee for them until it reopened.\"\n    },\n    {\n      \"weakness\": \"Extreme reliance on wholesale channel creating vulnerability to buyer decisions\",\n      \"evidence\": \"Most of our revenue (about 92%) comes from wholesale customers\"\n    },\n    {\n      \"weakness\": \"Shelf space at risk of loss at short notice due to infrequent buyer reviews\",\n      \"evidence\": \"Supermarket buyers review their coffee ranges once or twice a year, so shelf space can be lost at short notice.\"\n    },\n    {\n      \"weakness\": \"Significant competitive disadvantage in financial and marketing resources versus larger competitors\",\n      \"evidence\": \"Many competitors have far greater financial and marketing resources than we do.\"\n    },\n    {\n      \"weakness\": \"Limited direct-to-consumer presence with only 8% of sales from online channel\",\n      \"evidence\": \"By location, about 30% of sales come from customers within 150 miles of our roastery, 62% from wholesale customers further away, and 8% from online orders.\"\n    },\n    {\n      \"weakness\": \"Dependence on single importing partner for key coffee origins creating supply chain concentration risk\",\n      \"evidence\": \"A long-standing importing partner buys much of our Central American and African coffee and lets us pay for it as we draw it from a warehouse\"\n    },\n    {\n      \"weakness\": \"Sales seasonality creates uneven cash flow throughout the year\",\n      \"evidence\": \"Sales are seasonal, and the second half of the year is usually stronger than the first.\"\n    },\n    {\n      \"weakness\": \"Ongoing volatility in primary input cost with only quarterly review cadence\",\n      \"evidence\": \"Green coffee prices are likely to stay volatile, so we review our purchasing plan every quarter.\"\n    },\n    {\n      \"weakness\": \"Relatively small scale with only 25 employees and $4.3M revenue limiting competitive positioning\",\n      \"evidence\": \"We started as a family partnership several decades ago and now employ around 25 full-time staff.\"\n    },\n    {\n      \"weakness\": \"Cash position of $420K may be insufficient for planned expansion and working capital needs\",\n      \"evidence\": \"year-end cash was about $420,000\"\n    }\n  ]\n}",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 1199,
+  "completion_tokens": 1606,
+  "total_tokens": 2805,
+  "cost": 0,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0,
+   "upstream_inference_prompt_cost": 0,
+   "upstream_inference_completions_cost": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 718,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "reported_model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+ "attempts": [
+  200
+ ]
+}

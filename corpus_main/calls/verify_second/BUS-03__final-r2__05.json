@@ -1,0 +1,40 @@
+{
+ "doc": "BUS-03",
+ "variant": "final-r2",
+ "k": 5,
+ "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+ "temperature": 0.7,
+ "n_messages_sent": 1,
+ "prompt_sha": "750a49c9a39cb3e9",
+ "timestamp": "2026-11-17T07:47:31",
+ "status": 200,
+ "content": "{\n  \"score\": 5,\n  \"strengths\": [\n    \"Innovative bidirectional power switch technology with demonstrated energy efficiency (prototypes lose less than 40% as much energy as conventional silicon switches)\",\n    \"Strong intellectual property portfolio with 50 issued patents (36 US, 14 foreign) and over 30 pending applications, earliest expiry 2033\",\n    \"Working prototypes produced by two external foundries using standard silicon fabrication processes, currently being tested in-house\",\n    \"Capital-efficient go-to-market strategy focused on licensing, strategic partnerships, and co-development rather than owned manufacturing\",\n    \"No debt and $3.1 million cash on hand providing approximately two years of operational runway\",\n    \"Large and growing addressable market ($12 billion globally) driven by electric vehicles, renewable energy storage, and 5G infrastructure\",\n    \"CEO participated in recent $3.5 million equity raise, signaling alignment with shareholders\"\n  ],\n  \"weaknesses\": [\n    {\n      \"weakness\": \"No revenue from continuing operations; business is pre-revenue\",\n      \"evidence\": \"We do not yet earn any revenue from our continuing business.\"\n    },\n    {\n      \"weakness\": \"Extremely small team (6 employees) for semiconductor development, qualification, and commercialization across multiple target markets\",\n      \"evidence\": \"We have 6 full-time employees.\"\n    },\n    {\n      \"weakness\": \"Contradictory cash runway statements: claims two-year coverage but acknowledges need to raise capital within 12-15 months\",\n      \"evidence\": \"our current cash covers about 2 years of operations. [...] Because we do not yet have revenue, we will need to raise more money within the next twelve to fifteen months to continue developing and commercialising the technology.\"\n    },\n    {\n      \"weakness\": \"Cash burn nearly equals cash on hand; operational cash outflows ($3.2M) exceed year-end cash balance ($3.1M)\",\n      \"evidence\": \"operational cash outflows totaled $3.2 million. [...] We ended the year with $3.1 million in cash and no debt.\"\n    },\n    {\n      \"weakness\": \"Inconsistent disclosure of foreign patent count (14 vs. 24 issued foreign patents)\",\n      \"evidence\": \"over a dozen issued foreign patents, with more than 30 further applications pending. Specifically, our portfolio includes 36 issued domestic patents and 14 issued foreign patents, totaling 50 issued patents. [...] Maintaining the portfolio, including our 24 issued foreign patents, costs us legal and filing fees each year.\"\n    },\n    {\n      \"weakness\": \"No confirmed customers, partnerships, or licensing agreements; all customer relationships are prospective\",\n      \"evidence\": \"Our customers will be manufacturers that build these products, either buying our devices or licensing our technology.\"\n    },\n    {\n      \"weakness\": \"Technology remains at prototype stage; not yet qualified by any customer or partner\",\n      \"evidence\": \"we are now testing packaged devices in our own laboratory. Our next step is to produce engineering samples that potential customers and partners can evaluate.\"\n    },\n    {\n      \"weakness\": \"Speculative assumption that large competitors will license rather than develop competing bidirectional switches\",\n      \"evidence\": \"We therefore expect these large companies to license our technology rather than develop their own two-way switches.\"\n    },\n    {\n      \"weakness\": \"Complete dependence on third-party foundries for manufacturing, introducing supply chain and quality control risks\",\n      \"evidence\": \"To lower execution risks, we rely on established foundries using standard silicon fabrication processes rather than building dedicated plants.\"\n    },\n    {\n      \"weakness\": \"Previous systems division sold for minimal consideration ($200,000 cash + 5% stake), suggesting limited asset value\",\n      \"evidence\": \"Last year we sold that division for about $200,000 in cash and a 5% stake in the buyer, so we can focus entirely on the new switch.\"\n    }\n  ]\n}",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 1153,
+  "completion_tokens": 2757,
+  "total_tokens": 3910,
+  "cost": 0,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0,
+   "upstream_inference_prompt_cost": 0,
+   "upstream_inference_completions_cost": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 1894,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "reported_model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+ "attempts": [
+  200
+ ]
+}

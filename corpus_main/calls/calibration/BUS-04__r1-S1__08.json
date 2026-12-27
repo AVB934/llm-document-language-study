@@ -1,0 +1,23 @@
+{
+ "doc": "BUS-04",
+ "variant": "r1-S1",
+ "k": 8,
+ "model": "gemma-4-31b-it",
+ "temperature": 0.7,
+ "n_messages_sent": 1,
+ "prompt_sha": "02dd8e353db918c4",
+ "timestamp": "2026-11-16T12:19:32",
+ "status": 200,
+ "content": "```json\n{\n  \"score\": 8,\n  \"strengths\": [\n    \"Provides a detailed breakdown of revenue streams by product and customer type.\",\n    \"Includes a candid assessment of the competitive landscape and acknowledges the advantages of competitors.\",\n    \"Outlines a clear, specific strategic pivot from volume to quality to address churn.\",\n    \"Offers transparent financial reporting, including gross margin changes and net losses.\"\n  ],\n  \"weaknesses\": [\n    {\n      \"weakness\": \"High customer attrition rate.\",\n      \"evidence\": \"customer churn remains high due to short contract commitments.\"\n    },\n    {\n      \"weakness\": \"Lack of long-term revenue security due to flexible contract terms.\",\n      \"evidence\": \"Dealers sign non-exclusive contracts that either side can end with 30 days' notice\"\n    },\n    {\n      \"weakness\": \"Overall decline in annual revenue.\",\n      \"evidence\": \"Total revenue fell by about 9% to $118 million, from $130 million the year before.\"\n    },\n    {\n      \"weakness\": \"Significant decline in advertising performance and pricing.\",\n      \"evidence\": \"Advertising revenue fell by 18% because of fewer clicks and lower prices per click.\"\n    },\n    {\n      \"weakness\": \"The company is not yet profitable.\",\n      \"evidence\": \"Our net loss narrowed to $15.5 million, from $39 million the year before\"\n    },\n    {\n      \"weakness\": \"Significant reduction in available cash reserves.\",\n      \"evidence\": \"our cash fell to $6.0 million from $13.9 million.\"\n    }\n  ]\n}\n```",
+ "finish_reason": "stop",
+ "usage": {
+  "completion_tokens": 376,
+  "prompt_tokens": 1192,
+  "total_tokens": 2443
+ },
+ "reported_model": "gemma-4-31b-it",
+ "attempts": [
+  503,
+  200
+ ]
+}

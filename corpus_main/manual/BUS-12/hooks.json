@@ -1,0 +1,68 @@
+[
+ {
+  "type": "distant-conflict",
+  "fact": "delivery model (local yards near customers, job-site delivery)",
+  "sentences": [
+   "Most of our products are delivered directly to the job site from our local yards and plants, which we place close to our main customers.",
+   "We will keep placing yards and plants close to our main builder customers and delivering directly to their job sites."
+  ]
+ },
+ {
+  "type": "distant-conflict",
+  "fact": "customer types (homebuilders, remodelling and multi-family contractors)",
+  "sentences": [
+   "Our customers are mainly large production homebuilders, custom homebuilders, multi-family builders and professional remodelling contractors.",
+   "Sales to single-family homebuilders and remodelling contractors fell 3.3%, while sales to multi-family, commercial and other contractors rose 11.8%."
+  ]
+ },
+ {
+  "type": "distant-conflict",
+  "fact": "largest customers are large production homebuilders",
+  "sentences": [
+   "Large production homebuilders, including Fenmore Homes and Larwood Communities, are our largest customers.",
+   "Large production homebuilders such as Fenmore Homes will remain our main customers, alongside custom builders and remodelling contractors."
+  ]
+ },
+ {
+  "type": "local-contradiction",
+  "topic": "competitors",
+  "sentences": [
+   "The lumber and building materials distribution industry is highly fragmented, and many of our competitors are small, privately owned lumberyards, truss plants and local distributors.",
+   "Many smaller competitors have limited access to capital and lack large-scale purchasing and modern IT systems.",
+   "In professional remodelling, we compete with other distributors and with large home improvement retail chains."
+  ]
+ },
+ {
+  "type": "local-contradiction",
+  "topic": "product range",
+  "sentences": [
+   "We make floor and roof trusses and wall panels in our own plants, often designed and cut for each house.",
+   "We also pre-hang interior and exterior doors and supply windows, trim, stairs and cabinets.",
+   "Our other products include hardware, gypsum, insulation, roofing, siding and flooring, along with design help and installation services."
+  ]
+ },
+ {
+  "type": "conclusion",
+  "claim": "We expect demand from homebuilders in our markets to keep growing in the coming year.",
+  "evidence": [
+   "An industry group forecasts that single-family housing starts will rise by more than 3% in the coming year."
+  ]
+ },
+ {
+  "type": "conclusion",
+  "claim": "We expect FrameKit sales to keep growing as more builders use factory-made framing.",
+  "evidence": [
+   "FrameKit is one of our fastest-growing products, because it saves builders time and labour and improves job-site safety."
+  ]
+ },
+ {
+  "type": "plan-constraint",
+  "plan": "We plan to keep acquiring local building materials suppliers, as we did this year at a total price of about $136.5 million.",
+  "constraint": "Operating activities generated $253.3 million of cash, compared with $216.3 million a year earlier."
+ },
+ {
+  "type": "plan-constraint",
+  "plan": "We plan to fund this growth from cash flow and our revolving credit facility, whose total commitment was raised this year to about $438 million.",
+  "constraint": "At the year end we had $170.5 million in cash and $373.2 million of unused borrowing capacity under our revolving credit facility."
+ }
+]

@@ -1,0 +1,25 @@
+{
+ "EN": {
+  "status": "ok",
+  "total": 19,
+  "stated_total": 19,
+  "total_differs": false,
+  "scores": {
+   "Company and products": 4,
+   "Target market and customers": 4,
+   "Competition": 4,
+   "Strategy and growth plans": 4,
+   "Financial summary": 3
+  },
+  "problems": [
+   "\"Final configuration of PrepMate terminals will stay at Redmesa, close to our software developers.\" - This contradicts the company section, which states \"Our headquarters, hardware engineering and the final configuration of PrepMate terminals are at our Ashford Falls site.\" A reader cannot tell where final configuration actually takes place, and \"will stay\" implies it is already at Redmesa, which the earlier sentence denies.",
+   "\"Operating expenses fell 8% to $21.3 million from $19.7 million, mainly because of spending on the PrepMate launch.\" - The direction is wrong. The figures show expenses rose from $19.7 million to $21.3 million, an increase of about 8%, so \"fell\" reverses the change. The stated reason (spending on the PrepMate launch) explains higher spending, not lower. The prior-year figure of $19.7 million is confirmed by the overview's own numbers ($26.7 million gross profit minus $7.0 million operating income), so the reader cannot tell whether costs rose or fell.",
+   "\"Operating activities generated $4.9 million of cash, and we paid no dividends during the year.\" - This contradicts the strategy section, which says \"To fund this, we stopped paying a quarterly dividend after the final payment in the fourth quarter.\" If the final dividend payment was made in the fourth quarter of the year just ended, then dividends were paid during the year; the two statements cannot both be true unless \"the fourth quarter\" refers to an earlier year, which the overview does not make clear.",
+   "\"About 99% of our printers and terminals are built by two outside contract manufacturers abroad.\" combined with \"Neither has a long-term supply agreement with us.\" - The company depends almost entirely on two manufacturers with no long-term supply agreements, yet plans to raise PrepMate shipments to about 56,000 units a year \"within the capacity of our existing contract manufacturers,\" whose combined capacity is about 60,000 terminals a year. The overview does not explain how supply will be assured without agreements, and the capacity margin over the planned shipments is thin if other products from the same makers are counted. Aside from these, the overview is internally consistent (segment shares sum to 100%, the 16% revenue decline, gross margins, operating income and the 42,000-to-56,000 shipment plan all tie to the stated figures), and each section gives a reader with no prior knowledge of the company a clear picture of what it sells, who buys from it, who it competes with, what it plans, and how the year went financially. The only section where an error blurs the picture is the Financial summary, hence the 3/4 there."
+  ],
+  "n_problems": 4,
+  "names_used": "new",
+  "issues": [],
+  "notes": []
+ }
+}

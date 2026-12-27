@@ -1,0 +1,23 @@
+{
+ "doc": "BUS-03",
+ "variant": "r1-S2",
+ "k": 8,
+ "model": "gemma-4-31b-it",
+ "temperature": 0.7,
+ "n_messages_sent": 1,
+ "prompt_sha": "852c5bd42f5e847f",
+ "timestamp": "2026-11-16T13:13:09",
+ "status": 200,
+ "content": "```json\n{\n  \"score\": 4,\n  \"strengths\": [\n    \"Clear technical value proposition with quantified energy efficiency improvements\",\n    \"Strong intellectual property portfolio with 50 issued patents\",\n    \"Target markets are well-defined and aligned with high-growth global trends like EVs and 5G\"\n  ],\n  \"weaknesses\": [\n    {\n      \"weakness\": \"Direct contradiction regarding the company's manufacturing strategy\",\n      \"evidence\": \"We plan to reach these applications by building our own high-volume factory to manufacture the switches.\"\n    },\n    {\n      \"weakness\": \"Direct contradiction regarding the company's manufacturing strategy\",\n      \"evidence\": \"rather than building our own large-scale manufacturing.\"\n    },\n    {\n      \"weakness\": \"Inconsistent information regarding the cash runway\",\n      \"evidence\": \"our current cash covers about 2 years of operations.\"\n    },\n    {\n      \"weakness\": \"Inconsistent information regarding the cash runway\",\n      \"evidence\": \"we will need to raise more money within the next twelve to fifteen months to continue developing and commercialising the technology.\"\n    },\n    {\n      \"weakness\": \"Lack of current revenue from the primary business line\",\n      \"evidence\": \"We do not yet earn any revenue from our continuing business.\"\n    },\n    {\n      \"weakness\": \"Unsubstantiated and optimistic assumption regarding competitor response\",\n      \"evidence\": \"We therefore expect these large companies to license our technology rather than develop their own two-way switches.\"\n    }\n  ]\n}\n```",
+ "finish_reason": "stop",
+ "usage": {
+  "completion_tokens": 353,
+  "prompt_tokens": 1130,
+  "total_tokens": 2634
+ },
+ "reported_model": "gemma-4-31b-it",
+ "attempts": [
+  503,
+  200
+ ]
+}

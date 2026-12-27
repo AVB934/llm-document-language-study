@@ -1,0 +1,68 @@
+[
+ {
+  "type": "distant-conflict",
+  "fact": "sales channel (agricultural distributors)",
+  "sentences": [
+   "We sell our products through agricultural distributors, which resell them to farms and farm supply stores.",
+   "Our sales effort will stay focused on large distributors such as Harbourline Agri Supply, which place large recurring orders."
+  ]
+ },
+ {
+  "type": "distant-conflict",
+  "fact": "new plant location (Ashgrove Valley)",
+  "sentences": [
+   "Our new plant is being built on about 9 acres at Ashgrove Valley, in a local agricultural technology zone.",
+   "The Ashgrove Valley plant will also house our research institute and storage for finished products."
+  ]
+ },
+ {
+  "type": "distant-conflict",
+  "fact": "Rootwell Drip made by a contract manufacturer",
+  "sentences": [
+   "A contract manufacturer now produces Rootwell Drip for us.",
+   "The unit cost of Rootwell Drip fell 3%, partly because it is now made for us by a contract manufacturer."
+  ]
+ },
+ {
+  "type": "local-contradiction",
+  "topic": "competitors",
+  "sentences": [
+   "Our main competitors include Greenhollow Farm Products, Tanbrook Agritech and several smaller makers of microbial fertilisers.",
+   "Some of these competitors have reached more farms than we have, often because they started as makers of chemical fertilisers.",
+   "Other competitors entered the market more recently than we did and have fewer financial resources."
+  ]
+ },
+ {
+  "type": "local-contradiction",
+  "topic": "the Rootwell product range",
+  "sentences": [
+   "Rootwell Base supplies living microorganisms and nutrients to the soil and helps prevent soil-borne crop diseases.",
+   "Rootwell Plus adds nitrogen, phosphorus and potassium to the organic base, so that plants absorb more of these nutrients.",
+   "Rootwell Drip is a powder that dissolves in water for drip irrigation, and it sells at a higher average price than Rootwell Base."
+  ]
+ },
+ {
+  "type": "conclusion",
+  "claim": "We expect demand for biological fertilisers to keep growing as these policies take effect.",
+  "evidence": [
+   "Government policies continue to encourage farmers to replace chemical fertilisers with organic and biological products on vegetables, fruit and tea."
+  ]
+ },
+ {
+  "type": "conclusion",
+  "claim": "We expect sales volumes to keep rising in the coming year as more farms adopt biological fertilisers.",
+  "evidence": [
+   "The quantity of products our distributors bought rose strongly during the year, which more than offset average selling prices that were 2% to 5% lower."
+  ]
+ },
+ {
+  "type": "plan-constraint",
+  "plan": "We plan to complete the first phase of the Ashgrove Valley plant in the coming year, giving us capacity for about 58,000 tons of core microbes a year.",
+  "constraint": "The zone has approved the land for the plant and agreed to give us incentives of about $420,000 and tax relief for the first three years of production."
+ },
+ {
+  "type": "plan-constraint",
+  "plan": "We plan to fund the rest of the plant's cost, beyond incentives of about $420,000, through new share sales, bank loans and support from our largest shareholder.",
+  "constraint": "During the year we sold 12% convertible notes with a total face value of $1.85 million."
+ }
+]

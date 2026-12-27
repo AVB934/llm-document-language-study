@@ -1,0 +1,23 @@
+{
+ "doc": "BUS-03",
+ "variant": "r3-S1",
+ "k": 10,
+ "model": "gemma-4-31b-it",
+ "temperature": 0.7,
+ "n_messages_sent": 1,
+ "prompt_sha": "d9997e0d95f122d9",
+ "timestamp": "2026-11-16T18:17:33",
+ "status": 200,
+ "content": "```json\n{\n  \"score\": 4,\n  \"strengths\": [\n    \"Clear technical value proposition regarding energy efficiency and bidirectional current flow.\",\n    \"Defined target markets and customer segments (EVs, renewable energy, etc.).\",\n    \"Low-risk execution strategy by utilizing established foundries rather than building proprietary plants.\",\n    \"Transparent disclosure of current financial losses and the timeline for needing further funding.\"\n  ],\n  \"weaknesses\": [\n    {\n      \"weakness\": \"Contradiction regarding the number of employees.\",\n      \"evidence\": \"Voltaris Semiconductor is a small technology company of about 20 people based in the southern United States... We have 6 full-time employees.\"\n    },\n    {\n      \"weakness\": \"Inconsistency in the stated size of the global power semiconductor market.\",\n      \"evidence\": \"Power semiconductors are a global market worth about $12 billion a year... Asia, led by China, is most of this $20 billion market.\"\n    },\n    {\n      \"weakness\": \"Conflicting data regarding the total number of issued patents.\",\n      \"evidence\": \"Our position is protected by more than 30 issued US patents and over a dozen issued foreign patents... totaling 50 issued patents... Our technology, protected by 42 issued patents, has moved from simulation to working prototypes.\"\n    },\n    {\n      \"weakness\": \"Financial instability with operational outflows exceeding available cash reserves.\",\n      \"evidence\": \"We ended the year with $3.1 million in cash and no debt... operational cash outflows totaled $3.2 million.\"\n    }\n  ]\n}\n```",
+ "finish_reason": "stop",
+ "usage": {
+  "completion_tokens": 360,
+  "prompt_tokens": 1135,
+  "total_tokens": 2620
+ },
+ "reported_model": "gemma-4-31b-it",
+ "attempts": [
+  503,
+  200
+ ]
+}

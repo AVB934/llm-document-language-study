@@ -1,0 +1,23 @@
+{
+ "doc": "BUS-02",
+ "variant": "r1-S1",
+ "k": 8,
+ "model": "gemma-4-31b-it",
+ "temperature": 0.7,
+ "n_messages_sent": 1,
+ "prompt_sha": "3c635bd970793408",
+ "timestamp": "2026-11-16T13:00:48",
+ "status": 200,
+ "content": "```json\n{\n  \"score\": 8,\n  \"strengths\": [\n    \"Comprehensive coverage of business operations, including product lines, distribution, and strategy\",\n    \"Detailed financial reporting showing a clear transition from loss to profitability\",\n    \"Clear articulation of the target market and customer segments\",\n    \"Transparent acknowledgement of competitive threats and resource limitations\"\n  ],\n  \"weaknesses\": [\n    {\n      \"weakness\": \"Extreme customer concentration risk, with one client providing the vast majority of revenue\",\n      \"evidence\": \"Most of the growth came from engineering services for our Asian partner, which accounted for about $11 million, or roughly 78% of total revenue.\"\n    },\n    {\n      \"weakness\": \"Lack of finalized contractual terms for a critical future business phase\",\n      \"evidence\": \"Once the sports car engineering project is finished, we expect to move to a manufacturing phase with our Asian partner, although the terms for that phase have not yet been agreed.\"\n    },\n    {\n      \"weakness\": \"Significant disadvantage in financial and marketing resources compared to industry rivals\",\n      \"evidence\": \"Many established competitors possess far greater financial resources, broader distribution channels and larger marketing budgets than we do.\"\n    },\n    {\n      \"weakness\": \"The company still operates with a working capital deficit\",\n      \"evidence\": \"our working capital deficit fell from $3.3 million to about $0.8 million.\"\n    },\n    {\n      \"weakness\": \"Vague and unsubstantiated description of the founder's expertise\",\n      \"evidence\": \"Our founder is experienced in performance vehicles.\"\n    }\n  ]\n}\n```",
+ "finish_reason": "stop",
+ "usage": {
+  "completion_tokens": 365,
+  "prompt_tokens": 1180,
+  "total_tokens": 2697
+ },
+ "reported_model": "gemma-4-31b-it",
+ "attempts": [
+  503,
+  200
+ ]
+}

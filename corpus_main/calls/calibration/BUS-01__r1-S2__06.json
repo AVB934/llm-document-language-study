@@ -1,0 +1,22 @@
+{
+ "doc": "BUS-01",
+ "variant": "r1-S2",
+ "k": 6,
+ "model": "gemma-4-31b-it",
+ "temperature": 0.7,
+ "n_messages_sent": 1,
+ "prompt_sha": "ec5fb88eb357e2fa",
+ "timestamp": "2026-11-16T13:35:39",
+ "status": 200,
+ "content": "```json\n{\n  \"score\": 9,\n  \"strengths\": [\n    \"Excellent use of quantitative data to support claims (e.g., roasting volumes, revenue growth, and market share percentages).\",\n    \"High level of transparency regarding the nature of revenue growth, specifically identifying a one-time windfall.\",\n    \"Clear articulation of the company's unique value proposition and competitive niche (B Corp, direct trade, and charity partnerships).\",\n    \"Comprehensive coverage of key business areas, including operations, target demographics, competition, and financial health.\"\n  ],\n  \"weaknesses\": [\n    {\n      \"weakness\": \"Significant revenue growth is unsustainable as it was driven by a temporary external failure.\",\n      \"evidence\": \"Most of this growth came from a single wholesale customer whose own roasting facility was temporarily out of action\"\n    },\n    {\n      \"weakness\": \"Vulnerability to sudden loss of distribution channels in the supermarket sector.\",\n      \"evidence\": \"Supermarket buyers review their coffee ranges once or twice a year, so shelf space can be lost at short notice.\"\n    },\n    {\n      \"weakness\": \"Competitive disadvantage regarding capital and promotional capabilities.\",\n      \"evidence\": \"Many competitors have far greater financial and marketing resources than we do.\"\n    },\n    {\n      \"weakness\": \"Lack of specificity regarding the causes of increased operating expenses.\",\n      \"evidence\": \"Operating expenses rose by about 11% because of higher selling costs\"\n    }\n  ]\n}\n```",
+ "finish_reason": "stop",
+ "usage": {
+  "completion_tokens": 330,
+  "prompt_tokens": 1167,
+  "total_tokens": 3240
+ },
+ "reported_model": "gemma-4-31b-it",
+ "attempts": [
+  200
+ ]
+}

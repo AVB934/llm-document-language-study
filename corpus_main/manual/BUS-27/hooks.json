@@ -1,0 +1,80 @@
+[
+ {
+  "type": "distant-conflict",
+  "fact": "sells through independent distribution partners",
+  "sentences": [
+   "We sell mainly through a network of independent distribution partners, supported by our own sales staff.",
+   "We will keep developing and supporting our distribution partners, and we ended our relationships with four underperforming partners that provided 1.5% of sales."
+  ]
+ },
+ {
+  "type": "distant-conflict",
+  "fact": "Ravelstone Health project completed in the prior year",
+  "sentences": [
+   "A major healthcare project for Ravelstone Health was completed in the prior year.",
+   "Revenue fell 10% to $255.1 million from $282.9 million, mainly because the large Ravelstone Health project was not replaced and government sales were lower."
+  ]
+ },
+ {
+  "type": "distant-conflict",
+  "fact": "new factory at Corbin Ridge",
+  "sentences": [
+   "We make our products in three factories and are building a combined tile and millwork factory at Corbin Ridge to add capacity and back-up for those products.",
+   "We can delay commissioning the Corbin Ridge factory if sales fall short of expectations."
+  ]
+ },
+ {
+  "type": "local-contradiction",
+  "topic": "competitors",
+  "sentences": [
+   "Our main competitors are conventional construction firms, individual tradespeople and makers of modular systems.",
+   "Conventional construction firms are starting to develop customisable wall panels and other interior products.",
+   "Commercial furniture makers also offer prefabricated interior walls."
+  ]
+ },
+ {
+  "type": "local-contradiction",
+  "topic": "Plinth software",
+  "sentences": [
+   "Plinth lets partners and clients design, price and change a project in real time.",
+   "Clients can walk through their design in 3D virtual reality before anything is made.",
+   "After a design is approved, Plinth sends the specifications directly to our factories and manages production."
+  ]
+ },
+ {
+  "type": "conclusion",
+  "claim": "We expect our partners to build regional teams dedicated to our products and to use Plinth in their sales process.",
+  "evidence": [
+   "Our distribution partners run 78 showrooms, and we run 6 more."
+  ]
+ },
+ {
+  "type": "conclusion",
+  "claim": "We expect it to pay back within 18 to 24 months.",
+  "evidence": [
+   "After year end we commissioned a new line that brings tile priming in-house to stop the tile warping, at a cost of about $1.9 million."
+  ]
+ },
+ {
+  "type": "conclusion",
+  "claim": "We expect sales and marketing expense to rise as a share of revenue as we add sales staff, campaigns and sales tools.",
+  "evidence": [
+   "The new sales and marketing plan cost $2.1 million in one-time consulting fees."
+  ]
+ },
+ {
+  "type": "plan-constraint",
+  "plan": "Excluding the Corbin Ridge factory, we plan capital spending of about $12.4 million to $15.5 million in the coming year.",
+  "constraint": "Cash was $48.6 million at year end, and we had no debt after repaying $5.8 million early in the year."
+ },
+ {
+  "type": "plan-constraint",
+  "plan": "We aim for revenue of $463.5 million to $566.5 million and an adjusted earnings margin, before interest, tax, depreciation and amortisation, of 18% to 22% within four years.",
+  "constraint": "We have 90 distribution partners and 73 sales representatives."
+ },
+ {
+  "type": "plan-constraint",
+  "plan": "The Corbin Ridge factory is expected to cost about $19.0 million: $4.6 million of deposits paid this year, $7.7 million in the coming year and $6.7 million that we can defer.",
+  "constraint": "Operating cash flow rose to $13.8 million from $10.4 million."
+ }
+]

@@ -1,0 +1,17 @@
+{
+ "doc": "BUS-01",
+ "k": 3,
+ "round": 2,
+ "model": "thinkingmachines/inkling-2-small:free",
+ "temperature": 0.7,
+ "max_tokens": 4000,
+ "prompt_sha": "d2580e232ad1174d",
+ "timestamp": "2026-11-17T08:00:33",
+ "status": 403,
+ "content": "",
+ "error": "{\"error\":{\"message\":\"This model is not available in your region.\",\"code\":403,\"metadata\":{\"routing_funnel\":[{\"step\":\"Initial Endpoints\",\"endpoint_count\":1}],\"failed_routing_step\":\"Gate Thinking Machines Endpoints with Geo Restrictions\"}}}",
+ "attempts": [
+  403
+ ],
+ "outcome": "error 403"
+}

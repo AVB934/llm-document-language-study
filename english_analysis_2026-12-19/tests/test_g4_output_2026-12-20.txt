@@ -1,0 +1,17 @@
+PASS fake run works (sealed mode, all 20 open practice replies)
+PASS cells: 6 in key (2 docs x 3), 5 with any reply, 3 complete
+PASS per model: Gemini 0of5 2 / 1-4 1 / 5of5 1; Nemotron 0/1/3; Muse 3/1/0; incomplete cells left out
+PASS all 3 pooled: 5 / 3 / 4 of 12
+PASS per slot: S1 1/0/2, S2 0/2/1, S3 2/0/1, S4 2/1/0
+PASS model x slot: Gemini S2 = 1-4 of 5 (3 of 5)
+PASS SD Gemini: 1 cell, mean found 1.6, SD 0.548 (found 2 1 2 1 2)
+PASS SD Nemotron 0.447 (4 4 4 4 3), Muse 0.447 (1 0 0 0 0)
+PASS SD all 3: mean of SDs 0.481, pooled sqrt(mean var) 0.483, mean found 1.867
+PASS cells.csv: Gemini D2 has 4 replies, not complete, no SD
+PASS output files written
+PASS 6 replies in one cell -> STOP, nothing written
+PASS 5 replies but a repeated replica number -> cell not complete (still 3 complete)
+PASS SEALED: a sealed reply in the join file -> STOP, nothing written
+PASS python -I replica_consistency.py --help starts
+
+15/15 passed

@@ -1,0 +1,26 @@
+{
+ "doc": "BUS-03",
+ "variant": "r1-S1",
+ "k": 4,
+ "model": "gemma-4-31b-it",
+ "temperature": 0.7,
+ "n_messages_sent": 1,
+ "prompt_sha": "70e00aa679770475",
+ "timestamp": "2026-11-16T13:07:43",
+ "status": 200,
+ "content": "```json\n{\n  \"score\": 7,\n  \"strengths\": [\n    \"Clear explanation of the technical value proposition and its benefits (lower heat, smaller cooling systems).\",\n    \"Strong emphasis on intellectual property protection with a detailed patent count.\",\n    \"Well-defined target market segments and specific application areas.\",\n    \"Realistic and transparent disclosure of the company's financial runway and funding needs.\"\n  ],\n  \"weaknesses\": [\n    {\n      \"weakness\": \"Administrative overhead is significantly higher than research and development spending for a technology-focused startup.\",\n      \"evidence\": \"General and administrative costs fell by about 40% to $2.7 million as a result of cost cutting and lower legal fees. Research and development spending rose by about 20% to $1.1 million\"\n    },\n    {\n      \"weakness\": \"The company has no current income from its core operations.\",\n      \"evidence\": \"We do not yet earn any revenue from our continuing business.\"\n    },\n    {\n      \"weakness\": \"The business faces a critical funding gap in the near future.\",\n      \"evidence\": \"we will need to raise more money within the next twelve to fifteen months to continue developing and commercialising the technology.\"\n    },\n    {\n      \"weakness\": \"The competitive analysis is based on a lack of awareness rather than a comprehensive market study.\",\n      \"evidence\": \"we are not aware of any other company offering a high-efficiency switch that works in both directions.\"\n    }\n  ]\n}\n```",
+ "finish_reason": "stop",
+ "usage": {
+  "completion_tokens": 339,
+  "prompt_tokens": 1130,
+  "total_tokens": 2979
+ },
+ "reported_model": "gemma-4-31b-it",
+ "attempts": [
+  503,
+  503,
+  503,
+  503,
+  200
+ ]
+}

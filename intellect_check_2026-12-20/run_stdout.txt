@@ -1,0 +1,12 @@
+[files] 7 pinned files match
+[endpoints] prime-intellect/intellect-4:free: provider 'PrimeIntellect', status 0, price 0/0, max out 131072 -> OK
+[prompt EN] 7827 chars, sha256 f490187ab8b445157726cd2cca5cea2de15469d311f5db88c3d0132eac813d7a
+[prompt TE] 8699 chars, sha256 5d5f8884045f71985b0962427d1d538df3b9782ef3185b09bb966137dc906ca8
+[limits] OpenRouter attempts in the last 24 h incl. pilot files: 0/1000 (per minute 18)
+[spend] before: usage = 0 (daily 0, limit 15, remaining 15)
+[EN] ok 122.6s via PrimeIntellect (prime-intellect/intellect-4:free) | in 1677 out 619 think 17996 | finish stop
+[spend] after EN: usage = 0 (daily 0, limit 15, remaining 15)
+[TE] RATE_LIMITED after 0.2s: RateLimited: HTTP 429: {"error":{"message":"Provider returned error","code":429,"metadata":{"raw":"prime-intellect/intellect-4:free is temporarily rate-limited upstream. Please retry shortly, or add y; stopping (no retry)
+[spend] after TE: usage = 0 (daily 0, limit 15, remaining 15)
+[done] requests sent 2 | EN ok, TE rate_limited
+exit 1

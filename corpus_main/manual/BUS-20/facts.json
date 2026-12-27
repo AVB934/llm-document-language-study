@@ -1,0 +1,233 @@
+{
+ "company": "Orvane Systems: cloud software, data and services for life sciences companies",
+ "business_model": "b2b",
+ "products": [
+  "Reachline: fictitious name for the filing's commercial cloud (CRM, data on healthcare professionals)",
+  "Tessera: fictitious name for the filing's content and data management suite on its own platform",
+  "professional services (implementation, consulting, training, managed services)"
+ ],
+ "customers": [
+  "about 741 customers (644 prior); Tessera about 589, Reachline about 345, overlapping",
+  "Halvex Medicines: fictitious name for one of the large global drug makers the filing names as customers (e.g. Novartis)",
+  "smaller biotech firms, contract sales and contract research organisations; consumer goods, chemicals and cosmetics firms (Tessera)"
+ ],
+ "channels": [
+  "own direct sales force with separate research and commercial teams",
+  "systems integrator partners for services"
+ ],
+ "locations": [
+  "Marrin Hill: fictitious name for the head office location (fitted out in the prior year)",
+  "home market 54% of subscription revenue, other regions 46%"
+ ],
+ "ownership": "independent listed company (not stated in the text)",
+ "competitors": [
+  "life sciences cloud software makers; main commercial competitor builds on the same platform provider; legacy and general cloud tools (no names kept)"
+ ],
+ "market_position": "two product areas; competitors with greater resources",
+ "strategy_items": [
+  "direct selling with separate teams",
+  "keep Reachline on Cumulo's platform; about $222.9 million of orders still to place",
+  "safety application within 12 months; claims application",
+  "headcount of about 2,630 to keep rising"
+ ],
+ "constraints": [
+  "Cumulo fees rise with users (+$3.8 million)",
+  "R&D spending +$27.6 million with 15% more staff",
+  "cash and short-term investments about $1.13 billion"
+ ],
+ "suppliers": [
+  "Cumulo: fictitious name for the filing's platform and hosting provider (salesforce.com)"
+ ],
+ "key_figures": [
+  {
+   "name": "revenue",
+   "value": 888.1,
+   "unit": "$m",
+   "note": "filing 862.2, moved by 3%"
+  },
+  {
+   "name": "revenue prior year",
+   "value": 711.3,
+   "unit": "$m",
+   "note": "filing 690.6, moved by 3%"
+  },
+  {
+   "name": "revenue change",
+   "value": 25,
+   "unit": "%"
+  },
+  {
+   "name": "subscription revenue",
+   "value": 715.3,
+   "unit": "$m",
+   "note": "filing 694.5, moved by 3%"
+  },
+  {
+   "name": "subscription revenue prior year",
+   "value": 576.2,
+   "unit": "$m",
+   "note": "filing 559.4, moved by 3%"
+  },
+  {
+   "name": "subscription change",
+   "value": 24,
+   "unit": "%"
+  },
+  {
+   "name": "subscription share",
+   "value": 81,
+   "unit": "%"
+  },
+  {
+   "name": "subscription increase",
+   "value": 139.1,
+   "unit": "$m",
+   "note": "filing 135.0, moved by 3%"
+  },
+  {
+   "name": "Tessera share of increase",
+   "value": 99.3,
+   "unit": "$m"
+  },
+  {
+   "name": "Reachline share of increase",
+   "value": 39.8,
+   "unit": "$m"
+  },
+  {
+   "name": "revenue mix Tessera / Reachline",
+   "value": "47 / 53",
+   "unit": "%"
+  },
+  {
+   "name": "subscription revenue home / other",
+   "value": "54 / 46",
+   "unit": "%",
+   "note": "DERIVED: filing 54% North America; 28% Europe and other + 18% Asia = 46%"
+  },
+  {
+   "name": "gross margin",
+   "value": "72 (69 prior)",
+   "unit": "%"
+  },
+  {
+   "name": "operating expense increase",
+   "value": 75.1,
+   "unit": "$m",
+   "note": "DERIVED: filing R&D 26.8 + S&M 20.1 + G&A 26.0 = 72.9, moved by 3% (the filing's text states no total)"
+  },
+  {
+   "name": "R&D increase",
+   "value": 27.6,
+   "unit": "$m"
+  },
+  {
+   "name": "S&M increase",
+   "value": 20.7,
+   "unit": "$m"
+  },
+  {
+   "name": "G&A increase",
+   "value": 26.8,
+   "unit": "$m"
+  },
+  {
+   "name": "CEO option grant cost",
+   "value": 12.1,
+   "unit": "$m"
+  },
+  {
+   "name": "legal fee increase",
+   "value": 4.9,
+   "unit": "$m"
+  },
+  {
+   "name": "net income",
+   "value": 236.7,
+   "unit": "$m",
+   "note": "filing 229.8, moved by 3%"
+  },
+  {
+   "name": "net income prior year",
+   "value": 155.7,
+   "unit": "$m",
+   "note": "filing 151.2, moved by 3%"
+  },
+  {
+   "name": "net income change",
+   "value": 52,
+   "unit": "%",
+   "note": "DERIVED: 236.7 / 155.7 - 1"
+  },
+  {
+   "name": "effective tax rate",
+   "value": "3.7 (8.8 prior)",
+   "unit": "%"
+  },
+  {
+   "name": "operating cash flow",
+   "value": "320.1 (240.4 prior)",
+   "unit": "$m"
+  },
+  {
+   "name": "cash and short-term investments",
+   "value": 1130,
+   "unit": "$m"
+  },
+  {
+   "name": "capex",
+   "value": "8.7 (9.9 prior)",
+   "unit": "$m"
+  },
+  {
+   "name": "remaining platform commitment",
+   "value": 222.9,
+   "unit": "$m"
+  },
+  {
+   "name": "platform fee increase",
+   "value": 3.8,
+   "unit": "$m"
+  },
+  {
+   "name": "customers",
+   "value": "741 (644 prior)",
+   "unit": "count"
+  },
+  {
+   "name": "Tessera / Reachline customers",
+   "value": "589 / 345",
+   "unit": "count"
+  },
+  {
+   "name": "retention rate",
+   "value": "122 (121 prior)",
+   "unit": "%"
+  },
+  {
+   "name": "employees",
+   "value": 2630,
+   "unit": "people"
+  },
+  {
+   "name": "R&D headcount growth",
+   "value": 15,
+   "unit": "%"
+  }
+ ],
+ "names": [
+  {
+   "name": "Tessera",
+   "kind": "product"
+  },
+  {
+   "name": "Marrin Hill",
+   "kind": "site"
+  },
+  {
+   "name": "Halvex Medicines",
+   "kind": "customer"
+  }
+ ],
+ "source_changes": "money figures and counts moved by about 3% and kept consistent; shares, margins, rates and growth rates kept; all names and places fictitious; the filing's text gives no operating income or operating expense totals, so only the increase is stated"
+}

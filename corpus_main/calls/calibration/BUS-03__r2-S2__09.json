@@ -1,0 +1,24 @@
+{
+ "doc": "BUS-03",
+ "variant": "r2-S2",
+ "k": 9,
+ "model": "gemma-4-31b-it",
+ "temperature": 0.7,
+ "n_messages_sent": 1,
+ "prompt_sha": "0dbee2f8c862546f",
+ "timestamp": "2026-11-16T14:51:56",
+ "status": 200,
+ "content": "```json\n{\n  \"score\": 6,\n  \"strengths\": [\n    \"Clear technical value proposition regarding energy efficiency and component reduction\",\n    \"Strong intellectual property position with a significant number of issued patents\",\n    \"Well-defined target markets and specific application areas\",\n    \"Low-capital expenditure strategy by utilizing established foundries rather than building factories\",\n    \"Transparent disclosure of financial losses and cash runway\"\n  ],\n  \"weaknesses\": [\n    {\n      \"weakness\": \"The company currently generates no revenue from its primary business operations.\",\n      \"evidence\": \"We do not yet earn any revenue from our continuing business.\"\n    },\n    {\n      \"weakness\": \"Unrealistic or unsubstantiated assessment of the competitive advantage of larger rivals.\",\n      \"evidence\": \"We will compete with large, well-established semiconductor companies in Europe, the United States and Japan, but their size gives them little advantage over us.\"\n    },\n    {\n      \"weakness\": \"High cash burn rate relative to current cash reserves, creating significant financial risk.\",\n      \"evidence\": \"We ended the year with $3.1 million in cash and no debt. Net working capital reached $2.6 million at year-end, while operational cash outflows totaled $3.2 million.\"\n    },\n    {\n      \"weakness\": \"Very small team for the complexity of developing and commercializing semiconductor technology.\",\n      \"evidence\": \"We have 6 full-time employees.\"\n    }\n  ]\n}\n```",
+ "finish_reason": "stop",
+ "usage": {
+  "completion_tokens": 332,
+  "prompt_tokens": 1119,
+  "total_tokens": 2498
+ },
+ "reported_model": "gemma-4-31b-it",
+ "attempts": [
+  503,
+  503,
+  200
+ ]
+}

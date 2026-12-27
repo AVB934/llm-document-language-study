@@ -1,0 +1,417 @@
+{
+ "doc_id": "BUS-13",
+ "attempts": [
+  {
+   "at": "2026-11-28T16:06:31",
+   "errors": [],
+   "manual_sha": "0a91e6bdf7b3b6b6"
+  },
+  {
+   "at": "2026-11-28T16:20:26",
+   "errors": [],
+   "manual_sha": "b5f10d1003d88549"
+  }
+ ],
+ "final": {
+  "relations": [
+   {
+    "inputs": {
+     "r19": 33.5,
+     "r18": 37.0,
+     "chg": 9.5
+    },
+    "relation": "(r18 - r19) / r18 * 100 == chg",
+    "tolerance": 0.06,
+    "sentences": [
+     "Revenue fell 9.5% to $33.5 million from $37.0 million."
+    ]
+   },
+   {
+    "inputs": {
+     "c19": 30.6,
+     "c18": 32.0,
+     "cchg": 4
+    },
+    "relation": "(c18 - c19) / c18 * 100 == cchg",
+    "tolerance": 0.6,
+    "sentences": [
+     "Total operating costs fell 4% to $30.6 million from $32.0 million."
+    ]
+   },
+   {
+    "inputs": {
+     "r19": 33.5,
+     "c19": 30.6,
+     "oi19": 2.9
+    },
+    "relation": "r19 - c19 == oi19",
+    "tolerance": 0.06,
+    "sentences": [
+     "Revenue fell 9.5% to $33.5 million from $37.0 million.",
+     "Total operating costs fell 4% to $30.6 million from $32.0 million.",
+     "Operating income fell 42% to $2.9 million from $5.0 million."
+    ]
+   },
+   {
+    "inputs": {
+     "r18": 37.0,
+     "c18": 32.0,
+     "oi18": 5.0
+    },
+    "relation": "r18 - c18 == oi18",
+    "tolerance": 0.06,
+    "sentences": [
+     "Revenue fell 9.5% to $33.5 million from $37.0 million.",
+     "Total operating costs fell 4% to $30.6 million from $32.0 million.",
+     "Operating income fell 42% to $2.9 million from $5.0 million."
+    ]
+   },
+   {
+    "inputs": {
+     "oi19": 2.9,
+     "oi18": 5.0,
+     "ochg": 42
+    },
+    "relation": "(oi18 - oi19) / oi18 * 100 == ochg",
+    "tolerance": 0.6,
+    "sentences": [
+     "Operating income fell 42% to $2.9 million from $5.0 million."
+    ]
+   },
+   {
+    "inputs": {
+     "p19": 3.0,
+     "r19": 33.5,
+     "ps19": 9
+    },
+    "relation": "p19 / r19 * 100 == ps19",
+    "tolerance": 0.6,
+    "sentences": [
+     "Purchases by Pinemont Markets, our largest customer outside our store network, fell to $3.0 million, or 9% of revenue, from $4.9 million, or 13%.",
+     "Revenue fell 9.5% to $33.5 million from $37.0 million."
+    ]
+   },
+   {
+    "inputs": {
+     "p18": 4.9,
+     "r18": 37.0,
+     "ps18": 13
+    },
+    "relation": "p18 / r18 * 100 == ps18",
+    "tolerance": 0.6,
+    "sentences": [
+     "Purchases by Pinemont Markets, our largest customer outside our store network, fell to $3.0 million, or 9% of revenue, from $4.9 million, or 13%.",
+     "Revenue fell 9.5% to $33.5 million from $37.0 million."
+    ]
+   },
+   {
+    "inputs": {
+     "a": 70,
+     "b": 20,
+     "c": 10,
+     "total": 100
+    },
+    "relation": "a + b + c == total",
+    "tolerance": 1,
+    "sentences": [
+     "In the year, sales of chocolates and other products to franchisees and other buyers made up 70% of revenue, franchise fees and royalties 20% and sales at our own stores 10%."
+    ]
+   }
+  ],
+  "real_issues": [
+   {
+    "sentence": "Purchases by Pinemont Markets, our largest customer outside our store network, fell to $3.0 million, or 9% of revenue, from $4.9 million, or 13%.",
+    "description": "Purchases by the largest outside customer fell by about 40%."
+   },
+   {
+    "sentence": "Operating income fell 42% to $2.9 million from $5.0 million.",
+    "description": "Operating income fell 42%."
+   },
+   {
+    "sentence": "Factory gross margin fell by about 4.5 percentage points because production volume fell about 13.5% and we wrote off more old stock.",
+    "description": "Factory margin fell as production volume dropped."
+   },
+   {
+    "sentence": "The number of franchised units in operation fell about 9% during the year.",
+    "description": "The franchise network is shrinking."
+   }
+  ],
+  "removed_identifiers": [
+   "Rocky Mountain Chocolate Factory",
+   "Rocky Mountain",
+   "RMCF",
+   "U-Swirl",
+   "Yogurtini",
+   "CherryBerry",
+   "Yogli Mogli",
+   "Fuzzy Peach",
+   "Let's Yo",
+   "Aspen Leaf",
+   "SWRL",
+   "Cold Stone",
+   "Wells Fargo",
+   "Durango",
+   "Colorado",
+   "Delaware",
+   "Panama",
+   "Philippines",
+   "South Korea",
+   "Qatar",
+   "Canada",
+   "Packaged Facts"
+  ],
+  "document": "Larkspur Confections - Business Overview\n\nCompany and products\nLarkspur Confections is a franchisor, chocolate maker and store operator. Our main brand is Copper Kettle, a chain of about 330 chocolate stores, and we also franchise about 100 Swirlberry self-serve frozen yogurt cafés. We make our chocolates and other candies at our factory in Larkspur Mesa, which supplies all of our stores. Nearly all of our stores are owned by franchisees or licensees, who buy their chocolates from our factory. Each Copper Kettle store makes fudge, caramel apples and other treats in front of customers. In the year, about 52% of the products sold in our chocolate stores were made on the premises. A typical store is about 1,000 square feet and offers up to 100 of our chocolates, and as many as 200 during the holiday seasons. We also sell our candies through fundraising, corporate gifts, private label and online sales. Most stores are open seven days a week.\n\nTarget market and customers\nOur stores are mainly in shopping centres, outlet centres, tourist areas, airports and busy streets with heavy foot traffic. About 98% of our revenue comes from our home market, with the rest from licensed stores abroad. In the year, sales of chocolates and other products to franchisees and other buyers made up 70% of revenue, franchise fees and royalties 20% and sales at our own stores 10%. Purchases by Pinemont Markets, our largest customer outside our store network, fell to $3.0 million, or 9% of revenue, from $4.9 million, or 13%. Same-store sales rose 0.6% at franchised stores and cafés and 1.4% at our own stores. We expect same-store sales to keep rising modestly in the coming year as stores add our new packaged products. The number of franchised units in operation fell about 9% during the year. The weight of chocolates bought by existing franchised and licensed stores fell 0.5%.\n\nCompetition\nOur chocolate stores compete with other chocolate and candy shops, including national chains such as Ellery Chocolatiers. Packaged chocolates sold in department stores, supermarkets and gift shops also compete for the same customers. Our Swirlberry cafés compete with other frozen yogurt chains, ice cream shops and dessert cafés. We compete mainly on brand recognition, the quality, variety and taste of our products and the atmosphere created by making treats in the store. Our experience in choosing store sites and our training of franchisees also help each store compete. Finding good sites at acceptable rents is difficult, and franchisees often struggle to obtain financing for new stores. Our cafés offer 8 to 16 frozen yogurt flavours and up to 70 toppings, which customers serve themselves. Candy sales are seasonal and peak around the year-end holidays and other gift-giving seasons.\n\nStrategy and growth plans\nFactory production for all stores will stay at Larkspur Mesa, where we have added automated equipment and a new production scheduling system. New stores will continue to be placed in busy locations such as shopping centres, tourist areas and airports. We also aim to raise sales at existing stores with new products and packaging. Our co-branded counters inside about 90 Frostline Ices shops let us sell where a full chocolate store would not pay its way. We expect co-branding to remain a low-cost way to add locations in the coming year. We plan to spend about $0.9 million on factory and office improvements in the coming year. We plan to keep paying a quarterly dividend, which cost $2.7 million this year, from operating cash flow. We will keep selling Copper Kettle chocolates through specialty channels, which also helps build the brand in regions with few of our stores. New warehouse and tracking systems have also made deliveries to stores faster and cheaper. We expect these systems to keep lowering our cost of delivering to stores in the coming year.\n\nFinancial summary\nRevenue fell 9.5% to $33.5 million from $37.0 million. Sales of chocolates to franchisees, licensees and other buyers make up most of our revenue, and the fall came mainly from lower purchases by Pinemont Markets. Total operating costs fell 4% to $30.6 million from $32.0 million. Operating income fell 42% to $2.9 million from $5.0 million. Factory gross margin fell by about 4.5 percentage points because production volume fell about 13.5% and we wrote off more old stock. General and administrative expenses fell to 9.9% of revenue from 10.3%. Net income was $2.1 million, compared with $2.9 million in the prior year. Operating activities generated $3.9 million of cash, compared with $4.7 million a year earlier. We paid $2.7 million in dividends, repaid $1.4 million of debt and spent $0.6 million on equipment. Working capital rose to $9.2 million from $7.2 million. We ended the year with $5.2 million in cash and an unused $4.9 million credit line.",
+  "facts": {
+   "company": "Larkspur Confections: chocolate maker, franchisor and store operator (Copper Kettle chocolate stores, Swirlberry frozen yogurt cafés)",
+   "business_model": "b2b",
+   "products": [
+    "Copper Kettle chocolates, fudge, caramel apples (about 330 stores)",
+    "Swirlberry self-serve frozen yogurt cafés (about 100)",
+    "specialty channels: fundraising, corporate gifts, private label, online"
+   ],
+   "customers": [
+    "franchisees and licensees (buy chocolates from the factory)",
+    "Pinemont Markets: largest customer outside the store network, 9% of revenue (13% a year earlier); fictitious name for the filing's unnamed largest customer",
+    "Frostline Ices shops with co-branded counters (about 90; fictitious name for the filing's named co-branding partner)",
+    "consumers in busy retail locations"
+   ],
+   "channels": [
+    "franchised and licensed stores; own stores (10% of revenue)",
+    "co-branded counters",
+    "specialty channels"
+   ],
+   "locations": [
+    "Larkspur Mesa factory supplies all stores",
+    "about 98% of revenue from the home market"
+   ],
+   "ownership": "independent listed company (not stated in the text)",
+   "competitors": [
+    "chocolate and candy shops incl. Ellery Chocolatiers",
+    "packaged chocolates in department stores, supermarkets, gift shops",
+    "frozen yogurt chains, ice cream shops, dessert cafés"
+   ],
+   "market_position": "competes on brand, product quality and in-store making",
+   "strategy_items": [
+    "keep all production at Larkspur Mesa",
+    "place stores in busy locations",
+    "raise same-store sales with new products and packaging",
+    "co-branding",
+    "about $0.9 million capital spending",
+    "keep quarterly dividend",
+    "specialty channels"
+   ],
+   "constraints": [
+    "operating cash flow $3.9 million",
+    "cash $5.2 million and unused $4.9 million credit line"
+   ],
+   "key_figures": [
+    {
+     "name": "revenue",
+     "value": 33.5,
+     "unit": "$m"
+    },
+    {
+     "name": "revenue prior year",
+     "value": 37.0,
+     "unit": "$m"
+    },
+    {
+     "name": "revenue change",
+     "value": -9.5,
+     "unit": "%"
+    },
+    {
+     "name": "total operating costs",
+     "value": 30.6,
+     "unit": "$m"
+    },
+    {
+     "name": "same, prior year",
+     "value": 32.0,
+     "unit": "$m"
+    },
+    {
+     "name": "operating income",
+     "value": 2.9,
+     "unit": "$m"
+    },
+    {
+     "name": "operating income prior year",
+     "value": 5.0,
+     "unit": "$m"
+    },
+    {
+     "name": "net income",
+     "value": 2.1,
+     "unit": "$m"
+    },
+    {
+     "name": "net income prior year",
+     "value": 2.9,
+     "unit": "$m"
+    },
+    {
+     "name": "factory gross margin change",
+     "value": -4.5,
+     "unit": "percentage points",
+     "note": "the filing gives the change (450 basis points) but not the level, so no gross margin level is stated"
+    },
+    {
+     "name": "Pinemont purchases",
+     "value": 3.0,
+     "unit": "$m"
+    },
+    {
+     "name": "same, prior year",
+     "value": 4.9,
+     "unit": "$m"
+    },
+    {
+     "name": "revenue mix",
+     "value": "70 / 20 / 10",
+     "unit": "%"
+    },
+    {
+     "name": "made on premises",
+     "value": 52,
+     "unit": "%"
+    },
+    {
+     "name": "operating cash flow",
+     "value": 3.9,
+     "unit": "$m"
+    },
+    {
+     "name": "operating cash flow prior year",
+     "value": 4.7,
+     "unit": "$m"
+    },
+    {
+     "name": "dividends",
+     "value": 2.7,
+     "unit": "$m"
+    },
+    {
+     "name": "debt repaid",
+     "value": 1.4,
+     "unit": "$m"
+    },
+    {
+     "name": "capital spending",
+     "value": 0.6,
+     "unit": "$m"
+    },
+    {
+     "name": "year-end cash",
+     "value": 5.2,
+     "unit": "$m"
+    },
+    {
+     "name": "credit line",
+     "value": 4.9,
+     "unit": "$m"
+    },
+    {
+     "name": "planned capital spending",
+     "value": 0.9,
+     "unit": "$m"
+    }
+   ],
+   "names": [
+    {
+     "name": "Copper Kettle",
+     "kind": "product"
+    },
+    {
+     "name": "Swirlberry",
+     "kind": "product"
+    },
+    {
+     "name": "Larkspur Mesa",
+     "kind": "site"
+    },
+    {
+     "name": "Pinemont Markets",
+     "kind": "customer"
+    }
+   ],
+   "source_changes": "figures moved by about 3% from the filing and kept consistent; all names, places, competitors and customers are fictitious"
+  },
+  "hooks": [
+   {
+    "type": "distant-conflict",
+    "fact": "factory location (Larkspur Mesa)",
+    "sentences": [
+     "We make our chocolates and other candies at our factory in Larkspur Mesa, which supplies all of our stores.",
+     "Factory production for all stores will stay at Larkspur Mesa, where we have added automated equipment and a new production scheduling system."
+    ]
+   },
+   {
+    "type": "distant-conflict",
+    "fact": "franchise model: franchisees buy from the factory",
+    "sentences": [
+     "Nearly all of our stores are owned by franchisees or licensees, who buy their chocolates from our factory.",
+     "Sales of chocolates to franchisees, licensees and other buyers make up most of our revenue, and the fall came mainly from lower purchases by Pinemont Markets."
+    ]
+   },
+   {
+    "type": "distant-conflict",
+    "fact": "store locations (busy retail sites)",
+    "sentences": [
+     "Our stores are mainly in shopping centres, outlet centres, tourist areas, airports and busy streets with heavy foot traffic.",
+     "New stores will continue to be placed in busy locations such as shopping centres, tourist areas and airports."
+    ]
+   },
+   {
+    "type": "local-contradiction",
+    "topic": "competitors",
+    "sentences": [
+     "Our chocolate stores compete with other chocolate and candy shops, including national chains such as Ellery Chocolatiers.",
+     "Packaged chocolates sold in department stores, supermarkets and gift shops also compete for the same customers.",
+     "Our Swirlberry cafés compete with other frozen yogurt chains, ice cream shops and dessert cafés."
+    ]
+   },
+   {
+    "type": "local-contradiction",
+    "topic": "the Copper Kettle store",
+    "sentences": [
+     "Each Copper Kettle store makes fudge, caramel apples and other treats in front of customers.",
+     "In the year, about 52% of the products sold in our chocolate stores were made on the premises.",
+     "A typical store is about 1,000 square feet and offers up to 100 of our chocolates, and as many as 200 during the holiday seasons."
+    ]
+   },
+   {
+    "type": "conclusion",
+    "claim": "We expect these systems to keep lowering our cost of delivering to stores in the coming year.",
+    "evidence": [
+     "New warehouse and tracking systems have also made deliveries to stores faster and cheaper."
+    ]
+   },
+   {
+    "type": "conclusion",
+    "claim": "We expect co-branding to remain a low-cost way to add locations in the coming year.",
+    "evidence": [
+     "Our co-branded counters inside about 90 Frostline Ices shops let us sell where a full chocolate store would not pay its way."
+    ]
+   },
+   {
+    "type": "plan-constraint",
+    "plan": "We plan to spend about $0.9 million on factory and office improvements in the coming year.",
+    "constraint": "Operating activities generated $3.9 million of cash, compared with $4.7 million a year earlier."
+   },
+   {
+    "type": "plan-constraint",
+    "plan": "We plan to keep paying a quarterly dividend, which cost $2.7 million this year, from operating cash flow.",
+    "constraint": "We ended the year with $5.2 million in cash and an unused $4.9 million credit line."
+   }
+  ]
+ },
+ "errors": [],
+ "warnings": [
+  "capitalised words also in the filing: Factory"
+ ],
+ "writer": "claude-opus-5-5 (Claude Code research session)",
+ "origin": "EDGAR 2019",
+ "structure": "financial",
+ "manual_sha": "b5f10d1003d88549"
+}

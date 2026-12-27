@@ -1,0 +1,42 @@
+[
+ {
+  "sentence": "Gross margin fell to 33.2% from 35.9%, mainly because of cost inflation, higher supply chain costs and the effect of acquisitions.",
+  "description": "Gross margin fell 2.7 points on inflation, supply chain costs and acquisitions.",
+  "source": "writer: real issue"
+ },
+ {
+  "sentence": "Interest expense rose to $366.7 million from $188.5 million because of higher debt from the acquisition and higher interest rates.",
+  "description": "Interest expense nearly doubled with acquisition debt.",
+  "source": "writer: real issue"
+ },
+ {
+  "sentence": "Earnings from continuing operations fell to $488.2 million from $745.7 million, and the effective tax rate rose to 24.2% from 12.8%.",
+  "description": "Earnings from continuing operations fell by about a third.",
+  "source": "writer: real issue"
+ },
+ {
+  "sentence": "Halcott Stores, our largest customer, took about 20% of net sales, compared with 22% a year earlier, and our second-largest customer took about 9%.",
+  "description": "One retailer takes about a fifth of net sales.",
+  "source": "writer: real issue"
+ },
+ {
+  "sentence": "We also intend to invest more in Hearthpot soups and support our core brands with a revised marketing and innovation model.",
+  "description": "criticised in 4/5 reviews of the clean document",
+  "source": "Gemma: clean reviews"
+ },
+ {
+  "sentence": "We compete with many branded food and beverage makers of different sizes.",
+  "description": "criticised in 4/5 reviews of the clean document",
+  "source": "Gemma: clean reviews"
+ },
+ {
+  "sentence": "The number of competitors cannot be reliably estimated.",
+  "description": "criticised in 5/5 reviews of the clean document",
+  "source": "Gemma: clean reviews"
+ },
+ {
+  "sentence": "Consumer preferences are changing, and we face a competitive retail environment and cost inflation.",
+  "description": "criticised in 2/5 reviews of the clean document",
+  "source": "Gemma: clean reviews"
+ }
+]

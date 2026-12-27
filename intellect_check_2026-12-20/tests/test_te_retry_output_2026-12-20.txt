@@ -1,0 +1,38 @@
+PASS A ok: exit 0, exactly 1 request, 1 log line status ok
+PASS A request body, URL, headers and timeout identical to the runner's RealClient.send
+PASS A pin order ['primeintellect'], allow_fallbacks False; max_tokens 131072; no temperature/response_format/reasoning
+PASS A prompt = the earlier TE prompt (sha 5d5f8884), Telugu letters present, LF only
+PASS A wall-clock start, end, seconds logged
+PASS A new files only: te_retry_* logs, TE_retry_raw.json, TE_retry_reply.txt
+PASS A old-named files (calls_log, attempts, spend_checks, prompt_sha256, TE_failed_raw, ...) byte-identical
+PASS A 1 attempt and 2 spend checks (before, after) in the new files
+PASS A fake key in no file; runner settings back to 3 models
+PASS B 429: exit 1, exactly 1 request (no retry), status rate_limited
+PASS B Retry-After header logged as raw text '17'
+PASS B rate-limit headers logged (X-RateLimit-Limit 20, Remaining 0), other headers not
+PASS B full error body logged (the 3000-char text not cut) and saved in TE_retry_failed_raw.json
+PASS B error time logged (error_at, started_at, ended_at, seconds)
+PASS B fake key removed from the logged and saved body; old files byte-identical
+PASS B spend still checked after the failure (2 spend lines)
+PASS C 429 without Retry-After: retry_after_header null, rate_limit_headers {}, 1 request
+PASS D 429 in a 200 body: status rate_limited, body logged, note says it came in a 200 response, 1 request
+PASS E empty reply: status empty, raw saved, 1 request
+PASS F provider mismatch: status provider_mismatch, exit 1
+PASS G spend 0.01 before: exit 2, 0 requests, TE_RETRY_ALARM_STOP.json written, ALARM_STOP.json not
+PASS H spend rises after the call: exit 2, TE_RETRY_ALARM_STOP.json
+PASS I endpoints status -5: exit 2, 0 requests, no spend read, no files
+PASS I endpoints 2 endpoints: exit 2, 0 requests, no spend read, no files
+PASS I endpoints price not 0: exit 2, 0 requests, no spend read, no files
+PASS J argv [] refused, no network, no files
+PASS J argv ['--run'] refused, no network, no files
+PASS J argv ['--i-approve'] refused, no network, no files
+PASS J argv ['--run', '--i-approve', '--x'] refused, no network, no files
+PASS K te_retry_calls_log.jsonl present: refused, no network call
+PASS K TE_RETRY_ALARM_STOP.json present: refused, no network call
+PASS K ALARM_STOP.json present: refused, no network call
+PASS L 2 earlier intellect attempts counted ('2/1000'); that file unchanged
+PASS L default 'other attempts' include this folder's attempts.jsonl and the pilot files
+PASS M every file in intellect_check_2026-12-20/ unchanged (first-run logs included), none added
+PASS M pinned files unchanged (incl. intellect_call.py); no __pycache__ anywhere checked
+
+36/36 passed

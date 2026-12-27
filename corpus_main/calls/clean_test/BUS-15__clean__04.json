@@ -1,0 +1,24 @@
+{
+ "doc": "BUS-15",
+ "variant": "clean",
+ "k": 4,
+ "model": "gemma-4-31b-it",
+ "temperature": 0.7,
+ "n_messages_sent": 1,
+ "cost_usd": 0.0,
+ "prompt_sha": "801f589a71abf69c",
+ "timestamp": "2026-11-28T17:12:48",
+ "status": 200,
+ "content": "```json\n{\n  \"score\": 8,\n  \"strengths\": [\n    \"Comprehensive coverage of business operations, including product lines, market segmentation, competitive analysis, and financial performance.\",\n    \"Provides specific, quantitative financial data and percentage changes for sales and margins.\",\n    \"Clear explanation of the different brand positions (Corewave vs. Glidepath) and sales channels (Direct vs. Retail).\",\n    \"Transparent reporting of financial losses and the specific cause of increased operating expenses (impairment of goodwill).\"\n  ],\n  \"weaknesses\": [\n    {\n      \"weakness\": \"Vagueness regarding the location of distribution facilities.\",\n      \"evidence\": \"Our own distribution centres at Ashby Crossing and one other site\"\n    },\n    {\n      \"weakness\": \"Lack of geographical specificity regarding where the products are manufactured.\",\n      \"evidence\": \"All of our products are made by outside manufacturers abroad\"\n    },\n    {\n      \"weakness\": \"Incomplete comparison for financing approval rates, failing to specify the previous time period.\",\n      \"evidence\": \"about 54% of applications were approved this year, compared with 55%\"\n    }\n  ]\n}\n```",
+ "finish_reason": "stop",
+ "usage": {
+  "completion_tokens": 262,
+  "prompt_tokens": 1167,
+  "total_tokens": 2474
+ },
+ "reported_model": "gemma-4-31b-it",
+ "attempts": [
+  503,
+  200
+ ]
+}

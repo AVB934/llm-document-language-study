@@ -1,0 +1,42 @@
+[
+ {
+  "sentence": "We have many competitors in making and selling clothing, many of them larger, with better-known brands and bigger marketing budgets.",
+  "description": "Many competitors are larger, with better-known brands and bigger marketing budgets.",
+  "source": "writer: real issue"
+ },
+ {
+  "sentence": "Gross margin fell to 19.7% of net sales from 20.7%, mainly because of higher raw material costs and acquisition costs.",
+  "description": "Gross margin fell a full point on raw material and integration costs.",
+  "source": "writer: real issue"
+ },
+ {
+  "sentence": "Operating income was $16.4 million, compared with $17.9 million a year earlier.",
+  "description": "Operating income fell despite 9% sales growth.",
+  "source": "writer: real issue"
+ },
+ {
+  "sentence": "Interest expense rose to $7.8 million from $5.9 million because of higher debt and interest rates.",
+  "description": "Interest expense rose with higher debt.",
+  "source": "writer: real issue"
+ },
+ {
+  "sentence": "We expect that growth to continue in the coming year across several sales channels.",
+  "description": "criticised in 4/5 reviews of the clean document",
+  "source": "Gemma: clean reviews"
+ },
+ {
+  "sentence": "Our six sewing plants are in our home market and in nearby countries.",
+  "description": "criticised in 3/5 reviews of the clean document",
+  "source": "Gemma: clean reviews"
+ },
+ {
+  "sentence": "Activewear sales rose 9.3% to $400.8 million, mainly from growth at Inkrun and an acquisition, and Lifestyle sales rose 8.1% to $44.0 million.",
+  "description": "criticised in 5/5 reviews of the clean document",
+  "source": "Gemma: clean reviews"
+ },
+ {
+  "sentence": "Operating cash flow was $9.7 million, compared with $21.8 million, as receivables and inventory rose.",
+  "description": "criticised in 3/5 reviews of the clean document",
+  "source": "Gemma: clean reviews"
+ }
+]

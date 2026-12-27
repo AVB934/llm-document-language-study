@@ -1,0 +1,180 @@
+{
+ "relations": [
+  {
+   "inputs": {
+    "r19": 614.5,
+    "r18": 667.6,
+    "chg": 8
+   },
+   "relation": "(r18 - r19) / r18 * 100 == chg",
+   "tolerance": 0.6,
+   "sentences": [
+    "Net sales fell 8% to $614.5 million from $667.6 million, or 6% excluding an extra week in the prior year."
+   ]
+  },
+  {
+   "inputs": {
+    "g19": 213.0,
+    "g18": 242.2,
+    "gchg": 12
+   },
+   "relation": "(g18 - g19) / g18 * 100 == gchg",
+   "tolerance": 0.6,
+   "sentences": [
+    "Gross profit fell 12% to $213.0 million from $242.2 million, a gross margin of 34.7% compared with 36.3%."
+   ]
+  },
+  {
+   "inputs": {
+    "g19": 213.0,
+    "r19": 614.5,
+    "gm19": 34.7
+   },
+   "relation": "g19 / r19 * 100 == gm19",
+   "tolerance": 0.06,
+   "sentences": [
+    "Gross profit fell 12% to $213.0 million from $242.2 million, a gross margin of 34.7% compared with 36.3%.",
+    "Net sales fell 8% to $614.5 million from $667.6 million, or 6% excluding an extra week in the prior year."
+   ]
+  },
+  {
+   "inputs": {
+    "g18": 242.2,
+    "r18": 667.6,
+    "gm18": 36.3
+   },
+   "relation": "g18 / r18 * 100 == gm18",
+   "tolerance": 0.06,
+   "sentences": [
+    "Gross profit fell 12% to $213.0 million from $242.2 million, a gross margin of 34.7% compared with 36.3%.",
+    "Net sales fell 8% to $614.5 million from $667.6 million, or 6% excluding an extra week in the prior year."
+   ]
+  },
+  {
+   "inputs": {
+    "o19": 232.2,
+    "o18": 238.9,
+    "ochg": 3
+   },
+   "relation": "(o18 - o19) / o18 * 100 == ochg",
+   "tolerance": 0.6,
+   "sentences": [
+    "Operating expenses fell 3% to $232.2 million, or 37.8% of net sales, from $238.9 million, or 35.8%."
+   ]
+  },
+  {
+   "inputs": {
+    "o19": 232.2,
+    "r19": 614.5,
+    "op19": 37.8
+   },
+   "relation": "o19 / r19 * 100 == op19",
+   "tolerance": 0.06,
+   "sentences": [
+    "Operating expenses fell 3% to $232.2 million, or 37.8% of net sales, from $238.9 million, or 35.8%.",
+    "Net sales fell 8% to $614.5 million from $667.6 million, or 6% excluding an extra week in the prior year."
+   ]
+  },
+  {
+   "inputs": {
+    "o18": 238.9,
+    "r18": 667.6,
+    "op18": 35.8
+   },
+   "relation": "o18 / r18 * 100 == op18",
+   "tolerance": 0.06,
+   "sentences": [
+    "Operating expenses fell 3% to $232.2 million, or 37.8% of net sales, from $238.9 million, or 35.8%.",
+    "Net sales fell 8% to $614.5 million from $667.6 million, or 6% excluding an extra week in the prior year."
+   ]
+  },
+  {
+   "inputs": {
+    "g19": 213.0,
+    "o19": 232.2,
+    "loss": 19.2
+   },
+   "relation": "o19 - g19 == loss",
+   "tolerance": 0.06,
+   "sentences": [
+    "Gross profit fell 12% to $213.0 million from $242.2 million, a gross margin of 34.7% compared with 36.3%.",
+    "Operating expenses fell 3% to $232.2 million, or 37.8% of net sales, from $238.9 million, or 35.8%.",
+    "We made an operating loss of $19.2 million, compared with operating income of $3.3 million, and a net loss of $22.9 million, compared with net income of $0.1 million."
+   ]
+  },
+  {
+   "inputs": {
+    "g18": 242.2,
+    "o18": 238.9,
+    "oi18": 3.3
+   },
+   "relation": "g18 - o18 == oi18",
+   "tolerance": 0.06,
+   "sentences": [
+    "Gross profit fell 12% to $213.0 million from $242.2 million, a gross margin of 34.7% compared with 36.3%.",
+    "Operating expenses fell 3% to $232.2 million, or 37.8% of net sales, from $238.9 million, or 35.8%.",
+    "We made an operating loss of $19.2 million, compared with operating income of $3.3 million, and a net loss of $22.9 million, compared with net income of $0.1 million."
+   ]
+  }
+ ],
+ "real_issues": [
+  {
+   "sentence": "We made an operating loss of $19.2 million, compared with operating income of $3.3 million, and a net loss of $22.9 million, compared with net income of $0.1 million.",
+   "description": "Swing to an operating and net loss."
+  },
+  {
+   "sentence": "Two rival networks under common ownership are much larger than we are in revenue and customers, and their programming reaches more homes.",
+   "description": "Two much larger rival networks reach more homes."
+  },
+  {
+   "sentence": "Our rivals mainly pay distributors a share of sales, while our carriage fees are mostly fixed, so our distribution costs are a higher share of sales than theirs.",
+   "description": "Fixed carriage fees make distribution costs a higher share of sales than rivals'."
+  },
+  {
+   "sentence": "Our share price has fallen below $1.00, so we no longer meet our stock exchange's listing rules.",
+   "description": "Share price below $1.00 and out of compliance with listing rules."
+  }
+ ],
+ "removed_identifiers": [
+  "EVINE",
+  "EVINE Live",
+  "Evine",
+  "Evine Too",
+  "evine.com",
+  "ValuePay",
+  "Synchrony",
+  "Synchrony Financial",
+  "Eden Prairie",
+  "Minnesota",
+  "Bowling Green",
+  "Kentucky",
+  "Los Angeles",
+  "California",
+  "Boston",
+  "WWDP",
+  "QVC",
+  "HSN",
+  "Qurate",
+  "Jewelry Television",
+  "Multimedia Commerce",
+  "PNC",
+  "CIBC",
+  "GACP",
+  "Great American",
+  "Nasdaq",
+  "Shady Oak",
+  "Rosenblatt",
+  "Purcel",
+  "Fike",
+  "Vassallo",
+  "Riley",
+  "AT&T",
+  "Verizon",
+  "Wayfair",
+  "Quill",
+  "North Dakota",
+  "South Dakota",
+  "Today's Top Value",
+  "United States"
+ ]
+}

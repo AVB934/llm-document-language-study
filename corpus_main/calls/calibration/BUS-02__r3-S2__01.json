@@ -1,0 +1,22 @@
+{
+ "doc": "BUS-02",
+ "variant": "r3-S2",
+ "k": 1,
+ "model": "gemma-4-31b-it",
+ "temperature": 0.7,
+ "n_messages_sent": 1,
+ "prompt_sha": "c78de28f3a6f755e",
+ "timestamp": "2026-11-16T18:11:41",
+ "status": 200,
+ "content": "```json\n{\n  \"score\": 6,\n  \"strengths\": [\n    \"Diversified revenue streams including high-end products, engineering services, and merchandise.\",\n    \"Clear evidence of a financial turnaround from net loss to net profit.\",\n    \"Strategic approach to managing seasonality by introducing performance pickup trucks.\",\n    \"Well-defined distribution network with over 40 franchised dealers.\"\n  ],\n  \"weaknesses\": [\n    {\n      \"weakness\": \"Heavy financial dependence on a single client.\",\n      \"evidence\": \"Most of the growth came from engineering services for our Asian partner, which accounted for about $11 million, or roughly 78% of total revenue.\"\n    },\n    {\n      \"weakness\": \"Lack of finalized terms for a key future business phase.\",\n      \"evidence\": \"Once the sports car engineering project is finished, we expect to move to a manufacturing phase with our Asian partner, although the terms for that phase have not yet been agreed.\"\n    },\n    {\n      \"weakness\": \"Contradictory financial reporting regarding total revenue.\",\n      \"evidence\": \"Revenue more than doubled to $14.1 million from $6.2 million, an increase of about 127%. ... Operations generated $3.2 million in cash on revenue of $16.1 million\"\n    },\n    {\n      \"weakness\": \"Vague description of the founder's qualifications.\",\n      \"evidence\": \"Our founder is experienced in performance vehicles.\"\n    }\n  ]\n}\n```",
+ "finish_reason": "stop",
+ "usage": {
+  "completion_tokens": 337,
+  "prompt_tokens": 1197,
+  "total_tokens": 2533
+ },
+ "reported_model": "gemma-4-31b-it",
+ "attempts": [
+  200
+ ]
+}

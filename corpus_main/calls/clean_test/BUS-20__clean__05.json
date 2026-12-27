@@ -1,0 +1,24 @@
+{
+ "doc": "BUS-20",
+ "variant": "clean",
+ "k": 5,
+ "model": "gemma-4-31b-it",
+ "temperature": 0.7,
+ "n_messages_sent": 1,
+ "cost_usd": 0.0,
+ "prompt_sha": "d24e8c57b5d9d05f",
+ "timestamp": "2026-11-28T18:45:14",
+ "status": 200,
+ "content": "```json\n{\n  \"score\": 8,\n  \"strengths\": [\n    \"Provides detailed and transparent financial metrics, including revenue growth, gross margins, and net income.\",\n    \"Clearly differentiates between the two primary product lines (Reachline and Tessera) and their respective target users.\",\n    \"Includes critical operational KPIs such as subscription revenue retention rate and customer growth numbers.\",\n    \"Openly discloses significant risks, such as legal disputes and heavy financial commitments to a third-party provider.\"\n  ],\n  \"weaknesses\": [\n    {\n      \"weakness\": \"Lack of specific geographic identification for the company's markets.\",\n      \"evidence\": \"About 54% of subscription revenue comes from our home market and 46% from other regions.\"\n    },\n    {\n      \"weakness\": \"Failure to name specific competitors, making the competitive landscape vague.\",\n      \"evidence\": \"In new sales we usually compete with other cloud software makers that focus on life sciences.\"\n    },\n    {\n      \"weakness\": \"Provides a vague warning about future growth without providing a projected rate or specific cause.\",\n      \"evidence\": \"We expect the growth rate of our revenue to decline in the future.\"\n    }\n  ]\n}\n```",
+ "finish_reason": "stop",
+ "usage": {
+  "completion_tokens": 273,
+  "prompt_tokens": 1244,
+  "total_tokens": 2860
+ },
+ "reported_model": "gemma-4-31b-it",
+ "attempts": [
+  503,
+  200
+ ]
+}

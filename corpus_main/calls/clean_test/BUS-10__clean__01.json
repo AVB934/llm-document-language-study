@@ -1,0 +1,23 @@
+{
+ "doc": "BUS-10",
+ "variant": "clean",
+ "k": 1,
+ "model": "gemma-4-31b-it",
+ "temperature": 0.7,
+ "n_messages_sent": 1,
+ "cost_usd": 0.0,
+ "prompt_sha": "1b44b42b4560ef2c",
+ "timestamp": "2026-11-28T15:34:16",
+ "status": 200,
+ "content": "```json\n{\n  \"score\": 8,\n  \"strengths\": [\n    \"Comprehensive structure covering products, market, competition, strategy, and financials\",\n    \"Strong use of quantitative data to support claims and track performance\",\n    \"Clear articulation of the company's unique value proposition and differentiation strategy\",\n    \"Transparent reporting of financial losses and critical operational risks\"\n  ],\n  \"weaknesses\": [\n    {\n      \"weakness\": \"Fails to specify the geographic location of the primary 'home market'.\",\n      \"evidence\": \"In the year, our home market provided 74% of revenue\"\n    },\n    {\n      \"weakness\": \"Provides insufficient detail regarding the specific nature of the increased spending on consulting and product development.\",\n      \"evidence\": \"Operating expenses rose 5% to $4.6 million from $4.4 million, mainly because of consulting and product development costs.\"\n    },\n    {\n      \"weakness\": \"Outlines ambitious growth targets without explaining how they will be funded given the current financial distress and expired credit.\",\n      \"evidence\": \"Because of continuing losses and operating cash outflows, we will need new financing to support our working capital, and our bank credit line expired at the year end.\"\n    }\n  ]\n}\n```",
+ "finish_reason": "stop",
+ "usage": {
+  "completion_tokens": 282,
+  "prompt_tokens": 1211,
+  "total_tokens": 3019
+ },
+ "reported_model": "gemma-4-31b-it",
+ "attempts": [
+  200
+ ]
+}

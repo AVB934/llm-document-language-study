@@ -1,0 +1,338 @@
+{
+ "doc_id": "BUS-24",
+ "writer": "claude-opus-5-5 (Claude Code research session)",
+ "saved_at": "2026-11-28T20:17:46",
+ "problems": [],
+ "below_minimum_after_audit": [],
+ "hooks": [
+  {
+   "type": "distant-conflict",
+   "detail": "revenue mainly from subcontracts with prime contractors",
+   "sentences": [
+    {
+     "text": "Most of our revenue comes from subcontracts with original equipment makers, the prime contractors at the top of the aerospace supply chain.",
+     "section": "Company and products",
+     "section_no": 1,
+     "found": true
+    },
+    {
+     "text": "We will keep earning most of our revenue as a subcontractor to prime contractors.",
+     "section": "Strategy and growth plans",
+     "section_no": 4,
+     "found": true
+    }
+   ],
+   "valid": true,
+   "problems": "",
+   "gap": 3,
+   "valid_after_audit": true,
+   "flagged_sentences": []
+  },
+  {
+   "type": "distant-conflict",
+   "detail": "Corvex acquisition",
+   "sentences": [
+    {
+     "text": "During the year we bought Corvex, a maker of ammunition handling systems for military aircraft, ground vehicles and ships, for $79.3 million.",
+     "section": "Company and products",
+     "section_no": 1,
+     "found": true
+    },
+    {
+     "text": "The Corvex purchase supports our aim of offering more customised engineered products with aftermarket opportunities.",
+     "section": "Strategy and growth plans",
+     "section_no": 4,
+     "found": true
+    }
+   ],
+   "valid": true,
+   "problems": "",
+   "gap": 3,
+   "valid_after_audit": true,
+   "flagged_sentences": []
+  },
+  {
+   "type": "distant-conflict",
+   "detail": "aerospace and defence markets provide most revenue",
+   "sentences": [
+    {
+     "text": "Aerospace and defence markets provided 93% of net revenue in the year: commercial aerospace 48% and military and space 45%.",
+     "section": "Target market and customers",
+     "section_no": 2,
+     "found": true
+    },
+    {
+     "text": "Military and space revenue rose by $47.6 million, commercial aerospace by $46.4 million and industrial by $0.5 million, mainly on higher build rates.",
+     "section": "Financial summary",
+     "section_no": 5,
+     "found": true
+    }
+   ],
+   "valid": true,
+   "problems": "",
+   "gap": 3,
+   "valid_after_audit": true,
+   "flagged_sentences": []
+  },
+  {
+   "type": "local-contradiction",
+   "detail": "supplier tiers",
+   "sentences": [
+    {
+     "text": "Third-tier suppliers mainly provide components and detailed parts.",
+     "section": "Competition",
+     "section_no": 3,
+     "found": true
+    },
+    {
+     "text": "Second-tier suppliers provide more complex parts and take on more design, manufacturing, supply chain and project risk.",
+     "section": "Competition",
+     "section_no": 3,
+     "found": true
+    },
+    {
+     "text": "First-tier suppliers make aircraft sections and buy in assemblies.",
+     "section": "Competition",
+     "section_no": 3,
+     "found": true
+    }
+   ],
+   "valid": true,
+   "problems": "",
+   "valid_after_audit": true,
+   "flagged_sentences": []
+  },
+  {
+   "type": "local-contradiction",
+   "detail": "Electronic Systems products",
+   "sentences": [
+    {
+     "text": "Electronic Systems makes cable assemblies, circuit board assemblies, electromechanical assemblies and lightning protection products.",
+     "section": "Company and products",
+     "section_no": 1,
+     "found": true
+    },
+    {
+     "text": "Its products include radar enclosures, avionics racks and shipboard communication and control enclosures.",
+     "section": "Company and products",
+     "section_no": 1,
+     "found": true
+    },
+    {
+     "text": "It also supplies engineered products such as illuminated switch panels, microwave switches and motion-control motors.",
+     "section": "Company and products",
+     "section_no": 1,
+     "found": true
+    }
+   ],
+   "valid": true,
+   "problems": "",
+   "valid_after_audit": true,
+   "flagged_sentences": []
+  },
+  {
+   "type": "conclusion",
+   "detail": "",
+   "sentences": [
+    {
+     "text": "We expect this long-term growth to support demand for our commercial aerospace products.",
+     "section": "Target market and customers",
+     "section_no": 2,
+     "found": true,
+     "role": "claim"
+    },
+    {
+     "text": "Air passenger traffic grew about 4% in the year, close to its long-term average of about 5%.",
+     "section": "Target market and customers",
+     "section_no": 2,
+     "found": true,
+     "role": "evidence"
+    }
+   ],
+   "valid": true,
+   "problems": "",
+   "valid_after_audit": true,
+   "flagged_sentences": []
+  },
+  {
+   "type": "conclusion",
+   "detail": "",
+   "sentences": [
+    {
+     "text": "We expect this to give more stability to our military and space work over that period.",
+     "section": "Strategy and growth plans",
+     "section_no": 4,
+     "found": true,
+     "role": "claim"
+    },
+    {
+     "text": "A recent budget law in Ostmere raised defence spending limits for the next two years, reducing the risk of automatic cuts.",
+     "section": "Strategy and growth plans",
+     "section_no": 4,
+     "found": true,
+     "role": "evidence"
+    }
+   ],
+   "valid": true,
+   "problems": "",
+   "valid_after_audit": true,
+   "flagged_sentences": []
+  },
+  {
+   "type": "conclusion",
+   "detail": "",
+   "sentences": [
+    {
+     "text": "We expect them to meet our obligations over the next 12 months.",
+     "section": "Financial summary",
+     "section_no": 5,
+     "found": true,
+     "role": "claim"
+    },
+    {
+     "text": "Cash from operations and our unused borrowing capacity are our main sources of short-term liquidity.",
+     "section": "Financial summary",
+     "section_no": 5,
+     "found": true,
+     "role": "evidence"
+    }
+   ],
+   "valid": true,
+   "problems": "",
+   "valid_after_audit": true,
+   "flagged_sentences": []
+  },
+  {
+   "type": "plan-constraint",
+   "detail": "",
+   "sentences": [
+    {
+     "text": "We plan to spend about $16.5 million to $18.5 million on capital projects in the coming year, mainly for new contract awards, funded from operations.",
+     "section": "Strategy and growth plans",
+     "section_no": 4,
+     "found": true,
+     "role": "plan"
+    },
+    {
+     "text": "Operating cash flow rose to $52.5 million from $47.6 million.",
+     "section": "Financial summary",
+     "section_no": 5,
+     "found": true,
+     "role": "constraint"
+    }
+   ],
+   "valid": true,
+   "problems": "",
+   "valid_after_audit": true,
+   "flagged_sentences": []
+  },
+  {
+   "type": "plan-constraint",
+   "detail": "",
+   "sentences": [
+    {
+     "text": "We will repay 1.25% of our new $144.2 million term loan each quarter.",
+     "section": "Strategy and growth plans",
+     "section_no": 4,
+     "found": true,
+     "role": "plan"
+    },
+    {
+     "text": "Net income rose to $33.5 million from $9.3 million.",
+     "section": "Financial summary",
+     "section_no": 5,
+     "found": true,
+     "role": "constraint"
+    }
+   ],
+   "valid": true,
+   "problems": "",
+   "valid_after_audit": true,
+   "flagged_sentences": []
+  },
+  {
+   "type": "plan-constraint",
+   "detail": "",
+   "sentences": [
+    {
+     "text": "We will keep pursuing acquisitions funded mainly by borrowing, as we did for the $79.3 million Corvex purchase.",
+     "section": "Strategy and growth plans",
+     "section_no": 4,
+     "found": true,
+     "role": "plan"
+    },
+    {
+     "text": "Our credit facilities total $494.4 million: a $103.0 million revolving facility and two term loans of $144.2 million and $247.2 million.",
+     "section": "Financial summary",
+     "section_no": 5,
+     "found": true,
+     "role": "constraint"
+    }
+   ],
+   "valid": true,
+   "problems": "",
+   "valid_after_audit": true,
+   "flagged_sentences": []
+  },
+  {
+   "type": "recurring-name",
+   "detail": "product: Corvex",
+   "sentences": [
+    {
+     "text": "Corvex",
+     "section": "Company and products",
+     "found": true
+    },
+    {
+     "text": "Corvex",
+     "section": "Strategy and growth plans",
+     "found": true
+    }
+   ],
+   "valid": true,
+   "problems": "",
+   "valid_after_audit": true,
+   "flagged_sentences": []
+  },
+  {
+   "type": "recurring-name",
+   "detail": "place: Ostmere",
+   "sentences": [
+    {
+     "text": "Ostmere",
+     "section": "Target market and customers",
+     "found": true
+    },
+    {
+     "text": "Ostmere",
+     "section": "Strategy and growth plans",
+     "found": true
+    }
+   ],
+   "valid": true,
+   "problems": "",
+   "valid_after_audit": true,
+   "flagged_sentences": []
+  },
+  {
+   "type": "recurring-name",
+   "detail": "customer: Arden Defence Systems",
+   "sentences": [
+    {
+     "text": "Arden Defence Systems",
+     "section": "Target market and customers",
+     "found": true
+    },
+    {
+     "text": "Arden Defence Systems",
+     "section": "Financial summary",
+     "found": true
+    }
+   ],
+   "valid": true,
+   "problems": "",
+   "valid_after_audit": true,
+   "flagged_sentences": []
+  }
+ ]
+}

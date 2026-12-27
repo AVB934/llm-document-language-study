@@ -1,0 +1,66 @@
+{
+ "relations": [
+  {
+   "inputs": {
+    "r19": 449.3,
+    "r18": 398.6,
+    "chg": 13
+   },
+   "relation": "(r19 - r18) / r18 * 100 == chg",
+   "tolerance": 0.6,
+   "sentences": [
+    "Revenue rose 13% to $449.3 million from $398.6 million."
+   ]
+  },
+  {
+   "inputs": {
+    "p19": 57,
+    "m19": 43,
+    "total": 100
+   },
+   "relation": "p19 + m19 == total",
+   "tolerance": 1,
+   "sentences": [
+    "Promotions made up 57% of revenue and media 43%, compared with 63% and 37% a year earlier."
+   ]
+  },
+  {
+   "inputs": {
+    "p18": 63,
+    "m18": 37,
+    "total": 100
+   },
+   "relation": "p18 + m18 == total",
+   "tolerance": 1,
+   "sentences": [
+    "Promotions made up 57% of revenue and media 43%, compared with 63% and 37% a year earlier."
+   ]
+  }
+ ],
+ "real_issues": [
+  {
+   "sentence": "Gross margin fell to 40% from 47%.",
+   "description": "Gross margin fell 7 points."
+  },
+  {
+   "sentence": "Net loss was $38.2 million, compared with $29.1 million in the prior year.",
+   "description": "Net loss widened."
+  },
+  {
+   "sentence": "One client, Harrowfield Brands, accounted for more than 10% of revenue this year, while no client did so a year earlier.",
+   "description": "A single client now exceeds 10% of revenue."
+  }
+ ],
+ "removed_identifiers": [
+  "Quotient",
+  "Coupons.com",
+  "Retailer iQ",
+  "Ubimo",
+  "Elevaate",
+  "Ahalogy",
+  "Crisp",
+  "NCH Marketing",
+  "Mountain View",
+  "California"
+ ]
+}

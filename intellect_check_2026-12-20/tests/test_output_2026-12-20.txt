@@ -1,0 +1,38 @@
+PASS A both ok: exit 0, exactly 2 requests, 2 log lines status ok
+PASS A request body keys are exactly model, messages, max_tokens, provider
+PASS A model = prime-intellect/intellect-4:free, max_tokens 131072
+PASS A provider pinned: order ['primeintellect'], allow_fallbacks False
+PASS A no temperature, no response_format, no reasoning sent
+PASS A one user message; EN prompt has no Telugu, TE prompt has Telugu letters; both LF
+PASS A key sent only in the Authorization header of POST and /key; endpoints page fetched without a key
+PASS A endpoints page = /models/prime-intellect/intellect-4:free/endpoints
+PASS A wall-clock per call logged: started_at, ended_at, seconds (number >= 0)
+PASS A log has provider, model_returned, tokens, finish reason, reasoning length
+PASS A files: prompt_sha256, attempts, calls_log, spend_checks, EN/TE raw + reply, nothing else
+PASS A reply text saved as returned
+PASS A 2 attempts written, 3 spend checks (before, after EN, after TE)
+PASS A fake key appears in no written file
+PASS A runner settings back to 3 models after the run
+PASS B 429 on call 1: exit 1, 1 request, status rate_limited, EN_failed_raw.json, no TE
+PASS B failed call also has started_at, ended_at, seconds
+PASS B fake key removed from the saved error body
+PASS C empty reply: exit 1, 1 request, status empty, empty_reply_but_reasoning True, raw saved
+PASS D provider mismatch: exit 1, 1 request, status provider_mismatch, no TE
+PASS E call 2 HTTP 500: exit 1, 2 requests, statuses ok / failed, TE_failed_raw.json
+PASS F spend 0.01 before: exit 2, 0 requests, ALARM_STOP.json
+PASS G spend rises after call 1: exit 2, 1 request, ALARM_STOP.json
+PASS H endpoints status -5: exit 2, 0 requests, no spend read, no files
+PASS H endpoints 2 endpoints: exit 2, 0 requests, no spend read, no files
+PASS H endpoints price not 0: exit 2, 0 requests, no spend read, no files
+PASS H endpoints other provider: exit 2, 0 requests, no spend read, no files
+PASS I argv [] refused: no network call, no files
+PASS I argv ['--run'] refused: no network call, no files
+PASS I argv ['--i-approve'] refused: no network call, no files
+PASS I argv ['--run', '--i-approve', '--extra'] refused: no network call, no files
+PASS J calls_log.jsonl present: refused, no network call
+PASS J ALARM_STOP.json present: refused, no network call
+PASS K 3 recent pilot attempts counted (the 25 h old one not): '3/1000' before calls; file unchanged
+PASS L pinned files (run_pilot.py, run_config.json, study_config, DOC-01, Telugu) unchanged
+PASS L no __pycache__ in pilot5_english_free/, study_config/ or intellect_check_2026-12-20/
+
+36/36 passed

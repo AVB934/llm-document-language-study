@@ -1,0 +1,63 @@
+PASS   log 1: file unchanged, nothing on stderr
+
+--- screen for the made-up log ---
+log sha256 48f4da4b763635d4aab38edff510191f93d080d8e695bbe7cb10856940cc9b83 (same before and after)
+records 8: ok 4, invalid JSON 1, failed 2, wrong provider 1
+replies 7: answered 5, without a usable answer 2
+
+tokens per answer        counted  missing       mean     median   90th pct        max      total
+input                          4        1     2500.0     2500.0       4000       4000      10000
+output (all)                   5        0      500.0      500.0        900        900       2500
+  of which thinking            4        1      275.0      250.0        600        600       1100
+output without thinking        4        1      175.0      150.0        300        300        700
+
+answers stopped at the output limit: 1
+empty failed attempts (not in the table): 2, input tokens 1700, output tokens 50, without full token numbers 1
+--- end ---
+
+PASS exit 0
+PASS input
+PASS output (all)
+PASS thinking
+PASS output without thinking
+PASS records line
+PASS replies line (retried reply counted once)
+PASS stopped at the limit
+PASS empty attempts apart
+PASS   log 2: file unchanged, nothing on stderr
+PASS 90th percentile of 1..20 is 18, median 10.5
+PASS   log 3: file unchanged, nothing on stderr
+PASS empty log: no crash
+PASS   log 4: file unchanged, nothing on stderr
+PASS only failures: dashes, not zeros
+PASS   log 5: file unchanged, nothing on stderr
+PASS broken JSON: only 'JSONDecodeError line 2'
+PASS   log 6: file unchanged, nothing on stderr
+PASS broken UTF-8: only 'UnicodeDecodeError line 2'
+PASS   log 7: file unchanged, nothing on stderr
+PASS line is not a record: only 'AttributeError line 2'
+PASS   log 8: file unchanged, nothing on stderr
+PASS same reply answered twice: only 'DuplicateReply line 3'
+PASS   log 9: file unchanged, nothing on stderr
+PASS thinking above output: only 'ThinkingAboveOutput line 1'
+PASS   log 10: file unchanged, nothing on stderr
+PASS token number is text: only 'BadTokenNumber line 1'
+PASS   log 11: file unchanged, nothing on stderr
+PASS token number negative: only 'BadTokenNumber line 1'
+PASS   log 12: file unchanged, nothing on stderr
+PASS token number true/false: only 'BadTokenNumber line 1'
+PASS   log 13: file unchanged, nothing on stderr
+PASS unknown status: only 'UnknownStatus line 1'
+PASS   log 14: file unchanged, nothing on stderr
+PASS no code: only 'MissingCode line 1'
+PASS log changed while reading
+PASS command line: missing file
+PASS command line: no path
+PASS command line: two paths
+PASS command line gives the same screen as in-process
+PASS no answer text and no code on any screen
+PASS only the made-up logs were opened, for reading only
+PASS no network, no program started, no file changed
+PASS code has no .env, key, environment or network use
+
+45/45 passed | script sha256 094aa1276b5e4b6f0bf9be6f2f46f73abca8e7d1e9baf7048aa6bb58b26d8853

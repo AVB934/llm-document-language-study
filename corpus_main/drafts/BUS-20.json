@@ -1,0 +1,518 @@
+{
+ "doc_id": "BUS-20",
+ "attempts": [
+  {
+   "at": "2026-11-28T18:07:37",
+   "errors": [],
+   "manual_sha": "a6edd42280e32902"
+  }
+ ],
+ "final": {
+  "relations": [
+   {
+    "inputs": {
+     "r19": 888.1,
+     "r18": 711.3,
+     "chg": 25
+    },
+    "relation": "(r19 - r18) / r18 * 100 == chg",
+    "tolerance": 0.6,
+    "sentences": [
+     "Total revenue rose 25% to $888.1 million from $711.3 million."
+    ]
+   },
+   {
+    "inputs": {
+     "s19": 715.3,
+     "s18": 576.2,
+     "schg": 24
+    },
+    "relation": "(s19 - s18) / s18 * 100 == schg",
+    "tolerance": 0.6,
+    "sentences": [
+     "Subscription revenue rose 24% to $715.3 million from $576.2 million and made up 81% of total revenue."
+    ]
+   },
+   {
+    "inputs": {
+     "s19": 715.3,
+     "r19": 888.1,
+     "sh": 81
+    },
+    "relation": "s19 / r19 * 100 == sh",
+    "tolerance": 0.6,
+    "sentences": [
+     "Subscription revenue rose 24% to $715.3 million from $576.2 million and made up 81% of total revenue.",
+     "Total revenue rose 25% to $888.1 million from $711.3 million."
+    ]
+   },
+   {
+    "inputs": {
+     "s19": 715.3,
+     "s18": 576.2,
+     "inc": 139.1
+    },
+    "relation": "s19 - s18 == inc",
+    "tolerance": 0.06,
+    "sentences": [
+     "Subscription revenue rose 24% to $715.3 million from $576.2 million and made up 81% of total revenue.",
+     "Of the $139.1 million rise in subscription revenue, $99.3 million came from Tessera and $39.8 million from Reachline."
+    ]
+   },
+   {
+    "inputs": {
+     "tv": 99.3,
+     "rl": 39.8,
+     "inc": 139.1
+    },
+    "relation": "tv + rl == inc",
+    "tolerance": 0.06,
+    "sentences": [
+     "Of the $139.1 million rise in subscription revenue, $99.3 million came from Tessera and $39.8 million from Reachline."
+    ]
+   },
+   {
+    "inputs": {
+     "rd": 27.6,
+     "sm": 20.7,
+     "ga": 26.8,
+     "tot": 75.1
+    },
+    "relation": "rd + sm + ga == tot",
+    "tolerance": 0.06,
+    "sentences": [
+     "Operating expenses rose by $75.1 million, of which sales and marketing accounted for $20.7 million.",
+     "Research and development spending rose by $27.6 million, mainly because headcount in that team grew 15%.",
+     "General and administrative spending rose by $26.8 million, including $12.1 million of share-based pay for a large grant to our chief executive and $4.9 million of legal fees."
+    ]
+   },
+   {
+    "inputs": {
+     "n19": 236.7,
+     "n18": 155.7,
+     "nchg": 52
+    },
+    "relation": "(n19 - n18) / n18 * 100 == nchg",
+    "tolerance": 0.6,
+    "sentences": [
+     "Net income rose 52% to $236.7 million from $155.7 million, helped by an effective tax rate of 3.7%, compared with 8.8%."
+    ]
+   },
+   {
+    "inputs": {
+     "t": 47,
+     "r": 53,
+     "total": 100
+    },
+    "relation": "t + r == total",
+    "tolerance": 1,
+    "sentences": [
+     "Tessera provided 47% of total revenue in the year and Reachline 53%."
+    ]
+   },
+   {
+    "inputs": {
+     "h": 54,
+     "o": 46,
+     "total": 100
+    },
+    "relation": "h + o == total",
+    "tolerance": 1,
+    "sentences": [
+     "About 54% of subscription revenue comes from our home market and 46% from other regions."
+    ]
+   }
+  ],
+  "real_issues": [
+   {
+    "sentence": "Some competitors have longer histories, much greater resources and stronger brand recognition than we have.",
+    "description": "Competitors with longer histories and much greater resources."
+   },
+   {
+    "sentence": "We are in legal disputes with competitors who claim we misused their trade secrets.",
+    "description": "Trade secret litigation with competitors."
+   },
+   {
+    "sentence": "General and administrative spending rose by $26.8 million, including $12.1 million of share-based pay for a large grant to our chief executive and $4.9 million of legal fees.",
+    "description": "Administrative costs jumped on a large CEO option grant and legal fees."
+   },
+   {
+    "sentence": "We expect the growth rate of our revenue to decline in the future.",
+    "description": "Revenue growth is expected to slow."
+   }
+  ],
+  "removed_identifiers": [
+   "Veeva",
+   "Veeva Systems",
+   "Veeva Vault",
+   "Vault",
+   "Commercial Cloud",
+   "Veeva CRM",
+   "Nitro",
+   "OpenData",
+   "Oncology Link",
+   "PromoMats",
+   "MedComms",
+   "QualityOne",
+   "RegulatoryOne",
+   "Salesforce",
+   "salesforce.com",
+   "Salesforce1",
+   "Amazon Web Services",
+   "Amazon",
+   "IQVIA",
+   "Medidata",
+   "OpenText",
+   "Oracle",
+   "Microsoft",
+   "Sparta Systems",
+   "EtQ",
+   "Accenture",
+   "Cognizant",
+   "Deloitte",
+   "Bayer",
+   "Boehringer Ingelheim",
+   "Eli Lilly",
+   "Gilead",
+   "Merck",
+   "Novartis",
+   "Alkermes",
+   "Grupo Ferrer",
+   "Ironwood",
+   "LEO Pharma",
+   "Zinc Ahead",
+   "Pleasanton",
+   "California",
+   "Delaware",
+   "Japan",
+   "United Kingdom",
+   "European Union",
+   "North America",
+   "Europe",
+   "Asia",
+   "Hacienda",
+   "Verticals onDemand"
+  ],
+  "document": "Orvane Systems - Business Overview\n\nCompany and products\nOrvane Systems provides cloud software, data and services built for drug makers, biotechnology firms and medical device companies. Our products fall into two areas: Reachline, our commercial software and data, and Tessera, our content and data management applications. Reachline helps sales and medical teams manage their contacts with doctors and includes data on healthcare professionals. Reachline runs on a platform and hosting service supplied by Cumulo, an outside technology company. Cumulo charges us fees that rise with the number of Reachline users, and these fees rose by $3.8 million in the year. Tessera is a suite of content and data applications built on our own platform. Tessera applications serve clinical, regulatory, quality and marketing content teams. Customers can deploy Tessera one application at a time or as a combined system. Tessera already offers quality and regulatory applications to consumer goods, chemicals and cosmetics companies. We expect its design for strict life sciences rules to suit other regulated industries as well. We sell through our own direct sales force, with separate teams for research and commercial buyers. We also offer implementation, training and managed services, often with systems integrator partners. Our head office is at Marrin Hill.\n\nTarget market and customers\nWe served about 741 customers at year end, up from about 644 a year earlier. Our customers range from large global drug makers such as Halvex Medicines to smaller biotechnology firms, contract sales organisations and contract research organisations. Tessera provided 47% of total revenue in the year and Reachline 53%. Tessera had about 589 customers and Reachline about 345, and some customers use both. Many Tessera customers are smaller, earlier-stage companies, so far more companies could use Tessera than Reachline. We expect Tessera's share of our revenue to keep rising. Most customers first deploy our products to a limited number of users in one division or region. Our growth therefore depends on customers renewing their subscriptions, adding users and buying more applications. About 54% of subscription revenue comes from our home market and 46% from other regions.\n\nCompetition\nOur markets change quickly, with evolving regulations, advancing technology and shifting customer needs. In new sales we usually compete with other cloud software makers that focus on life sciences. No single vendor competes with all of our Tessera applications, but several offer rival products for some of them. Our products also compete to replace older on-premises systems and general-purpose cloud tools. Our main competitor in commercial software also builds its customer relationship application on Cumulo's platform and sells health data. Some competitors have longer histories, much greater resources and stronger brand recognition than we have. We are in legal disputes with competitors who claim we misused their trade secrets. Customers choose mainly on compliance features, industry expertise, ease of use, breadth of functions and total cost.\n\nStrategy and growth plans\nWe will keep selling directly, with separate teams for large and smaller life sciences companies and for customers outside life sciences. Our subscription revenue retention rate was 122%, compared with 121% a year earlier. We expect existing customers to keep expanding their use of our products. We will keep running Reachline on Cumulo's platform, where we must still place about $222.9 million of orders before the agreement ends in about six years. We plan to make a safety application available to customers within the next 12 months and to add a claims application for companies outside life sciences. We expect our headcount of about 2,630 to keep rising as we invest in product development, sales and services. We expect the growth rate of our revenue to decline in the future.\n\nFinancial summary\nTotal revenue rose 25% to $888.1 million from $711.3 million. Subscription revenue rose 24% to $715.3 million from $576.2 million and made up 81% of total revenue. Of the $139.1 million rise in subscription revenue, $99.3 million came from Tessera and $39.8 million from Reachline. Gross margin rose to 72% of revenue from 69%. Operating expenses rose by $75.1 million, of which sales and marketing accounted for $20.7 million. Research and development spending rose by $27.6 million, mainly because headcount in that team grew 15%. General and administrative spending rose by $26.8 million, including $12.1 million of share-based pay for a large grant to our chief executive and $4.9 million of legal fees. Net income rose 52% to $236.7 million from $155.7 million, helped by an effective tax rate of 3.7%, compared with 8.8%. Operating cash flow rose to $320.1 million from $240.4 million. At year end, cash, cash equivalents and short-term investments were about $1.13 billion. No single customer, including large drug makers such as Halvex Medicines, accounted for more than 10% of revenue. Capital spending was $8.7 million, compared with $9.9 million a year earlier, when it included fitting out our Marrin Hill head office.",
+  "facts": {
+   "company": "Orvane Systems: cloud software, data and services for life sciences companies",
+   "business_model": "b2b",
+   "products": [
+    "Reachline: fictitious name for the filing's commercial cloud (CRM, data on healthcare professionals)",
+    "Tessera: fictitious name for the filing's content and data management suite on its own platform",
+    "professional services (implementation, consulting, training, managed services)"
+   ],
+   "customers": [
+    "about 741 customers (644 prior); Tessera about 589, Reachline about 345, overlapping",
+    "Halvex Medicines: fictitious name for one of the large global drug makers the filing names as customers (e.g. Novartis)",
+    "smaller biotech firms, contract sales and contract research organisations; consumer goods, chemicals and cosmetics firms (Tessera)"
+   ],
+   "channels": [
+    "own direct sales force with separate research and commercial teams",
+    "systems integrator partners for services"
+   ],
+   "locations": [
+    "Marrin Hill: fictitious name for the head office location (fitted out in the prior year)",
+    "home market 54% of subscription revenue, other regions 46%"
+   ],
+   "ownership": "independent listed company (not stated in the text)",
+   "competitors": [
+    "life sciences cloud software makers; main commercial competitor builds on the same platform provider; legacy and general cloud tools (no names kept)"
+   ],
+   "market_position": "two product areas; competitors with greater resources",
+   "strategy_items": [
+    "direct selling with separate teams",
+    "keep Reachline on Cumulo's platform; about $222.9 million of orders still to place",
+    "safety application within 12 months; claims application",
+    "headcount of about 2,630 to keep rising"
+   ],
+   "constraints": [
+    "Cumulo fees rise with users (+$3.8 million)",
+    "R&D spending +$27.6 million with 15% more staff",
+    "cash and short-term investments about $1.13 billion"
+   ],
+   "suppliers": [
+    "Cumulo: fictitious name for the filing's platform and hosting provider (salesforce.com)"
+   ],
+   "key_figures": [
+    {
+     "name": "revenue",
+     "value": 888.1,
+     "unit": "$m",
+     "note": "filing 862.2, moved by 3%"
+    },
+    {
+     "name": "revenue prior year",
+     "value": 711.3,
+     "unit": "$m",
+     "note": "filing 690.6, moved by 3%"
+    },
+    {
+     "name": "revenue change",
+     "value": 25,
+     "unit": "%"
+    },
+    {
+     "name": "subscription revenue",
+     "value": 715.3,
+     "unit": "$m",
+     "note": "filing 694.5, moved by 3%"
+    },
+    {
+     "name": "subscription revenue prior year",
+     "value": 576.2,
+     "unit": "$m",
+     "note": "filing 559.4, moved by 3%"
+    },
+    {
+     "name": "subscription change",
+     "value": 24,
+     "unit": "%"
+    },
+    {
+     "name": "subscription share",
+     "value": 81,
+     "unit": "%"
+    },
+    {
+     "name": "subscription increase",
+     "value": 139.1,
+     "unit": "$m",
+     "note": "filing 135.0, moved by 3%"
+    },
+    {
+     "name": "Tessera share of increase",
+     "value": 99.3,
+     "unit": "$m"
+    },
+    {
+     "name": "Reachline share of increase",
+     "value": 39.8,
+     "unit": "$m"
+    },
+    {
+     "name": "revenue mix Tessera / Reachline",
+     "value": "47 / 53",
+     "unit": "%"
+    },
+    {
+     "name": "subscription revenue home / other",
+     "value": "54 / 46",
+     "unit": "%",
+     "note": "DERIVED: filing 54% North America; 28% Europe and other + 18% Asia = 46%"
+    },
+    {
+     "name": "gross margin",
+     "value": "72 (69 prior)",
+     "unit": "%"
+    },
+    {
+     "name": "operating expense increase",
+     "value": 75.1,
+     "unit": "$m",
+     "note": "DERIVED: filing R&D 26.8 + S&M 20.1 + G&A 26.0 = 72.9, moved by 3% (the filing's text states no total)"
+    },
+    {
+     "name": "R&D increase",
+     "value": 27.6,
+     "unit": "$m"
+    },
+    {
+     "name": "S&M increase",
+     "value": 20.7,
+     "unit": "$m"
+    },
+    {
+     "name": "G&A increase",
+     "value": 26.8,
+     "unit": "$m"
+    },
+    {
+     "name": "CEO option grant cost",
+     "value": 12.1,
+     "unit": "$m"
+    },
+    {
+     "name": "legal fee increase",
+     "value": 4.9,
+     "unit": "$m"
+    },
+    {
+     "name": "net income",
+     "value": 236.7,
+     "unit": "$m",
+     "note": "filing 229.8, moved by 3%"
+    },
+    {
+     "name": "net income prior year",
+     "value": 155.7,
+     "unit": "$m",
+     "note": "filing 151.2, moved by 3%"
+    },
+    {
+     "name": "net income change",
+     "value": 52,
+     "unit": "%",
+     "note": "DERIVED: 236.7 / 155.7 - 1"
+    },
+    {
+     "name": "effective tax rate",
+     "value": "3.7 (8.8 prior)",
+     "unit": "%"
+    },
+    {
+     "name": "operating cash flow",
+     "value": "320.1 (240.4 prior)",
+     "unit": "$m"
+    },
+    {
+     "name": "cash and short-term investments",
+     "value": 1130,
+     "unit": "$m"
+    },
+    {
+     "name": "capex",
+     "value": "8.7 (9.9 prior)",
+     "unit": "$m"
+    },
+    {
+     "name": "remaining platform commitment",
+     "value": 222.9,
+     "unit": "$m"
+    },
+    {
+     "name": "platform fee increase",
+     "value": 3.8,
+     "unit": "$m"
+    },
+    {
+     "name": "customers",
+     "value": "741 (644 prior)",
+     "unit": "count"
+    },
+    {
+     "name": "Tessera / Reachline customers",
+     "value": "589 / 345",
+     "unit": "count"
+    },
+    {
+     "name": "retention rate",
+     "value": "122 (121 prior)",
+     "unit": "%"
+    },
+    {
+     "name": "employees",
+     "value": 2630,
+     "unit": "people"
+    },
+    {
+     "name": "R&D headcount growth",
+     "value": 15,
+     "unit": "%"
+    }
+   ],
+   "names": [
+    {
+     "name": "Tessera",
+     "kind": "product"
+    },
+    {
+     "name": "Marrin Hill",
+     "kind": "site"
+    },
+    {
+     "name": "Halvex Medicines",
+     "kind": "customer"
+    }
+   ],
+   "source_changes": "money figures and counts moved by about 3% and kept consistent; shares, margins, rates and growth rates kept; all names and places fictitious; the filing's text gives no operating income or operating expense totals, so only the increase is stated"
+  },
+  "hooks": [
+   {
+    "type": "distant-conflict",
+    "fact": "direct sales with separate teams",
+    "sentences": [
+     "We sell through our own direct sales force, with separate teams for research and commercial buyers.",
+     "We will keep selling directly, with separate teams for large and smaller life sciences companies and for customers outside life sciences."
+    ]
+   },
+   {
+    "type": "distant-conflict",
+    "fact": "Halvex Medicines is one of many customers",
+    "sentences": [
+     "Our customers range from large global drug makers such as Halvex Medicines to smaller biotechnology firms, contract sales organisations and contract research organisations.",
+     "No single customer, including large drug makers such as Halvex Medicines, accounted for more than 10% of revenue."
+    ]
+   },
+   {
+    "type": "distant-conflict",
+    "fact": "Reachline built on Cumulo's platform",
+    "sentences": [
+     "Reachline runs on a platform and hosting service supplied by Cumulo, an outside technology company.",
+     "Our main competitor in commercial software also builds its customer relationship application on Cumulo's platform and sells health data."
+    ]
+   },
+   {
+    "type": "local-contradiction",
+    "topic": "competitors",
+    "sentences": [
+     "In new sales we usually compete with other cloud software makers that focus on life sciences.",
+     "No single vendor competes with all of our Tessera applications, but several offer rival products for some of them.",
+     "Our products also compete to replace older on-premises systems and general-purpose cloud tools."
+    ]
+   },
+   {
+    "type": "local-contradiction",
+    "topic": "Tessera",
+    "sentences": [
+     "Tessera is a suite of content and data applications built on our own platform.",
+     "Tessera applications serve clinical, regulatory, quality and marketing content teams.",
+     "Customers can deploy Tessera one application at a time or as a combined system."
+    ]
+   },
+   {
+    "type": "conclusion",
+    "claim": "We expect its design for strict life sciences rules to suit other regulated industries as well.",
+    "evidence": [
+     "Tessera already offers quality and regulatory applications to consumer goods, chemicals and cosmetics companies."
+    ]
+   },
+   {
+    "type": "conclusion",
+    "claim": "We expect Tessera's share of our revenue to keep rising.",
+    "evidence": [
+     "Tessera had about 589 customers and Reachline about 345, and some customers use both.",
+     "Many Tessera customers are smaller, earlier-stage companies, so far more companies could use Tessera than Reachline."
+    ]
+   },
+   {
+    "type": "conclusion",
+    "claim": "We expect existing customers to keep expanding their use of our products.",
+    "evidence": [
+     "Our subscription revenue retention rate was 122%, compared with 121% a year earlier."
+    ]
+   },
+   {
+    "type": "plan-constraint",
+    "plan": "We will keep running Reachline on Cumulo's platform, where we must still place about $222.9 million of orders before the agreement ends in about six years.",
+    "constraint": "Cumulo charges us fees that rise with the number of Reachline users, and these fees rose by $3.8 million in the year."
+   },
+   {
+    "type": "plan-constraint",
+    "plan": "We plan to make a safety application available to customers within the next 12 months and to add a claims application for companies outside life sciences.",
+    "constraint": "Research and development spending rose by $27.6 million, mainly because headcount in that team grew 15%."
+   },
+   {
+    "type": "plan-constraint",
+    "plan": "We expect our headcount of about 2,630 to keep rising as we invest in product development, sales and services.",
+    "constraint": "At year end, cash, cash equivalents and short-term investments were about $1.13 billion."
+   }
+  ]
+ },
+ "errors": [],
+ "warnings": [],
+ "writer": "claude-opus-5-5 (Claude Code research session)",
+ "origin": "EDGAR 2019",
+ "structure": "financial",
+ "manual_sha": "a6edd42280e32902"
+}

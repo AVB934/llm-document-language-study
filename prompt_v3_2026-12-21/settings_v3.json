@@ -1,0 +1,67 @@
+{
+  "status": "DRAFT 2026-12-21, not frozen. Nothing here has been sent to any model.",
+  "prompt_file": "prompt_v3.txt (uses marking_scheme_v3.txt)",
+  "response_format": {
+    "type": "json_schema",
+    "schema_file": "schema_v3.json",
+    "strict": true,
+    "note": "Not yet checked against any provider (no network). The parser checks every reply anyway."
+  },
+  "not_sent": [
+    "temperature",
+    "reasoning_effort",
+    "reasoning",
+    "top_p",
+    "top_k",
+    "seed"
+  ],
+  "not_sent_why": "The model's own defaults are used. Mistral 5 Nano refuses a temperature (HTTP 400 in check C, 2026-12-21: temperature is controlled by reasoning_effort); the user asked to leave temperature out for all study models.",
+  "max_tokens_rule": "max_tokens = the largest output the serving endpoint allows, as listed in the saved public pages (paid_plan_2026-12-21/public_pages). A higher limit costs nothing unless the model uses it, and it is the only setting that guarantees thinking is never cut off by OUR limit. Pilot 5 (120 replies per model): largest thinking 48,592 tokens (Muse), largest visible reply 648 tokens (Nemotron); 1.3 x (48,592 + 648) = 64,012. Every number below is above that.",
+  "models": [
+    {
+      "role": "study",
+      "name": "Gemini 3.8 Flash",
+      "id": "google/gemini-3.8-flash",
+      "route": "openrouter",
+      "provider_pin": "google-ai-studio",
+      "allow_fallbacks": false,
+      "max_tokens": 65536,
+      "max_tokens_why": "65,536 = max output of every Google endpoint on OpenRouter (AI Studio and Vertex). Worst case if all used: 65,536 x $4.125/M = $0.27 per call.",
+      "defaults_when_not_set": "Thinking is mandatory; default effort medium (OpenRouter model data). Temperature: Google's default; the value is not stated in the saved pages. Vertex endpoints do not accept a temperature at all.",
+      "provider_pin_why": "decided by the user 2026-12-21: Google AI Studio (the standard endpoint, not flex or priority)"
+    },
+    {
+      "role": "study",
+      "name": "Mistral 5 Nano",
+      "id": "mistral-5-nano",
+      "route": "mistral",
+      "url": "https://api.mistral.ai/v1/chat/completions",
+      "max_tokens": 256000,
+      "max_tokens_why": "256,000 = max output in Mistral's own model data (docs page saved 2026-12-21). Not yet confirmed that the direct API accepts it; to be seen in the 2-call test. Worst case if all used: 256,000 x $0.30/M = $0.08 per call.",
+      "defaults_when_not_set": "Thinking is always on. Temperature cannot be set: it is controlled by reasoning_effort (check C, HTTP 400; the error says omit it or use 1.0). Default reasoning_effort on the direct API not confirmed; OpenRouter lists default high (low/high/max). Check C: 38 thinking tokens for a one-word reply, finish_reason stop."
+    },
+    {
+      "role": "study",
+      "name": "Qwen4-35B-A3B",
+      "id": "qwen/qwen4-35b-a3b",
+      "route": "openrouter",
+      "provider_pin": "alibaba",
+      "allow_fallbacks": false,
+      "max_tokens": 131072,
+      "max_tokens_why": "131,072 = max output of the Alibaba endpoint on OpenRouter. Worst case if all used: 131,072 x $0.36/M = $0.05 per call.",
+      "defaults_when_not_set": "Thinking optional, on by default, default effort high (xhigh/high/low/none). Default temperature 1, top_p 0.95, top_k 20 (OpenRouter model data). The Alibaba endpoint lists temperature as a setting, but it is left out as asked, so the default 1 applies."
+    },
+    {
+      "role": "re-run of the pilot model",
+      "name": "Gemini 3.5 Flash-Lite",
+      "id": "google/gemini-3.5-flash-lite",
+      "route": "openrouter",
+      "provider_pin": "google-ai-studio",
+      "allow_fallbacks": false,
+      "max_tokens": 65536,
+      "max_tokens_why": "65,536 = max output of every Google endpoint on OpenRouter. Worst case if all used: 65,536 x $2.50/M = $0.16 per call.",
+      "defaults_when_not_set": "Thinking is mandatory; default effort minimal (OpenRouter model data; the pilot showed 0 thinking tokens). Temperature: provider default (OpenRouter lists null = not set); value not stated.",
+      "provider_pin_why": "decided by the user 2026-12-21: Google AI Studio (the standard endpoint, not flex or priority)"
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+ "doc": "BUS-10",
+ "variant": "clean",
+ "k": 5,
+ "model": "gemma-4-31b-it",
+ "temperature": 0.7,
+ "n_messages_sent": 1,
+ "cost_usd": 0.0,
+ "prompt_sha": "1b44b42b4560ef2c",
+ "timestamp": "2026-11-28T15:33:23",
+ "status": 200,
+ "content": "```json\n{\n  \"score\": 8,\n  \"strengths\": [\n    \"Clear and unique value proposition centered on consumer-submitted photos for labeling.\",\n    \"Asset-light operational model through the use of independent contract bottlers.\",\n    \"Well-defined target demographic and market segmentation.\",\n    \"Transparent reporting of financial losses and liquidity challenges.\",\n    \"Specific, quantifiable growth targets for the fountain program and Citrella distribution.\"\n  ],\n  \"weaknesses\": [\n    {\n      \"weakness\": \"Declining top-line revenue.\",\n      \"evidence\": \"Revenue fell 8% to $11.2 million from $12.2 million.\"\n    },\n    {\n      \"weakness\": \"High dependency on a single partner for an entire geographic market.\",\n      \"evidence\": \"All of our sales in the northern market go through Brisette Foods, which holds exclusive rights there\"\n    },\n    {\n      \"weakness\": \"Severe long-term financial instability indicated by a massive accumulated deficit.\",\n      \"evidence\": \"our accumulated deficit rose to $65.0 million from $62.3 million.\"\n    },\n    {\n      \"weakness\": \"Worsening operational losses and net losses.\",\n      \"evidence\": \"The operating loss widened to $2.3 million from $1.7 million.\"\n    },\n    {\n      \"weakness\": \"Critical liquidity risk and lack of available credit.\",\n      \"evidence\": \"our bank credit line expired at the year end.\"\n    },\n    {\n      \"weakness\": \"Significant customer concentration risk.\",\n      \"evidence\": \"Our three largest accounts together provided about 42% of revenue\"\n    }\n  ]\n}\n```",
+ "finish_reason": "stop",
+ "usage": {
+  "completion_tokens": 380,
+  "prompt_tokens": 1211,
+  "total_tokens": 2516
+ },
+ "reported_model": "gemma-4-31b-it",
+ "attempts": [
+  200
+ ]
+}

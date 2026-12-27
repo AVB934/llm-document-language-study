@@ -1,0 +1,14 @@
+{
+ "text_sha": "58bc7a961f9da440",
+ "version": "v1 (batch BUS-23 to BUS-28)",
+ "auditor": "claude-opus-5-5 (Claude Code research session), separate pass after drafting, AUDIT_PROMPT instructions",
+ "inconsistencies": [],
+ "checked": [
+  "revenue +55% (35.05 vs 22.68); gross margin 17.82 / 35.05 = 51%; marketing +68%, G&A +53%; students +27% (9,200 vs 7,269); monthly plan 5,566 / 8,018 = 69%: consistent",
+  "net loss 9.56 vs gross profit 17.82 - G&A 25.74 = -7.92: gap covered by depreciation and other items not stated; university results +2.0 and -3.88 plus corporate costs (not stated) = -9.56: consistent",
+  "kept out on purpose: instructional costs and depreciation, because the filing's gross profit (17.30) does not equal revenue less its listed cost lines (34.03 - 6.88 - 9.10 = 18.05); stating all would create a false inconsistency",
+  "second university students implied 9,200 - 8,018 = 1,182 (filing 1,148, moved by 3%): consistent",
+  "plans: adviser staff +10-20% vs 239 employees; second campus about 5 months after year end vs cash about $5.67 million and unused $5.15 million facility; $385 x 24 plan vs receivables $14.15 million: no conflict stated",
+  "no text changes needed after the audit (drafting fixes: partner name changed from a word in the filing's real name; Norland added to Target; hook reassigned so no sentence serves two hooks)"
+ ]
+}

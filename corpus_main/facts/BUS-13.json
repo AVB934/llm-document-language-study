@@ -1,0 +1,181 @@
+{
+ "doc_id": "BUS-13",
+ "writer": "claude-opus-5-5 (Claude Code research session)",
+ "saved_at": "2026-11-28T20:17:45",
+ "facts": {
+  "company": "Larkspur Confections: chocolate maker, franchisor and store operator (Copper Kettle chocolate stores, Swirlberry frozen yogurt cafés)",
+  "business_model": "b2b",
+  "products": [
+   "Copper Kettle chocolates, fudge, caramel apples (about 330 stores)",
+   "Swirlberry self-serve frozen yogurt cafés (about 100)",
+   "specialty channels: fundraising, corporate gifts, private label, online"
+  ],
+  "customers": [
+   "franchisees and licensees (buy chocolates from the factory)",
+   "Pinemont Markets: largest customer outside the store network, 9% of revenue (13% a year earlier); fictitious name for the filing's unnamed largest customer",
+   "Frostline Ices shops with co-branded counters (about 90; fictitious name for the filing's named co-branding partner)",
+   "consumers in busy retail locations"
+  ],
+  "channels": [
+   "franchised and licensed stores; own stores (10% of revenue)",
+   "co-branded counters",
+   "specialty channels"
+  ],
+  "locations": [
+   "Larkspur Mesa factory supplies all stores",
+   "about 98% of revenue from the home market"
+  ],
+  "ownership": "independent listed company (not stated in the text)",
+  "competitors": [
+   "chocolate and candy shops incl. Ellery Chocolatiers",
+   "packaged chocolates in department stores, supermarkets, gift shops",
+   "frozen yogurt chains, ice cream shops, dessert cafés"
+  ],
+  "market_position": "competes on brand, product quality and in-store making",
+  "strategy_items": [
+   "keep all production at Larkspur Mesa",
+   "place stores in busy locations",
+   "raise same-store sales with new products and packaging",
+   "co-branding",
+   "about $0.9 million capital spending",
+   "keep quarterly dividend",
+   "specialty channels"
+  ],
+  "constraints": [
+   "operating cash flow $3.9 million",
+   "cash $5.2 million and unused $4.9 million credit line"
+  ],
+  "key_figures": [
+   {
+    "name": "revenue",
+    "value": 33.5,
+    "unit": "$m"
+   },
+   {
+    "name": "revenue prior year",
+    "value": 37.0,
+    "unit": "$m"
+   },
+   {
+    "name": "revenue change",
+    "value": -9.5,
+    "unit": "%"
+   },
+   {
+    "name": "total operating costs",
+    "value": 30.6,
+    "unit": "$m"
+   },
+   {
+    "name": "same, prior year",
+    "value": 32.0,
+    "unit": "$m"
+   },
+   {
+    "name": "operating income",
+    "value": 2.9,
+    "unit": "$m"
+   },
+   {
+    "name": "operating income prior year",
+    "value": 5.0,
+    "unit": "$m"
+   },
+   {
+    "name": "net income",
+    "value": 2.1,
+    "unit": "$m"
+   },
+   {
+    "name": "net income prior year",
+    "value": 2.9,
+    "unit": "$m"
+   },
+   {
+    "name": "factory gross margin change",
+    "value": -4.5,
+    "unit": "percentage points",
+    "note": "the filing gives the change (450 basis points) but not the level, so no gross margin level is stated"
+   },
+   {
+    "name": "Pinemont purchases",
+    "value": 3.0,
+    "unit": "$m"
+   },
+   {
+    "name": "same, prior year",
+    "value": 4.9,
+    "unit": "$m"
+   },
+   {
+    "name": "revenue mix",
+    "value": "70 / 20 / 10",
+    "unit": "%"
+   },
+   {
+    "name": "made on premises",
+    "value": 52,
+    "unit": "%"
+   },
+   {
+    "name": "operating cash flow",
+    "value": 3.9,
+    "unit": "$m"
+   },
+   {
+    "name": "operating cash flow prior year",
+    "value": 4.7,
+    "unit": "$m"
+   },
+   {
+    "name": "dividends",
+    "value": 2.7,
+    "unit": "$m"
+   },
+   {
+    "name": "debt repaid",
+    "value": 1.4,
+    "unit": "$m"
+   },
+   {
+    "name": "capital spending",
+    "value": 0.6,
+    "unit": "$m"
+   },
+   {
+    "name": "year-end cash",
+    "value": 5.2,
+    "unit": "$m"
+   },
+   {
+    "name": "credit line",
+    "value": 4.9,
+    "unit": "$m"
+   },
+   {
+    "name": "planned capital spending",
+    "value": 0.9,
+    "unit": "$m"
+   }
+  ],
+  "names": [
+   {
+    "name": "Copper Kettle",
+    "kind": "product"
+   },
+   {
+    "name": "Swirlberry",
+    "kind": "product"
+   },
+   {
+    "name": "Larkspur Mesa",
+    "kind": "site"
+   },
+   {
+    "name": "Pinemont Markets",
+    "kind": "customer"
+   }
+  ],
+  "source_changes": "figures moved by about 3% from the filing and kept consistent; all names, places, competitors and customers are fictitious"
+ }
+}

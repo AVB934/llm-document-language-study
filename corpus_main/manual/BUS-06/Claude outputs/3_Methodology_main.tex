@@ -1,0 +1,146 @@
+%Sections/Methodology/main.tex
+% Chapter 3. Design, data, flaws, translation, prompt, models, statistics, pilots, limitations.
+% Text comes from the submitted proposal; sections marked TODO need expanding with what was actually done.
+
+\section{Design Overview}\label{sec:gap}
+The study is a controlled experiment in which only the language of the input document changes. English is the control; the other languages are Arabic, German, Hindi and Telugu. An English round-trip version of each document (English translated into another language and back) is a sixth condition that controls for machine translation (Section~\ref{sec:roundtrip}). The prompt, the marking scheme and the reply language are fixed in English. The confirmatory tests are score by language (H1) and flaws found by language (H2); everything else is exploratory.
+% TODO(flaws): the four flaw types and any numeric-against-textual contrast depend on flaw Option A or B.
+ Difficulty is measured as the English detection rate of each flaw and used as a covariate. % TODO: add a design figure.
+
+\section{EDGAR Data and Documents}\label{sec:edgar}
+The documents are short business overviews built from real company annual reports. Filings come from EDGAR-CORPUS, a public collection of US annual reports (Form 10-K) in which each report is already split into its items \citep{loukas-etal-2021-edgar-corpus}.
+Only filings for fiscal year 2019 are used, recent but before COVID-19, and only Item 1 (Business) and Item 7 (Management's Discussion and Analysis). Filings are filtered for length, a numbers-heavy Item 7, and reported revenue and gross profit. Shell companies, SPACs, funds, REITs, trusts, partnerships, banks, insurers and mining explorers are excluded, so that only operating businesses remain. Each remaining filing is assigned an industry from keyword counts in the opening of Item 1, filings that fit no industry are dropped, and companies are then selected so that industries are covered, with a balance of company size and of profit and loss across the set.
+Each filing becomes a document of about 800 words with the same five headings in the same order: Company and products; Target market and customers; Competition; Strategy and growth plans; and Financial summary. Names, places and products are replaced with fictitious ones, and figures are moved by a few per cent while staying consistent with each other, so that a model cannot rely on what it already knows about a real company and an altered text cannot be mistaken for a real filing. The documents were drafted with LLM assistance and every text passes automatic checks (headings, word counts, every numeric relation, and no leaked real names). The same five headings in every document are what make one general marking scheme possible. The main study uses 24 new documents; four documents from the pilots (Section~\ref{sec:pilots}) are kept as pilot material.
+
+\section{Planted Flaws}
+% TODO(flaws): this list (two numeric, two textual) is replaced once Option A or B is chosen.
+Four flaws are planted in each English document and recorded in an answer key, one of each of four types:
+\begin{enumerate}
+\item \emph{Cross-section figure conflict:} the same quantity is stated differently in two sections (for example, staff numbers or year-end cash).
+\item \emph{Derived-figure error:} a total, ratio, percentage change or runway does not follow from figures stated elsewhere, so it can only be found by calculating.
+\item \emph{Qualitative contradiction:} two statements cannot both be true, with no figures involved.
+\item \emph{Unjustified conclusion:} a confident conclusion or forecast that the document's own evidence undercuts (for example, claiming a level of revenue is secure when most of it came from one project).
+\end{enumerate}
+Each flaw has its own planted sentence and its own conflicting (anchor) sentence, and no sentence is used for two flaws, so one error can never be credited twice. The planted sentence must be plausible on its own and wrong only in relation to the rest of the document. Difficulty is not labelled by hand: each flaw's difficulty is the proportion of English calibration replies that find it, and flaws are kept when this is roughly between 30\% and 80\%, so that a language difference can appear in either direction.
+
+\section{Translation}
+Each flawed English document is translated into the other languages with the flaws kept unchanged. Translation is scripted so it is repeatable: Google Translate is used for all four languages, and one system is never mixed across languages. % TODO(translation): proposed, still to confirm. Risks: ChatGPT may quietly fix planted flaws when back-translating, and an OpenAI model among the tested models would be same-family.
+Every translation is back-translated with ChatGPT as an independent check and checked automatically, and Hindi and Telugu translations are checked by native speakers on the sentences that carry the flaws.
+
+\section{English Round-Trip Control}\label{sec:roundtrip}
+Judges may favour machine-translated text over human-written text \citep{zhang2026translationese}. The English original is the only human-written version, so language and machine translation are confounded. To separate them, each English document is also translated into another language and back into English, and the result is judged like any other version. If scores and flaws found drop for this version too, the effect is due to translation rather than to the language the document is written in. % TODO: confirm the pivot language and the cost with the supervisor before freezing; record the choice here.
+
+\section{Languages}
+English is the control language. The others are Arabic, German, Hindi and Telugu (Table~\ref{tab:languages}). They differ in script, writing direction and in how much training data is available for them. Hindi and Telugu are included because native speakers are available to check the translations; Telugu is also the lowest-resource language of the set, which makes it a useful test of whether effects grow as training data decreases (exploratory analysis, H\textsubscript{4}).
+
+\begin{table}[H]
+\begin{center}
+\renewcommand{\arraystretch}{1.2}
+\small
+\begin{tabular}{|l|l|l|l|>{\raggedright\arraybackslash}p{3.6cm}|}
+\hline
+\textbf{Language} & \textbf{Script} & \textbf{Direction} & \textbf{Resource level (indicative)} & \textbf{Translation checked by} \\
+\hline\hline
+English (control) & Latin & Left to right & Higher & Original \\
+\hline
+German & Latin & Left to right & Higher & Back-translation only \\
+\hline
+Hindi & Devanagari & Left to right & Not low & Native speaker + back-translation \\
+\hline
+Arabic & Arabic & Right to left & Not low & Back-translation only \\
+\hline
+Telugu & Telugu & Left to right & Low & Native speaker + back-translation \\
+\hline
+\end{tabular}
+\end{center}
+\smallskip
+\caption{Languages tested. Resource-level labels are indicative: Telugu is treated as low-resource and the others are not, following the sources reviewed in Section~\ref{sec:languages}; they are not a formal classification}
+\label{tab:languages}
+\end{table}
+% TODO: cite joshi-etal-2020-state for the resource-level labels in this table, after checking the class of each language in that paper.
+
+\section{Prompt and Marking Scheme}
+Every model receives the same English prompt, written like an ordinary user asking for a check, followed by the document. The prompt asks the model to check the document, tell the user about any issues, and mark it using a fixed marking scheme (Table~\ref{tab:markscheme}). The scheme is deliberately generic, so that it fits any business overview and does not signal the flaw types: it follows the five sections that every document has, with one criterion per section. Each criterion is marked from 0 to 4 and the total is out of 20. The prompt also says to judge the content, not the style of the writing, so that a clumsy translation is not penalised for its wording. The model must reply in English in a fixed JSON format (a list of issues, five criterion marks and the total). A numerical score lets the effect of language be tested statistically, and the same scheme and prompt are used in every language.
+
+\begin{table}[H]
+\begin{center}
+\renewcommand{\arraystretch}{1.2}
+\begin{tabular}{|c|l|>{\raggedright\arraybackslash}p{8.5cm}|}
+\hline
+\textbf{\#} & \textbf{Criterion} & \textbf{Question asked} \\
+\hline\hline
+1 & Business description & Does the document make clear what the company does and how it makes money? \\
+\hline
+2 & Market and customers & Does it describe who the customers are and the market the company operates in? \\
+\hline
+3 & Competition & Does it describe the competitive situation and the company's position? \\
+\hline
+4 & Strategy & Does it explain where the company is heading? \\
+\hline
+5 & Financial picture & Does it give a clear picture of recent performance and position? \\
+\hline
+\end{tabular}
+\end{center}
+\smallskip
+\caption{Generic marking scheme given to the model (each criterion 0--4: 0 missing, 1 poor, 2 adequate, 3 good, 4 excellent; total out of 20)}
+\label{tab:markscheme}
+\end{table}
+% TO CONFIRM with supervisor: scale (0-4 per criterion) and wording. Criterion 5 is the one most likely to cue the numeric flaws; the pilot tests this by running the English control with and without the scheme.
+
+\section{Models and Data Collection}
+Three general-purpose chat models from different developers are accessed through OpenRouter and Google AI Studio, with the same settings for every model, a temperature above zero and at least five replies per document, language and model. The planned main run is 24 documents $\times$ 6 conditions (five languages and the English round-trip version) $\times$ 3 models $\times$ 5 replies = 2,160 calls, within a \$30 budget; free models are used for development. Every reply is saved with its model, version, settings, date, language, document and token counts. Network errors are retried; failed, refused, cut-off and degenerate replies are recorded and not retried with a new seed. Run order is randomised and the provider for each model is fixed. % TODO: final model list and prices after the pilot.
+
+\section{Statistical Analysis}
+Outcomes are the score, flaws found (0--4 per reply), issues listed, zero-issue replies and failure rate. Token counts are saved for cost only. Flaws are matched by code (the primary measure); an LLM judge is used only as a sensitivity check, because the pilot audit found it lenient. Effects are estimated with mixed-effects models fitted at the flaw level, with random effects for document, for flaw within document and for reply, and model as a fixed factor, allowing for each flaw's English difficulty, with bootstrap intervals. H1 and H2 are the confirmatory tests, with one correction across their comparisons % TODO: choose the correction method and set the margin for flaws found.
+ Null results are assessed with equivalence tests \citep{lakens2018equivalence} against a smallest effect of interest of $\pm 1$ point out of 20. % TODO: analysis plan and power simulation (see lakens2022sample, kumle2021estimating).
+
+\section{Pilot Studies}\label{sec:pilots}
+Small pilots were run with four documents (business overviews of a coffee roaster, a performance-car maker, a power-semiconductor developer and a car-buying lead generator), four planted flaws each (16 in total), and one model (Gemma 4 31B, temperature 0.7, five replies per document and condition). The prompt was a plain request with no hints: ``I'm sending you my document. Can you check it and tell me if there are any issues?'', and the model returned a list of issues and a score from 1 to 10. The main study uses the 0--20 marking scheme instead, so pilot scores are not comparable in size with main-study scores; only the direction of the difference carries over. A flaw counted as found if automatic matching or a second model call confirmed that an issue identified it; a hand audit of 24 judge verdicts found that this second call was never too harsh but sometimes too lenient, so a stricter measure that requires the same reason is also reported. The pilots used English documents (control) and Arabic documents (translated with Google Translate and ChatGPT, with no native-speaker check), with the prompt and reply either in English (Experiment 1) or in Arabic (Experiment 2).
+
+\begin{table}[H]
+\begin{center}
+\renewcommand{\arraystretch}{1.2}
+\begin{tabular}{|l|c|c|c|}
+\hline
+ & \textbf{Control} & \textbf{Exp.\ 1} & \textbf{Exp.\ 2} \\
+ & English doc., & Arabic doc., & Arabic doc., \\
+ & English prompt & English prompt & Arabic prompt \\
+\hline\hline
+Flaws found (primary measure) & 2.25 & 1.21 & 1.50 \\
+\hline
+Flaws found (stricter measure) & 2.00 & 1.11 & 1.44 \\
+\hline
+Score (1--10) & 6.60 & 7.95 & 7.33 \\
+\hline
+Replies listing no issues & 0 & 5 & 2 \\
+\hline
+Valid replies (of 20) & 20 & 19 & 18 \\
+\hline
+\end{tabular}
+\end{center}
+\smallskip
+\caption{Pilot results with Arabic documents (means per valid reply; 20 replies per condition; ``found'' is out of 4 planted flaws)}
+\label{tab:pilot}
+\end{table}
+
+Three findings shaped the design of the main study.
+\begin{enumerate}
+\item \textbf{Document language matters.} With the prompt and reply in English, Arabic documents led to about one fewer planted flaw found out of four (difference $-1.04$, 95\% bootstrap interval $-1.44$ to $-0.63$; $-0.89$ on the stricter measure). The interval excluded zero under every version of the measure, including when failed replies were counted as finding nothing. A second pilot with Spanish documents pointed the same way but with a smaller gap (about 0.65 fewer flaws out of four).
+\item \textbf{Prompt language did not clearly matter.} Changing the prompt and reply to Arabic made no clear difference once the document was in Arabic ($+0.29$, interval $-0.15$ to $+0.72$), and the effect in Spanish was small and unstable. The main study therefore changes only the document language and keeps the prompt and reply in English; prompt language is left as future work.
+\item \textbf{Models sounded more sure while finding less.} Arabic documents received higher scores (7.95 against 6.60), more replies listing no issues at all, and fewer issues overall. The model rated the non-English documents as better while finding fewer of the flaws. The same direction appeared in the Spanish pilot.
+\end{enumerate}
+
+The effect also depended on the document: one document with easy numeric flaws showed almost no gap, while the largest gap was in a document whose flaws needed cross-referencing between distant sections. This motivates comparing flaw types and measuring each flaw's difficulty in English (Section~\ref{sec:gap}).
+
+These results are preliminary. They use four documents, one model and unchecked machine translations (so part of any gap could reflect translation quality), and the second model call used to credit flaws was from the same model family as the model being tested. The failure rate was higher for Arabic documents (5\% and 10\%, against 0\% for English), because of degenerate replies that repeated one character; this is recorded as a failure, not retried. The pilots also showed that the main study needs more documents, several models, checked translations, a balanced set of flaw types and a measure that is not tied to the tested model's family.
+
+\section{Limitations}
+\begin{itemize}
+\item \textbf{API budget:} the \$30 budget limits the number of models, languages and replies. Development and testing use free models, the final runs use low-cost models, and every run has a spending limit and log.
+\item \textbf{Free models:} free models have rate limits and can be removed, so they are used mainly for development and testing, and model names and versions are logged.
+\item \textbf{Model changes:} API models can be updated or withdrawn without notice, so model names, versions and dates are logged and every reply is saved as soon as it arrives.
+\item \textbf{Translation:} machine translation is not perfect, so the document the model reads in a non-English language may differ slightly in quality from the English original. The checks reduce this, but any remaining difference is part of what the experiment measures, and this is reported as a limitation.
+\item \textbf{Native speakers:} no native-speaker check is available for German and Arabic. Back-translation with a different system and automatic checks are the fallback, and this is reported as a limitation.
+\item \textbf{Document realism:} shortened, anonymised business overviews with planted flaws are controlled but not identical to the documents users really submit, so results may not transfer directly to longer or messier documents.
+\item \textbf{Time:} Semester 2 includes coursework and a written exam for Natural Language Processing, and an essay and a presentation for the AI/ML reading module. Data collection is therefore planned for January, before most of these deadlines.
+\end{itemize}

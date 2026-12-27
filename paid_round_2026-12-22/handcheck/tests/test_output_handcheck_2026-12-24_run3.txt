@@ -1,0 +1,37 @@
+[PASS] real inputs have the pinned hashes
+[PASS] seed, models, 6 per model as approved
+[PASS] happy: exit 0, exactly three files
+[PASS] pick: 24 replies, 6 per model, each document once
+[PASS] pick: every reply has problems
+[PASS] pick: equals the approved rule, worked out separately
+[PASS] sheet order is shuffled, not in model blocks
+[PASS] pick file has no model column
+[PASS] sheet: 24 reply blocks in pick order, blind codes
+[PASS] sheet: every problem of every picked reply, numbered, in order
+[PASS] sheet: the document's 4 flaws under each reply
+[PASS] sheet: 96 empty yellow boxes; 'of 96 flaws'
+[PASS] sheet: only whole numbers 0 to 3 can be typed
+[PASS] sheet: no model name, reply id, score or judge word anywhere in the file
+[PASS] layout: styles, column widths and instruction rows equal the 20 December sheet
+[PASS] screen: no code, model, document or text
+[PASS] hash file holds the sheet's and the pick's true hash
+[PASS] again: refused, all three files unchanged
+[PASS] same input, new folder: byte-identical sheet and pick
+[PASS] only handmark_round_24_easy_layout.xlsx exists: refused, nothing else written
+[PASS] only handcheck_round_pick.csv exists: refused, nothing else written
+[PASS] only hashes_handcheck_round.csv exists: refused, nothing else written
+[PASS] no_approve: stopped, nothing written, no text shown
+[PASS] pin_replies: stopped, nothing written, no text shown
+[PASS] pin_code_key: stopped, nothing written, no text shown
+[PASS] pin_flaws: stopped, nothing written, no text shown
+[PASS] empty_pair: stopped, nothing written, no text shown
+[PASS] model_name_in_text: stopped, nothing written, no text shown
+[PASS] bad_character: stopped, nothing written, no text shown
+[PASS] only one reply per pair has problems: exactly that one is taken
+[before/after] real files hashed: 42 before, 42 after
+[before/after] digest before 7c4cec3f04256f7c09a98eaf4bc84e27ab02877ad220b1bc8593f0f465db0666
+[before/after] digest after  7c4cec3f04256f7c09a98eaf4bc84e27ab02877ad220b1bc8593f0f465db0666
+[PASS] real files unchanged, no new file in handcheck/
+[PASS] temp folder removed
+
+32/32 passed

@@ -1,0 +1,121 @@
+# mk_bus27.py: text and audit facts of the clean document BUS-27 (no model calls).
+# Record only: do not re-run. The output path in mk_common.py is the original project folder, not this copy.
+from mk_common import *
+S = dict(
+# 1 Company
+c1="Orrin Interiors designs and manufactures prefabricated, customised interiors for commercial buildings, including walls, ceilings, floors, millwork, power and data networks, and timber structures.",
+c2="Our products are driven by Plinth, our own design and manufacturing software.",
+c3="Plinth lets partners and clients design, price and change a project in real time.",
+c4="Clients can walk through their design in 3D virtual reality before anything is made.",
+c5="After a design is approved, Plinth sends the specifications directly to our factories and manages production.",
+c6="Our solutions typically cover more than 90% of an interior space and can be reconfigured later with little waste.",
+c7="We sell mainly through a network of independent distribution partners, supported by our own sales staff.",
+c8="We make our products in three factories and are building a combined tile and millwork factory at Corbin Ridge to add capacity and back-up for those products.",
+c9="Aluminium makes up about 31.8% of the materials we buy, and about 94% of our materials come from our home continent.",
+# 2 Target
+t1="Our clients range from small owner-managed businesses to very large companies in healthcare, education, financial services, government and military, manufacturing, energy, retail, technology and hospitality.",
+t2="Most of our work is commercial new construction or renovation, and no single client provided more than 10% of revenue.",
+t3="A major healthcare project for Ravelstone Health was completed in the prior year.",
+t4="We have 90 distribution partners and 73 sales representatives.",
+t5="Our distribution partners run 78 showrooms, and we run 6 more.",
+t6="We expect our partners to build regional teams dedicated to our products and to use Plinth in their sales process.",
+t8="Our revenue comes almost entirely from projects on our home continent.",
+t7="Partners design, sell and install our products and then provide warranty work and reconfiguration.",
+# 3 Competition
+k1="The interior construction market is fragmented and highly competitive.",
+k2="Our main competitors are conventional construction firms, individual tradespeople and makers of modular systems.",
+k3="Conventional construction firms are starting to develop customisable wall panels and other interior products.",
+k4="Commercial furniture makers also offer prefabricated interior walls.",
+k5="Clients choose mainly on price and cost certainty, speed, quality, customisation and service.",
+k6="We aim to offer the look of conventional construction with shorter lead times, more cost certainty, less waste and more flexibility.",
+k8="Conventional construction follows a rigid sequence of framing, wiring, drywall and finishing that creates waste, change orders and delays.",
+k9="Our prefabricated interiors are made while on-site work continues, which shortens the overall schedule.",
+k7="We expect competition to increase as new entrants and products enter the market.",
+# 4 Strategy
+s1="We aim to target the client groups that gain most from our approach.",
+s2="We will keep developing and supporting our distribution partners, and we ended our relationships with four underperforming partners that provided 1.5% of sales.",
+s3="After year end we reduced factory headcount by 14% and planned production shutdowns in slower periods.",
+s4="After year end we commissioned a new line that brings tile priming in-house to stop the tile warping, at a cost of about $1.9 million.",
+s5="We expect it to pay back within 18 to 24 months.",
+s6="Excluding the Corbin Ridge factory, we plan capital spending of about $12.4 million to $15.5 million in the coming year.",
+s7="The Corbin Ridge factory is expected to cost about $19.0 million: $4.6 million of deposits paid this year, $7.7 million in the coming year and $6.7 million that we can defer.",
+s8="We aim for revenue of $463.5 million to $566.5 million and an adjusted earnings margin, before interest, tax, depreciation and amortisation, of 18% to 22% within four years.",
+s9="We can delay commissioning the Corbin Ridge factory if sales fall short of expectations.",
+# 5 Financial
+f1="Revenue fell 10% to $255.1 million from $282.9 million, mainly because the large Ravelstone Health project was not replaced and government sales were lower.",
+f2="Gross profit fell 19% to $89.0 million, or 34.9% of revenue, from $110.2 million, or 39.0%, because of lower volumes, $2.6 million of costs to fix warping tiles and a $2.6 million provision for timber that may not meet fire specifications.",
+f3="Sales and marketing expenses fell to $34.9 million from $41.8 million, and general and administrative expenses fell to $28.4 million from $29.6 million.",
+f4="The new sales and marketing plan cost $2.1 million in one-time consulting fees.",
+f5="We expect sales and marketing expense to rise as a share of revenue as we add sales staff, campaigns and sales tools.",
+f6="We made a net loss of $4.5 million, compared with net income of $5.8 million a year earlier.",
+f7="Adjusted earnings before interest, tax, depreciation and amortisation fell to $18.8 million, or 7.4% of revenue, from $40.3 million, or 14.2%.",
+f8="Operating cash flow rose to $13.8 million from $10.4 million.",
+f9="Cash was $48.6 million at year end, and we had no debt after repaying $5.8 million early in the year.",
+)
+secs = [("Company and products", "c", 9), ("Target market and customers", "t", 8), ("Competition", "k", 9),
+        ("Strategy and growth plans", "s", 9), ("Financial summary", "f", 9)]
+text = "Orrin Interiors - Business Overview\n\n" + "\n\n".join(h + "\n" + " ".join(S[f"{p}{i}"] for i in range(1, n + 1)) for h, p, n in secs)
+relations = [
+ rel({"r19": 255.1, "r18": 282.9, "chg": 10}, "(r18 - r19) / r18 * 100 == chg", 0.6, S["f1"]),
+ rel({"g19": 89.0, "g18": 110.2, "gchg": 19}, "(g18 - g19) / g18 * 100 == gchg", 0.6, S["f2"]),
+ rel({"g19": 89.0, "r19": 255.1, "gm19": 34.9}, "g19 / r19 * 100 == gm19", 0.06, S["f2"], S["f1"]),
+ rel({"g18": 110.2, "r18": 282.9, "gm18": 39.0}, "g18 / r18 * 100 == gm18", 0.06, S["f2"], S["f1"]),
+ rel({"e19": 18.8, "r19": 255.1, "em19": 7.4}, "e19 / r19 * 100 == em19", 0.06, S["f7"], S["f1"]),
+ rel({"e18": 40.3, "r18": 282.9, "em18": 14.2}, "e18 / r18 * 100 == em18", 0.06, S["f7"], S["f1"]),
+ rel({"d": 4.6, "n": 7.7, "x": 6.7, "tot": 19.0}, "d + n + x == tot", 0.06, S["s7"]),
+]
+real_issues = [
+ {"sentence": S["f2"], "description": "Gross margin fell four points with tile warping costs and a timber fire-specification provision."},
+ {"sentence": S["f6"], "description": "Swing from profit to a net loss."},
+ {"sentence": S["k7"], "description": "Competition expected to increase."},
+]
+removed = ["DIRTT", "ICE Software", "Calgary", "Alberta", "Phoenix", "Arizona", "Savannah", "Georgia", "Rock Hill", "South Carolina", "Chicago",
+ "Teknion", "Haworth", "Allsteel", "Royal Bank", "Comerica", "Nasdaq", "Toronto", "Connext", "Canada", "United Kingdom", "India", "Singapore",
+ "Middle East", "North America", "United States"]
+facts = {
+ "company": "Orrin Interiors: prefabricated, customised commercial interiors driven by its own design and manufacturing software",
+ "business_model": "b2b",
+ "products": ["walls, ceilings, floors, millwork, power, data networks, timber", "Plinth: fictitious name for the filing's design software (ICE)"],
+ "customers": ["commercial clients across many industries; none above 10% of revenue",
+               "Ravelstone Health: fictitious name for the client of the filing's 'major healthcare project' completed in 2018 and not replaced in 2019 (client unnamed in the filing)"],
+ "channels": ["90 independent distribution partners and 73 sales representatives; 78 partner and 6 own showrooms"],
+ "locations": ["Corbin Ridge: fictitious name for the filing's new tile and millwork factory site (Rock Hill)", "three existing factories (names removed)", "home continent"],
+ "ownership": "independent listed company (not stated in the text)",
+ "competitors": ["conventional construction firms, tradespeople, modular system makers, commercial furniture makers (names removed)"],
+ "market_position": "fragmented market; differentiated by software and prefabrication",
+ "strategy_items": ["target client groups that gain most", "support partners; four ended", "factory headcount -14% and shutdowns",
+                    "capex $12.4-15.5 million excluding new factory", "new factory $19.0 million (4.6 + 7.7 + 6.7 deferrable)", "four-year targets $463.5-566.5 million revenue, 18-22% margin"],
+ "constraints": ["cash $48.6 million, no debt", "operating cash flow $13.8 million", "90 partners and 73 sales representatives"],
+ "key_figures": [
+  kf("revenue", 255.1, "$m", "filing 247.7, moved by 3%"), kf("revenue prior year", 282.9, "$m", "filing 274.7, moved by 3%"), kf("revenue change", -10, "%"),
+  kf("gross profit", "89.0 (110.2 prior), -19%", "$m"), kf("gross margin", "34.9 (39.0 prior)", "%"),
+  kf("tile and timber costs", "2.6 + 2.6", "$m", "filing 2.5 + 2.5, moved by 3%"),
+  kf("sales and marketing", "34.9 (41.8 prior)", "$m"), kf("G&A", "28.4 (29.6 prior)", "$m"), kf("plan consulting", 2.1, "$m"),
+  kf("net result", "-4.5 (+5.8 prior)", "$m"),
+  kf("adjusted EBITDA", 18.8, "$m", "filing 18.2 at 7.4%; moved 18.75 rounded up to 18.8 so that 18.8 / 255.1 = 7.4% as stated"),
+  kf("adjusted EBITDA prior year", 40.3, "$m", "filing 39.1 at 14.2%, moved by 3%"),
+  kf("operating cash flow", "13.8 (10.4 prior)", "$m"), kf("cash", 48.6, "$m"), kf("debt repaid", 5.8, "$m"),
+  kf("capex plan", "12.4-15.5", "$m", "filing 12-15, moved by 3%"),
+  kf("new factory cost", 19.0, "$m", "filing 18.5 = 4.5 + 7.5 + 6.5; moved parts 4.6 + 7.7 + 6.7 = 19.0 (18.5 x 1.03 = 19.1; the sum of the moved parts is used)"),
+  kf("four-year targets", "463.5-566.5 revenue; 18-22% margin", "$m / %", "filing 2023 targets $450-550 million, moved by 3%"),
+  kf("tile priming line", "1.9 cost, 18-24 months payback", "$m / months", "filing 1.8, moved by 3%"),
+  kf("partners / reps / showrooms", "90 / 73 / 78 + 6", "count", "filing 87 / 71 / 76 + 6, moved by 3% (own showrooms kept)"),
+  kf("ended partners' sales", 1.5, "%"), kf("factory headcount cut", 14, "%"),
+  kf("materials", "aluminium 31.8%; 94% from home continent", "%"), kf("interior coverage", 90, "%")],
+ "names": [{"name": "Plinth", "kind": "product"}, {"name": "Corbin Ridge", "kind": "site"}, {"name": "Ravelstone Health", "kind": "customer"}],
+ "source_changes": "money figures and counts moved by about 3% and kept consistent; shares, margins and rates kept; all names and places fictitious; the credit facility (in another currency) left out",
+}
+hooks = [
+ {"type": "distant-conflict", "fact": "sells through independent distribution partners", "sentences": [S["c7"], S["s2"]]},
+ {"type": "distant-conflict", "fact": "Ravelstone Health project completed in the prior year", "sentences": [S["t3"], S["f1"]]},
+ {"type": "distant-conflict", "fact": "new factory at Corbin Ridge", "sentences": [S["c8"], S["s9"]]},
+ {"type": "local-contradiction", "topic": "competitors", "sentences": [S["k2"], S["k3"], S["k4"]]},
+ {"type": "local-contradiction", "topic": "Plinth software", "sentences": [S["c3"], S["c4"], S["c5"]]},
+ {"type": "conclusion", "claim": S["t6"], "evidence": [S["t5"]]},
+ {"type": "conclusion", "claim": S["s5"], "evidence": [S["s4"]]},
+ {"type": "conclusion", "claim": S["f5"], "evidence": [S["f4"]]},
+ {"type": "plan-constraint", "plan": S["s6"], "constraint": S["f9"]},
+ {"type": "plan-constraint", "plan": S["s8"], "constraint": S["t4"]},
+ {"type": "plan-constraint", "plan": S["s7"], "constraint": S["f8"]},
+]
+write_doc("BUS-27", text, relations, real_issues, removed, facts, hooks)

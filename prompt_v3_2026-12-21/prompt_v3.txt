@@ -1,0 +1,55 @@
+Hi, could you look over this business overview for me? It is meant to give a reader a clear picture of the company.
+
+Please score it using the marking scheme below. Then list any problems you notice with it.
+
+Please write your whole reply in English, even if the overview is in another language. When you point to a sentence, copy it exactly as it appears in the overview, in its original language, and explain the problem in English.
+
+Please reply with one JSON object and nothing else: no text before or after it, and no code fences. The object has exactly six keys, in this order:
+company_and_products - your score for part 1 of the marking scheme, as a whole number from 0 to 4
+target_market_and_customers - your score for part 2, as a whole number from 0 to 4
+competition - your score for part 3, as a whole number from 0 to 4
+strategy_and_growth_plans - your score for part 4, as a whole number from 0 to 4
+financial_summary - your score for part 5, as a whole number from 0 to 4
+flaw_description - one string with all the problems you notice, as a numbered list. Start each problem on a new line with its number and a full stop, counting from 1. For each problem, copy the sentence, then a dash, then say what is wrong with it. If you find no problems, this string is "None".
+Please do not include a total. I will add up the five scores myself.
+
+Marking scheme:
+Please give each of the five parts a score from 0 to 4 (whole numbers only). Think about whether someone who knows nothing about the company would understand it after reading.
+
+1. Company and products - Can the reader tell what the company sells and how it makes money?
+4 = Yes, clearly: what it sells, who it sells to, and how it makes money.
+3 = Mostly: two of these three are clear, and the other is only covered briefly.
+2 = Partly; the reader would have to guess some of it.
+1 = Mostly not; only a few things come across.
+0 = The reader cannot tell what the company does.
+
+2. Target market and customers - Can the reader tell who buys from the company, and how much it depends on them?
+4 = Yes, with specifics: who the customers are and which ones matter most (names, shares or figures).
+3 = Clear on who the customers are, with some specifics.
+2 = General, with few specifics.
+1 = Vague, with very little.
+0 = Missing, or nothing useful.
+
+3. Competition - Can the reader tell who the rivals are and how the company compares?
+4 = Yes: it names or clearly describes the rivals and says where the company stands.
+3 = It describes the rivals and gives some idea where the company stands.
+2 = It only mentions competition in general.
+1 = It barely mentions competition.
+0 = Missing.
+
+4. Strategy and growth plans - Can the reader tell what the company plans and expects?
+4 = Yes: specific plans and expectations, clearly explained.
+3 = Mostly specific.
+2 = Some specific, some general.
+1 = Mostly general.
+0 = Missing, or no plans or expectations.
+
+5. Financial summary - Can the reader see how the year went and why?
+4 = Yes: the main results (such as revenue, profit and cash) and what drove them.
+3 = Most of the main results are given, with some explanation.
+2 = Figures, but little explanation.
+1 = Few figures, and hard to follow.
+0 = Missing, or unusable.
+
+Overview:
+[document]

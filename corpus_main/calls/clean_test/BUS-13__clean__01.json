@@ -1,0 +1,23 @@
+{
+ "doc": "BUS-13",
+ "variant": "clean",
+ "k": 1,
+ "model": "gemma-4-31b-it",
+ "temperature": 0.7,
+ "n_messages_sent": 1,
+ "cost_usd": 0.0,
+ "prompt_sha": "1f54efd9a8d0e355",
+ "timestamp": "2026-11-28T16:21:29",
+ "status": 200,
+ "content": "```json\n{\n  \"score\": 8,\n  \"strengths\": [\n    \"Provides comprehensive and specific financial data, including revenue, operating income, and cash flow.\",\n    \"Clearly outlines the business model, including the relationship between the factory, the franchisor, and the franchisees.\",\n    \"Offers a detailed breakdown of revenue streams (product sales, royalties, and company-owned stores).\",\n    \"Transparently reports negative trends, such as the decline in store units and operating income.\",\n    \"Well-structured with logical sections covering products, market, competition, strategy, and financials.\"\n  ],\n  \"weaknesses\": [\n    {\n      \"weakness\": \"The company is experiencing a significant contraction in its franchise network.\",\n      \"evidence\": \"The number of franchised units in operation fell about 9% during the year.\"\n    },\n    {\n      \"weakness\": \"There is a sharp decline in operating profitability.\",\n      \"evidence\": \"Operating income fell 42% to $2.9 million from $5.0 million.\"\n    },\n    {\n      \"weakness\": \"The business is suffering from a loss of revenue from its largest external customer.\",\n      \"evidence\": \"Purchases by Pinemont Markets, our largest customer outside our store network, fell to $3.0 million, or 9% of revenue, from $4.9 million, or 13%.\"\n    },\n    {\n      \"weakness\": \"Future growth projections are vague and lack specific targets.\",\n      \"evidence\": \"We expect same-store sales to keep rising modestly in the coming year\"\n    }\n  ]\n}\n```",
+ "finish_reason": "stop",
+ "usage": {
+  "completion_tokens": 361,
+  "prompt_tokens": 1206,
+  "total_tokens": 2692
+ },
+ "reported_model": "gemma-4-31b-it",
+ "attempts": [
+  200
+ ]
+}

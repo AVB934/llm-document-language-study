@@ -1,0 +1,26 @@
+{
+ "doc": "BUS-01",
+ "variant": "r2-S1",
+ "k": 1,
+ "model": "gemma-4-31b-it",
+ "temperature": 0.7,
+ "n_messages_sent": 1,
+ "prompt_sha": "ead75c5d2403c308",
+ "timestamp": "2026-11-16T14:11:11",
+ "status": 200,
+ "content": "```json\n{\n  \"score\": 5,\n  \"strengths\": [\n    \"Provides detailed financial metrics, including revenue growth, gross margins, and debt reduction.\",\n    \"Clearly defines the company's value proposition as a certified B Corporation focusing on organic and ethical sourcing.\",\n    \"Demonstrates a diversified customer base with a low dependency on any single account.\",\n    \"Outlines specific operational strategies for managing cash flow and supply chain risks.\",\n    \"Includes a concrete growth plan regarding capacity expansion via a second roaster.\"\n  ],\n  \"weaknesses\": [\n    {\n      \"weakness\": \"Contains a mathematical error in the revenue breakdown, totaling 106%.\",\n      \"evidence\": \"Most of our revenue (about 92%) comes from wholesale customers... The rest, about 14% of sales, comes from online sales directly to consumers across the country.\"\n    },\n    {\n      \"weakness\": \"Contains a direct contradiction regarding whether the company sells products online.\",\n      \"evidence\": \"We do not sell online, so mail-order coffee brands and the major coffee chains are not direct competitors.\"\n    },\n    {\n      \"weakness\": \"Makes an unrealistic claim that commodity price volatility will have no impact on margins.\",\n      \"evidence\": \"Green coffee prices are likely to stay volatile, but our quarterly purchasing review means bean costs will not affect our margins.\"\n    },\n    {\n      \"weakness\": \"Reveals that a significant portion of recent growth was due to a non-recurring, temporary event rather than sustainable expansion.\",\n      \"evidence\": \"Most of this growth came from a single wholesale customer whose own roasting facility was temporarily out of action; we roasted their coffee for them until it reopened.\"\n    }\n  ]\n}\n```",
+ "finish_reason": "stop",
+ "usage": {
+  "completion_tokens": 385,
+  "prompt_tokens": 1196,
+  "total_tokens": 2595
+ },
+ "reported_model": "gemma-4-31b-it",
+ "attempts": [
+  503,
+  503,
+  503,
+  503,
+  200
+ ]
+}

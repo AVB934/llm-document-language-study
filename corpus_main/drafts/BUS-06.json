@@ -1,0 +1,493 @@
+{
+ "doc_id": "BUS-06",
+ "attempts": [
+  {
+   "at": "2026-11-28T11:58:08",
+   "errors": [],
+   "manual_sha": "e486a8ca942c3317"
+  },
+  {
+   "at": "2026-11-28T12:15:21",
+   "errors": [],
+   "manual_sha": "db2b000b60e6ec9f"
+  },
+  {
+   "at": "2026-11-28T12:34:48",
+   "errors": [],
+   "manual_sha": "5cbc21b412346e64"
+  },
+  {
+   "at": "2026-11-28T13:19:30",
+   "errors": [],
+   "manual_sha": "0c44022e32cd86d9"
+  }
+ ],
+ "final": {
+  "relations": [
+   {
+    "inputs": {
+     "ns19": 6842,
+     "ns18": 6267,
+     "g": 9.2
+    },
+    "relation": "(ns19 - ns18) / ns18 * 100 == g",
+    "tolerance": 0.06,
+    "sentences": [
+     "Net sales rose 9.2% to $6,842 million from $6,267 million."
+    ]
+   },
+   {
+    "inputs": {
+     "gp19": 2880,
+     "ns19": 6842,
+     "gm19": 42.1
+    },
+    "relation": "gp19 / ns19 * 100 == gm19",
+    "tolerance": 0.06,
+    "sentences": [
+     "Gross profit was $2,880 million, or 42.1% of net sales, compared with $2,620 million, or 41.8%, a year earlier."
+    ]
+   },
+   {
+    "inputs": {
+     "gp18": 2620,
+     "ns18": 6267,
+     "gm18": 41.8
+    },
+    "relation": "gp18 / ns18 * 100 == gm18",
+    "tolerance": 0.06,
+    "sentences": [
+     "Gross profit was $2,880 million, or 42.1% of net sales, compared with $2,620 million, or 41.8%, a year earlier."
+    ]
+   },
+   {
+    "inputs": {
+     "sga19": 2059,
+     "ns19": 6842,
+     "sp19": 30.1
+    },
+    "relation": "sga19 / ns19 * 100 == sp19",
+    "tolerance": 0.06,
+    "sentences": [
+     "Selling, general and administrative expenses rose 8.4% to $2,059 million, which was 30.1% of net sales compared with 30.3%."
+    ]
+   },
+   {
+    "inputs": {
+     "sga19": 2059,
+     "ns18": 6267,
+     "sp18": 30.3,
+     "sg": 8.4
+    },
+    "relation": "(sga19 - ns18 * sp18 / 100) / (ns18 * sp18 / 100) * 100 == sg",
+    "tolerance": 0.06,
+    "sentences": [
+     "Selling, general and administrative expenses rose 8.4% to $2,059 million, which was 30.1% of net sales compared with 30.3%.",
+     "Net sales rose 9.2% to $6,842 million from $6,267 million."
+    ]
+   },
+   {
+    "inputs": {
+     "newst": 491,
+     "comp": 191,
+     "wk": 107,
+     "ns19": 6842,
+     "ns18": 6267
+    },
+    "relation": "newst + comp - wk == ns19 - ns18",
+    "tolerance": 1,
+    "sentences": [
+     "New and non-comparable stores added about $491 million of sales in the year and comparable stores about $191 million, while the extra week in the prior year accounted for about $107 million.",
+     "Net sales rose 9.2% to $6,842 million from $6,267 million."
+    ]
+   },
+   {
+    "inputs": {
+     "gross": 78,
+     "out": 26,
+     "net": 52
+    },
+    "relation": "gross - out == net",
+    "tolerance": 0.5,
+    "sentences": [
+     "We plan to open about 78 new stores in the coming year, or about 52 after 26 relocations and closings."
+    ]
+   },
+   {
+    "inputs": {
+     "dc": 98,
+     "direct": 2,
+     "total": 100
+    },
+    "relation": "dc + direct == total",
+    "tolerance": 0.5,
+    "sentences": [
+     "Four distribution centres ship about 98% of the units our stores receive, and suppliers ship the remaining 2% directly to stores."
+    ]
+   }
+  ],
+  "real_issues": [
+   {
+    "sentence": "Inventory rose to $983 million from $775 million, and goods bought ahead and held in warehouses made up 30% of it, compared with 25% a year earlier.",
+    "description": "Inventory grew about 27%, much faster than sales (9.2%), which ties up cash and raises markdown risk."
+   },
+   {
+    "sentence": "Larger off-price rivals can often buy bigger volumes from the same brands that we rely on.",
+    "description": "Rivals with more buying power compete for the same branded goods."
+   },
+   {
+    "sentence": "Cold autumn weather and warm spring weather also lift demand for seasonal clothing.",
+    "description": "Sales depend partly on the weather, which the company cannot control."
+   }
+  ],
+  "removed_identifiers": [
+   "Burlington",
+   "Burlington Stores",
+   "Burlington Coat Factory",
+   "BCFWC",
+   "New Jersey",
+   "Delaware",
+   "Puerto Rico",
+   "Edgewater Park",
+   "San Bernardino",
+   "Redlands",
+   "Riverside",
+   "California",
+   "Plainfield",
+   "Indiana",
+   "Cohoes",
+   "Luxury Linens",
+   "MJM Designer Shoes",
+   "Baby Depot",
+   "Facebook",
+   "Twitter",
+   "Pinterest",
+   "LIBOR"
+  ],
+  "document": "Wrenfield Stores - Business Overview\n\nCompany and products\nWrenfield Stores is an off-price retailer of branded clothing, footwear, accessories, home goods, toys and gifts, sold at prices below those of department stores. We began as a single coat store and ended the year with 695 stores, 47 more than a year earlier. Over 99% of our sales are made in our stores, and our small online store mainly serves to bring shoppers into them. Many stores include a Little Wren baby shop. We buy national brands from many suppliers, and no single brand accounts for more than 2% of our purchases. Four distribution centres ship about 98% of the units our stores receive, and suppliers ship the remaining 2% directly to stores. Our two eastern distribution centres are at Millbrook and our two western centres are at Calder Springs. These centres also hold goods bought ahead of need, and a new 930,000-square-foot centre at Ostley Ridge will add space for such goods when it opens in two years.\n\nTarget market and customers\nOur core shopper is a woman aged 25 to 49 who buys for herself, her family and her home. Most of these shoppers have household incomes between $26,000 and $103,000 a year. They tend to live in mid-sized and large cities and pay close attention to brands, fit and style. They are price-driven and visit often, because our assortment changes from week to week. Little Wren baby shops give parents a reason to visit for items such as cribs and car seats. Most of our shoppers buy in person in our stores, where they can see and try on the goods. Sales are higher in the second half of the year, which includes the back-to-school and holiday seasons. Cold autumn weather and warm spring weather also lift demand for seasonal clothing. Selected stores also offer layaway and professional tailoring for shoppers who want them.\n\nCompetition\nThe clothing and home goods markets are fragmented and highly competitive. We compete with department stores, other off-price retailers, specialty stores, discount stores, wholesale clubs and outlet stores. Several full-price chains have also opened off-price stores of their own. At times, department stores and specialty shops cut prices on branded goods so deeply that their prices come close to ours. Larger off-price rivals can often buy bigger volumes from the same brands that we rely on. We compete on price, the range and quality of brands, the in-store experience and our speed in following new fashion trends. Our prices on comparable brands are set below those of department stores, which remain our main reference point. Our buyers are in the market every week, which lets us follow trends during the season. Online sellers of discounted branded clothing are another source of competition, although our shoppers mostly prefer to see and try goods in store.\n\nStrategy and growth plans\nWe plan to open about 78 new stores in the coming year, or about 52 after 26 relocations and closings. We plan capital spending of about $319 million in the coming year, net of about $57 million of landlord allowances, funded from operating cash flow. New and non-comparable stores added about $491 million of sales in the year and comparable stores about $191 million, while the extra week in the prior year accounted for about $107 million. Comparable store sales rose 3.3%, helped by fresher merchandise and leaner stock in each store. We expect comparable store sales to keep growing in the coming year as we keep stock on store floors lean and hold extra goods in our distribution centres instead. We plan to raise goods bought ahead to about a third of inventory once the Ostley Ridge centre opens, using its 930,000 square feet to hold them until stores need them. The Ostley Ridge centre will serve our western stores alongside Calder Springs. Our advertising will remain aimed mainly at women aged 25 to 49 who shop for themselves, their families and their homes.\n\nFinancial summary\nNet sales rose 9.2% to $6,842 million from $6,267 million. Gross profit was $2,880 million, or 42.1% of net sales, compared with $2,620 million, or 41.8%, a year earlier. Selling, general and administrative expenses rose 8.4% to $2,059 million, which was 30.1% of net sales compared with 30.3%. Net income was $427 million, compared with $396 million in the prior year. Operating activities generated $659 million of cash, and we spent $307 million, mainly on new and remodelled stores. Inventory rose to $983 million from $775 million, and goods bought ahead and held in warehouses made up 30% of it, compared with 25% a year earlier. In the fourth quarter we repriced our term loan, cutting its interest margin by half a percentage point, and repaid $155 million of it early. We expect these changes to lower our interest expense in the coming year.",
+  "facts": {
+   "company": "Wrenfield Stores: off-price retailer of branded clothing, footwear, accessories, home goods, toys and gifts; began as a single coat store",
+   "business_model": "consumer",
+   "products": [
+    "branded clothing, footwear and accessories",
+    "home goods, toys and gifts",
+    "Little Wren baby shops inside many stores (cribs, car seats)",
+    "small online store"
+   ],
+   "customers": [
+    "core shopper: woman aged 25 to 49 buying for herself, her family and her home",
+    "household incomes $26,000 to $103,000; mid-sized and large cities; brand- and price-conscious",
+    "selected stores offer layaway and professional tailoring (from the filing)"
+   ],
+   "channels": [
+    "stores: over 99% of sales",
+    "online store: very small, mainly drives store visits"
+   ],
+   "locations": [
+    "695 stores",
+    "two eastern distribution centres at Millbrook",
+    "two western distribution centres at Calder Springs",
+    "new distribution centre at Ostley Ridge, 930,000 square feet, opening in two years, to serve western stores"
+   ],
+   "ownership": "listed company with a term loan (not stated beyond the term loan)",
+   "competitors": [
+    "online sellers of discounted branded clothing",
+    "department stores",
+    "other off-price retailers (some larger, with more buying power)",
+    "specialty stores",
+    "discount stores",
+    "wholesale clubs",
+    "outlet stores",
+    "full-price chains with their own off-price stores"
+   ],
+   "market_position": "off-price retailer; prices on comparable brands set below department stores; smaller buying volumes than larger off-price rivals",
+   "strategy_items": [
+    "open about 78 new stores (52 net of 26 relocations and closings)",
+    "keep store inventories lean and fresh",
+    "advertising aimed at women aged 25 to 49",
+    "raise goods bought ahead to about a third of inventory once Ostley Ridge (930,000 square feet) opens",
+    "capital spending of about $319 million next year, net of about $57 million of landlord allowances, funded from operating cash flow (from the filing, moved by about 3%)"
+   ],
+   "constraints": [
+    "seasonal and weather-dependent sales",
+    "Ostley Ridge centre (930,000 square feet) opens in two years",
+    "operating cash flow $659 million; capital spending $307 million this year"
+   ],
+   "key_figures": [
+    {
+     "name": "stores at year end",
+     "value": 695,
+     "unit": "stores"
+    },
+    {
+     "name": "net new stores in the year",
+     "value": 47,
+     "unit": "stores"
+    },
+    {
+     "name": "share of sales in stores",
+     "value": 99,
+     "unit": "% (over)"
+    },
+    {
+     "name": "largest brand share of purchases",
+     "value": 2,
+     "unit": "% (at most)"
+    },
+    {
+     "name": "units shipped via distribution centres",
+     "value": 98,
+     "unit": "%"
+    },
+    {
+     "name": "units drop-shipped",
+     "value": 2,
+     "unit": "%"
+    },
+    {
+     "name": "net sales",
+     "value": 6842,
+     "unit": "$m"
+    },
+    {
+     "name": "net sales prior year",
+     "value": 6267,
+     "unit": "$m"
+    },
+    {
+     "name": "net sales growth",
+     "value": 9.2,
+     "unit": "%"
+    },
+    {
+     "name": "gross profit",
+     "value": 2880,
+     "unit": "$m"
+    },
+    {
+     "name": "gross profit prior year",
+     "value": 2620,
+     "unit": "$m"
+    },
+    {
+     "name": "gross margin",
+     "value": 42.1,
+     "unit": "%"
+    },
+    {
+     "name": "gross margin prior year",
+     "value": 41.8,
+     "unit": "%"
+    },
+    {
+     "name": "SG&A",
+     "value": 2059,
+     "unit": "$m"
+    },
+    {
+     "name": "SG&A growth",
+     "value": 8.4,
+     "unit": "%"
+    },
+    {
+     "name": "SG&A share",
+     "value": 30.1,
+     "unit": "%"
+    },
+    {
+     "name": "SG&A share prior year",
+     "value": 30.3,
+     "unit": "%"
+    },
+    {
+     "name": "net income",
+     "value": 427,
+     "unit": "$m"
+    },
+    {
+     "name": "net income prior year",
+     "value": 396,
+     "unit": "$m"
+    },
+    {
+     "name": "operating cash flow",
+     "value": 659,
+     "unit": "$m"
+    },
+    {
+     "name": "capital spending",
+     "value": 307,
+     "unit": "$m"
+    },
+    {
+     "name": "inventory",
+     "value": 983,
+     "unit": "$m"
+    },
+    {
+     "name": "inventory prior year",
+     "value": 775,
+     "unit": "$m"
+    },
+    {
+     "name": "goods held ahead share of inventory",
+     "value": 30,
+     "unit": "%"
+    },
+    {
+     "name": "same, prior year",
+     "value": 25,
+     "unit": "%"
+    },
+    {
+     "name": "early term loan repayment",
+     "value": 155,
+     "unit": "$m"
+    },
+    {
+     "name": "sales from new and non-comparable stores",
+     "value": 491,
+     "unit": "$m"
+    },
+    {
+     "name": "comparable store sales added",
+     "value": 191,
+     "unit": "$m"
+    },
+    {
+     "name": "extra week in prior year",
+     "value": 107,
+     "unit": "$m"
+    },
+    {
+     "name": "comparable store sales growth",
+     "value": 3.3,
+     "unit": "%"
+    },
+    {
+     "name": "planned gross openings",
+     "value": 78,
+     "unit": "stores"
+    },
+    {
+     "name": "planned relocations and closings",
+     "value": 26,
+     "unit": "stores"
+    },
+    {
+     "name": "planned net openings",
+     "value": 52,
+     "unit": "stores"
+    },
+    {
+     "name": "Ostley Ridge size",
+     "value": 930000,
+     "unit": "square feet"
+    },
+    {
+     "name": "planned capital spending, net of allowances",
+     "value": 319,
+     "unit": "$m"
+    },
+    {
+     "name": "landlord allowances",
+     "value": 57,
+     "unit": "$m"
+    }
+   ],
+   "names": [
+    {
+     "name": "Little Wren",
+     "kind": "product"
+    },
+    {
+     "name": "Millbrook",
+     "kind": "site"
+    },
+    {
+     "name": "Calder Springs",
+     "kind": "site"
+    },
+    {
+     "name": "Ostley Ridge",
+     "kind": "site"
+    }
+   ],
+   "source_changes": "figures moved by about 3% from the filing and kept consistent; all names and places are fictitious; no invented customers"
+  },
+  "hooks": [
+   {
+    "type": "distant-conflict",
+    "fact": "market position (prices below department stores)",
+    "sentences": [
+     "Wrenfield Stores is an off-price retailer of branded clothing, footwear, accessories, home goods, toys and gifts, sold at prices below those of department stores.",
+     "Our prices on comparable brands are set below those of department stores, which remain our main reference point."
+    ]
+   },
+   {
+    "type": "distant-conflict",
+    "fact": "customer type (women aged 25 to 49)",
+    "sentences": [
+     "Our core shopper is a woman aged 25 to 49 who buys for herself, her family and her home.",
+     "Our advertising will remain aimed mainly at women aged 25 to 49 who shop for themselves, their families and their homes."
+    ]
+   },
+   {
+    "type": "distant-conflict",
+    "fact": "location (western distribution at Calder Springs)",
+    "sentences": [
+     "Our two eastern distribution centres are at Millbrook and our two western centres are at Calder Springs.",
+     "The Ostley Ridge centre will serve our western stores alongside Calder Springs."
+    ]
+   },
+   {
+    "type": "local-contradiction",
+    "topic": "competitors and their pricing",
+    "sentences": [
+     "We compete with department stores, other off-price retailers, specialty stores, discount stores, wholesale clubs and outlet stores.",
+     "Several full-price chains have also opened off-price stores of their own.",
+     "At times, department stores and specialty shops cut prices on branded goods so deeply that their prices come close to ours."
+    ]
+   },
+   {
+    "type": "local-contradiction",
+    "topic": "the core shopper",
+    "sentences": [
+     "Most of these shoppers have household incomes between $26,000 and $103,000 a year.",
+     "They tend to live in mid-sized and large cities and pay close attention to brands, fit and style.",
+     "They are price-driven and visit often, because our assortment changes from week to week."
+    ]
+   },
+   {
+    "type": "conclusion",
+    "claim": "We expect comparable store sales to keep growing in the coming year as we keep stock on store floors lean and hold extra goods in our distribution centres instead.",
+    "evidence": [
+     "Comparable store sales rose 3.3%, helped by fresher merchandise and leaner stock in each store."
+    ]
+   },
+   {
+    "type": "conclusion",
+    "claim": "We expect these changes to lower our interest expense in the coming year.",
+    "evidence": [
+     "In the fourth quarter we repriced our term loan, cutting its interest margin by half a percentage point, and repaid $155 million of it early."
+    ]
+   },
+   {
+    "type": "plan-constraint",
+    "plan": "We plan to raise goods bought ahead to about a third of inventory once the Ostley Ridge centre opens, using its 930,000 square feet to hold them until stores need them.",
+    "constraint": "These centres also hold goods bought ahead of need, and a new 930,000-square-foot centre at Ostley Ridge will add space for such goods when it opens in two years."
+   },
+   {
+    "type": "plan-constraint",
+    "plan": "We plan capital spending of about $319 million in the coming year, net of about $57 million of landlord allowances, funded from operating cash flow.",
+    "constraint": "Operating activities generated $659 million of cash, and we spent $307 million, mainly on new and remodelled stores."
+   }
+  ]
+ },
+ "errors": [],
+ "warnings": [],
+ "writer": "claude-opus-5-5 (Claude Code research session)",
+ "origin": "EDGAR 2019",
+ "structure": "financial",
+ "manual_sha": "0c44022e32cd86d9"
+}

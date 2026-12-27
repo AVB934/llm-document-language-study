@@ -1,0 +1,21 @@
+{
+  "phase": "pilot",
+  "label": "TEST CALLS for PILOT round 2, 2026-12-27 (DOC-14 and DOC-08, once per model). NOT data.",
+  "seed": 20261227,
+  "roles": {"mistral-5-flash": "test", "zai-glm-5-4": "test"},
+  "caps_usd": {"mistral-5-flash": 0.35, "zai-glm-5-4": 1.15},
+  "round_cap_usd": 1.5,
+  "balance_every_n_calls": 10,
+  "recheck_wait_s": 60,
+  "end_second_wait_s": 120,
+  "spend_tolerance_usd": 0.001,
+  "stop": {
+    "no_answer_errors_in_a_row": 1,
+    "no_answer_errors_total": 2,
+    "cut_off_total": 1,
+    "empty_in_a_row": 1,
+    "unreadable_json_in_a_row": 1,
+    "rate_limited_total": 4
+  },
+  "re_sends": {"after_429": 3, "after_other_refusal": 1}
+}

@@ -1,0 +1,22 @@
+{
+ "doc": "BUS-03",
+ "variant": "r1-S1",
+ "k": 10,
+ "model": "gemma-4-31b-it",
+ "temperature": 0.7,
+ "n_messages_sent": 1,
+ "prompt_sha": "70e00aa679770475",
+ "timestamp": "2026-11-16T11:54:29",
+ "status": 200,
+ "content": "```json\n{\n  \"score\": 7,\n  \"strengths\": [\n    \"Clear value proposition regarding the technical advantages of the bidirectional switch\",\n    \"Strong intellectual property position with a large number of issued patents\",\n    \"Well-defined target markets and specific application areas\",\n    \"Prudent manufacturing strategy using a fabless model to reduce execution risk\",\n    \"Transparent disclosure of financial health and funding requirements\"\n  ],\n  \"weaknesses\": [\n    {\n      \"weakness\": \"The company currently generates no revenue from its core business operations.\",\n      \"evidence\": \"We do not yet earn any revenue from our continuing business.\"\n    },\n    {\n      \"weakness\": \"Administrative overhead is disproportionately high compared to research and development spending.\",\n      \"evidence\": \"Research and development spending rose by about 20% to $1.1 million, mainly because of higher staff costs. General and administrative costs fell by about 40% to $2.7 million\"\n    },\n    {\n      \"weakness\": \"The current cash reserve is barely enough to cover one year of operational outflows.\",\n      \"evidence\": \"We ended the year with $3.1 million in cash and no debt. Net working capital reached $2.6 million at year-end, while operational cash outflows totaled $3.2 million.\"\n    },\n    {\n      \"weakness\": \"The product has not yet reached the stage of customer evaluation or validation.\",\n      \"evidence\": \"Our next step is to produce engineering samples that potential customers and partners can evaluate.\"\n    }\n  ]\n}\n```",
+ "finish_reason": "stop",
+ "usage": {
+  "completion_tokens": 350,
+  "prompt_tokens": 1130,
+  "total_tokens": 2792
+ },
+ "reported_model": "gemma-4-31b-it",
+ "attempts": [
+  200
+ ]
+}

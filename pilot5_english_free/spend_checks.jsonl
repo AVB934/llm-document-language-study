@@ -1,0 +1,12 @@
+{"at": "2026-12-14T14:03:54+00:00", "when": "check (no calls made)", "usage": 0, "usage_daily": 0, "usage_weekly": 0, "usage_monthly": 0, "limit": 15, "limit_remaining": 15, "is_free_tier": false, "_fake": null}
+{"at": "2026-12-15T18:43:23+00:00", "when": "before", "usage": 0, "usage_daily": 0, "usage_weekly": 0, "usage_monthly": 0, "limit": 15, "limit_remaining": 15, "is_free_tier": false, "_fake": null}
+{"at": "2026-12-15T18:53:00+00:00", "when": "after 25 OpenRouter calls", "usage": 0, "usage_daily": 0, "usage_weekly": 0, "usage_monthly": 0, "limit": 15, "limit_remaining": 15, "is_free_tier": false, "_fake": null}
+{"at": "2026-12-15T19:01:54+00:00", "when": "after 50 OpenRouter calls", "usage": 0, "usage_daily": 0, "usage_weekly": 0, "usage_monthly": 0, "limit": 15, "limit_remaining": 15, "is_free_tier": false, "_fake": null}
+{"at": "2026-12-15T19:12:11+00:00", "when": "after 75 OpenRouter calls", "usage": 0, "usage_daily": 0, "usage_weekly": 0, "usage_monthly": 0, "limit": 15, "limit_remaining": 15, "is_free_tier": false, "_fake": null}
+{"at": "2026-12-15T19:20:27+00:00", "when": "after 100 OpenRouter calls", "usage": 0, "usage_daily": 0, "usage_weekly": 0, "usage_monthly": 0, "limit": 15, "limit_remaining": 15, "is_free_tier": false, "_fake": null}
+{"at": "2026-12-15T19:29:50+00:00", "when": "after 125 OpenRouter calls", "usage": 0, "usage_daily": 0, "usage_weekly": 0, "usage_monthly": 0, "limit": 15, "limit_remaining": 15, "is_free_tier": false, "_fake": null}
+{"at": "2026-12-15T19:38:31+00:00", "when": "after 150 OpenRouter calls", "usage": 0, "usage_daily": 0, "usage_weekly": 0, "usage_monthly": 0, "limit": 15, "limit_remaining": 15, "is_free_tier": false, "_fake": null}
+{"at": "2026-12-15T19:47:40+00:00", "when": "after 175 OpenRouter calls", "usage": 0, "usage_daily": 0, "usage_weekly": 0, "usage_monthly": 0, "limit": 15, "limit_remaining": 15, "is_free_tier": false, "_fake": null}
+{"at": "2026-12-15T19:55:58+00:00", "when": "after 200 OpenRouter calls", "usage": 0, "usage_daily": 0, "usage_weekly": 0, "usage_monthly": 0, "limit": 15, "limit_remaining": 15, "is_free_tier": false, "_fake": null}
+{"at": "2026-12-15T20:04:40+00:00", "when": "after 225 OpenRouter calls", "usage": 0, "usage_daily": 0, "usage_weekly": 0, "usage_monthly": 0, "limit": 15, "limit_remaining": 15, "is_free_tier": false, "_fake": null}
+{"at": "2026-12-15T20:12:10+00:00", "when": "after", "usage": 0, "usage_daily": 0, "usage_weekly": 0, "usage_monthly": 0, "limit": 15, "limit_remaining": 15, "is_free_tier": false, "_fake": null}

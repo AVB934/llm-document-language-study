@@ -1,0 +1,23 @@
+{
+ "doc": "BUS-04",
+ "variant": "r1-S1",
+ "k": 6,
+ "model": "gemma-4-31b-it",
+ "temperature": 0.7,
+ "n_messages_sent": 1,
+ "prompt_sha": "02dd8e353db918c4",
+ "timestamp": "2026-11-16T12:17:33",
+ "status": 200,
+ "content": "```json\n{\n  \"score\": 9,\n  \"strengths\": [\n    \"Provides a detailed and transparent breakdown of revenue streams by product and customer type.\",\n    \"Clearly defines the value proposition and how the company measures success (lead conversion rates).\",\n    \"Includes a candid assessment of the competitive landscape and the competitors' advantages.\",\n    \"Outlines a specific, multi-pronged growth strategy including SEO, mobile optimization, and fraud prevention.\",\n    \"Comprehensive financial summary that covers revenue, gross margin, net loss, and cash flow.\"\n  ],\n  \"weaknesses\": [\n    {\n      \"weakness\": \"High customer attrition rate.\",\n      \"evidence\": \"customer churn remains high due to short contract commitments\"\n    },\n    {\n      \"weakness\": \"Declining annual revenue.\",\n      \"evidence\": \"Total revenue fell by about 9% to $118 million, from $130 million the year before.\"\n    },\n    {\n      \"weakness\": \"Significant reduction in cash reserves.\",\n      \"evidence\": \"our cash fell to $6.0 million from $13.9 million\"\n    },\n    {\n      \"weakness\": \"Lack of long-term contractual security with clients.\",\n      \"evidence\": \"Dealers sign non-exclusive contracts that either side can end with 30 days' notice\"\n    },\n    {\n      \"weakness\": \"Pricing instability during economic downturns.\",\n      \"evidence\": \"Advertisers can reallocate their spend quickly across different campaign types, which puts pressure on our pricing during downturns.\"\n    }\n  ]\n}\n```",
+ "finish_reason": "stop",
+ "usage": {
+  "completion_tokens": 357,
+  "prompt_tokens": 1192,
+  "total_tokens": 2393
+ },
+ "reported_model": "gemma-4-31b-it",
+ "attempts": [
+  503,
+  200
+ ]
+}

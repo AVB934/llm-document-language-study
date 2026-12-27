@@ -1,0 +1,5 @@
+marks,level,n,agree,pct_agree,both_true,hand_only,judge_only,kappa
+all,L1,92,89,96.7,74,0,3,
+all,L2,92,82,89.1,63,2,8,0.7197
+all,L3,92,83,90.2,62,1,8,
+locked_before_totals,L2,32,27,84.4,20,0,5,0.6364

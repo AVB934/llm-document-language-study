@@ -1,0 +1,22 @@
+{
+ "doc": "BUS-03",
+ "variant": "r3-S1",
+ "k": 8,
+ "model": "gemma-4-31b-it",
+ "temperature": 0.7,
+ "n_messages_sent": 1,
+ "prompt_sha": "d9997e0d95f122d9",
+ "timestamp": "2026-11-16T18:18:30",
+ "status": 200,
+ "content": "```json\n{\n  \"score\": 4,\n  \"strengths\": [\n    \"Clear value proposition regarding energy efficiency and the benefit of bi-directional current flow.\",\n    \"Strong intellectual property strategy with a significant number of patents to protect the technology.\",\n    \"Prudent operational approach by utilizing established foundries (fabless model) to reduce capital expenditure and risk.\",\n    \"Well-defined target applications and a clear path to market (components followed by modules).\",\n    \"Honest disclosure regarding the current financial runway and the need for future funding.\"\n  ],\n  \"weaknesses\": [\n    {\n      \"weakness\": \"Contradictory information regarding the number of employees.\",\n      \"evidence\": \"Voltaris Semiconductor is a small technology company of about 20 people based in the southern United States... We have 6 full-time employees.\"\n    },\n    {\n      \"weakness\": \"Inconsistent data regarding the total size of the global power semiconductor market.\",\n      \"evidence\": \"Power semiconductors are a global market worth about $12 billion a year... Asia, led by China, is most of this $20 billion market.\"\n    },\n    {\n      \"weakness\": \"Contradictory figures for the total number of issued patents.\",\n      \"evidence\": \"totaling 50 issued patents... Our technology, protected by 42 issued patents\"\n    },\n    {\n      \"weakness\": \"Inconsistent count of issued foreign patents.\",\n      \"evidence\": \"14 issued foreign patents... including our 24 issued foreign patents\"\n    },\n    {\n      \"weakness\": \"The company has no current revenue stream from its core business operations.\",\n      \"evidence\": \"We do not yet earn any revenue from our continuing business.\"\n    }\n  ]\n}\n```",
+ "finish_reason": "stop",
+ "usage": {
+  "completion_tokens": 398,
+  "prompt_tokens": 1135,
+  "total_tokens": 2702
+ },
+ "reported_model": "gemma-4-31b-it",
+ "attempts": [
+  200
+ ]
+}

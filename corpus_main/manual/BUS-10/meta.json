@@ -1,0 +1,175 @@
+{
+ "relations": [
+  {
+   "inputs": {
+    "rev19": 11.2,
+    "rev18": 12.2,
+    "chg": 8
+   },
+   "relation": "(rev18 - rev19) / rev18 * 100 == chg",
+   "tolerance": 0.6,
+   "sentences": [
+    "Revenue fell 8% to $11.2 million from $12.2 million."
+   ]
+  },
+  {
+   "inputs": {
+    "p19": 1.65,
+    "p18": 1.41,
+    "pchg": 17
+   },
+   "relation": "(p19 - p18) / p18 * 100 == pchg",
+   "tolerance": 0.6,
+   "sentences": [
+    "Promotion allowances and slotting fees, which are deducted from revenue, rose 17% to $1.65 million from $1.41 million."
+   ]
+  },
+  {
+   "inputs": {
+    "gp19": 2.3,
+    "rev19": 11.2,
+    "gm19": 20.5
+   },
+   "relation": "gp19 / rev19 * 100 == gm19",
+   "tolerance": 0.06,
+   "sentences": [
+    "Gross profit was $2.3 million, a gross margin of 20.5% of revenue, compared with $2.7 million and 22.1% a year earlier.",
+    "Revenue fell 8% to $11.2 million from $12.2 million."
+   ]
+  },
+  {
+   "inputs": {
+    "gp18": 2.7,
+    "rev18": 12.2,
+    "gm18": 22.1
+   },
+   "relation": "gp18 / rev18 * 100 == gm18",
+   "tolerance": 0.06,
+   "sentences": [
+    "Gross profit was $2.3 million, a gross margin of 20.5% of revenue, compared with $2.7 million and 22.1% a year earlier.",
+    "Revenue fell 8% to $11.2 million from $12.2 million."
+   ]
+  },
+  {
+   "inputs": {
+    "opex19": 4.6,
+    "opex18": 4.4,
+    "ochg": 5
+   },
+   "relation": "(opex19 - opex18) / opex18 * 100 == ochg",
+   "tolerance": 0.6,
+   "sentences": [
+    "Operating expenses rose 5% to $4.6 million from $4.4 million, mainly because of consulting and product development costs."
+   ]
+  },
+  {
+   "inputs": {
+    "opex19": 4.6,
+    "gp19": 2.3,
+    "ol19": 2.3
+   },
+   "relation": "opex19 - gp19 == ol19",
+   "tolerance": 0.06,
+   "sentences": [
+    "Operating expenses rose 5% to $4.6 million from $4.4 million, mainly because of consulting and product development costs.",
+    "Gross profit was $2.3 million, a gross margin of 20.5% of revenue, compared with $2.7 million and 22.1% a year earlier.",
+    "The operating loss widened to $2.3 million from $1.7 million."
+   ]
+  },
+  {
+   "inputs": {
+    "opex18": 4.4,
+    "gp18": 2.7,
+    "ol18": 1.7
+   },
+   "relation": "opex18 - gp18 == ol18",
+   "tolerance": 0.06,
+   "sentences": [
+    "Operating expenses rose 5% to $4.6 million from $4.4 million, mainly because of consulting and product development costs.",
+    "Gross profit was $2.3 million, a gross margin of 20.5% of revenue, compared with $2.7 million and 22.1% a year earlier.",
+    "The operating loss widened to $2.3 million from $1.7 million."
+   ]
+  },
+  {
+   "inputs": {
+    "def19": 65.0,
+    "def18": 62.3,
+    "nl19": 2.7
+   },
+   "relation": "def19 - def18 == nl19",
+   "tolerance": 0.06,
+   "sentences": [
+    "Net loss was $2.7 million, compared with $2.0 million in the prior year, and our accumulated deficit rose to $65.0 million from $62.3 million."
+   ]
+  },
+  {
+   "inputs": {
+    "home": 74,
+    "north": 25,
+    "other": 1,
+    "total": 100
+   },
+   "relation": "home + north + other == total",
+   "tolerance": 1,
+   "sentences": [
+    "In the year, our home market provided 74% of revenue, the northern market 25% and other international markets 1%."
+   ]
+  },
+  {
+   "inputs": {
+    "north": 25,
+    "bris": 25
+   },
+   "relation": "north == bris",
+   "tolerance": 0,
+   "sentences": [
+    "In the year, our home market provided 74% of revenue, the northern market 25% and other international markets 1%.",
+    "Our three largest accounts together provided about 42% of revenue, including Brisette Foods with 25% and Daybreak Stores with about 11%."
+   ]
+  }
+ ],
+ "real_issues": [
+  {
+   "sentence": "Because of continuing losses and operating cash outflows, we will need new financing to support our working capital, and our bank credit line expired at the year end.",
+   "description": "Continuing losses and cash outflows mean new financing is needed; the credit line has expired (going-concern doubt in the filing)."
+  },
+  {
+   "sentence": "The beverage industry is highly competitive, and most of our competitors have far greater financial resources than we do.",
+   "description": "Much larger, better-funded competitors."
+  },
+  {
+   "sentence": "Our three largest accounts together provided about 42% of revenue, including Brisette Foods with 25% and Daybreak Stores with about 11%.",
+   "description": "Three accounts provide about 42% of revenue; one distributor holds the whole northern market."
+  },
+  {
+   "sentence": "The fall came mainly because limited-time fountain programmes with large chains were not repeated, sales of Daybreak Stores' own-brand sodas fell and promotion costs rose.",
+   "description": "Revenue fell as one-off programmes ended, a key own-brand customer bought less and promotion costs rose."
+  }
+ ],
+ "removed_identifiers": [
+  "Jones",
+  "Jones Soda",
+  "Lemoncocco",
+  "Lassonde",
+  "Mitsui",
+  "7-Eleven",
+  "7-Select",
+  "FuFu",
+  "Seattle",
+  "Washington",
+  "Hanford",
+  "Urban Juice",
+  "Beverage Digest",
+  "Grand View",
+  "myJones",
+  "Canada",
+  "Canadian",
+  "Rome",
+  "Sicilian",
+  "Italy",
+  "Facebook",
+  "Twitter",
+  "Instagram",
+  "Velcro"
+ ]
+}

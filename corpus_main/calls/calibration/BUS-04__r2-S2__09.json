@@ -1,0 +1,25 @@
+{
+ "doc": "BUS-04",
+ "variant": "r2-S2",
+ "k": 9,
+ "model": "gemma-4-31b-it",
+ "temperature": 0.7,
+ "n_messages_sent": 1,
+ "prompt_sha": "4c29609a9836e254",
+ "timestamp": "2026-11-16T17:27:10",
+ "status": 200,
+ "content": "```json\n{\n  \"score\": 6,\n  \"strengths\": [\n    \"Provides a detailed breakdown of revenue streams by product and customer segment.\",\n    \"Clearly explains the company's value proposition and how it generates leads.\",\n    \"Transparently discusses competitive disadvantages and the impact of strategic pivots on revenue.\",\n    \"Includes specific financial metrics regarding gross margin and net loss trends.\"\n  ],\n  \"weaknesses\": [\n    {\n      \"weakness\": \"Contains a direct contradiction regarding whether the company works with vehicle manufacturers.\",\n      \"evidence\": \"Our customers are car dealers in the United States; we do not work with vehicle manufacturers. ... Last year, leads sold wholesale to manufacturers and other lead companies made up about 57% of revenue\"\n    },\n    {\n      \"weakness\": \"Admits to significant issues with customer retention.\",\n      \"evidence\": \"customer churn remains high due to short contract commitments.\"\n    },\n    {\n      \"weakness\": \"Reports a downward trend in total and advertising revenue.\",\n      \"evidence\": \"Total revenue fell by about 9% to $118 million, from $130 million the year before.\"\n    },\n    {\n      \"weakness\": \"Shows a precarious cash position relative to operational losses.\",\n      \"evidence\": \"Our net loss narrowed to $15.5 million, from $39 million the year before... and our cash fell to $6.0 million from $13.9 million.\"\n    }\n  ]\n}\n```",
+ "finish_reason": "stop",
+ "usage": {
+  "completion_tokens": 334,
+  "prompt_tokens": 1191,
+  "total_tokens": 2549
+ },
+ "reported_model": "gemma-4-31b-it",
+ "attempts": [
+  503,
+  503,
+  503,
+  200
+ ]
+}

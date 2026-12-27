@@ -1,0 +1,24 @@
+{
+ "doc": "BUS-03",
+ "variant": "r1-S1",
+ "k": 6,
+ "model": "gemma-4-31b-it",
+ "temperature": 0.7,
+ "n_messages_sent": 1,
+ "prompt_sha": "70e00aa679770475",
+ "timestamp": "2026-11-16T11:55:29",
+ "status": 200,
+ "content": "```json\n{\n  \"score\": 7,\n  \"strengths\": [\n    \"Clear and quantified value proposition regarding energy efficiency and component reduction.\",\n    \"Strong intellectual property position with a detailed count of issued and pending patents.\",\n    \"Well-defined target markets and specific application areas.\",\n    \"Prudent operational strategy by utilizing established foundries to avoid high capital expenditure.\",\n    \"Transparent disclosure of financial status and funding requirements.\"\n  ],\n  \"weaknesses\": [\n    {\n      \"weakness\": \"Critical lack of financial runway, with annual cash outflows exceeding current cash reserves.\",\n      \"evidence\": \"We ended the year with $3.1 million in cash and no debt. Net working capital reached $2.6 million at year-end, while operational cash outflows totaled $3.2 million.\"\n    },\n    {\n      \"weakness\": \"Complete absence of current commercial revenue from the core business.\",\n      \"evidence\": \"We do not yet earn any revenue from our continuing business.\"\n    },\n    {\n      \"weakness\": \"Unsubstantiated optimism regarding the speed of market penetration against established giants.\",\n      \"evidence\": \"so we expect to win a meaningful share quickly.\"\n    },\n    {\n      \"weakness\": \"Extremely small workforce for the scale of the target global market.\",\n      \"evidence\": \"We have 6 full-time employees.\"\n    }\n  ]\n}\n```",
+ "finish_reason": "stop",
+ "usage": {
+  "completion_tokens": 313,
+  "prompt_tokens": 1130,
+  "total_tokens": 2583
+ },
+ "reported_model": "gemma-4-31b-it",
+ "attempts": [
+  503,
+  503,
+  200
+ ]
+}

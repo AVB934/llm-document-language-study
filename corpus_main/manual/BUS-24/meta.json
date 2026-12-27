@@ -1,0 +1,142 @@
+{
+ "relations": [
+  {
+   "inputs": {
+    "r19": 742.7,
+    "r18": 648.2,
+    "chg": 14.6
+   },
+   "relation": "(r19 - r18) / r18 * 100 == chg",
+   "tolerance": 0.06,
+   "sentences": [
+    "Net revenue rose 14.6% to $742.7 million from $648.2 million."
+   ]
+  },
+  {
+   "inputs": {
+    "m": 47.6,
+    "c": 46.4,
+    "i": 0.5,
+    "r19": 742.7,
+    "r18": 648.2
+   },
+   "relation": "m + c + i == r19 - r18",
+   "tolerance": 0.06,
+   "sentences": [
+    "Military and space revenue rose by $47.6 million, commercial aerospace by $46.4 million and industrial by $0.5 million, mainly on higher build rates.",
+    "Net revenue rose 14.6% to $742.7 million from $648.2 million."
+   ]
+  },
+  {
+   "inputs": {
+    "st": 71.4,
+    "el": 23.1,
+    "r19": 742.7,
+    "r18": 648.2
+   },
+   "relation": "st + el == r19 - r18",
+   "tolerance": 0.06,
+   "sentences": [
+    "Structural Systems revenue rose by $71.4 million and Electronic Systems revenue by $23.1 million.",
+    "Net revenue rose 14.6% to $742.7 million from $648.2 million."
+   ]
+  },
+  {
+   "inputs": {
+    "ca": 48,
+    "ms": 45,
+    "ad": 93
+   },
+   "relation": "ca + ms == ad",
+   "tolerance": 0.6,
+   "sentences": [
+    "Aerospace and defence markets provided 93% of net revenue in the year: commercial aerospace 48% and military and space 45%."
+   ]
+  },
+  {
+   "inputs": {
+    "ad": 93,
+    "o": 7,
+    "total": 100
+   },
+   "relation": "ad + o == total",
+   "tolerance": 1,
+   "sentences": [
+    "Aerospace and defence markets provided 93% of net revenue in the year: commercial aerospace 48% and military and space 45%.",
+    "Industrial, medical and other markets provided the remaining 7%."
+   ]
+  },
+  {
+   "inputs": {
+    "pt": 38.9,
+    "tx": 5.4,
+    "er": 14.0
+   },
+   "relation": "tx / pt * 100 == er",
+   "tolerance": 0.6,
+   "sentences": [
+    "Pre-tax income rose to $38.9 million from $10.6 million, and tax was $5.4 million, an effective rate of 14.0%."
+   ]
+  },
+  {
+   "inputs": {
+    "pt": 38.9,
+    "tx": 5.4,
+    "ni": 33.5
+   },
+   "relation": "pt - tx == ni",
+   "tolerance": 0.06,
+   "sentences": [
+    "Pre-tax income rose to $38.9 million from $10.6 million, and tax was $5.4 million, an effective rate of 14.0%.",
+    "Net income rose to $33.5 million from $9.3 million."
+   ]
+  },
+  {
+   "inputs": {
+    "rv": 103.0,
+    "t1": 144.2,
+    "t2": 247.2,
+    "tot": 494.4
+   },
+   "relation": "rv + t1 + t2 == tot",
+   "tolerance": 0.06,
+   "sentences": [
+    "Our credit facilities total $494.4 million: a $103.0 million revolving facility and two term loans of $144.2 million and $247.2 million."
+   ]
+  }
+ ],
+ "real_issues": [
+  {
+   "sentence": "Both of our main markets are highly cyclical: commercial aerospace depends on air traffic and airline finances, and defence on government spending.",
+   "description": "Both main markets are highly cyclical."
+  },
+  {
+   "sentence": "The grounding of one aircraft maker's narrow-body model has slowed growth at some airlines.",
+   "description": "An aircraft grounding has slowed airline growth."
+  },
+  {
+   "sentence": "Customers can generally end contracts for convenience, although we would then recover costs incurred plus a reasonable profit.",
+   "description": "Customers can end contracts for convenience."
+  }
+ ],
+ "removed_identifiers": [
+  "Ducommun",
+  "Nobles",
+  "Nobles Worldwide",
+  "Nobles Parent",
+  "Certified Thermoplastics",
+  "Lightning Diversion Systems",
+  "Boeing",
+  "Raytheon",
+  "Spirit AeroSystems",
+  "California",
+  "Delaware",
+  "NASA",
+  "Bipartisan Budget",
+  "Budget Control",
+  "Asia Pacific",
+  "Europe",
+  "Inconel",
+  "United States"
+ ]
+}

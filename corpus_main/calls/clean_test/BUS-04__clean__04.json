@@ -1,0 +1,24 @@
+{
+ "doc": "BUS-04",
+ "variant": "clean",
+ "k": 4,
+ "model": "gemma-4-31b-it",
+ "temperature": 0.7,
+ "n_messages_sent": 1,
+ "prompt_sha": "d4a4ef0e44a2ef93",
+ "timestamp": "2026-11-16T11:04:12",
+ "status": 200,
+ "content": "```json\n{\n  \"score\": 8,\n  \"strengths\": [\n    \"Provides a detailed breakdown of revenue streams by product and customer type.\",\n    \"Transparently acknowledges competitive disadvantages regarding resources and brand recognition.\",\n    \"Defines clear KPIs for measuring success, specifically lead quality based on 90-day conversion rates.\",\n    \"Outlines a specific strategic shift from volume to quality with actionable goals (SEO, mobile optimization, fraud checks).\",\n    \"Includes comprehensive financial data, including gross margins, net loss, and cash flow.\"\n  ],\n  \"weaknesses\": [\n    {\n      \"weakness\": \"High customer attrition due to unstable contract terms.\",\n      \"evidence\": \"customer churn remains high due to short contract commitments.\"\n    },\n    {\n      \"weakness\": \"Declining overall revenue.\",\n      \"evidence\": \"Total revenue fell by about 9% to $118 million, from $130 million the year before.\"\n    },\n    {\n      \"weakness\": \"Significant cash burn and dwindling cash reserves.\",\n      \"evidence\": \"We used $9.6 million of cash in operations, and our cash fell to $6.0 million from $13.9 million.\"\n    },\n    {\n      \"weakness\": \"The business is currently operating at a loss.\",\n      \"evidence\": \"Our net loss narrowed to $15.5 million, from $39 million the year before\"\n    },\n    {\n      \"weakness\": \"Lack of current mobile optimization for core products.\",\n      \"evidence\": \"finish adapting our websites and click programme for mobile phones.\"\n    },\n    {\n      \"weakness\": \"Vulnerability to pricing pressure during economic downturns.\",\n      \"evidence\": \"Advertisers can reallocate their spend quickly across different campaign types, which puts pressure on our pricing during downturns.\"\n    }\n  ]\n}\n```",
+ "finish_reason": "stop",
+ "usage": {
+  "completion_tokens": 419,
+  "prompt_tokens": 1173,
+  "total_tokens": 2642
+ },
+ "reported_model": "gemma-4-31b-it",
+ "attempts": [
+  503,
+  500,
+  200
+ ]
+}

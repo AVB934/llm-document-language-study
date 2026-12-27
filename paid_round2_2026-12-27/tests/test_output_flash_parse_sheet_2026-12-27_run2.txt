@@ -1,0 +1,23 @@
+PASS 119 replies: the logs cannot be frozen 
+PASS refused without --i-approve 
+PASS 120 replies: logs frozen 
+PASS log changed after freezing: STOP, nothing written 
+PASS a GLM study log: STOP 
+PASS a changed raw file: STOP 
+PASS sheet refused before the parse step 
+PASS parse: 120 blind replies, 5 per document, Q- codes 
+PASS the screen shows 120 = 1 x 120 and no score 
+PASS the blind file has no model, id or score 
+PASS a second parse is refused 
+PASS sheet refused without --i-approve 
+PASS 10 replies, 10 documents, all with problems 
+PASS same seed, same files 
+PASS same layout as before (styles, column widths, heading text) 
+PASS 40 empty mark boxes that take 0 to 3 
+PASS no model name, reply id or score on the sheet 
+PASS the screen names no picked reply 
+PASS a second sheet is refused 
+PASS changed blind file: STOP, nothing written 
+PASS no key piece on screen 
+PASS key file, real logs and outside folders never touched 
+22/22 passed

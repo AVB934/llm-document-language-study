@@ -1,0 +1,194 @@
+{
+ "company": "Larkfield Biotech: develops, makes and sells bacteria-based biological fertilisers",
+ "business_model": "b2b",
+ "products": [
+  "Rootwell Base",
+  "Rootwell Plus (adds nitrogen, phosphorus, potassium)",
+  "Rootwell Drip (water-soluble powder; higher price; made by a contract manufacturer)",
+  "Rootwell Restore (not sold this year; to be relaunched)"
+ ],
+ "customers": [
+  "three agricultural distributors: Harbourline Agri Supply 45%, Westmere Farm Services 32%, Copperleaf Trading 23% (fictitious names for the filing's three named customers)",
+  "end users: farmers (vegetables, fruit, tea, field crops)"
+ ],
+ "channels": [
+  "agricultural distributors that resell to farms and farm supply stores; distributors pay their own shipping"
+ ],
+ "locations": [
+  "Ashgrove Valley: new plant on about 9 acres in a local agricultural technology zone; will house the research institute and storage"
+ ],
+ "ownership": "listed company with a largest shareholder that gives financial support (as in the filing)",
+ "competitors": [
+  "Greenhollow Farm Products",
+  "Tanbrook Agritech",
+  "smaller microbial fertiliser makers"
+ ],
+ "market_position": "some rivals reach more farms; others are newer with fewer resources",
+ "strategy_items": [
+  "complete the first phase of Ashgrove Valley next year (about 58,000 tons of core microbes a year)",
+  "stay focused on large distributors",
+  "relaunch Rootwell Restore",
+  "research institute develops a wider microorganism mix",
+  "fund the plant through share sales, bank loans and shareholder support, beyond about $420,000 of incentives"
+ ],
+ "constraints": [
+  "zone approval of land; incentives about $420,000; tax relief for three years",
+  "cash under $10,000; new financing needed",
+  "$1.85 million of 12% convertible notes",
+  "one supplier about 93% of purchases"
+ ],
+ "key_figures": [
+  {
+   "name": "revenue",
+   "value": 38.9,
+   "unit": "$m"
+  },
+  {
+   "name": "revenue prior year",
+   "value": 29.7,
+   "unit": "$m"
+  },
+  {
+   "name": "revenue change",
+   "value": 31,
+   "unit": "%"
+  },
+  {
+   "name": "gross profit",
+   "value": 9.2,
+   "unit": "$m",
+   "note": "derived from the filing's cost lines (no total stated in the text)"
+  },
+  {
+   "name": "gross profit prior year",
+   "value": 8.3,
+   "unit": "$m",
+   "note": "derived"
+  },
+  {
+   "name": "gross margin",
+   "value": 23.7,
+   "unit": "%"
+  },
+  {
+   "name": "gross margin prior year",
+   "value": 27.9,
+   "unit": "%"
+  },
+  {
+   "name": "provision for doubtful shipments",
+   "value": 2.3,
+   "unit": "$m"
+  },
+  {
+   "name": "operating expenses (selling, G&A, R&D)",
+   "value": 4.5,
+   "unit": "$m"
+  },
+  {
+   "name": "operating expenses prior year",
+   "value": 5.5,
+   "unit": "$m"
+  },
+  {
+   "name": "operating profit",
+   "value": 2.4,
+   "unit": "$m"
+  },
+  {
+   "name": "loss on sale of subsidiaries",
+   "value": 3.4,
+   "unit": "$m"
+  },
+  {
+   "name": "interest expense",
+   "value": 3.8,
+   "unit": "$m"
+  },
+  {
+   "name": "income tax",
+   "value": 1.6,
+   "unit": "$m"
+  },
+  {
+   "name": "net loss",
+   "value": 6.4,
+   "unit": "$m"
+  },
+  {
+   "name": "net income prior year",
+   "value": 0.3,
+   "unit": "$m"
+  },
+  {
+   "name": "convertible notes sold",
+   "value": 1.85,
+   "unit": "$m"
+  },
+  {
+   "name": "operating cash flow",
+   "value": 0.2,
+   "unit": "$m"
+  },
+  {
+   "name": "year-end cash",
+   "value": "under 10,000",
+   "unit": "$"
+  },
+  {
+   "name": "customer shares",
+   "value": "45 / 32 / 23",
+   "unit": "%"
+  },
+  {
+   "name": "main supplier share",
+   "value": 93,
+   "unit": "%"
+  },
+  {
+   "name": "plant site",
+   "value": 9,
+   "unit": "acres"
+  },
+  {
+   "name": "plant capacity",
+   "value": 58000,
+   "unit": "tons a year"
+  },
+  {
+   "name": "zone incentives",
+   "value": 420000,
+   "unit": "$"
+  },
+  {
+   "name": "price falls",
+   "value": "2-5",
+   "unit": "%"
+  },
+  {
+   "name": "currency fall",
+   "value": 4,
+   "unit": "%"
+  },
+  {
+   "name": "Rootwell Drip unit cost change",
+   "value": -3,
+   "unit": "%"
+  }
+ ],
+ "names": [
+  {
+   "name": "Rootwell",
+   "kind": "product"
+  },
+  {
+   "name": "Ashgrove Valley",
+   "kind": "site"
+  },
+  {
+   "name": "Harbourline Agri Supply",
+   "kind": "customer"
+  }
+ ],
+ "source_changes": "figures moved by about 3% from the filing and kept consistent; all names, places, competitors, customers and suppliers are fictitious"
+}

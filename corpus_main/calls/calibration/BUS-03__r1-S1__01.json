@@ -1,0 +1,23 @@
+{
+ "doc": "BUS-03",
+ "variant": "r1-S1",
+ "k": 1,
+ "model": "gemma-4-31b-it",
+ "temperature": 0.7,
+ "n_messages_sent": 1,
+ "prompt_sha": "70e00aa679770475",
+ "timestamp": "2026-11-16T13:46:14",
+ "status": 200,
+ "content": "```json\n{\n  \"score\": 7,\n  \"strengths\": [\n    \"Strong intellectual property portfolio with numerous issued and pending patents\",\n    \"Clear technical value proposition regarding energy efficiency and bidirectional current flow\",\n    \"Low-capital expenditure strategy utilizing established foundries and licensing models\",\n    \"Well-defined target markets and specific industry applications\"\n  ],\n  \"weaknesses\": [\n    {\n      \"weakness\": \"Disproportionately high administrative costs compared to research and development spending for a small tech firm\",\n      \"evidence\": \"Research and development spending rose by about 20% to $1.1 million, mainly because of higher staff costs. General and administrative costs fell by about 40% to $2.7 million as a result of cost cutting and lower legal fees.\"\n    },\n    {\n      \"weakness\": \"Tight cash runway where annual operational outflows exceed current cash reserves\",\n      \"evidence\": \"We ended the year with $3.1 million in cash and no debt. Net working capital reached $2.6 million at year-end, while operational cash outflows totaled $3.2 million.\"\n    },\n    {\n      \"weakness\": \"Unsubstantiated optimism regarding the speed of market penetration without a detailed go-to-market plan\",\n      \"evidence\": \"Demand is growing because of electric and hybrid vehicles, solar and battery storage, and 5G networks, so we expect to win a meaningful share quickly.\"\n    }\n  ]\n}\n```",
+ "finish_reason": "stop",
+ "usage": {
+  "completion_tokens": 327,
+  "prompt_tokens": 1130,
+  "total_tokens": 2755
+ },
+ "reported_model": "gemma-4-31b-it",
+ "attempts": [
+  503,
+  200
+ ]
+}

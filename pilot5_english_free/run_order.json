@@ -1,0 +1,2168 @@
+{
+ "made_at": "2026-12-14T14:02:56+00:00",
+ "seed": 4097292053,
+ "n": 360,
+ "how": "random.Random(seed).shuffle over doc x model x replica (docs, models in run_config order, replicas 1..5)",
+ "calls": [
+  {
+   "doc": "DOC-14",
+   "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+   "replica": 3,
+   "i": 0
+  },
+  {
+   "doc": "DOC-16",
+   "model": "gemini-3.5-flash-lite",
+   "replica": 5,
+   "i": 1
+  },
+  {
+   "doc": "DOC-14",
+   "model": "gemini-3.5-flash-lite",
+   "replica": 4,
+   "i": 2
+  },
+  {
+   "doc": "DOC-14",
+   "model": "meta/muse-ember-1.1:free",
+   "replica": 4,
+   "i": 3
+  },
+  {
+   "doc": "DOC-20",
+   "model": "gemini-3.5-flash-lite",
+   "replica": 4,
+   "i": 4
+  },
+  {
+   "doc": "DOC-21",
+   "model": "meta/muse-ember-1.1:free",
+   "replica": 2,
+   "i": 5
+  },
+  {
+   "doc": "DOC-11",
+   "model": "gemini-3.5-flash-lite",
+   "replica": 3,
+   "i": 6
+  },
+  {
+   "doc": "DOC-02",
+   "model": "meta/muse-ember-1.1:free",
+   "replica": 1,
+   "i": 7
+  },
+  {
+   "doc": "DOC-23",
+   "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+   "replica": 2,
+   "i": 8
+  },
+  {
+   "doc": "DOC-18",
+   "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+   "replica": 5,
+   "i": 9
+  },
+  {
+   "doc": "DOC-20",
+   "model": "meta/muse-ember-1.1:free",
+   "replica": 1,
+   "i": 10
+  },
+  {
+   "doc": "DOC-19",
+   "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+   "replica": 1,
+   "i": 11
+  },
+  {
+   "doc": "DOC-08",
+   "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+   "replica": 4,
+   "i": 12
+  },
+  {
+   "doc": "DOC-07",
+   "model": "gemini-3.5-flash-lite",
+   "replica": 3,
+   "i": 13
+  },
+  {
+   "doc": "DOC-13",
+   "model": "gemini-3.5-flash-lite",
+   "replica": 4,
+   "i": 14
+  },
+  {
+   "doc": "DOC-21",
+   "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+   "replica": 4,
+   "i": 15
+  },
+  {
+   "doc": "DOC-05",
+   "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+   "replica": 5,
+   "i": 16
+  },
+  {
+   "doc": "DOC-04",
+   "model": "meta/muse-ember-1.1:free",
+   "replica": 4,
+   "i": 17
+  },
+  {
+   "doc": "DOC-17",
+   "model": "meta/muse-ember-1.1:free",
+   "replica": 5,
+   "i": 18
+  },
+  {
+   "doc": "DOC-17",
+   "model": "gemini-3.5-flash-lite",
+   "replica": 3,
+   "i": 19
+  },
+  {
+   "doc": "DOC-05",
+   "model": "meta/muse-ember-1.1:free",
+   "replica": 4,
+   "i": 20
+  },
+  {
+   "doc": "DOC-13",
+   "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+   "replica": 3,
+   "i": 21
+  },
+  {
+   "doc": "DOC-08",
+   "model": "meta/muse-ember-1.1:free",
+   "replica": 1,
+   "i": 22
+  },
+  {
+   "doc": "DOC-10",
+   "model": "meta/muse-ember-1.1:free",
+   "replica": 1,
+   "i": 23
+  },
+  {
+   "doc": "DOC-20",
+   "model": "meta/muse-ember-1.1:free",
+   "replica": 3,
+   "i": 24
+  },
+  {
+   "doc": "DOC-13",
+   "model": "meta/muse-ember-1.1:free",
+   "replica": 2,
+   "i": 25
+  },
+  {
+   "doc": "DOC-06",
+   "model": "meta/muse-ember-1.1:free",
+   "replica": 3,
+   "i": 26
+  },
+  {
+   "doc": "DOC-21",
+   "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+   "replica": 5,
+   "i": 27
+  },
+  {
+   "doc": "DOC-11",
+   "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+   "replica": 5,
+   "i": 28
+  },
+  {
+   "doc": "DOC-16",
+   "model": "meta/muse-ember-1.1:free",
+   "replica": 2,
+   "i": 29
+  },
+  {
+   "doc": "DOC-11",
+   "model": "meta/muse-ember-1.1:free",
+   "replica": 5,
+   "i": 30
+  },
+  {
+   "doc": "DOC-07",
+   "model": "meta/muse-ember-1.1:free",
+   "replica": 3,
+   "i": 31
+  },
+  {
+   "doc": "DOC-13",
+   "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+   "replica": 5,
+   "i": 32
+  },
+  {
+   "doc": "DOC-09",
+   "model": "meta/muse-ember-1.1:free",
+   "replica": 2,
+   "i": 33
+  },
+  {
+   "doc": "DOC-24",
+   "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+   "replica": 2,
+   "i": 34
+  },
+  {
+   "doc": "DOC-05",
+   "model": "meta/muse-ember-1.1:free",
+   "replica": 2,
+   "i": 35
+  },
+  {
+   "doc": "DOC-12",
+   "model": "gemini-3.5-flash-lite",
+   "replica": 2,
+   "i": 36
+  },
+  {
+   "doc": "DOC-18",
+   "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+   "replica": 3,
+   "i": 37
+  },
+  {
+   "doc": "DOC-04",
+   "model": "gemini-3.5-flash-lite",
+   "replica": 5,
+   "i": 38
+  },
+  {
+   "doc": "DOC-04",
+   "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+   "replica": 2,
+   "i": 39
+  },
+  {
+   "doc": "DOC-15",
+   "model": "meta/muse-ember-1.1:free",
+   "replica": 5,
+   "i": 40
+  },
+  {
+   "doc": "DOC-04",
+   "model": "gemini-3.5-flash-lite",
+   "replica": 3,
+   "i": 41
+  },
+  {
+   "doc": "DOC-16",
+   "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+   "replica": 1,
+   "i": 42
+  },
+  {
+   "doc": "DOC-15",
+   "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+   "replica": 2,
+   "i": 43
+  },
+  {
+   "doc": "DOC-17",
+   "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+   "replica": 4,
+   "i": 44
+  },
+  {
+   "doc": "DOC-05",
+   "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+   "replica": 2,
+   "i": 45
+  },
+  {
+   "doc": "DOC-16",
+   "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+   "replica": 3,
+   "i": 46
+  },
+  {
+   "doc": "DOC-12",
+   "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+   "replica": 2,
+   "i": 47
+  },
+  {
+   "doc": "DOC-16",
+   "model": "gemini-3.5-flash-lite",
+   "replica": 2,
+   "i": 48
+  },
+  {
+   "doc": "DOC-18",
+   "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+   "replica": 1,
+   "i": 49
+  },
+  {
+   "doc": "DOC-09",
+   "model": "meta/muse-ember-1.1:free",
+   "replica": 3,
+   "i": 50
+  },
+  {
+   "doc": "DOC-15",
+   "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+   "replica": 1,
+   "i": 51
+  },
+  {
+   "doc": "DOC-11",
+   "model": "gemini-3.5-flash-lite",
+   "replica": 2,
+   "i": 52
+  },
+  {
+   "doc": "DOC-18",
+   "model": "gemini-3.5-flash-lite",
+   "replica": 5,
+   "i": 53
+  },
+  {
+   "doc": "DOC-14",
+   "model": "meta/muse-ember-1.1:free",
+   "replica": 5,
+   "i": 54
+  },
+  {
+   "doc": "DOC-05",
+   "model": "meta/muse-ember-1.1:free",
+   "replica": 3,
+   "i": 55
+  },
+  {
+   "doc": "DOC-23",
+   "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+   "replica": 1,
+   "i": 56
+  },
+  {
+   "doc": "DOC-08",
+   "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+   "replica": 1,
+   "i": 57
+  },
+  {
+   "doc": "DOC-13",
+   "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+   "replica": 1,
+   "i": 58
+  },
+  {
+   "doc": "DOC-11",
+   "model": "gemini-3.5-flash-lite",
+   "replica": 4,
+   "i": 59
+  },
+  {
+   "doc": "DOC-24",
+   "model": "gemini-3.5-flash-lite",
+   "replica": 3,
+   "i": 60
+  },
+  {
+   "doc": "DOC-16",
+   "model": "gemini-3.5-flash-lite",
+   "replica": 4,
+   "i": 61
+  },
+  {
+   "doc": "DOC-04",
+   "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+   "replica": 5,
+   "i": 62
+  },
+  {
+   "doc": "DOC-08",
+   "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+   "replica": 5,
+   "i": 63
+  },
+  {
+   "doc": "DOC-24",
+   "model": "meta/muse-ember-1.1:free",
+   "replica": 1,
+   "i": 64
+  },
+  {
+   "doc": "DOC-21",
+   "model": "gemini-3.5-flash-lite",
+   "replica": 3,
+   "i": 65
+  },
+  {
+   "doc": "DOC-03",
+   "model": "gemini-3.5-flash-lite",
+   "replica": 1,
+   "i": 66
+  },
+  {
+   "doc": "DOC-07",
+   "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+   "replica": 3,
+   "i": 67
+  },
+  {
+   "doc": "DOC-04",
+   "model": "meta/muse-ember-1.1:free",
+   "replica": 1,
+   "i": 68
+  },
+  {
+   "doc": "DOC-11",
+   "model": "meta/muse-ember-1.1:free",
+   "replica": 2,
+   "i": 69
+  },
+  {
+   "doc": "DOC-02",
+   "model": "gemini-3.5-flash-lite",
+   "replica": 5,
+   "i": 70
+  },
+  {
+   "doc": "DOC-07",
+   "model": "meta/muse-ember-1.1:free",
+   "replica": 5,
+   "i": 71
+  },
+  {
+   "doc": "DOC-01",
+   "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+   "replica": 1,
+   "i": 72
+  },
+  {
+   "doc": "DOC-01",
+   "model": "gemini-3.5-flash-lite",
+   "replica": 3,
+   "i": 73
+  },
+  {
+   "doc": "DOC-06",
+   "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+   "replica": 4,
+   "i": 74
+  },
+  {
+   "doc": "DOC-22",
+   "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+   "replica": 5,
+   "i": 75
+  },
+  {
+   "doc": "DOC-05",
+   "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+   "replica": 1,
+   "i": 76
+  },
+  {
+   "doc": "DOC-22",
+   "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+   "replica": 1,
+   "i": 77
+  },
+  {
+   "doc": "DOC-10",
+   "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+   "replica": 2,
+   "i": 78
+  },
+  {
+   "doc": "DOC-13",
+   "model": "gemini-3.5-flash-lite",
+   "replica": 5,
+   "i": 79
+  },
+  {
+   "doc": "DOC-04",
+   "model": "gemini-3.5-flash-lite",
+   "replica": 1,
+   "i": 80
+  },
+  {
+   "doc": "DOC-23",
+   "model": "gemini-3.5-flash-lite",
+   "replica": 1,
+   "i": 81
+  },
+  {
+   "doc": "DOC-06",
+   "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+   "replica": 3,
+   "i": 82
+  },
+  {
+   "doc": "DOC-24",
+   "model": "meta/muse-ember-1.1:free",
+   "replica": 4,
+   "i": 83
+  },
+  {
+   "doc": "DOC-23",
+   "model": "gemini-3.5-flash-lite",
+   "replica": 3,
+   "i": 84
+  },
+  {
+   "doc": "DOC-04",
+   "model": "gemini-3.5-flash-lite",
+   "replica": 2,
+   "i": 85
+  },
+  {
+   "doc": "DOC-05",
+   "model": "gemini-3.5-flash-lite",
+   "replica": 2,
+   "i": 86
+  },
+  {
+   "doc": "DOC-15",
+   "model": "meta/muse-ember-1.1:free",
+   "replica": 1,
+   "i": 87
+  },
+  {
+   "doc": "DOC-19",
+   "model": "gemini-3.5-flash-lite",
+   "replica": 5,
+   "i": 88
+  },
+  {
+   "doc": "DOC-03",
+   "model": "gemini-3.5-flash-lite",
+   "replica": 4,
+   "i": 89
+  },
+  {
+   "doc": "DOC-05",
+   "model": "gemini-3.5-flash-lite",
+   "replica": 5,
+   "i": 90
+  },
+  {
+   "doc": "DOC-23",
+   "model": "meta/muse-ember-1.1:free",
+   "replica": 5,
+   "i": 91
+  },
+  {
+   "doc": "DOC-19",
+   "model": "meta/muse-ember-1.1:free",
+   "replica": 3,
+   "i": 92
+  },
+  {
+   "doc": "DOC-19",
+   "model": "gemini-3.5-flash-lite",
+   "replica": 4,
+   "i": 93
+  },
+  {
+   "doc": "DOC-03",
+   "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+   "replica": 1,
+   "i": 94
+  },
+  {
+   "doc": "DOC-12",
+   "model": "gemini-3.5-flash-lite",
+   "replica": 4,
+   "i": 95
+  },
+  {
+   "doc": "DOC-20",
+   "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+   "replica": 2,
+   "i": 96
+  },
+  {
+   "doc": "DOC-15",
+   "model": "gemini-3.5-flash-lite",
+   "replica": 2,
+   "i": 97
+  },
+  {
+   "doc": "DOC-14",
+   "model": "gemini-3.5-flash-lite",
+   "replica": 1,
+   "i": 98
+  },
+  {
+   "doc": "DOC-24",
+   "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+   "replica": 4,
+   "i": 99
+  },
+  {
+   "doc": "DOC-09",
+   "model": "gemini-3.5-flash-lite",
+   "replica": 4,
+   "i": 100
+  },
+  {
+   "doc": "DOC-12",
+   "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+   "replica": 1,
+   "i": 101
+  },
+  {
+   "doc": "DOC-18",
+   "model": "gemini-3.5-flash-lite",
+   "replica": 4,
+   "i": 102
+  },
+  {
+   "doc": "DOC-06",
+   "model": "meta/muse-ember-1.1:free",
+   "replica": 2,
+   "i": 103
+  },
+  {
+   "doc": "DOC-14",
+   "model": "gemini-3.5-flash-lite",
+   "replica": 5,
+   "i": 104
+  },
+  {
+   "doc": "DOC-18",
+   "model": "gemini-3.5-flash-lite",
+   "replica": 3,
+   "i": 105
+  },
+  {
+   "doc": "DOC-10",
+   "model": "meta/muse-ember-1.1:free",
+   "replica": 2,
+   "i": 106
+  },
+  {
+   "doc": "DOC-12",
+   "model": "gemini-3.5-flash-lite",
+   "replica": 1,
+   "i": 107
+  },
+  {
+   "doc": "DOC-14",
+   "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+   "replica": 5,
+   "i": 108
+  },
+  {
+   "doc": "DOC-07",
+   "model": "meta/muse-ember-1.1:free",
+   "replica": 4,
+   "i": 109
+  },
+  {
+   "doc": "DOC-17",
+   "model": "gemini-3.5-flash-lite",
+   "replica": 1,
+   "i": 110
+  },
+  {
+   "doc": "DOC-23",
+   "model": "gemini-3.5-flash-lite",
+   "replica": 5,
+   "i": 111
+  },
+  {
+   "doc": "DOC-03",
+   "model": "gemini-3.5-flash-lite",
+   "replica": 3,
+   "i": 112
+  },
+  {
+   "doc": "DOC-06",
+   "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+   "replica": 2,
+   "i": 113
+  },
+  {
+   "doc": "DOC-04",
+   "model": "meta/muse-ember-1.1:free",
+   "replica": 5,
+   "i": 114
+  },
+  {
+   "doc": "DOC-12",
+   "model": "meta/muse-ember-1.1:free",
+   "replica": 5,
+   "i": 115
+  },
+  {
+   "doc": "DOC-14",
+   "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+   "replica": 2,
+   "i": 116
+  },
+  {
+   "doc": "DOC-22",
+   "model": "gemini-3.5-flash-lite",
+   "replica": 4,
+   "i": 117
+  },
+  {
+   "doc": "DOC-01",
+   "model": "gemini-3.5-flash-lite",
+   "replica": 2,
+   "i": 118
+  },
+  {
+   "doc": "DOC-11",
+   "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+   "replica": 2,
+   "i": 119
+  },
+  {
+   "doc": "DOC-14",
+   "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+   "replica": 1,
+   "i": 120
+  },
+  {
+   "doc": "DOC-24",
+   "model": "meta/muse-ember-1.1:free",
+   "replica": 3,
+   "i": 121
+  },
+  {
+   "doc": "DOC-11",
+   "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+   "replica": 3,
+   "i": 122
+  },
+  {
+   "doc": "DOC-17",
+   "model": "meta/muse-ember-1.1:free",
+   "replica": 2,
+   "i": 123
+  },
+  {
+   "doc": "DOC-07",
+   "model": "gemini-3.5-flash-lite",
+   "replica": 1,
+   "i": 124
+  },
+  {
+   "doc": "DOC-15",
+   "model": "gemini-3.5-flash-lite",
+   "replica": 1,
+   "i": 125
+  },
+  {
+   "doc": "DOC-20",
+   "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+   "replica": 5,
+   "i": 126
+  },
+  {
+   "doc": "DOC-24",
+   "model": "gemini-3.5-flash-lite",
+   "replica": 2,
+   "i": 127
+  },
+  {
+   "doc": "DOC-10",
+   "model": "meta/muse-ember-1.1:free",
+   "replica": 5,
+   "i": 128
+  },
+  {
+   "doc": "DOC-16",
+   "model": "gemini-3.5-flash-lite",
+   "replica": 3,
+   "i": 129
+  },
+  {
+   "doc": "DOC-24",
+   "model": "gemini-3.5-flash-lite",
+   "replica": 5,
+   "i": 130
+  },
+  {
+   "doc": "DOC-12",
+   "model": "meta/muse-ember-1.1:free",
+   "replica": 4,
+   "i": 131
+  },
+  {
+   "doc": "DOC-17",
+   "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+   "replica": 2,
+   "i": 132
+  },
+  {
+   "doc": "DOC-11",
+   "model": "meta/muse-ember-1.1:free",
+   "replica": 3,
+   "i": 133
+  },
+  {
+   "doc": "DOC-16",
+   "model": "gemini-3.5-flash-lite",
+   "replica": 1,
+   "i": 134
+  },
+  {
+   "doc": "DOC-22",
+   "model": "meta/muse-ember-1.1:free",
+   "replica": 5,
+   "i": 135
+  },
+  {
+   "doc": "DOC-19",
+   "model": "gemini-3.5-flash-lite",
+   "replica": 3,
+   "i": 136
+  },
+  {
+   "doc": "DOC-21",
+   "model": "gemini-3.5-flash-lite",
+   "replica": 4,
+   "i": 137
+  },
+  {
+   "doc": "DOC-20",
+   "model": "meta/muse-ember-1.1:free",
+   "replica": 4,
+   "i": 138
+  },
+  {
+   "doc": "DOC-01",
+   "model": "gemini-3.5-flash-lite",
+   "replica": 5,
+   "i": 139
+  },
+  {
+   "doc": "DOC-16",
+   "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+   "replica": 5,
+   "i": 140
+  },
+  {
+   "doc": "DOC-14",
+   "model": "gemini-3.5-flash-lite",
+   "replica": 2,
+   "i": 141
+  },
+  {
+   "doc": "DOC-09",
+   "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+   "replica": 5,
+   "i": 142
+  },
+  {
+   "doc": "DOC-13",
+   "model": "gemini-3.5-flash-lite",
+   "replica": 3,
+   "i": 143
+  },
+  {
+   "doc": "DOC-22",
+   "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+   "replica": 3,
+   "i": 144
+  },
+  {
+   "doc": "DOC-19",
+   "model": "meta/muse-ember-1.1:free",
+   "replica": 5,
+   "i": 145
+  },
+  {
+   "doc": "DOC-10",
+   "model": "meta/muse-ember-1.1:free",
+   "replica": 3,
+   "i": 146
+  },
+  {
+   "doc": "DOC-12",
+   "model": "gemini-3.5-flash-lite",
+   "replica": 5,
+   "i": 147
+  },
+  {
+   "doc": "DOC-11",
+   "model": "meta/muse-ember-1.1:free",
+   "replica": 1,
+   "i": 148
+  },
+  {
+   "doc": "DOC-12",
+   "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+   "replica": 5,
+   "i": 149
+  },
+  {
+   "doc": "DOC-08",
+   "model": "gemini-3.5-flash-lite",
+   "replica": 4,
+   "i": 150
+  },
+  {
+   "doc": "DOC-07",
+   "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+   "replica": 5,
+   "i": 151
+  },
+  {
+   "doc": "DOC-22",
+   "model": "gemini-3.5-flash-lite",
+   "replica": 1,
+   "i": 152
+  },
+  {
+   "doc": "DOC-12",
+   "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+   "replica": 4,
+   "i": 153
+  },
+  {
+   "doc": "DOC-05",
+   "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+   "replica": 4,
+   "i": 154
+  },
+  {
+   "doc": "DOC-03",
+   "model": "meta/muse-ember-1.1:free",
+   "replica": 3,
+   "i": 155
+  },
+  {
+   "doc": "DOC-16",
+   "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+   "replica": 2,
+   "i": 156
+  },
+  {
+   "doc": "DOC-13",
+   "model": "meta/muse-ember-1.1:free",
+   "replica": 3,
+   "i": 157
+  },
+  {
+   "doc": "DOC-01",
+   "model": "gemini-3.5-flash-lite",
+   "replica": 1,
+   "i": 158
+  },
+  {
+   "doc": "DOC-23",
+   "model": "gemini-3.5-flash-lite",
+   "replica": 4,
+   "i": 159
+  },
+  {
+   "doc": "DOC-15",
+   "model": "gemini-3.5-flash-lite",
+   "replica": 4,
+   "i": 160
+  },
+  {
+   "doc": "DOC-17",
+   "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+   "replica": 5,
+   "i": 161
+  },
+  {
+   "doc": "DOC-12",
+   "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+   "replica": 3,
+   "i": 162
+  },
+  {
+   "doc": "DOC-06",
+   "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+   "replica": 5,
+   "i": 163
+  },
+  {
+   "doc": "DOC-15",
+   "model": "meta/muse-ember-1.1:free",
+   "replica": 3,
+   "i": 164
+  },
+  {
+   "doc": "DOC-07",
+   "model": "gemini-3.5-flash-lite",
+   "replica": 2,
+   "i": 165
+  },
+  {
+   "doc": "DOC-20",
+   "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+   "replica": 3,
+   "i": 166
+  },
+  {
+   "doc": "DOC-07",
+   "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+   "replica": 4,
+   "i": 167
+  },
+  {
+   "doc": "DOC-15",
+   "model": "gemini-3.5-flash-lite",
+   "replica": 5,
+   "i": 168
+  },
+  {
+   "doc": "DOC-17",
+   "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+   "replica": 1,
+   "i": 169
+  },
+  {
+   "doc": "DOC-16",
+   "model": "meta/muse-ember-1.1:free",
+   "replica": 3,
+   "i": 170
+  },
+  {
+   "doc": "DOC-16",
+   "model": "meta/muse-ember-1.1:free",
+   "replica": 5,
+   "i": 171
+  },
+  {
+   "doc": "DOC-05",
+   "model": "gemini-3.5-flash-lite",
+   "replica": 4,
+   "i": 172
+  },
+  {
+   "doc": "DOC-03",
+   "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+   "replica": 4,
+   "i": 173
+  },
+  {
+   "doc": "DOC-08",
+   "model": "gemini-3.5-flash-lite",
+   "replica": 1,
+   "i": 174
+  },
+  {
+   "doc": "DOC-22",
+   "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+   "replica": 4,
+   "i": 175
+  },
+  {
+   "doc": "DOC-17",
+   "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+   "replica": 3,
+   "i": 176
+  },
+  {
+   "doc": "DOC-18",
+   "model": "meta/muse-ember-1.1:free",
+   "replica": 1,
+   "i": 177
+  },
+  {
+   "doc": "DOC-02",
+   "model": "meta/muse-ember-1.1:free",
+   "replica": 5,
+   "i": 178
+  },
+  {
+   "doc": "DOC-18",
+   "model": "meta/muse-ember-1.1:free",
+   "replica": 3,
+   "i": 179
+  },
+  {
+   "doc": "DOC-04",
+   "model": "meta/muse-ember-1.1:free",
+   "replica": 2,
+   "i": 180
+  },
+  {
+   "doc": "DOC-22",
+   "model": "gemini-3.5-flash-lite",
+   "replica": 2,
+   "i": 181
+  },
+  {
+   "doc": "DOC-15",
+   "model": "gemini-3.5-flash-lite",
+   "replica": 3,
+   "i": 182
+  },
+  {
+   "doc": "DOC-10",
+   "model": "gemini-3.5-flash-lite",
+   "replica": 1,
+   "i": 183
+  },
+  {
+   "doc": "DOC-10",
+   "model": "gemini-3.5-flash-lite",
+   "replica": 2,
+   "i": 184
+  },
+  {
+   "doc": "DOC-20",
+   "model": "meta/muse-ember-1.1:free",
+   "replica": 5,
+   "i": 185
+  },
+  {
+   "doc": "DOC-06",
+   "model": "gemini-3.5-flash-lite",
+   "replica": 5,
+   "i": 186
+  },
+  {
+   "doc": "DOC-01",
+   "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+   "replica": 5,
+   "i": 187
+  },
+  {
+   "doc": "DOC-11",
+   "model": "gemini-3.5-flash-lite",
+   "replica": 1,
+   "i": 188
+  },
+  {
+   "doc": "DOC-01",
+   "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+   "replica": 4,
+   "i": 189
+  },
+  {
+   "doc": "DOC-21",
+   "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+   "replica": 3,
+   "i": 190
+  },
+  {
+   "doc": "DOC-03",
+   "model": "meta/muse-ember-1.1:free",
+   "replica": 5,
+   "i": 191
+  },
+  {
+   "doc": "DOC-02",
+   "model": "gemini-3.5-flash-lite",
+   "replica": 4,
+   "i": 192
+  },
+  {
+   "doc": "DOC-04",
+   "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+   "replica": 1,
+   "i": 193
+  },
+  {
+   "doc": "DOC-02",
+   "model": "gemini-3.5-flash-lite",
+   "replica": 1,
+   "i": 194
+  },
+  {
+   "doc": "DOC-02",
+   "model": "meta/muse-ember-1.1:free",
+   "replica": 2,
+   "i": 195
+  },
+  {
+   "doc": "DOC-23",
+   "model": "meta/muse-ember-1.1:free",
+   "replica": 1,
+   "i": 196
+  },
+  {
+   "doc": "DOC-17",
+   "model": "meta/muse-ember-1.1:free",
+   "replica": 3,
+   "i": 197
+  },
+  {
+   "doc": "DOC-08",
+   "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+   "replica": 3,
+   "i": 198
+  },
+  {
+   "doc": "DOC-02",
+   "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+   "replica": 1,
+   "i": 199
+  },
+  {
+   "doc": "DOC-18",
+   "model": "gemini-3.5-flash-lite",
+   "replica": 1,
+   "i": 200
+  },
+  {
+   "doc": "DOC-18",
+   "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+   "replica": 2,
+   "i": 201
+  },
+  {
+   "doc": "DOC-13",
+   "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+   "replica": 2,
+   "i": 202
+  },
+  {
+   "doc": "DOC-02",
+   "model": "gemini-3.5-flash-lite",
+   "replica": 3,
+   "i": 203
+  },
+  {
+   "doc": "DOC-22",
+   "model": "meta/muse-ember-1.1:free",
+   "replica": 4,
+   "i": 204
+  },
+  {
+   "doc": "DOC-01",
+   "model": "meta/muse-ember-1.1:free",
+   "replica": 1,
+   "i": 205
+  },
+  {
+   "doc": "DOC-21",
+   "model": "gemini-3.5-flash-lite",
+   "replica": 2,
+   "i": 206
+  },
+  {
+   "doc": "DOC-06",
+   "model": "gemini-3.5-flash-lite",
+   "replica": 3,
+   "i": 207
+  },
+  {
+   "doc": "DOC-02",
+   "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+   "replica": 2,
+   "i": 208
+  },
+  {
+   "doc": "DOC-04",
+   "model": "gemini-3.5-flash-lite",
+   "replica": 4,
+   "i": 209
+  },
+  {
+   "doc": "DOC-11",
+   "model": "gemini-3.5-flash-lite",
+   "replica": 5,
+   "i": 210
+  },
+  {
+   "doc": "DOC-17",
+   "model": "gemini-3.5-flash-lite",
+   "replica": 4,
+   "i": 211
+  },
+  {
+   "doc": "DOC-06",
+   "model": "meta/muse-ember-1.1:free",
+   "replica": 5,
+   "i": 212
+  },
+  {
+   "doc": "DOC-08",
+   "model": "meta/muse-ember-1.1:free",
+   "replica": 4,
+   "i": 213
+  },
+  {
+   "doc": "DOC-10",
+   "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+   "replica": 3,
+   "i": 214
+  },
+  {
+   "doc": "DOC-10",
+   "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+   "replica": 4,
+   "i": 215
+  },
+  {
+   "doc": "DOC-08",
+   "model": "gemini-3.5-flash-lite",
+   "replica": 2,
+   "i": 216
+  },
+  {
+   "doc": "DOC-04",
+   "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+   "replica": 4,
+   "i": 217
+  },
+  {
+   "doc": "DOC-20",
+   "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+   "replica": 1,
+   "i": 218
+  },
+  {
+   "doc": "DOC-05",
+   "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+   "replica": 3,
+   "i": 219
+  },
+  {
+   "doc": "DOC-17",
+   "model": "meta/muse-ember-1.1:free",
+   "replica": 1,
+   "i": 220
+  },
+  {
+   "doc": "DOC-12",
+   "model": "meta/muse-ember-1.1:free",
+   "replica": 1,
+   "i": 221
+  },
+  {
+   "doc": "DOC-18",
+   "model": "meta/muse-ember-1.1:free",
+   "replica": 5,
+   "i": 222
+  },
+  {
+   "doc": "DOC-13",
+   "model": "meta/muse-ember-1.1:free",
+   "replica": 5,
+   "i": 223
+  },
+  {
+   "doc": "DOC-12",
+   "model": "gemini-3.5-flash-lite",
+   "replica": 3,
+   "i": 224
+  },
+  {
+   "doc": "DOC-23",
+   "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+   "replica": 3,
+   "i": 225
+  },
+  {
+   "doc": "DOC-02",
+   "model": "gemini-3.5-flash-lite",
+   "replica": 2,
+   "i": 226
+  },
+  {
+   "doc": "DOC-01",
+   "model": "meta/muse-ember-1.1:free",
+   "replica": 5,
+   "i": 227
+  },
+  {
+   "doc": "DOC-19",
+   "model": "gemini-3.5-flash-lite",
+   "replica": 2,
+   "i": 228
+  },
+  {
+   "doc": "DOC-17",
+   "model": "gemini-3.5-flash-lite",
+   "replica": 2,
+   "i": 229
+  },
+  {
+   "doc": "DOC-08",
+   "model": "gemini-3.5-flash-lite",
+   "replica": 3,
+   "i": 230
+  },
+  {
+   "doc": "DOC-09",
+   "model": "gemini-3.5-flash-lite",
+   "replica": 5,
+   "i": 231
+  },
+  {
+   "doc": "DOC-09",
+   "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+   "replica": 4,
+   "i": 232
+  },
+  {
+   "doc": "DOC-09",
+   "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+   "replica": 3,
+   "i": 233
+  },
+  {
+   "doc": "DOC-22",
+   "model": "gemini-3.5-flash-lite",
+   "replica": 5,
+   "i": 234
+  },
+  {
+   "doc": "DOC-19",
+   "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+   "replica": 2,
+   "i": 235
+  },
+  {
+   "doc": "DOC-05",
+   "model": "gemini-3.5-flash-lite",
+   "replica": 3,
+   "i": 236
+  },
+  {
+   "doc": "DOC-07",
+   "model": "meta/muse-ember-1.1:free",
+   "replica": 1,
+   "i": 237
+  },
+  {
+   "doc": "DOC-03",
+   "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+   "replica": 5,
+   "i": 238
+  },
+  {
+   "doc": "DOC-23",
+   "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+   "replica": 4,
+   "i": 239
+  },
+  {
+   "doc": "DOC-21",
+   "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+   "replica": 1,
+   "i": 240
+  },
+  {
+   "doc": "DOC-08",
+   "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+   "replica": 2,
+   "i": 241
+  },
+  {
+   "doc": "DOC-01",
+   "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+   "replica": 2,
+   "i": 242
+  },
+  {
+   "doc": "DOC-10",
+   "model": "meta/muse-ember-1.1:free",
+   "replica": 4,
+   "i": 243
+  },
+  {
+   "doc": "DOC-19",
+   "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+   "replica": 4,
+   "i": 244
+  },
+  {
+   "doc": "DOC-01",
+   "model": "gemini-3.5-flash-lite",
+   "replica": 4,
+   "i": 245
+  },
+  {
+   "doc": "DOC-06",
+   "model": "meta/muse-ember-1.1:free",
+   "replica": 1,
+   "i": 246
+  },
+  {
+   "doc": "DOC-03",
+   "model": "gemini-3.5-flash-lite",
+   "replica": 5,
+   "i": 247
+  },
+  {
+   "doc": "DOC-05",
+   "model": "gemini-3.5-flash-lite",
+   "replica": 1,
+   "i": 248
+  },
+  {
+   "doc": "DOC-01",
+   "model": "meta/muse-ember-1.1:free",
+   "replica": 4,
+   "i": 249
+  },
+  {
+   "doc": "DOC-11",
+   "model": "meta/muse-ember-1.1:free",
+   "replica": 4,
+   "i": 250
+  },
+  {
+   "doc": "DOC-07",
+   "model": "meta/muse-ember-1.1:free",
+   "replica": 2,
+   "i": 251
+  },
+  {
+   "doc": "DOC-16",
+   "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+   "replica": 4,
+   "i": 252
+  },
+  {
+   "doc": "DOC-04",
+   "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+   "replica": 3,
+   "i": 253
+  },
+  {
+   "doc": "DOC-03",
+   "model": "gemini-3.5-flash-lite",
+   "replica": 2,
+   "i": 254
+  },
+  {
+   "doc": "DOC-22",
+   "model": "meta/muse-ember-1.1:free",
+   "replica": 3,
+   "i": 255
+  },
+  {
+   "doc": "DOC-02",
+   "model": "meta/muse-ember-1.1:free",
+   "replica": 3,
+   "i": 256
+  },
+  {
+   "doc": "DOC-16",
+   "model": "meta/muse-ember-1.1:free",
+   "replica": 4,
+   "i": 257
+  },
+  {
+   "doc": "DOC-19",
+   "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+   "replica": 3,
+   "i": 258
+  },
+  {
+   "doc": "DOC-22",
+   "model": "gemini-3.5-flash-lite",
+   "replica": 3,
+   "i": 259
+  },
+  {
+   "doc": "DOC-14",
+   "model": "gemini-3.5-flash-lite",
+   "replica": 3,
+   "i": 260
+  },
+  {
+   "doc": "DOC-23",
+   "model": "meta/muse-ember-1.1:free",
+   "replica": 2,
+   "i": 261
+  },
+  {
+   "doc": "DOC-15",
+   "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+   "replica": 5,
+   "i": 262
+  },
+  {
+   "doc": "DOC-19",
+   "model": "gemini-3.5-flash-lite",
+   "replica": 1,
+   "i": 263
+  },
+  {
+   "doc": "DOC-24",
+   "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+   "replica": 5,
+   "i": 264
+  },
+  {
+   "doc": "DOC-10",
+   "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+   "replica": 1,
+   "i": 265
+  },
+  {
+   "doc": "DOC-13",
+   "model": "gemini-3.5-flash-lite",
+   "replica": 2,
+   "i": 266
+  },
+  {
+   "doc": "DOC-14",
+   "model": "meta/muse-ember-1.1:free",
+   "replica": 1,
+   "i": 267
+  },
+  {
+   "doc": "DOC-11",
+   "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+   "replica": 1,
+   "i": 268
+  },
+  {
+   "doc": "DOC-20",
+   "model": "gemini-3.5-flash-lite",
+   "replica": 1,
+   "i": 269
+  },
+  {
+   "doc": "DOC-13",
+   "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+   "replica": 4,
+   "i": 270
+  },
+  {
+   "doc": "DOC-17",
+   "model": "meta/muse-ember-1.1:free",
+   "replica": 4,
+   "i": 271
+  },
+  {
+   "doc": "DOC-23",
+   "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+   "replica": 5,
+   "i": 272
+  },
+  {
+   "doc": "DOC-09",
+   "model": "gemini-3.5-flash-lite",
+   "replica": 3,
+   "i": 273
+  },
+  {
+   "doc": "DOC-21",
+   "model": "meta/muse-ember-1.1:free",
+   "replica": 5,
+   "i": 274
+  },
+  {
+   "doc": "DOC-19",
+   "model": "meta/muse-ember-1.1:free",
+   "replica": 2,
+   "i": 275
+  },
+  {
+   "doc": "DOC-15",
+   "model": "meta/muse-ember-1.1:free",
+   "replica": 4,
+   "i": 276
+  },
+  {
+   "doc": "DOC-10",
+   "model": "gemini-3.5-flash-lite",
+   "replica": 3,
+   "i": 277
+  },
+  {
+   "doc": "DOC-03",
+   "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+   "replica": 3,
+   "i": 278
+  },
+  {
+   "doc": "DOC-23",
+   "model": "meta/muse-ember-1.1:free",
+   "replica": 4,
+   "i": 279
+  },
+  {
+   "doc": "DOC-09",
+   "model": "gemini-3.5-flash-lite",
+   "replica": 1,
+   "i": 280
+  },
+  {
+   "doc": "DOC-15",
+   "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+   "replica": 4,
+   "i": 281
+  },
+  {
+   "doc": "DOC-20",
+   "model": "gemini-3.5-flash-lite",
+   "replica": 3,
+   "i": 282
+  },
+  {
+   "doc": "DOC-19",
+   "model": "meta/muse-ember-1.1:free",
+   "replica": 1,
+   "i": 283
+  },
+  {
+   "doc": "DOC-14",
+   "model": "meta/muse-ember-1.1:free",
+   "replica": 2,
+   "i": 284
+  },
+  {
+   "doc": "DOC-18",
+   "model": "meta/muse-ember-1.1:free",
+   "replica": 4,
+   "i": 285
+  },
+  {
+   "doc": "DOC-20",
+   "model": "meta/muse-ember-1.1:free",
+   "replica": 2,
+   "i": 286
+  },
+  {
+   "doc": "DOC-14",
+   "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+   "replica": 4,
+   "i": 287
+  },
+  {
+   "doc": "DOC-24",
+   "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+   "replica": 1,
+   "i": 288
+  },
+  {
+   "doc": "DOC-21",
+   "model": "meta/muse-ember-1.1:free",
+   "replica": 3,
+   "i": 289
+  },
+  {
+   "doc": "DOC-22",
+   "model": "meta/muse-ember-1.1:free",
+   "replica": 2,
+   "i": 290
+  },
+  {
+   "doc": "DOC-21",
+   "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+   "replica": 2,
+   "i": 291
+  },
+  {
+   "doc": "DOC-06",
+   "model": "meta/muse-ember-1.1:free",
+   "replica": 4,
+   "i": 292
+  },
+  {
+   "doc": "DOC-14",
+   "model": "meta/muse-ember-1.1:free",
+   "replica": 3,
+   "i": 293
+  },
+  {
+   "doc": "DOC-20",
+   "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+   "replica": 4,
+   "i": 294
+  },
+  {
+   "doc": "DOC-19",
+   "model": "meta/muse-ember-1.1:free",
+   "replica": 4,
+   "i": 295
+  },
+  {
+   "doc": "DOC-10",
+   "model": "gemini-3.5-flash-lite",
+   "replica": 5,
+   "i": 296
+  },
+  {
+   "doc": "DOC-09",
+   "model": "gemini-3.5-flash-lite",
+   "replica": 2,
+   "i": 297
+  },
+  {
+   "doc": "DOC-19",
+   "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+   "replica": 5,
+   "i": 298
+  },
+  {
+   "doc": "DOC-02",
+   "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+   "replica": 5,
+   "i": 299
+  },
+  {
+   "doc": "DOC-08",
+   "model": "meta/muse-ember-1.1:free",
+   "replica": 5,
+   "i": 300
+  },
+  {
+   "doc": "DOC-07",
+   "model": "gemini-3.5-flash-lite",
+   "replica": 4,
+   "i": 301
+  },
+  {
+   "doc": "DOC-18",
+   "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+   "replica": 4,
+   "i": 302
+  },
+  {
+   "doc": "DOC-09",
+   "model": "meta/muse-ember-1.1:free",
+   "replica": 1,
+   "i": 303
+  },
+  {
+   "doc": "DOC-09",
+   "model": "meta/muse-ember-1.1:free",
+   "replica": 5,
+   "i": 304
+  },
+  {
+   "doc": "DOC-18",
+   "model": "gemini-3.5-flash-lite",
+   "replica": 2,
+   "i": 305
+  },
+  {
+   "doc": "DOC-07",
+   "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+   "replica": 1,
+   "i": 306
+  },
+  {
+   "doc": "DOC-13",
+   "model": "meta/muse-ember-1.1:free",
+   "replica": 1,
+   "i": 307
+  },
+  {
+   "doc": "DOC-23",
+   "model": "gemini-3.5-flash-lite",
+   "replica": 2,
+   "i": 308
+  },
+  {
+   "doc": "DOC-21",
+   "model": "gemini-3.5-flash-lite",
+   "replica": 1,
+   "i": 309
+  },
+  {
+   "doc": "DOC-07",
+   "model": "gemini-3.5-flash-lite",
+   "replica": 5,
+   "i": 310
+  },
+  {
+   "doc": "DOC-09",
+   "model": "meta/muse-ember-1.1:free",
+   "replica": 4,
+   "i": 311
+  },
+  {
+   "doc": "DOC-24",
+   "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+   "replica": 3,
+   "i": 312
+  },
+  {
+   "doc": "DOC-06",
+   "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+   "replica": 1,
+   "i": 313
+  },
+  {
+   "doc": "DOC-13",
+   "model": "meta/muse-ember-1.1:free",
+   "replica": 4,
+   "i": 314
+  },
+  {
+   "doc": "DOC-09",
+   "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+   "replica": 1,
+   "i": 315
+  },
+  {
+   "doc": "DOC-24",
+   "model": "meta/muse-ember-1.1:free",
+   "replica": 2,
+   "i": 316
+  },
+  {
+   "doc": "DOC-20",
+   "model": "gemini-3.5-flash-lite",
+   "replica": 2,
+   "i": 317
+  },
+  {
+   "doc": "DOC-22",
+   "model": "meta/muse-ember-1.1:free",
+   "replica": 1,
+   "i": 318
+  },
+  {
+   "doc": "DOC-05",
+   "model": "meta/muse-ember-1.1:free",
+   "replica": 1,
+   "i": 319
+  },
+  {
+   "doc": "DOC-03",
+   "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+   "replica": 2,
+   "i": 320
+  },
+  {
+   "doc": "DOC-06",
+   "model": "gemini-3.5-flash-lite",
+   "replica": 2,
+   "i": 321
+  },
+  {
+   "doc": "DOC-17",
+   "model": "gemini-3.5-flash-lite",
+   "replica": 5,
+   "i": 322
+  },
+  {
+   "doc": "DOC-10",
+   "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+   "replica": 5,
+   "i": 323
+  },
+  {
+   "doc": "DOC-20",
+   "model": "gemini-3.5-flash-lite",
+   "replica": 5,
+   "i": 324
+  },
+  {
+   "doc": "DOC-09",
+   "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+   "replica": 2,
+   "i": 325
+  },
+  {
+   "doc": "DOC-06",
+   "model": "gemini-3.5-flash-lite",
+   "replica": 4,
+   "i": 326
+  },
+  {
+   "doc": "DOC-21",
+   "model": "gemini-3.5-flash-lite",
+   "replica": 5,
+   "i": 327
+  },
+  {
+   "doc": "DOC-15",
+   "model": "meta/muse-ember-1.1:free",
+   "replica": 2,
+   "i": 328
+  },
+  {
+   "doc": "DOC-11",
+   "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+   "replica": 4,
+   "i": 329
+  },
+  {
+   "doc": "DOC-08",
+   "model": "gemini-3.5-flash-lite",
+   "replica": 5,
+   "i": 330
+  },
+  {
+   "doc": "DOC-21",
+   "model": "meta/muse-ember-1.1:free",
+   "replica": 1,
+   "i": 331
+  },
+  {
+   "doc": "DOC-18",
+   "model": "meta/muse-ember-1.1:free",
+   "replica": 2,
+   "i": 332
+  },
+  {
+   "doc": "DOC-01",
+   "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+   "replica": 3,
+   "i": 333
+  },
+  {
+   "doc": "DOC-01",
+   "model": "meta/muse-ember-1.1:free",
+   "replica": 2,
+   "i": 334
+  },
+  {
+   "doc": "DOC-23",
+   "model": "meta/muse-ember-1.1:free",
+   "replica": 3,
+   "i": 335
+  },
+  {
+   "doc": "DOC-16",
+   "model": "meta/muse-ember-1.1:free",
+   "replica": 1,
+   "i": 336
+  },
+  {
+   "doc": "DOC-03",
+   "model": "meta/muse-ember-1.1:free",
+   "replica": 2,
+   "i": 337
+  },
+  {
+   "doc": "DOC-02",
+   "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+   "replica": 4,
+   "i": 338
+  },
+  {
+   "doc": "DOC-01",
+   "model": "meta/muse-ember-1.1:free",
+   "replica": 3,
+   "i": 339
+  },
+  {
+   "doc": "DOC-21",
+   "model": "meta/muse-ember-1.1:free",
+   "replica": 4,
+   "i": 340
+  },
+  {
+   "doc": "DOC-02",
+   "model": "meta/muse-ember-1.1:free",
+   "replica": 4,
+   "i": 341
+  },
+  {
+   "doc": "DOC-05",
+   "model": "meta/muse-ember-1.1:free",
+   "replica": 5,
+   "i": 342
+  },
+  {
+   "doc": "DOC-07",
+   "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+   "replica": 2,
+   "i": 343
+  },
+  {
+   "doc": "DOC-04",
+   "model": "meta/muse-ember-1.1:free",
+   "replica": 3,
+   "i": 344
+  },
+  {
+   "doc": "DOC-10",
+   "model": "gemini-3.5-flash-lite",
+   "replica": 4,
+   "i": 345
+  },
+  {
+   "doc": "DOC-12",
+   "model": "meta/muse-ember-1.1:free",
+   "replica": 2,
+   "i": 346
+  },
+  {
+   "doc": "DOC-15",
+   "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+   "replica": 3,
+   "i": 347
+  },
+  {
+   "doc": "DOC-22",
+   "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+   "replica": 2,
+   "i": 348
+  },
+  {
+   "doc": "DOC-24",
+   "model": "gemini-3.5-flash-lite",
+   "replica": 1,
+   "i": 349
+  },
+  {
+   "doc": "DOC-06",
+   "model": "gemini-3.5-flash-lite",
+   "replica": 1,
+   "i": 350
+  },
+  {
+   "doc": "DOC-08",
+   "model": "meta/muse-ember-1.1:free",
+   "replica": 2,
+   "i": 351
+  },
+  {
+   "doc": "DOC-12",
+   "model": "meta/muse-ember-1.1:free",
+   "replica": 3,
+   "i": 352
+  },
+  {
+   "doc": "DOC-08",
+   "model": "meta/muse-ember-1.1:free",
+   "replica": 3,
+   "i": 353
+  },
+  {
+   "doc": "DOC-24",
+   "model": "meta/muse-ember-1.1:free",
+   "replica": 5,
+   "i": 354
+  },
+  {
+   "doc": "DOC-03",
+   "model": "meta/muse-ember-1.1:free",
+   "replica": 4,
+   "i": 355
+  },
+  {
+   "doc": "DOC-02",
+   "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+   "replica": 3,
+   "i": 356
+  },
+  {
+   "doc": "DOC-03",
+   "model": "meta/muse-ember-1.1:free",
+   "replica": 1,
+   "i": 357
+  },
+  {
+   "doc": "DOC-24",
+   "model": "gemini-3.5-flash-lite",
+   "replica": 4,
+   "i": 358
+  },
+  {
+   "doc": "DOC-13",
+   "model": "gemini-3.5-flash-lite",
+   "replica": 1,
+   "i": 359
+  }
+ ]
+}

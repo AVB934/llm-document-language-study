@@ -1,0 +1,22 @@
+{
+ "doc": "BUS-03",
+ "variant": "r3-S2",
+ "k": 6,
+ "model": "gemma-4-31b-it",
+ "temperature": 0.7,
+ "n_messages_sent": 1,
+ "prompt_sha": "282d0585c08d9fb8",
+ "timestamp": "2026-11-16T18:31:32",
+ "status": 200,
+ "content": "```json\n{\n  \"score\": 6,\n  \"strengths\": [\n    \"Strong intellectual property position with a significant number of issued and pending patents.\",\n    \"Clear technical value proposition regarding energy efficiency and bi-directional current flow.\",\n    \"Well-defined target markets and specific industrial application areas.\",\n    \"Prudent operational strategy by utilizing a fabless model to reduce capital expenditure.\"\n  ],\n  \"weaknesses\": [\n    {\n      \"weakness\": \"Internal contradiction regarding the company's available cash reserves.\",\n      \"evidence\": \"which our $5.1 million of cash could not fund... We ended the year with $3.1 million in cash and no debt.\"\n    },\n    {\n      \"weakness\": \"The claim of lacking competition is based on a lack of awareness rather than a definitive market analysis.\",\n      \"evidence\": \"we are not aware of any other company offering a high-efficiency switch that works in both directions.\"\n    },\n    {\n      \"weakness\": \"Cumulative revenue figures are misleading as they are derived entirely from discontinued operations and grants rather than current product sales.\",\n      \"evidence\": \"cumulative revenue totals $15.2 million, including $12.7 million from discontinued operations and $2.5 million from grants.\"\n    }\n  ]\n}\n```",
+ "finish_reason": "stop",
+ "usage": {
+  "completion_tokens": 288,
+  "prompt_tokens": 1129,
+  "total_tokens": 2994
+ },
+ "reported_model": "gemma-4-31b-it",
+ "attempts": [
+  200
+ ]
+}

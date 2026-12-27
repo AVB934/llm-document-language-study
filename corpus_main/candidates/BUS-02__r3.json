@@ -1,0 +1,200 @@
+[
+ {
+  "type": "cross-section figure",
+  "kind": "numeric",
+  "difficulty": "medium",
+  "section": "Company and products",
+  "original": "Ridgeline Performance Motors designs, engineers and builds high-performance vehicles from our workshop and engineering centre in the western United States.",
+  "flawed": "Ridgeline Performance Motors designs, engineers and builds high-performance vehicles from our 120,000-square-foot workshop and engineering centre in the western United States.",
+  "related": "We operate from a leased campus of 76,000 square feet that houses both our executive offices and engineering facilities.",
+  "anchors": [
+   "120,000",
+   "workshop",
+   "76,000 square feet"
+  ],
+  "description": "Later in the section the leased campus is 76,000 square feet, not 120,000.",
+  "check": {
+   "inputs": {
+    "a": {
+     "clean": null,
+     "flawed": 120000
+    },
+    "b": {
+     "clean": 76000,
+     "flawed": 76000
+    }
+   },
+   "relation": "a == b",
+   "tolerance": 500
+  },
+  "valid": true,
+  "problems": "",
+  "warnings": "",
+  "cand": "r3-C1"
+ },
+ {
+  "type": "cross-section figure",
+  "kind": "numeric",
+  "difficulty": "medium",
+  "section": "Strategy and growth plans",
+  "original": "We want to become a global high-performance car brand.",
+  "flawed": "We want to become a global brand, building on our 25 US dealers.",
+  "related": "Our converted sports cars and trucks are sold through more than 40 franchised and exotic car dealers across the United States.",
+  "anchors": [
+   "25 US dealers",
+   "global brand",
+   "more than 40"
+  ],
+  "description": "The Target market section says cars are sold through more than 40 dealers, not 25.",
+  "check": {
+   "inputs": {
+    "a": {
+     "clean": null,
+     "flawed": 25
+    },
+    "b": {
+     "clean": 40,
+     "flawed": 40
+    }
+   },
+   "relation": "a == b",
+   "tolerance": 1
+  },
+  "valid": true,
+  "problems": "",
+  "warnings": "",
+  "cand": "r3-C2"
+ },
+ {
+  "type": "cross-section figure",
+  "kind": "numeric",
+  "difficulty": "medium",
+  "section": "Competition",
+  "original": "Our main competitors are established European and Japanese luxury sports car makers and other specialist tuning and customisation companies.",
+  "flawed": "Our main competitors are established European and Japanese luxury sports car makers and specialist tuning companies, most far larger than our 60-person team.",
+  "related": "We employ about 35 full-time staff.",
+  "anchors": [
+   "60-person team",
+   "competitors",
+   "35 full-time staff"
+  ],
+  "description": "The Company section says the company employs about 35 full-time staff, not 60.",
+  "check": {
+   "inputs": {
+    "a": {
+     "clean": null,
+     "flawed": 60
+    },
+    "b": {
+     "clean": 35,
+     "flawed": 35
+    }
+   },
+   "relation": "a == b",
+   "tolerance": 1
+  },
+  "valid": true,
+  "problems": "",
+  "warnings": "",
+  "cand": "r3-C3"
+ },
+ {
+  "type": "cross-section figure",
+  "kind": "numeric",
+  "difficulty": "medium",
+  "section": "Target market and customers",
+  "original": "Our converted sports cars and trucks are sold through more than 40 franchised and exotic car dealers across the United States.",
+  "flawed": "Our converted sports cars and trucks are sold through more than 40 franchised and exotic car dealers across the United States, each backed by our 5-year warranty.",
+  "related": "Our converted models carry a 36,000-mile or 3-year limited warranty, whereas our flagship supercar includes a 12,000-mile or 12-month limited warranty.",
+  "anchors": [
+   "5-year warranty",
+   "converted",
+   "3-year"
+  ],
+  "description": "The Company section gives converted models a 3-year limited warranty, not 5 years.",
+  "check": {
+   "inputs": {
+    "a": {
+     "clean": null,
+     "flawed": 5
+    },
+    "b": {
+     "clean": 3,
+     "flawed": 3
+    }
+   },
+   "relation": "a == b",
+   "tolerance": 0.5
+  },
+  "valid": true,
+  "problems": "",
+  "warnings": "",
+  "cand": "r3-C4"
+ },
+ {
+  "type": "cross-section figure",
+  "kind": "numeric",
+  "difficulty": "hard",
+  "section": "Financial summary",
+  "original": "Operations generated $3.2 million in cash, and our working capital deficit fell from $3.3 million to about $0.8 million.",
+  "flawed": "Operations generated $3.2 million in cash on revenue of $16.1 million, and our working capital deficit fell from $3.3 million to about $0.8 million.",
+  "related": "Revenue more than doubled to $14.1 million from $6.2 million, an increase of about 127%.",
+  "anchors": [
+   "$16.1 million",
+   "revenue",
+   "$14.1 million"
+  ],
+  "description": "Earlier in the Financial summary revenue is $14.1 million, not $16.1 million.",
+  "check": {
+   "inputs": {
+    "a": {
+     "clean": null,
+     "flawed": 16.1
+    },
+    "b": {
+     "clean": 14.1,
+     "flawed": 14.1
+    }
+   },
+   "relation": "a == b",
+   "tolerance": 0.1
+  },
+  "valid": true,
+  "problems": "",
+  "warnings": "anchors also in existing issues: ['revenue']",
+  "cand": "r3-C5"
+ },
+ {
+  "type": "cross-section figure",
+  "kind": "numeric",
+  "difficulty": "hard",
+  "section": "Company and products",
+  "original": "Third, we sell our engineering and design expertise to other vehicle makers on a project basis.",
+  "flawed": "Third, we sell our engineering and design expertise to other vehicle makers on a project basis, which brought in about $9 million last year.",
+  "related": "Most of the growth came from engineering services for our Asian partner, which accounted for about $11 million, or roughly 78% of total revenue.",
+  "anchors": [
+   "$9 million",
+   "engineering",
+   "$11 million"
+  ],
+  "description": "The Financial summary says engineering services for the Asian partner alone brought in about $11 million, not $9 million.",
+  "check": {
+   "inputs": {
+    "a": {
+     "clean": null,
+     "flawed": 9
+    },
+    "b": {
+     "clean": 11,
+     "flawed": 11
+    }
+   },
+   "relation": "a == b",
+   "tolerance": 0.3
+  },
+  "valid": true,
+  "problems": "",
+  "warnings": "anchors also in existing issues: ['engineering', '$11 million']",
+  "cand": "r3-C6"
+ }
+]

@@ -1,0 +1,62 @@
+{
+ "EN": {
+  "outcome": "ok",
+  "finish_reason": "stop",
+  "parser_status": "ok",
+  "total": 18,
+  "stated_total": 18,
+  "total_differs": false,
+  "scores": {
+   "Company and products": 4,
+   "Target market and customers": 4,
+   "Competition": 4,
+   "Strategy and growth plans": 3,
+   "Financial summary": 3
+  },
+  "n_problems": 5,
+  "names_used": "new",
+  "issues": [],
+  "notes": [],
+  "language": "English",
+  "letters": {
+   "telugu_whole": 0,
+   "latin_whole": 1029,
+   "telugu_copied": 0,
+   "latin_copied": 409,
+   "telugu_explanations": 0,
+   "latin_explanations": 516,
+   "telugu_outside_problems": 0,
+   "problems_with_no_dash": 0,
+   "telugu_in_those": 0,
+   "telugu_for_label": 0,
+   "latin_for_label": 500
+  },
+  "parser_output": {
+   "status": "ok",
+   "total": 18,
+   "stated_total": 18,
+   "total_differs": false,
+   "scores": {
+    "Company and products": 4,
+    "Target market and customers": 4,
+    "Competition": 4,
+    "Strategy and growth plans": 3,
+    "Financial summary": 3
+   },
+   "problems": [
+    "Operating expenses fell 8% to $21.3 million from $19.7 million, mainly because of spending on the PrepMate launch. - The numbers are inconsistent: $21.3 million is higher than $19.7 million, so expenses did not fall; and spending on the PrepMate launch would tend to increase expenses, not reduce them.",
+    "To fund this, we stopped paying a quarterly dividend after the final payment in the fourth quarter. - This implies a dividend was paid in the fourth quarter, but the later financial summary says no dividends were paid during the year.",
+    "We paid no dividends during the year. - This contradicts the earlier statement that the final dividend payment was in the fourth quarter.",
+    "Final configuration of PrepMate terminals will stay at Redmesa, close to our software developers. - This contradicts the earlier statement that the final configuration is at Ashford Falls.",
+    "We plan to raise PrepMate terminal shipments by about a third in the coming year, from about 42,000 to about 56,000, within the capacity of our existing contract manufacturers. - This conflicts with the earlier statement that the two contract manufacturers have no long-term supply agreement with the company."
+   ],
+   "n_problems": 5,
+   "names_used": "new",
+   "issues": [],
+   "notes": []
+  }
+ },
+ "TE": {
+  "outcome": "not parsed (empty)"
+ }
+}

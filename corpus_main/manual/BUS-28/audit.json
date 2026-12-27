@@ -1,0 +1,13 @@
+{
+ "text_sha": "003a41a380d8ba9a",
+ "version": "v1 (batch BUS-23 to BUS-28)",
+ "auditor": "claude-opus-5-5 (Claude Code research session), separate pass after drafting, AUDIT_PROMPT instructions",
+ "inconsistencies": [],
+ "checked": [
+  "restaurant revenue -2.0% (27.5 / (1,340 + 27.5)); bridge 20.8 + 7.9 - 1.2 = 27.5; restaurants 468 + 105 = 573: consistent",
+  "kept out on purpose: the average-check rise of 4.1%, because a 4.7% guest fall and a 4.1% check rise imply about -0.8%, not the filing's -0.6% comparable change",
+  "net loss 8.1 after a 14.7 tax benefit (pre-tax loss 22.8, 64.5% as in the filing): consistent",
+  "fixed: Ember Rewards was described as existing (Company) and 'new' (Strategy) -> 'relaunch Ember Rewards as a new loyalty programme' (filing: new loyalty program next year)",
+  "plans: at least 50% of cash flows to debt vs total debt $213.1 million; pizza roll-out to about 103 restaurants vs about 25,320 team members; 7% term-loan repayment vs operating cash flow $59.6 million: no conflict stated"
+ ]
+}

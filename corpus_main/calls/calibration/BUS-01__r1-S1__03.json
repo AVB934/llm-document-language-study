@@ -1,0 +1,25 @@
+{
+ "doc": "BUS-01",
+ "variant": "r1-S1",
+ "k": 3,
+ "model": "gemma-4-31b-it",
+ "temperature": 0.7,
+ "n_messages_sent": 1,
+ "prompt_sha": "77591fce9a2ba324",
+ "timestamp": "2026-11-16T11:15:18",
+ "status": 200,
+ "content": "```json\n{\n  \"score\": 8,\n  \"strengths\": [\n    \"Comprehensive financial reporting including revenue, margins, net profit, and debt levels\",\n    \"Clear identification of target market segments and customer demographics\",\n    \"Transparent disclosure of competitive threats and market volatility\",\n    \"Strong integration of social and environmental values into the business model\"\n  ],\n  \"weaknesses\": [\n    {\n      \"weakness\": \"Recent revenue growth is largely artificial and unsustainable as it relied on a temporary contract.\",\n      \"evidence\": \"Most of this growth came from a single wholesale customer whose own roasting facility was temporarily out of action; we roasted their coffee for them until it reopened.\"\n    },\n    {\n      \"weakness\": \"The company acknowledges a significant resource disadvantage compared to its competitors without explaining how it will overcome it.\",\n      \"evidence\": \"Many competitors have far greater financial and marketing resources than we do.\"\n    },\n    {\n      \"weakness\": \"The plan to increase sales through capacity expansion lacks supporting evidence of existing unmet demand.\",\n      \"evidence\": \"We also plan to install a second roaster at our existing site, which will let us raise sales by about 40% within two years.\"\n    }\n  ]\n}\n```",
+ "finish_reason": "stop",
+ "usage": {
+  "completion_tokens": 275,
+  "prompt_tokens": 1174,
+  "total_tokens": 3242
+ },
+ "reported_model": "gemma-4-31b-it",
+ "attempts": [
+  500,
+  503,
+  503,
+  200
+ ]
+}

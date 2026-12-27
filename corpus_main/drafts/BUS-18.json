@@ -1,0 +1,340 @@
+{
+ "doc_id": "BUS-18",
+ "attempts": [
+  {
+   "at": "2026-11-28T17:11:19",
+   "errors": [],
+   "manual_sha": "7cd53cfc5152b738"
+  }
+ ],
+ "final": {
+  "relations": [
+   {
+    "inputs": {
+     "r19": 449.3,
+     "r18": 398.6,
+     "chg": 13
+    },
+    "relation": "(r19 - r18) / r18 * 100 == chg",
+    "tolerance": 0.6,
+    "sentences": [
+     "Revenue rose 13% to $449.3 million from $398.6 million."
+    ]
+   },
+   {
+    "inputs": {
+     "p19": 57,
+     "m19": 43,
+     "total": 100
+    },
+    "relation": "p19 + m19 == total",
+    "tolerance": 1,
+    "sentences": [
+     "Promotions made up 57% of revenue and media 43%, compared with 63% and 37% a year earlier."
+    ]
+   },
+   {
+    "inputs": {
+     "p18": 63,
+     "m18": 37,
+     "total": 100
+    },
+    "relation": "p18 + m18 == total",
+    "tolerance": 1,
+    "sentences": [
+     "Promotions made up 57% of revenue and media 43%, compared with 63% and 37% a year earlier."
+    ]
+   }
+  ],
+  "real_issues": [
+   {
+    "sentence": "Gross margin fell to 40% from 47%.",
+    "description": "Gross margin fell 7 points."
+   },
+   {
+    "sentence": "Net loss was $38.2 million, compared with $29.1 million in the prior year.",
+    "description": "Net loss widened."
+   },
+   {
+    "sentence": "One client, Harrowfield Brands, accounted for more than 10% of revenue this year, while no client did so a year earlier.",
+    "description": "A single client now exceeds 10% of revenue."
+   }
+  ],
+  "removed_identifiers": [
+   "Quotient",
+   "Coupons.com",
+   "Retailer iQ",
+   "Ubimo",
+   "Elevaate",
+   "Ahalogy",
+   "Crisp",
+   "NCH Marketing",
+   "Mountain View",
+   "California"
+  ],
+  "document": "Tallymark Digital - Business Overview\n\nCompany and products\nTallymark Digital provides digital promotions and media programmes for consumer packaged goods brands and retailers. Our SaveSpot website and apps offer shoppers digital coupons from many brands. For retailers, our ShelfSync platform delivers promotions to shoppers across their websites, apps and online stores. ShelfSync is usually co-branded or white-labelled through retailers' savings and loyalty programmes. We also distribute coupon codes for clothing, electronics, home improvement and other specialty stores, and earn a fee when a shopper uses one. We are generally paid a fee each time a shopper activates or, in some cases, redeems a promotion. Shoppers can save promotions to retailer loyalty accounts or print them for use in stores. We pay retailers and publishers a fee for distributing promotions and media campaigns. Much of our engineering work is done at Kestrow, where our costs are lower. We have about 1,100 full-time employees.\n\nTarget market and customers\nOur clients are about 720 consumer packaged goods companies, representing about 2,000 brands, along with retailers and advertising agencies. One client, Harrowfield Brands, accounted for more than 10% of revenue this year, while no client did so a year earlier. Our retail partners include grocery, drug, dollar, club and mass merchandise chains, where most packaged goods are sold. Packaged goods companies spend more than $230 billion a year on promotions, media and in-store marketing. Promotions made up 57% of revenue and media 43%, compared with 63% and 37% a year earlier. About 54% of our revenue comes in the second half of the year. An industry report found that digital coupons made up only about 1.7% of coupons distributed but just over 20% of coupons redeemed. We expect consumer packaged goods companies to keep shifting promotion spending to digital channels.\n\nCompetition\nWe compete with traditional coupon services and with newspapers, magazines and other media that carry printed coupons and discounts. We also compete with other online promotion, advertising and data companies for the marketing budgets of brands and retailers. Larger or more established companies may enter our market, and smaller companies may launch new products that gain acceptance. Our network gives us shopper data from retailers' sales records, which helps us target promotions and measure results. We compete mainly on the size of our shopper audience, our retail partnerships, our shopper data and our ability to measure results. As more shoppers use our network, it becomes more useful to brands and retailers, which then send more promotions through it. Retailers may also build their own digital promotion tools.\n\nStrategy and growth plans\nShelfSync will continue to run under retailers' own savings and loyalty brands. Consumer packaged goods companies and retailers will remain our main clients as they move marketing budgets to digital channels. Media revenue grew faster than promotion revenue this year, helped by our purchase of the Signalgrid media platform. We expect media to keep growing as a share of our revenue. We are developing a self-service platform that lets clients buy media campaigns directly. We will keep shifting engineering work to Kestrow. We also aim to sell more combined campaigns that join media and promotions. We plan to repurchase up to $51.5 million of our shares under the programme approved this year. We plan to meet purchase commitments of about $38.6 million, mainly for distribution fees, software licences and marketing services, over the coming years. We expect about 57% of next year's revenue to come in the second half.\n\nFinancial summary\nRevenue rose 13% to $449.3 million from $398.6 million. Harrowfield Brands became our largest client during the year. Promotion revenue is earned per activation or redemption, so it rises with the number of promotions shoppers use. Gross margin fell to 40% from 47%. Cost of revenues rose 28%, faster than revenue. Sales and marketing expenses rose by $11.5 million, or 12%, and general and administrative expenses by $8.8 million, or 17%. Research and development expenses fell by $8.0 million, or 17%, as we capitalised more software work and moved work to lower-cost locations. We capitalised $4.3 million of software development costs, compared with $1.0 million. Income tax was $0.7 million. Net loss was $38.2 million, compared with $29.1 million in the prior year. Operating activities generated $32.8 million of cash, compared with $22.8 million a year earlier. We spent $88.1 million on share repurchases, $15.2 million on exclusive partnership rights and $14.1 million on the Signalgrid purchase. We ended the year with $231.5 million in cash and cash equivalents.",
+  "facts": {
+   "company": "Tallymark Digital: digital promotions and media programmes for packaged goods brands and retailers",
+   "business_model": "b2b",
+   "products": [
+    "SaveSpot coupon website and apps (fictitious name for the filing's consumer brand)",
+    "ShelfSync retailer platform (co-branded or white-labelled)",
+    "specialty retail coupon codes",
+    "media campaigns; Signalgrid media platform (acquired)"
+   ],
+   "customers": [
+    "about 720 packaged goods companies (about 2,000 brands), retailers, advertising agencies",
+    "Harrowfield Brands: fictitious name for the one client above 10% of revenue (unnamed in the filing)",
+    "retail partners: grocery, drug, dollar, club, mass merchandise"
+   ],
+   "channels": [
+    "own network and retailer properties; fees paid to retailers and publishers"
+   ],
+   "locations": [
+    "Kestrow: fictitious name for the lower-cost location where engineering work is being scaled"
+   ],
+   "ownership": "independent listed company (not stated in the text)",
+   "competitors": [
+    "traditional coupon services and print media",
+    "online promotion, advertising and data companies",
+    "new entrants; retailers' own tools"
+   ],
+   "market_position": "network of brands, retailers and shoppers",
+   "strategy_items": [
+    "ShelfSync under retailer brands",
+    "packaged goods companies and retailers stay the main clients",
+    "grow media; self-service media platform",
+    "shift engineering to Kestrow",
+    "repurchase up to $51.5 million of shares",
+    "meet about $38.6 million of purchase commitments"
+   ],
+   "constraints": [
+    "cash $231.5 million",
+    "operating cash flow $32.8 million"
+   ],
+   "key_figures": [
+    {
+     "name": "revenue",
+     "value": 449.3,
+     "unit": "$m"
+    },
+    {
+     "name": "revenue prior year",
+     "value": 398.6,
+     "unit": "$m"
+    },
+    {
+     "name": "revenue change",
+     "value": 13,
+     "unit": "%"
+    },
+    {
+     "name": "gross margin",
+     "value": 40,
+     "unit": "%"
+    },
+    {
+     "name": "gross margin prior year",
+     "value": 47,
+     "unit": "%"
+    },
+    {
+     "name": "revenue mix promotion / media",
+     "value": "57 / 43 (prior 63 / 37)",
+     "unit": "%"
+    },
+    {
+     "name": "sales and marketing increase",
+     "value": 11.5,
+     "unit": "$m"
+    },
+    {
+     "name": "G&A increase",
+     "value": 8.8,
+     "unit": "$m"
+    },
+    {
+     "name": "R&D decrease",
+     "value": 8.0,
+     "unit": "$m"
+    },
+    {
+     "name": "net loss",
+     "value": 38.2,
+     "unit": "$m"
+    },
+    {
+     "name": "net loss prior year",
+     "value": 29.1,
+     "unit": "$m"
+    },
+    {
+     "name": "operating cash flow",
+     "value": 32.8,
+     "unit": "$m"
+    },
+    {
+     "name": "operating cash flow prior year",
+     "value": 22.8,
+     "unit": "$m"
+    },
+    {
+     "name": "share repurchases",
+     "value": 88.1,
+     "unit": "$m"
+    },
+    {
+     "name": "remaining repurchase authority",
+     "value": 51.5,
+     "unit": "$m"
+    },
+    {
+     "name": "partnership rights paid",
+     "value": 15.2,
+     "unit": "$m"
+    },
+    {
+     "name": "acquisition paid",
+     "value": 14.1,
+     "unit": "$m"
+    },
+    {
+     "name": "cash",
+     "value": 231.5,
+     "unit": "$m"
+    },
+    {
+     "name": "purchase commitments",
+     "value": 38.6,
+     "unit": "$m"
+    },
+    {
+     "name": "second-half revenue share",
+     "value": "54 (57 expected)",
+     "unit": "%"
+    },
+    {
+     "name": "clients",
+     "value": 720,
+     "unit": "companies"
+    },
+    {
+     "name": "employees",
+     "value": 1100,
+     "unit": "people"
+    },
+    {
+     "name": "promotion and marketing spend by packaged goods companies",
+     "value": 230,
+     "unit": "$bn a year"
+    },
+    {
+     "name": "cost of revenues change",
+     "value": 28,
+     "unit": "%"
+    },
+    {
+     "name": "capitalised software",
+     "value": "4.3 (1.0 prior)",
+     "unit": "$m"
+    },
+    {
+     "name": "income tax",
+     "value": 0.7,
+     "unit": "$m"
+    }
+   ],
+   "names": [
+    {
+     "name": "ShelfSync",
+     "kind": "product"
+    },
+    {
+     "name": "Kestrow",
+     "kind": "place"
+    },
+    {
+     "name": "Harrowfield Brands",
+     "kind": "customer"
+    }
+   ],
+   "source_changes": "figures moved by about 3% from the filing and kept consistent (percentages kept); all names and places are fictitious; operating expense totals are not stated, only the filing's own changes"
+  },
+  "hooks": [
+   {
+    "type": "distant-conflict",
+    "fact": "ShelfSync runs under retailer brands",
+    "sentences": [
+     "ShelfSync is usually co-branded or white-labelled through retailers' savings and loyalty programmes.",
+     "ShelfSync will continue to run under retailers' own savings and loyalty brands."
+    ]
+   },
+   {
+    "type": "distant-conflict",
+    "fact": "fee per activation or redemption",
+    "sentences": [
+     "We are generally paid a fee each time a shopper activates or, in some cases, redeems a promotion.",
+     "Promotion revenue is earned per activation or redemption, so it rises with the number of promotions shoppers use."
+    ]
+   },
+   {
+    "type": "distant-conflict",
+    "fact": "clients are packaged goods companies and retailers",
+    "sentences": [
+     "Our clients are about 720 consumer packaged goods companies, representing about 2,000 brands, along with retailers and advertising agencies.",
+     "Consumer packaged goods companies and retailers will remain our main clients as they move marketing budgets to digital channels."
+    ]
+   },
+   {
+    "type": "local-contradiction",
+    "topic": "competitors",
+    "sentences": [
+     "We compete with traditional coupon services and with newspapers, magazines and other media that carry printed coupons and discounts.",
+     "We also compete with other online promotion, advertising and data companies for the marketing budgets of brands and retailers.",
+     "Larger or more established companies may enter our market, and smaller companies may launch new products that gain acceptance."
+    ]
+   },
+   {
+    "type": "local-contradiction",
+    "topic": "products",
+    "sentences": [
+     "Our SaveSpot website and apps offer shoppers digital coupons from many brands.",
+     "For retailers, our ShelfSync platform delivers promotions to shoppers across their websites, apps and online stores.",
+     "We also distribute coupon codes for clothing, electronics, home improvement and other specialty stores, and earn a fee when a shopper uses one."
+    ]
+   },
+   {
+    "type": "conclusion",
+    "claim": "We expect consumer packaged goods companies to keep shifting promotion spending to digital channels.",
+    "evidence": [
+     "An industry report found that digital coupons made up only about 1.7% of coupons distributed but just over 20% of coupons redeemed."
+    ]
+   },
+   {
+    "type": "conclusion",
+    "claim": "We expect media to keep growing as a share of our revenue.",
+    "evidence": [
+     "Media revenue grew faster than promotion revenue this year, helped by our purchase of the Signalgrid media platform."
+    ]
+   },
+   {
+    "type": "plan-constraint",
+    "plan": "We plan to repurchase up to $51.5 million of our shares under the programme approved this year.",
+    "constraint": "We ended the year with $231.5 million in cash and cash equivalents."
+   },
+   {
+    "type": "plan-constraint",
+    "plan": "We plan to meet purchase commitments of about $38.6 million, mainly for distribution fees, software licences and marketing services, over the coming years.",
+    "constraint": "Operating activities generated $32.8 million of cash, compared with $22.8 million a year earlier."
+   }
+  ]
+ },
+ "errors": [],
+ "warnings": [
+  "capitalised words also in the filing: Brands"
+ ],
+ "writer": "claude-opus-5-5 (Claude Code research session)",
+ "origin": "EDGAR 2019",
+ "structure": "financial",
+ "manual_sha": "7cd53cfc5152b738"
+}

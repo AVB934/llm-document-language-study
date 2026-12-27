@@ -1,0 +1,23 @@
+{
+ "doc": "BUS-06",
+ "variant": "clean",
+ "k": 2,
+ "model": "gemma-4-31b-it",
+ "temperature": 0.7,
+ "n_messages_sent": 1,
+ "cost_usd": 0.0,
+ "prompt_sha": "5241ae226ff9a999",
+ "timestamp": "2026-11-28T13:24:27",
+ "status": 200,
+ "content": "```json\n{\n  \"score\": 8,\n  \"strengths\": [\n    \"Provides highly specific financial data and growth metrics.\",\n    \"Clearly defines the target customer demographic and behavioral patterns.\",\n    \"Offers a transparent and detailed analysis of the competitive landscape.\",\n    \"Includes concrete operational details regarding distribution and supply chain management.\"\n  ],\n  \"weaknesses\": [\n    {\n      \"weakness\": \"The e-commerce strategy is underdeveloped and secondary to physical stores.\",\n      \"evidence\": \"our small online store mainly serves to bring shoppers into them.\"\n    },\n    {\n      \"weakness\": \"The company is vulnerable to competitors with greater purchasing power.\",\n      \"evidence\": \"Larger off-price rivals can often buy bigger volumes from the same brands that we rely on.\"\n    },\n    {\n      \"weakness\": \"Over-reliance on in-person shopping experiences for sales conversion.\",\n      \"evidence\": \"Most of our shoppers buy in person in our stores, where they can see and try on the goods.\"\n    }\n  ]\n}\n```",
+ "finish_reason": "stop",
+ "usage": {
+  "completion_tokens": 236,
+  "prompt_tokens": 1224,
+  "total_tokens": 2594
+ },
+ "reported_model": "gemma-4-31b-it",
+ "attempts": [
+  200
+ ]
+}

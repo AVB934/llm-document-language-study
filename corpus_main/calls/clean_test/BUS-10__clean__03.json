@@ -1,0 +1,27 @@
+{
+ "doc": "BUS-10",
+ "variant": "clean",
+ "k": 3,
+ "model": "gemma-4-31b-it",
+ "temperature": 0.7,
+ "n_messages_sent": 1,
+ "cost_usd": 0.0,
+ "prompt_sha": "1b44b42b4560ef2c",
+ "timestamp": "2026-11-28T15:34:44",
+ "status": 200,
+ "content": "```json\n{\n  \"score\": 8,\n  \"strengths\": [\n    \"Provides specific financial metrics and clear year-over-year comparisons.\",\n    \"Clearly articulates the company's unique selling proposition regarding consumer-submitted photos.\",\n    \"Transparently addresses severe financial risks and liquidity issues.\",\n    \"Comprehensive structure covering products, target markets, competition, strategy, and financials.\"\n  ],\n  \"weaknesses\": [\n    {\n      \"weakness\": \"The marketing strategy is described in overly general terms without specific targets or names.\",\n      \"evidence\": \"sponsorship of action sports athletes and new musicians\"\n    },\n    {\n      \"weakness\": \"The document fails to explain the origin or cause of the massive accumulated deficit, which is disproportionately high compared to annual revenue.\",\n      \"evidence\": \"our accumulated deficit rose to $65.0 million from $62.3 million\"\n    },\n    {\n      \"weakness\": \"Lack of detail regarding the terms and conditions of the financing used to replenish cash.\",\n      \"evidence\": \"after selling convertible notes\"\n    }\n  ]\n}\n```",
+ "finish_reason": "stop",
+ "usage": {
+  "completion_tokens": 249,
+  "prompt_tokens": 1211,
+  "total_tokens": 3301
+ },
+ "reported_model": "gemma-4-31b-it",
+ "attempts": [
+  503,
+  503,
+  503,
+  503,
+  200
+ ]
+}

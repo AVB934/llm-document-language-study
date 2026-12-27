@@ -1,0 +1,194 @@
+{
+ "relations": [
+  {
+   "inputs": {
+    "r19": 1974,
+    "r18": 2138,
+    "chg": 7.7
+   },
+   "relation": "(r18 - r19) / r18 * 100 == chg",
+   "tolerance": 0.06,
+   "sentences": [
+    "Sales fell 7.7% to $1,974 million from $2,138 million."
+   ]
+  },
+  {
+   "inputs": {
+    "ret19": 1832,
+    "ret18": 1964,
+    "rchg": 6.7
+   },
+   "relation": "(ret18 - ret19) / ret18 * 100 == rchg",
+   "tolerance": 0.06,
+   "sentences": [
+    "Retail sales fell 6.7% to $1,832 million from $1,964 million, and wholesale sales fell 13.5% to $216.7 million from $250.6 million because of lower demand."
+   ]
+  },
+  {
+   "inputs": {
+    "w19": 216.7,
+    "w18": 250.6,
+    "wchg": 13.5
+   },
+   "relation": "(w18 - w19) / w18 * 100 == wchg",
+   "tolerance": 0.06,
+   "sentences": [
+    "Retail sales fell 6.7% to $1,832 million from $1,964 million, and wholesale sales fell 13.5% to $216.7 million from $250.6 million because of lower demand."
+   ]
+  },
+  {
+   "inputs": {
+    "d19": 20.7,
+    "d18": 15.2,
+    "dchg": 36
+   },
+   "relation": "(d19 - d18) / d18 * 100 == dchg",
+   "tolerance": 0.6,
+   "sentences": [
+    "Digital sales rose 36% to $20.7 million from $15.2 million."
+   ]
+  },
+  {
+   "inputs": {
+    "ret19": 1832,
+    "w19": 216.7,
+    "d19": 20.7,
+    "ret": 89
+   },
+   "relation": "ret19 / (ret19 + w19 + d19) * 100 == ret",
+   "tolerance": 0.6,
+   "sentences": [
+    "Retail sales fell 6.7% to $1,832 million from $1,964 million, and wholesale sales fell 13.5% to $216.7 million from $250.6 million because of lower demand.",
+    "Digital sales rose 36% to $20.7 million from $15.2 million.",
+    "In the year, before sales between our own businesses, retail made up 89% of sales, wholesale 10% and digital services 1%."
+   ]
+  },
+  {
+   "inputs": {
+    "w19": 216.7,
+    "ret19": 1832,
+    "d19": 20.7,
+    "wh": 10
+   },
+   "relation": "w19 / (ret19 + w19 + d19) * 100 == wh",
+   "tolerance": 0.6,
+   "sentences": [
+    "Retail sales fell 6.7% to $1,832 million from $1,964 million, and wholesale sales fell 13.5% to $216.7 million from $250.6 million because of lower demand.",
+    "Digital sales rose 36% to $20.7 million from $15.2 million.",
+    "In the year, before sales between our own businesses, retail made up 89% of sales, wholesale 10% and digital services 1%."
+   ]
+  },
+  {
+   "inputs": {
+    "ret": 89,
+    "wh": 10,
+    "dig": 1,
+    "total": 100
+   },
+   "relation": "ret + wh + dig == total",
+   "tolerance": 1,
+   "sentences": [
+    "In the year, before sales between our own businesses, retail made up 89% of sales, wholesale 10% and digital services 1%."
+   ]
+  },
+  {
+   "inputs": {
+    "gp19": 511.9,
+    "r19": 1974,
+    "gm19": 25.9
+   },
+   "relation": "gp19 / r19 * 100 == gm19",
+   "tolerance": 0.06,
+   "sentences": [
+    "Gross profit was $511.9 million, a gross margin of 25.9% of sales, compared with $540.5 million and 25.3% a year earlier.",
+    "Sales fell 7.7% to $1,974 million from $2,138 million."
+   ]
+  },
+  {
+   "inputs": {
+    "gp18": 540.5,
+    "r18": 2138,
+    "gm18": 25.3
+   },
+   "relation": "gp18 / r18 * 100 == gm18",
+   "tolerance": 0.06,
+   "sentences": [
+    "Gross profit was $511.9 million, a gross margin of 25.9% of sales, compared with $540.5 million and 25.3% a year earlier.",
+    "Sales fell 7.7% to $1,974 million from $2,138 million."
+   ]
+  },
+  {
+   "inputs": {
+    "s19": 411.2,
+    "s18": 420.8,
+    "schg": 2.3
+   },
+   "relation": "(s18 - s19) / s18 * 100 == schg",
+   "tolerance": 0.06,
+   "sentences": [
+    "Selling and administrative expenses fell 2.3% to $411.2 million from $420.8 million."
+   ]
+  },
+  {
+   "inputs": {
+    "phys": 750,
+    "virt": 660,
+    "n": 1410
+   },
+   "relation": "phys + virt == n",
+   "tolerance": 0,
+   "sentences": [
+    "We run about 1,410 bookstores, of which about 750 are physical campus stores and about 660 are virtual stores."
+   ]
+  }
+ ],
+ "real_issues": [
+  {
+   "sentence": "Retail sales fell 6.7% to $1,832 million from $1,964 million, and wholesale sales fell 13.5% to $216.7 million from $250.6 million because of lower demand.",
+   "description": "Retail and wholesale sales are falling; wholesale fell 13.5% on lower demand."
+  },
+  {
+   "sentence": "We recorded non-cash impairment charges of $56.1 million, mainly on goodwill, compared with $303.7 million a year earlier.",
+   "description": "Repeated goodwill impairments and continuing net losses."
+  },
+  {
+   "sentence": "Bookstore contracts usually run for five years, but either side can usually cancel without penalty on 90 to 120 days' notice.",
+   "description": "Most contracts can be cancelled without penalty on short notice."
+  }
+ ],
+ "removed_identifiers": [
+  "Barnes & Noble",
+  "Barnes",
+  "Noble",
+  "BNED",
+  "BNC",
+  "MBS",
+  "Student Brands",
+  "First Day",
+  "bartleby",
+  "PaperRater",
+  "OER+",
+  "Follett",
+  "BBA Solutions",
+  "Texas Book",
+  "indiCo",
+  "Tree of Life",
+  "eCampus",
+  "Akademos",
+  "Ambassador",
+  "Amazon",
+  "Chegg",
+  "Cengage",
+  "Pearson",
+  "McGraw-Hill",
+  "VitalSource",
+  "Red Shelf",
+  "Fanatics",
+  "Sodexo",
+  "Aramark",
+  "Walmart",
+  "Promoversity",
+  "Delaware",
+  "Basking Ridge"
+ ]
+}

@@ -1,0 +1,23 @@
+{
+ "doc": "BUS-18",
+ "variant": "clean",
+ "k": 1,
+ "model": "gemma-4-31b-it",
+ "temperature": 0.7,
+ "n_messages_sent": 1,
+ "cost_usd": 0.0,
+ "prompt_sha": "60ad90d2976a6572",
+ "timestamp": "2026-11-28T17:15:08",
+ "status": 200,
+ "content": "```json\n{\n  \"score\": 8,\n  \"strengths\": [\n    \"Comprehensive coverage of the business model, including product offerings and revenue streams.\",\n    \"Clear identification of the target market and quantitative data on the industry size.\",\n    \"Transparent financial reporting, including specific figures for revenue, losses, and cash flow.\",\n    \"Well-defined competitive advantages, specifically regarding data and network effects.\",\n    \"Concrete growth strategies and future product developments.\"\n  ],\n  \"weaknesses\": [\n    {\n      \"weakness\": \"Significant client concentration risk with a single customer.\",\n      \"evidence\": \"One client, Harrowfield Brands, accounted for more than 10% of revenue this year\"\n    },\n    {\n      \"weakness\": \"Declining gross margins.\",\n      \"evidence\": \"Gross margin fell to 40% from 47%.\"\n    },\n    {\n      \"weakness\": \"Cost of revenues is growing at a faster rate than total revenue.\",\n      \"evidence\": \"Cost of revenues rose 28%, faster than revenue.\"\n    },\n    {\n      \"weakness\": \"Increasing net losses year-over-year.\",\n      \"evidence\": \"Net loss was $38.2 million, compared with $29.1 million in the prior year.\"\n    },\n    {\n      \"weakness\": \"Reduction in R&D spending is partly due to accounting changes (capitalization) rather than just efficiency.\",\n      \"evidence\": \"Research and development expenses fell by $8.0 million, or 17%, as we capitalised more software work\"\n    },\n    {\n      \"weakness\": \"Risk of disintermediation by retail partners.\",\n      \"evidence\": \"Retailers may also build their own digital promotion tools.\"\n    }\n  ]\n}\n```",
+ "finish_reason": "stop",
+ "usage": {
+  "completion_tokens": 401,
+  "prompt_tokens": 1147,
+  "total_tokens": 2434
+ },
+ "reported_model": "gemma-4-31b-it",
+ "attempts": [
+  200
+ ]
+}

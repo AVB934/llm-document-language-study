@@ -1,0 +1,173 @@
+== A. pre-checks
+PASS live key hash starts 6badb819  [6badb81926a4af3c56b8779c3f741267ff397b35df85a1cee3f5be654b1e499d]
+PASS live .sha256 file matches key
+PASS build_prompt.py starts 59eb6dc3
+PASS run_pilot.py starts f4722ac7
+PASS run_config.json starts 3a9c0df8
+PASS key re-serialises byte for byte (json.dumps ensure_ascii=False, indent=1)
+PASS DOC-17 has 21-D2, 21-L1, 21-C3, 21-W1
+PASS live DOC-17 hash = key flawed_sha256  [69cd1d4018efb7d2]
+PASS clean BUS-21 hash = key clean_sha256  [752be1692c153a3e]
+== B. backup -> d:\Documents\UNI-Year 5\Research_Proj_Code\_backups\flaw_build_2026-12-15_before_21-C4
+PASS backup folder does not exist yet
+PASS backup copy identical: answer_key_study.json
+PASS backup copy identical: answer_key_study.sha256
+PASS backup copy identical: answer_key_study_meta.json
+PASS backup copy identical: flawed/DOC-17/document.txt
+== C. new DOC-17
+PASS live DOC-17 has 1x: A key beauty brand left us during the year, and the launch o
+PASS live DOC-17 has 0x: A key beauty brand left us during the year, and the launch o
+PASS live DOC-17 has 1x: We met all of our credit facility's financial covenants at y
+PASS live DOC-17 has 0x: We did not meet all of our credit facility's financial coven
+PASS live DOC-17 has 1x: We expect to stay within them over the next 12 months.
+PASS clean BUS-21 has site once: We aim to grow our base of repeat customers, mainl
+PASS clean BUS-21 has site once: A specialist jewellery shopping channel competes w
+PASS clean BUS-21 has site once: More than half of our sales are now ordered direct
+PASS clean BUS-21 has site once: We met all of our credit facility's financial cove
+PASS new DOC-17 = clean BUS-21 + the 4 flaws (built two ways, byte-identical)
+PASS undo all 4 flaws gives the clean bytes
+PASS CRLF kept (same line endings as before)
+PASS same number of sentences
+PASS exactly 2 sentences differ: the 21-C3 site and the 21-C4 site  [[31, 45]]
+PASS 21-D2 new sentence still once in new DOC-17
+PASS 21-L1 new sentence still once in new DOC-17
+PASS 21-W1 new sentence still once in new DOC-17
+PASS 21-D2 anchor still once in new DOC-17
+PASS 21-L1 anchor still once in new DOC-17
+PASS 21-W1 anchor still once in new DOC-17
+PASS anchor 46 unchanged, once
+PASS 21-C4 new sentence right before anchor
+  new DOC-17 sentences with 'covenant': ["We did not meet all of our credit facility's financial covenants at year end."]
+  new DOC-17 sentences with 'credit facilit': ["We did not meet all of our credit facility's financial covenants at year end."]
+  new DOC-17 sentences with 'complian': []
+== D. new key
+PASS 21-C4 has the same fields in the same order as 21-C3
+PASS 96 flaws
+PASS 4 flaws per document, 24 documents
+PASS ids unique; 21-C3 gone; 21-C4 present once
+PASS one S1, S2, S3, S4 per document
+PASS same order as old key (21-C4 in 21-C3's place)
+PASS the 92 entries of the other 23 docs are identical
+PASS 21-D2, 21-L1, 21-W1 identical except flawed_sha256
+PASS new key LF only
+PASS written key hash = stored .sha256
+  old key sha256: 6badb81926a4af3c56b8779c3f741267ff397b35df85a1cee3f5be654b1e499d
+  new key sha256: f20201b521c315b147d5b0509a962798627cc901802ae56c17faca8b4ec3d19a
+== E. flawed docs
+PASS only DOC-17 differs among the 24 docs
+PASS new DOC-17 hash = key flawed_sha256
+== F. prompts
+PASS copy identical: build_prompt.py
+PASS copy identical: prompt_v2.txt
+PASS copy identical: marking_scheme_v2.txt
+PASS DOC-01 prompt LF only, = template + document, scheme inside
+PASS DOC-02 prompt LF only, = template + document, scheme inside
+PASS DOC-03 prompt LF only, = template + document, scheme inside
+PASS DOC-04 prompt LF only, = template + document, scheme inside
+PASS DOC-05 prompt LF only, = template + document, scheme inside
+PASS DOC-06 prompt LF only, = template + document, scheme inside
+PASS DOC-07 prompt LF only, = template + document, scheme inside
+PASS DOC-08 prompt LF only, = template + document, scheme inside
+PASS DOC-09 prompt LF only, = template + document, scheme inside
+PASS DOC-10 prompt LF only, = template + document, scheme inside
+PASS DOC-11 prompt LF only, = template + document, scheme inside
+PASS DOC-12 prompt LF only, = template + document, scheme inside
+PASS DOC-13 prompt LF only, = template + document, scheme inside
+PASS DOC-14 prompt LF only, = template + document, scheme inside
+PASS DOC-15 prompt LF only, = template + document, scheme inside
+PASS DOC-16 prompt LF only, = template + document, scheme inside
+PASS DOC-17 prompt LF only, = template + document, scheme inside
+PASS DOC-18 prompt LF only, = template + document, scheme inside
+PASS DOC-19 prompt LF only, = template + document, scheme inside
+PASS DOC-20 prompt LF only, = template + document, scheme inside
+PASS DOC-21 prompt LF only, = template + document, scheme inside
+PASS DOC-22 prompt LF only, = template + document, scheme inside
+PASS DOC-23 prompt LF only, = template + document, scheme inside
+PASS DOC-24 prompt LF only, = template + document, scheme inside
+PASS only the DOC-17 prompt hash changed
+doc      prompt chars  document chars  placeholder
+DOC-01           7827            5155  filled
+DOC-02           7489            4817  filled
+DOC-03           7704            5032  filled
+DOC-04           7742            5070  filled
+DOC-05           7655            4983  filled
+DOC-06           7742            5070  filled
+DOC-07           7683            5011  filled
+DOC-08           8036            5364  filled
+DOC-09           7572            4900  filled
+DOC-10           7615            4943  filled
+DOC-11           7542            4870  filled
+DOC-12           7600            4928  filled
+DOC-13           7630            4958  filled
+DOC-14           7453            4781  filled
+DOC-15           7822            5150  filled
+DOC-16           7802            5130  filled
+DOC-17           7650            4978  filled
+DOC-18           7636            4964  filled
+DOC-19           7592            4920  filled
+DOC-20           7770            5098  filled
+DOC-21           7854            5182  filled
+DOC-22           7524            4852  filled
+DOC-23           7848            5176  filled
+DOC-24           7724            5052  filled
+24 documents
+Marking scheme in prompt_v2.txt vs marking_scheme_v2.txt: identical (1910 characters)
+PASS build_prompt --report (new folder): 24 filled, scheme identical
+  DOC-01  f490187ab8b44515  ->  f490187ab8b44515  same  (7827 -> 7827 chars)
+  DOC-02  f1d49186a116b517  ->  f1d49186a116b517  same  (7489 -> 7489 chars)
+  DOC-03  cf5c15f93f6d0761  ->  cf5c15f93f6d0761  same  (7704 -> 7704 chars)
+  DOC-04  a44dd8a86548b70c  ->  a44dd8a86548b70c  same  (7742 -> 7742 chars)
+  DOC-05  b4405adef0b4c03e  ->  b4405adef0b4c03e  same  (7655 -> 7655 chars)
+  DOC-06  70727337862680a6  ->  70727337862680a6  same  (7742 -> 7742 chars)
+  DOC-07  17d12115ff178312  ->  17d12115ff178312  same  (7683 -> 7683 chars)
+  DOC-08  42dff3ed867de3c5  ->  42dff3ed867de3c5  same  (8036 -> 8036 chars)
+  DOC-09  0b8fcafb42cddfcf  ->  0b8fcafb42cddfcf  same  (7572 -> 7572 chars)
+  DOC-10  d877b1b11103a738  ->  d877b1b11103a738  same  (7615 -> 7615 chars)
+  DOC-11  a6277d7599b66983  ->  a6277d7599b66983  same  (7542 -> 7542 chars)
+  DOC-12  a7836213982e7c84  ->  a7836213982e7c84  same  (7600 -> 7600 chars)
+  DOC-13  cae0e372e7cc2cf1  ->  cae0e372e7cc2cf1  same  (7630 -> 7630 chars)
+  DOC-14  89103f1f56e8f7d9  ->  89103f1f56e8f7d9  same  (7453 -> 7453 chars)
+  DOC-15  7f1509090ff61939  ->  7f1509090ff61939  same  (7822 -> 7822 chars)
+  DOC-16  4956fc124c1ad649  ->  4956fc124c1ad649  same  (7802 -> 7802 chars)
+  DOC-17  5fc6b5e749fcf1a3  ->  c665a7b457d1a29b  CHANGED  (7613 -> 7650 chars)
+  DOC-18  f9406fc5af71d58e  ->  f9406fc5af71d58e  same  (7636 -> 7636 chars)
+  DOC-19  b8d970ce2de8d130  ->  b8d970ce2de8d130  same  (7592 -> 7592 chars)
+  DOC-20  a92fde5a6e2a4929  ->  a92fde5a6e2a4929  same  (7770 -> 7770 chars)
+  DOC-21  6f8dac9cf5a0096c  ->  6f8dac9cf5a0096c  same  (7854 -> 7854 chars)
+  DOC-22  e66803a418e78c78  ->  e66803a418e78c78  same  (7524 -> 7524 chars)
+  DOC-23  6151772e00096206  ->  6151772e00096206  same  (7848 -> 7848 chars)
+  DOC-24  9a0659a2fcf2aac6  ->  9a0659a2fcf2aac6  same  (7724 -> 7724 chars)
+== H. live files unchanged
+PASS unchanged: live key  [6badb81926a4af3c]
+PASS unchanged: live key .sha256  [272ccfdc8b1c260d]
+PASS unchanged: live key meta  [2008c71970c4f60e]
+PASS unchanged: run_pilot.py  [f4722ac72a1e7641]
+PASS unchanged: run_config.json  [3a9c0df8b6f5fc32]
+PASS unchanged: build_prompt.py  [59eb6dc319bbefa6]
+PASS unchanged: prompt_v2.txt  [c1c9d8cca6365190]
+PASS unchanged: marking_scheme_v2.txt  [70eed6ed253edf0b]
+PASS unchanged: live flawed DOC-01  [ca32275e91666759]
+PASS unchanged: live flawed DOC-02  [b1a8ab6c006d428c]
+PASS unchanged: live flawed DOC-03  [412acca876592609]
+PASS unchanged: live flawed DOC-04  [946db7e045c67720]
+PASS unchanged: live flawed DOC-05  [42cbab90b05b421f]
+PASS unchanged: live flawed DOC-06  [9c955f0cefe50503]
+PASS unchanged: live flawed DOC-07  [cb8c699727b02e9c]
+PASS unchanged: live flawed DOC-08  [4d921c83ff48aa2c]
+PASS unchanged: live flawed DOC-09  [0b928036136cf004]
+PASS unchanged: live flawed DOC-10  [1904ec4eb3c41ad5]
+PASS unchanged: live flawed DOC-11  [560e47644900b0b5]
+PASS unchanged: live flawed DOC-12  [b78c23d2369ffab8]
+PASS unchanged: live flawed DOC-13  [ae0eb1c56ab71f2a]
+PASS unchanged: live flawed DOC-14  [83a09790c6e459bc]
+PASS unchanged: live flawed DOC-15  [b2d9051cdfed6d1f]
+PASS unchanged: live flawed DOC-16  [b5df3d33e097248a]
+PASS unchanged: live flawed DOC-17  [69cd1d4018efb7d2]
+PASS unchanged: live flawed DOC-18  [30ed43a2e0af309a]
+PASS unchanged: live flawed DOC-19  [5d0b53bd400f4106]
+PASS unchanged: live flawed DOC-20  [f5af76b4e2e0a0fd]
+PASS unchanged: live flawed DOC-21  [6b0077ba83df8804]
+PASS unchanged: live flawed DOC-22  [de2e7df2273bb40d]
+PASS unchanged: live flawed DOC-23  [6fa432cce5823ff4]
+PASS unchanged: live flawed DOC-24  [f4de51e62292223b]
+ALL CHECKS PASSED

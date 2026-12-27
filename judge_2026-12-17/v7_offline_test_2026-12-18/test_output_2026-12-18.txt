@@ -1,0 +1,63 @@
+usage: v6 [-h] (--dry-run | --run | --compare) [--i-approve] [--model MODEL]
+          [--run-dir RUN_DIR] [--retry-failed]
+v6: error: one of the arguments --dry-run --run --compare is required
+== 0. selection rule
+PASS retry_eligible picks exactly the 5 technical-only failed replies
+== 1. Decart status -2: nothing sent
+PASS no chat call
+PASS NOT STARTED printed
+PASS calls.jsonl unchanged
+== 2. spend above 0 before: nothing sent, alarm
+PASS exit 2, no chat call
+PASS ALARM_STOP.json written
+PASS next start refused while ALARM_STOP.json exists
+== 3. main case: only eligible sent, one round, old records kept, sealed
+PASS only eligible replies sent
+PASS 5 sends: ONE attempt per reply in the round, no inner retry
+PASS old records kept byte for byte
+PASS 5 new records, all round retry1
+PASS new statuses: c2 ok, c3 failed, c6 invalid_json, c10 failed, c11 ok
+PASS every retry-round record has tries 1
+PASS no 'retrying ONCE' on screen in the retry round
+PASS attempts.jsonl: 5 attempts, all 'retry1 first'
+PASS spend checked before and after
+PASS screen sealed (no TRUE/FALSE/levels/problem_no/call ids)
+   --- screen output of case 3 ---
+   [builder] 360 messages built | the 20 practice messages rebuilt by v5 equal v3's dryrun/messages.jsonl (8d45ec27...): YES
+   [messages] 360 replies x 1 judge (z-ai/glm-5.3:free) = 360 calls | system message sha256 d022b766... (= judge_instructions_v1.txt) | all system messages identical: True
+   [leak check] 360 messages | hard words checked in the whole message: 80 reply codes, 360 call_ids, 3 model ids, all study flaw ids, S1-S4 | soft words (model, language, slot, replica, mark, hand) in the wrapper
+   [leak check] hidden words found in any message: none
+   [leak check] soft words that occur only inside reviewers' own problem text (allowed, unchanged), messages per word: {'language': 1}
+   [endpoints] z-ai/glm-5.3:free: Decart (tag decart/fp4, status 0, uptime 30 min 100, max out 943718, price 0/0, temperature True, response_format True)
+   [spend] before: usage 0 (daily 0) | free daily requests {'used': 0, 'limit': 1000, 'remaining': 1000}
+   [retry round] failed replies 9 | already in the retry round 1 | eligible now (every attempt 429 / 5xx / timeout) 5 | not yet sent in the main round 348 (not touched here)
+   [progress] retry round: done 1/5 (answered 1, of which invalid JSON 0; failed twice 0; retries 0)
+   [failure] reply #4/360: FAILED (one attempt, retry round) (1 in a row)
+   [progress] retry round: done 2/5 (answered 1, of which invalid JSON 0; failed twice 1; retries 0)
+   [progress] retry round: done 3/5 (answered 2, of which invalid JSON 1; failed twice 1; retries 0)
+   [failure] reply #11/360: FAILED (one attempt, retry round) (1 in a row)
+   [progress] retry round: done 4/5 (answered 2, of which invalid JSON 1; failed twice 2; retries 0)
+   [progress] retry round: done 5/5 (answered 3, of which invalid JSON 1; failed twice 2; retries 0)
+   [spend] after: usage 0 (daily 0) | free daily requests {'used': 0, 'limit': 1000, 'remaining': 1000}
+   
+   === summary (retry round) === stopped: none | sent 5 of 5: answered 3 (invalid JSON 1), failed twice 2, retries 0 | results are in judge_pilot_run4/calls.jsonl only (sealed)
+== 4. second --retry-failed in the same folder: nothing re-sent (one round only)
+PASS no chat call, no new record
+== 5. 3 failed in a row stops the round
+PASS stopped after 3 replies (3 sends, one each), replies 4 and 5 not sent
+PASS STOPPING printed
+PASS a later --retry-failed sends only the 2 not yet tried in the round, once each
+== 6. spend rising during the round stops everything
+PASS alarm after 10 answered calls, 2 replies not sent
+== 7. refusals (no network reached)
+PASS refused: --retry-failed --run-dir judge_pilot_run1
+PASS refused: --run --retry-failed --model z-ai/glm-5.3:free --run-dir judge_pilot_run1
+PASS refused: --run --i-approve --retry-failed --model gemma-4-31b-it --run-dir judge_pilot_run1
+PASS refused: --run --i-approve --retry-failed --model z-ai/glm-5.3:free --run-dir practice_run_4
+PASS refused: --dry-run --retry-failed --run-dir judge_pilot_run1
+PASS no endpoint/key/chat request made by refusals
+== 8. without --retry-failed v6 behaves as v5: failed replies are not re-sent
+PASS only the 2 unsent replies sent; main round still retries a 503 once
+PASS screen sealed
+
+30/30 checks passed

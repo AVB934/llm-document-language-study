@@ -1,0 +1,14 @@
+{
+ "text_sha": "87fb0fcdfaf98e52",
+ "version": "v1.1 (hook-only: product-range local hook uses the opening sentence instead of the Gemma-flagged specialty sentence; text unchanged)",
+ "auditor": "claude-opus-5-5 (Claude Code research session), separate pass after drafting, AUDIT_PROMPT instructions",
+ "inconsistencies": [],
+ "checked": [
+  "net sales (11155 - 10948) / 10948 = +1.9%; gross profit (4133 - 3718) / 4133 = -10.0%; margins 33.3% and 37.8%",
+  "operating expenses (2653 - 2482) / 2653 = -6.4%; segment mix 35 + 28 + 14 + 23 = 100",
+  "four-year plan ($9.7-11.6 billion investment, $7.8-9.7 billion returns) exceeds operating cash flow, so the plan now states funding from operating cash flow and new borrowing; this year's fall in operating cash is explained by lower customer deposits (both from the filing)",
+  "capital spending plan about $1.45 billion vs $2.3 billion cash and $1,970 million operating cash flow: consistent",
+  "direct supply of display glass from overseas plants (Company, Strategy); Shieldline at Brannock and two overseas plants (Company, Strategy); optical customers (Target, Strategy): consistent",
+  "product range hook: opening sentence, optical fibre, ceramics and laboratory products: consistent"
+ ]
+}

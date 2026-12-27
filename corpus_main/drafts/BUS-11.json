@@ -1,0 +1,493 @@
+{
+ "doc_id": "BUS-11",
+ "attempts": [
+  {
+   "at": "2026-11-28T16:06:31",
+   "errors": [],
+   "manual_sha": "84f6132240750cb7"
+  }
+ ],
+ "final": {
+  "relations": [
+   {
+    "inputs": {
+     "r19": 1974,
+     "r18": 2138,
+     "chg": 7.7
+    },
+    "relation": "(r18 - r19) / r18 * 100 == chg",
+    "tolerance": 0.06,
+    "sentences": [
+     "Sales fell 7.7% to $1,974 million from $2,138 million."
+    ]
+   },
+   {
+    "inputs": {
+     "ret19": 1832,
+     "ret18": 1964,
+     "rchg": 6.7
+    },
+    "relation": "(ret18 - ret19) / ret18 * 100 == rchg",
+    "tolerance": 0.06,
+    "sentences": [
+     "Retail sales fell 6.7% to $1,832 million from $1,964 million, and wholesale sales fell 13.5% to $216.7 million from $250.6 million because of lower demand."
+    ]
+   },
+   {
+    "inputs": {
+     "w19": 216.7,
+     "w18": 250.6,
+     "wchg": 13.5
+    },
+    "relation": "(w18 - w19) / w18 * 100 == wchg",
+    "tolerance": 0.06,
+    "sentences": [
+     "Retail sales fell 6.7% to $1,832 million from $1,964 million, and wholesale sales fell 13.5% to $216.7 million from $250.6 million because of lower demand."
+    ]
+   },
+   {
+    "inputs": {
+     "d19": 20.7,
+     "d18": 15.2,
+     "dchg": 36
+    },
+    "relation": "(d19 - d18) / d18 * 100 == dchg",
+    "tolerance": 0.6,
+    "sentences": [
+     "Digital sales rose 36% to $20.7 million from $15.2 million."
+    ]
+   },
+   {
+    "inputs": {
+     "ret19": 1832,
+     "w19": 216.7,
+     "d19": 20.7,
+     "ret": 89
+    },
+    "relation": "ret19 / (ret19 + w19 + d19) * 100 == ret",
+    "tolerance": 0.6,
+    "sentences": [
+     "Retail sales fell 6.7% to $1,832 million from $1,964 million, and wholesale sales fell 13.5% to $216.7 million from $250.6 million because of lower demand.",
+     "Digital sales rose 36% to $20.7 million from $15.2 million.",
+     "In the year, before sales between our own businesses, retail made up 89% of sales, wholesale 10% and digital services 1%."
+    ]
+   },
+   {
+    "inputs": {
+     "w19": 216.7,
+     "ret19": 1832,
+     "d19": 20.7,
+     "wh": 10
+    },
+    "relation": "w19 / (ret19 + w19 + d19) * 100 == wh",
+    "tolerance": 0.6,
+    "sentences": [
+     "Retail sales fell 6.7% to $1,832 million from $1,964 million, and wholesale sales fell 13.5% to $216.7 million from $250.6 million because of lower demand.",
+     "Digital sales rose 36% to $20.7 million from $15.2 million.",
+     "In the year, before sales between our own businesses, retail made up 89% of sales, wholesale 10% and digital services 1%."
+    ]
+   },
+   {
+    "inputs": {
+     "ret": 89,
+     "wh": 10,
+     "dig": 1,
+     "total": 100
+    },
+    "relation": "ret + wh + dig == total",
+    "tolerance": 1,
+    "sentences": [
+     "In the year, before sales between our own businesses, retail made up 89% of sales, wholesale 10% and digital services 1%."
+    ]
+   },
+   {
+    "inputs": {
+     "gp19": 511.9,
+     "r19": 1974,
+     "gm19": 25.9
+    },
+    "relation": "gp19 / r19 * 100 == gm19",
+    "tolerance": 0.06,
+    "sentences": [
+     "Gross profit was $511.9 million, a gross margin of 25.9% of sales, compared with $540.5 million and 25.3% a year earlier.",
+     "Sales fell 7.7% to $1,974 million from $2,138 million."
+    ]
+   },
+   {
+    "inputs": {
+     "gp18": 540.5,
+     "r18": 2138,
+     "gm18": 25.3
+    },
+    "relation": "gp18 / r18 * 100 == gm18",
+    "tolerance": 0.06,
+    "sentences": [
+     "Gross profit was $511.9 million, a gross margin of 25.9% of sales, compared with $540.5 million and 25.3% a year earlier.",
+     "Sales fell 7.7% to $1,974 million from $2,138 million."
+    ]
+   },
+   {
+    "inputs": {
+     "s19": 411.2,
+     "s18": 420.8,
+     "schg": 2.3
+    },
+    "relation": "(s18 - s19) / s18 * 100 == schg",
+    "tolerance": 0.06,
+    "sentences": [
+     "Selling and administrative expenses fell 2.3% to $411.2 million from $420.8 million."
+    ]
+   },
+   {
+    "inputs": {
+     "phys": 750,
+     "virt": 660,
+     "n": 1410
+    },
+    "relation": "phys + virt == n",
+    "tolerance": 0,
+    "sentences": [
+     "We run about 1,410 bookstores, of which about 750 are physical campus stores and about 660 are virtual stores."
+    ]
+   }
+  ],
+  "real_issues": [
+   {
+    "sentence": "Retail sales fell 6.7% to $1,832 million from $1,964 million, and wholesale sales fell 13.5% to $216.7 million from $250.6 million because of lower demand.",
+    "description": "Retail and wholesale sales are falling; wholesale fell 13.5% on lower demand."
+   },
+   {
+    "sentence": "We recorded non-cash impairment charges of $56.1 million, mainly on goodwill, compared with $303.7 million a year earlier.",
+    "description": "Repeated goodwill impairments and continuing net losses."
+   },
+   {
+    "sentence": "Bookstore contracts usually run for five years, but either side can usually cancel without penalty on 90 to 120 days' notice.",
+    "description": "Most contracts can be cancelled without penalty on short notice."
+   }
+  ],
+  "removed_identifiers": [
+   "Barnes & Noble",
+   "Barnes",
+   "Noble",
+   "BNED",
+   "BNC",
+   "MBS",
+   "Student Brands",
+   "First Day",
+   "bartleby",
+   "PaperRater",
+   "OER+",
+   "Follett",
+   "BBA Solutions",
+   "Texas Book",
+   "indiCo",
+   "Tree of Life",
+   "eCampus",
+   "Akademos",
+   "Ambassador",
+   "Amazon",
+   "Chegg",
+   "Cengage",
+   "Pearson",
+   "McGraw-Hill",
+   "VitalSource",
+   "Red Shelf",
+   "Fanatics",
+   "Sodexo",
+   "Aramark",
+   "Walmart",
+   "Promoversity",
+   "Delaware",
+   "Basking Ridge"
+  ],
+  "document": "Merrowfield Education - Business Overview\n\nCompany and products\nMerrowfield Education runs bookstores for colleges, universities and schools, supplies textbooks to other bookstores and sells digital study services, including Studyhall, directly to students. Most of our bookstores operate under contracts with colleges and schools to be the official bookstore and the only seller of course materials on campus. We run about 1,410 bookstores, of which about 750 are physical campus stores and about 660 are virtual stores. Physical stores also sell clothing, gifts and school-branded goods, and most have a school-branded website that we operate. Virtual stores ship course materials directly to students or to a central pickup point on campus. Our ReadyDay programme delivers course materials, including digital content, at a reduced price through a course fee, by the time classes start. ReadyDay sales rose 89% in the year. Our wholesale business ships textbooks from one highly automated distribution facility at Fenwick Crossing, which handles more than 11 million books a year. We employ about 5,800 people, about 3,600 of them full time, and hire about 14,600 temporary staff in the busiest weeks.\n\nTarget market and customers\nOur main buyers are college and university students, who can also use financial aid to pay for course materials. We serve about 6 million students. Our wholesale business also supplies new and used textbooks to about 3,400 other bookstores, and we sell inventory and checkout software to about 390 college bookstores. In the year, before sales between our own businesses, retail made up 89% of sales, wholesale 10% and digital services 1%. Bookstore contracts usually run for five years, but either side can usually cancel without penalty on 90 to 120 days' notice. Over the last four years we renewed or extended more than 90% of these contracts, and our average relationship with a school has lasted about 15 years. We estimate that about 35% of college bookstores are still run by the colleges themselves, and more of them are choosing to outsource. We expect to win further bookstore contracts as this shift continues.\n\nCompetition\nHartwell Campus Services is our main competitor for full-service campus bookstore contracts, and several smaller firms compete for smaller accounts. Our virtual bookstores compete mainly with two online course material firms. Large online retailers, textbook rental websites and publishers that sell directly to students and schools also compete with us for course material sales. Digital content firms offer catalogues of e-textbooks to independent bookstores and also sell directly to students. For school-branded clothing and gifts, we compete with large sports merchandise sellers, food service companies and general retailers. We compete for contracts mainly on service, price, the range of physical and digital options we offer and the payments we make to schools. We pay each school a share of sales for the right to be its official bookstore and to use its premises.\n\nStrategy and growth plans\nWe will continue to run bookstores as the official, exclusive seller of course materials under contracts with each school. Textbooks for our own stores and for other bookstores will continue to be shipped from Fenwick Crossing. Our digital services are aimed directly at college students, both at our own campuses and nationally. Since its launch in the spring term, our Studyhall subscription service has gained about 50,000 subscribers. We expect digital sales to keep growing in the coming year as we market Studyhall to more students. We plan to open the 66 new bookstores signed this year, which we estimate will add about $61 million of sales in their first year. We plan to keep capital spending close to this year's $45.0 million, mainly for contract renewals, new stores and digital products. We plan to reduce borrowings under our credit agreement further from this year's $129.5 million. We also plan to offer ReadyDay at more schools.\n\nFinancial summary\nSales fell 7.7% to $1,974 million from $2,138 million. Retail sales fell 6.7% to $1,832 million from $1,964 million, and wholesale sales fell 13.5% to $216.7 million from $250.6 million because of lower demand. Digital sales rose 36% to $20.7 million from $15.2 million. Gross profit was $511.9 million, a gross margin of 25.9% of sales, compared with $540.5 million and 25.3% a year earlier. Selling and administrative expenses fell 2.3% to $411.2 million from $420.8 million. We recorded non-cash impairment charges of $56.1 million, mainly on goodwill, compared with $303.7 million a year earlier. Net loss was $23.7 million, compared with $245.0 million in the prior year. Operating activities generated $117.2 million of cash, up from $58.2 million. Borrowings under our credit agreement fell to $129.5 million from $190.5 million, and the agreement was extended this year for five years. We ended the year with $15.0 million in cash.",
+  "facts": {
+   "company": "Merrowfield Education: contract operator of campus bookstores (physical and virtual), textbook wholesaler, digital study services",
+   "business_model": "consumer",
+   "products": [
+    "about 750 physical and about 660 virtual campus bookstores (about 1,410)",
+    "ReadyDay inclusive-access programme (sales +89%)",
+    "Studyhall digital subscription service (about 50,000 subscribers)",
+    "wholesale textbooks; inventory and checkout software"
+   ],
+   "customers": [
+    "college and university students (about 6 million)",
+    "schools as contract partners (unnamed)",
+    "about 3,400 other bookstores (wholesale)",
+    "about 390 bookstores (software)"
+   ],
+   "channels": [
+    "official exclusive campus bookstores under school contracts",
+    "virtual stores shipping to students or campus pickup",
+    "school-branded websites",
+    "digital services sold directly to students"
+   ],
+   "locations": [
+    "Fenwick Crossing: one automated distribution facility, more than 11 million books a year"
+   ],
+   "ownership": "independent listed company (not stated in the text)",
+   "competitors": [
+    "Hartwell Campus Services (full-service contracts)",
+    "two online course material firms",
+    "online retailers, rental websites, publishers selling direct",
+    "digital content firms",
+    "sports merchandise sellers, food service companies, retailers"
+   ],
+   "market_position": "about 35% of college bookstores still run by colleges; renewal rate above 90%; average relationship about 15 years",
+   "strategy_items": [
+    "keep exclusive contract model",
+    "ship from Fenwick Crossing",
+    "grow Studyhall",
+    "open the 66 new bookstores signed (about $61 million first-year sales)",
+    "capital spending near $45.0 million",
+    "reduce borrowings from $129.5 million",
+    "offer ReadyDay at more schools"
+   ],
+   "constraints": [
+    "about 5,800 employees (3,600 full time) plus about 14,600 temporary staff at peak",
+    "operating cash flow $117.2 million",
+    "borrowings $129.5 million; agreement extended five years"
+   ],
+   "key_figures": [
+    {
+     "name": "sales",
+     "value": 1974,
+     "unit": "$m"
+    },
+    {
+     "name": "sales prior year",
+     "value": 2138,
+     "unit": "$m"
+    },
+    {
+     "name": "sales change",
+     "value": -7.7,
+     "unit": "%"
+    },
+    {
+     "name": "retail sales",
+     "value": 1832,
+     "unit": "$m"
+    },
+    {
+     "name": "retail prior year",
+     "value": 1964,
+     "unit": "$m"
+    },
+    {
+     "name": "wholesale sales",
+     "value": 216.7,
+     "unit": "$m"
+    },
+    {
+     "name": "wholesale prior year",
+     "value": 250.6,
+     "unit": "$m"
+    },
+    {
+     "name": "digital sales",
+     "value": 20.7,
+     "unit": "$m"
+    },
+    {
+     "name": "digital prior year",
+     "value": 15.2,
+     "unit": "$m"
+    },
+    {
+     "name": "sales mix retail / wholesale / digital (before eliminations)",
+     "value": "89 / 10 / 1",
+     "unit": "%",
+     "note": "derived from segment sales"
+    },
+    {
+     "name": "gross profit",
+     "value": 511.9,
+     "unit": "$m"
+    },
+    {
+     "name": "gross profit prior year",
+     "value": 540.5,
+     "unit": "$m"
+    },
+    {
+     "name": "gross margin",
+     "value": 25.9,
+     "unit": "%"
+    },
+    {
+     "name": "gross margin prior year",
+     "value": 25.3,
+     "unit": "%"
+    },
+    {
+     "name": "selling and administrative expenses",
+     "value": 411.2,
+     "unit": "$m"
+    },
+    {
+     "name": "same, prior year",
+     "value": 420.8,
+     "unit": "$m"
+    },
+    {
+     "name": "impairment",
+     "value": 56.1,
+     "unit": "$m"
+    },
+    {
+     "name": "impairment prior year",
+     "value": 303.7,
+     "unit": "$m"
+    },
+    {
+     "name": "net loss",
+     "value": 23.7,
+     "unit": "$m"
+    },
+    {
+     "name": "net loss prior year",
+     "value": 245.0,
+     "unit": "$m"
+    },
+    {
+     "name": "operating cash flow",
+     "value": 117.2,
+     "unit": "$m"
+    },
+    {
+     "name": "operating cash flow prior year",
+     "value": 58.2,
+     "unit": "$m"
+    },
+    {
+     "name": "capital spending",
+     "value": 45.0,
+     "unit": "$m"
+    },
+    {
+     "name": "borrowings",
+     "value": 129.5,
+     "unit": "$m"
+    },
+    {
+     "name": "borrowings prior year",
+     "value": 190.5,
+     "unit": "$m"
+    },
+    {
+     "name": "year-end cash",
+     "value": 15.0,
+     "unit": "$m",
+     "note": "added detail (the filing's text gives no year-end cash figure)"
+    },
+    {
+     "name": "new bookstores signed",
+     "value": 66,
+     "unit": "stores"
+    },
+    {
+     "name": "their first-year sales",
+     "value": 61,
+     "unit": "$m"
+    }
+   ],
+   "names": [
+    {
+     "name": "ReadyDay",
+     "kind": "product"
+    },
+    {
+     "name": "Studyhall",
+     "kind": "product line"
+    },
+    {
+     "name": "Fenwick Crossing",
+     "kind": "site"
+    }
+   ],
+   "source_changes": "figures moved by about 3% from the filing and kept consistent; all names, places and competitors are fictitious"
+  },
+  "hooks": [
+   {
+    "type": "distant-conflict",
+    "fact": "contract model (official, exclusive campus bookstore)",
+    "sentences": [
+     "Most of our bookstores operate under contracts with colleges and schools to be the official bookstore and the only seller of course materials on campus.",
+     "We will continue to run bookstores as the official, exclusive seller of course materials under contracts with each school."
+    ]
+   },
+   {
+    "type": "distant-conflict",
+    "fact": "distribution facility (Fenwick Crossing)",
+    "sentences": [
+     "Our wholesale business ships textbooks from one highly automated distribution facility at Fenwick Crossing, which handles more than 11 million books a year.",
+     "Textbooks for our own stores and for other bookstores will continue to be shipped from Fenwick Crossing."
+    ]
+   },
+   {
+    "type": "distant-conflict",
+    "fact": "buyers are students",
+    "sentences": [
+     "Our main buyers are college and university students, who can also use financial aid to pay for course materials.",
+     "Our digital services are aimed directly at college students, both at our own campuses and nationally."
+    ]
+   },
+   {
+    "type": "local-contradiction",
+    "topic": "competitors",
+    "sentences": [
+     "Hartwell Campus Services is our main competitor for full-service campus bookstore contracts, and several smaller firms compete for smaller accounts.",
+     "Our virtual bookstores compete mainly with two online course material firms.",
+     "Large online retailers, textbook rental websites and publishers that sell directly to students and schools also compete with us for course material sales."
+    ]
+   },
+   {
+    "type": "local-contradiction",
+    "topic": "store types",
+    "sentences": [
+     "We run about 1,410 bookstores, of which about 750 are physical campus stores and about 660 are virtual stores.",
+     "Physical stores also sell clothing, gifts and school-branded goods, and most have a school-branded website that we operate.",
+     "Virtual stores ship course materials directly to students or to a central pickup point on campus."
+    ]
+   },
+   {
+    "type": "conclusion",
+    "claim": "We expect to win further bookstore contracts as this shift continues.",
+    "evidence": [
+     "We estimate that about 35% of college bookstores are still run by the colleges themselves, and more of them are choosing to outsource."
+    ]
+   },
+   {
+    "type": "conclusion",
+    "claim": "We expect digital sales to keep growing in the coming year as we market Studyhall to more students.",
+    "evidence": [
+     "Since its launch in the spring term, our Studyhall subscription service has gained about 50,000 subscribers."
+    ]
+   },
+   {
+    "type": "plan-constraint",
+    "plan": "We plan to open the 66 new bookstores signed this year, which we estimate will add about $61 million of sales in their first year.",
+    "constraint": "We employ about 5,800 people, about 3,600 of them full time, and hire about 14,600 temporary staff in the busiest weeks."
+   },
+   {
+    "type": "plan-constraint",
+    "plan": "We plan to keep capital spending close to this year's $45.0 million, mainly for contract renewals, new stores and digital products.",
+    "constraint": "Operating activities generated $117.2 million of cash, up from $58.2 million."
+   },
+   {
+    "type": "plan-constraint",
+    "plan": "We plan to reduce borrowings under our credit agreement further from this year's $129.5 million.",
+    "constraint": "Borrowings under our credit agreement fell to $129.5 million from $190.5 million, and the agreement was extended this year for five years."
+   }
+  ]
+ },
+ "errors": [],
+ "warnings": [
+  "capitalised words also in the filing: Campus, Services"
+ ],
+ "writer": "claude-opus-5-5 (Claude Code research session)",
+ "origin": "EDGAR 2019",
+ "structure": "financial",
+ "manual_sha": "84f6132240750cb7"
+}

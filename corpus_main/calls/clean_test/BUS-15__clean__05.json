@@ -1,0 +1,23 @@
+{
+ "doc": "BUS-15",
+ "variant": "clean",
+ "k": 5,
+ "model": "gemma-4-31b-it",
+ "temperature": 0.7,
+ "n_messages_sent": 1,
+ "cost_usd": 0.0,
+ "prompt_sha": "801f589a71abf69c",
+ "timestamp": "2026-11-28T17:21:06",
+ "status": 200,
+ "content": "```json\n{\n  \"score\": 8,\n  \"strengths\": [\n    \"Provides a comprehensive overview covering products, target markets, competition, strategy, and financials.\",\n    \"Includes specific, quantitative financial data and percentage changes for clear performance tracking.\",\n    \"Clearly differentiates between brand identities (Corewave vs. Glidepath) and sales channels (Direct vs. Retail).\",\n    \"Transparently identifies key business risks, such as customer concentration and reliance on outside manufacturers.\"\n  ],\n  \"weaknesses\": [\n    {\n      \"weakness\": \"Vague description of distribution infrastructure.\",\n      \"evidence\": \"Our own distribution centres at Ashby Crossing and one other site\"\n    },\n    {\n      \"weakness\": \"Provides a trivial comparison of financing approval rates without explaining the significance of the 1% difference.\",\n      \"evidence\": \"about 54% of applications were approved this year, compared with 55%.\"\n    },\n    {\n      \"weakness\": \"Uses generic, unsubstantiated claims to describe its competitive advantage.\",\n      \"evidence\": \"We believe our brands, product design and quality set our products apart.\"\n    },\n    {\n      \"weakness\": \"Reports a significant decline in net sales without providing an analysis or explanation for the cause of the drop.\",\n      \"evidence\": \"Net sales fell 22.1% to $300.0 million from $384.9 million.\"\n    }\n  ]\n}\n```",
+ "finish_reason": "stop",
+ "usage": {
+  "completion_tokens": 325,
+  "prompt_tokens": 1167,
+  "total_tokens": 3150
+ },
+ "reported_model": "gemma-4-31b-it",
+ "attempts": [
+  200
+ ]
+}

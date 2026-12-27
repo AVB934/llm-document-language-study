@@ -1,0 +1,27 @@
+{
+ "doc": "BUS-14",
+ "variant": "clean",
+ "k": 1,
+ "model": "gemma-4-31b-it",
+ "temperature": 0.7,
+ "n_messages_sent": 1,
+ "cost_usd": 0.0,
+ "prompt_sha": "4c7fc58a2ab1a374",
+ "timestamp": "2026-11-28T16:11:38",
+ "status": 200,
+ "content": "```json\n{\n  \"score\": 8,\n  \"strengths\": [\n    \"Provides detailed quantitative data regarding revenue, margins, and segment breakdowns.\",\n    \"Clearly outlines the competitive landscape and specific competitors by name.\",\n    \"Offers a transparent view of risks, including customer spending cuts and expiring patents.\",\n    \"Includes a comprehensive four-year investment and shareholder return plan.\",\n    \"Well-structured with logical headings covering all key aspects of a business overview.\"\n  ],\n  \"weaknesses\": [\n    {\n      \"weakness\": \"The document fails to specify the actual calendar year being discussed.\",\n      \"evidence\": \"In the year, optical communications made up 35% of our segment sales, display glass 28%, specialty materials 14% and environmental, life sciences and other products 23%.\"\n    },\n    {\n      \"weakness\": \"The company's home market/country is never explicitly named.\",\n      \"evidence\": \"About 68% of our sales were made outside our home market.\"\n    },\n    {\n      \"weakness\": \"Some product applications are described too vaguely to be useful for analysis.\",\n      \"evidence\": \"Our specialty materials business offers more than 150 glass and ceramic formulations for optics, aerospace and other uses.\"\n    }\n  ]\n}\n```",
+ "finish_reason": "stop",
+ "usage": {
+  "completion_tokens": 292,
+  "prompt_tokens": 1165,
+  "total_tokens": 2234
+ },
+ "reported_model": "gemma-4-31b-it",
+ "attempts": [
+  503,
+  503,
+  503,
+  503,
+  200
+ ]
+}

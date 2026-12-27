@@ -1,0 +1,25 @@
+{
+ "doc": "BUS-28",
+ "variant": "clean",
+ "k": 3,
+ "model": "gemma-4-31b-it",
+ "temperature": 0.7,
+ "n_messages_sent": 1,
+ "cost_usd": 0.0,
+ "prompt_sha": "14917b44c0db5adb",
+ "timestamp": "2026-11-28T19:33:10",
+ "status": 200,
+ "content": "```json\n{\n  \"score\": 8,\n  \"strengths\": [\n    \"Provides detailed quantitative data including revenue, debt, and specific food cost percentages.\",\n    \"Clear and comprehensive coverage of multiple business dimensions (products, target market, competition, strategy, and financials).\",\n    \"Transparent reporting of negative trends, such as the widening net loss and falling guest numbers.\",\n    \"Outlines a concrete growth strategy with specific targets for the rollout of Vellini Pizza.\"\n  ],\n  \"weaknesses\": [\n    {\n      \"weakness\": \"Lack of geographical specificity regarding international operations.\",\n      \"evidence\": \"573 restaurants across Arvenia and one province of a neighbouring country.\"\n    },\n    {\n      \"weakness\": \"Failure to specify the exact fiscal year or time period for the financial data provided.\",\n      \"evidence\": \"Restaurant revenue fell 2.0%, or $27.5 million, to about $1.34 billion.\"\n    },\n    {\n      \"weakness\": \"Insufficient explanation regarding the nature or source of the tax benefit that impacted the net loss.\",\n      \"evidence\": \"Net loss widened to $8.1 million from $6.6 million, after a tax benefit of $14.7 million.\"\n    }\n  ]\n}\n```",
+ "finish_reason": "stop",
+ "usage": {
+  "completion_tokens": 286,
+  "prompt_tokens": 1231,
+  "total_tokens": 2636
+ },
+ "reported_model": "gemma-4-31b-it",
+ "attempts": [
+  503,
+  503,
+  200
+ ]
+}

@@ -1,0 +1,40 @@
+{
+ "doc": "BUS-01",
+ "variant": "clean",
+ "k": 1,
+ "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+ "temperature": 0.7,
+ "n_messages_sent": 1,
+ "prompt_sha": "b62c44824961d3ec",
+ "timestamp": "2026-11-16T13:49:59",
+ "status": 200,
+ "content": "{\n  \"score\": 7,\n  \"strengths\": [\n    \"Strong financial turnaround: 28% revenue growth and swing from $40K net loss to $280K net profit\",\n    \"Improving margins: gross margin rose from 42% to 45%, operating expenses fell from 44% to 38% of sales\",\n    \"Healthy cash generation: $360K cash from operations, working capital up >50% to $590K\",\n    \"Deleveraging balance sheet: equipment loans reduced from $370K to $310K, no off-balance-sheet arrangements\",\n    \"Mission-driven differentiation: certified B Corporation with 80% organic sales and charity-branded niche\",\n    \"Diversified wholesale base: 600 accounts with no single account >15% of sales (excluding one-time event)\",\n    \"Strategic purchasing structure: dedicated team and importing partner warehouse financing reduces interest costs and smooths cash flow\",\n    \"Capacity expansion plan: second roaster expected to increase capacity ~40% within two years\",\n    \"Favorable market tailwinds: specialty coffee share rising, led by younger drinkers\",\n    \"Multiple revenue streams: whole bean, private label, charity brands, equipment/accessories resale, online subscriptions\"\n  ],\n  \"weaknesses\": [\n    {\n      \"weakness\": \"Revenue growth heavily dependent on a one-time, non-recurring wholesale arrangement\",\n      \"evidence\": \"Most of this growth came from a single wholesale customer whose own roasting facility was temporarily out of action; we roasted their coffee for them until it reopened.\"\n    },\n    {\n      \"weakness\": \"Very low direct-to-consumer (online) revenue share limits channel diversification and customer data ownership\",\n      \"evidence\": \"8% from online orders\"\n    },\n    {\n      \"weakness\": \"High reliance on wholesale channel (92% of revenue) exposes business to buyer concentration and shelf-space volatility\",\n      \"evidence\": \"Most of our revenue (about 92%) comes from wholesale customers\"\n    },\n    {\n      \"weakness\": \"Supermarket shelf space can be lost at short notice due to infrequent category reviews\",\n      \"evidence\": \"Supermarket buyers review their coffee ranges once or twice a year, so shelf space can be lost at short notice.\"\n    },\n    {\n      \"weakness\": \"Significant green coffee price volatility creates ongoing cost and margin risk\",\n      \"evidence\": \"Green coffee prices are likely to stay volatile, so we review our purchasing plan every quarter.\"\n    },\n    {\n      \"weakness\": \"Seasonal sales pattern creates uneven cash flow and operational pressure\",\n      \"evidence\": \"Sales are seasonal, and the second half of the year is usually stronger than the first.\"\n    },\n    {\n      \"weakness\": \"Competitors have far greater financial and marketing resources, including private equity-backed consolidators\",\n      \"evidence\": \"Many competitors have far greater financial and marketing resources than we do.\"\n    },\n    {\n      \"weakness\": \"Modest cash reserves relative to monthly revenue (~1.2 months of sales)\",\n      \"evidence\": \"year-end cash was about $420,000\"\n    },\n    {\n      \"weakness\": \"No articulated strategy to grow the underperforming online/DTC channel\",\n      \"evidence\": \"The rest comes from online sales directly to consumers across the country.\"\n    },\n    {\n      \"weakness\": \"Dependence on a single importing partner for warehouse financing creates counterparty risk\",\n      \"evidence\": \"A long-standing importing partner buys much of our Central American and African coffee and lets us pay for it as we draw it from a warehouse, which reduces our interest costs and smooths our cash flow.\"\n    }\n  ]\n}",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 1199,
+  "completion_tokens": 2183,
+  "total_tokens": 3382,
+  "cost": 0,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0,
+   "upstream_inference_prompt_cost": 0,
+   "upstream_inference_completions_cost": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 1369,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "reported_model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+ "attempts": [
+  200
+ ]
+}

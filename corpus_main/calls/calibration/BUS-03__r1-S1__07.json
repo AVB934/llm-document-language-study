@@ -1,0 +1,26 @@
+{
+ "doc": "BUS-03",
+ "variant": "r1-S1",
+ "k": 7,
+ "model": "gemma-4-31b-it",
+ "temperature": 0.7,
+ "n_messages_sent": 1,
+ "prompt_sha": "70e00aa679770475",
+ "timestamp": "2026-11-16T12:03:02",
+ "status": 200,
+ "content": "```json\n{\n  \"score\": 7,\n  \"strengths\": [\n    \"Clear technical value proposition regarding energy efficiency and component reduction.\",\n    \"Strong intellectual property portfolio with numerous issued patents.\",\n    \"Well-defined target applications and customer segments.\",\n    \"Prudent capital expenditure strategy by utilizing established foundries (fabless model).\",\n    \"Transparency regarding financial losses and the need for future funding.\"\n  ],\n  \"weaknesses\": [\n    {\n      \"weakness\": \"Administrative overhead is disproportionately high compared to research and development spending for a technology startup.\",\n      \"evidence\": \"Research and development spending rose by about 20% to $1.1 million, mainly because of higher staff costs. General and administrative costs fell by about 40% to $2.7 million as a result of cost cutting and lower legal fees.\"\n    },\n    {\n      \"weakness\": \"The estimated cash runway is inconsistent with the reported annual operational cash outflows.\",\n      \"evidence\": \"We ended the year with $3.1 million in cash and no debt. Net working capital reached $2.6 million at year-end, while operational cash outflows totaled $3.2 million. Because we do not yet have revenue, we will need to raise more money within the next twelve to fifteen months to continue developing and commercialising the technology.\"\n    },\n    {\n      \"weakness\": \"The claim of quickly gaining market share lacks a supporting strategic plan to compete with established global giants.\",\n      \"evidence\": \"Demand is growing because of electric and hybrid vehicles, solar and battery storage, and 5G networks, so we expect to win a meaningful share quickly.\"\n    }\n  ]\n}\n```",
+ "finish_reason": "stop",
+ "usage": {
+  "completion_tokens": 370,
+  "prompt_tokens": 1130,
+  "total_tokens": 2749
+ },
+ "reported_model": "gemma-4-31b-it",
+ "attempts": [
+  503,
+  503,
+  503,
+  503,
+  200
+ ]
+}

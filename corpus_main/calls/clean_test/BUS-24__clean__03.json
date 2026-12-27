@@ -1,0 +1,25 @@
+{
+ "doc": "BUS-24",
+ "variant": "clean",
+ "k": 3,
+ "model": "gemma-4-31b-it",
+ "temperature": 0.7,
+ "n_messages_sent": 1,
+ "cost_usd": 0.0,
+ "prompt_sha": "7359c05905a19d3f",
+ "timestamp": "2026-11-28T20:17:05",
+ "status": 200,
+ "content": "```json\n{\n  \"score\": 9,\n  \"strengths\": [\n    \"Comprehensive financial reporting with specific figures for revenue, margins, and net income\",\n    \"Clear explanation of the company's position within the aerospace supply chain tier system\",\n    \"Detailed breakdown of revenue by market segment and product type\",\n    \"Transparent discussion of both growth opportunities and market risks\"\n  ],\n  \"weaknesses\": [\n    {\n      \"weakness\": \"Fails to identify specific competitors by name\",\n      \"evidence\": \"We compete mainly with second-tier and third-tier suppliers.\"\n    },\n    {\n      \"weakness\": \"Lacks full transparency regarding the identity of its primary customer base\",\n      \"evidence\": \"Our top ten customers provide a significant share of revenue and include Arden Defence Systems and two large aircraft and aerostructure makers.\"\n    },\n    {\n      \"weakness\": \"Provides insufficient detail regarding operations in non-aerospace markets\",\n      \"evidence\": \"Industrial, medical and other markets provided the remaining 7%.\"\n    }\n  ]\n}\n```",
+ "finish_reason": "stop",
+ "usage": {
+  "completion_tokens": 242,
+  "prompt_tokens": 1195,
+  "total_tokens": 2459
+ },
+ "reported_model": "gemma-4-31b-it",
+ "attempts": [
+  503,
+  503,
+  200
+ ]
+}

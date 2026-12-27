@@ -1,0 +1,246 @@
+[
+ {
+  "type": "growth rate",
+  "kind": "numeric",
+  "difficulty": "hard",
+  "section": "Financial summary",
+  "original": "Operating expenses rose by about 11% because of higher selling costs, but fell as a share of sales from 44% to 38%.",
+  "flawed": "Operating expenses rose by about 25% because of higher selling costs, but fell as a share of sales from 44% to 38%.",
+  "related": "Total sales rose to $4.3 million from $3.35 million the year before, an increase of about 28%.",
+  "anchors": [
+   "25%",
+   "operating expenses",
+   "44%",
+   "38%"
+  ],
+  "description": "Operating expenses of 44% of $3.35m and 38% of $4.3m imply growth of about 11%, not 25%.",
+  "check": {
+   "inputs": {
+    "a": {
+     "clean": 3.35,
+     "flawed": 3.35
+    },
+    "b": {
+     "clean": 4.3,
+     "flawed": 4.3
+    },
+    "s1": {
+     "clean": 44,
+     "flawed": 44
+    },
+    "s2": {
+     "clean": 38,
+     "flawed": 38
+    },
+    "g": {
+     "clean": 11,
+     "flawed": 25
+    }
+   },
+   "relation": "(s2 * b - s1 * a) / (s1 * a) * 100 == g",
+   "tolerance": 0.6
+  },
+  "valid": true,
+  "problems": "",
+  "warnings": "",
+  "cand": "r1-C1"
+ },
+ {
+  "type": "parts and total",
+  "kind": "numeric",
+  "difficulty": "medium",
+  "section": "Target market and customers",
+  "original": "Most of our revenue (about 92%) comes from wholesale customers: supermarkets, independent grocers, hotels, restaurants, cafes and offices.",
+  "flawed": "Most of our revenue (about 85%) comes from wholesale customers: supermarkets, independent grocers, hotels, restaurants, cafes and offices.",
+  "related": "By location, about 30% of sales come from customers within 150 miles of our roastery, 62% from wholesale customers further away, and 8% from online orders.",
+  "anchors": [
+   "85%",
+   "wholesale",
+   "62%",
+   "30%"
+  ],
+  "description": "The location split (30% local + 62% wholesale further away, 8% online) implies 92% wholesale, not 85%.",
+  "check": {
+   "inputs": {
+    "x": {
+     "clean": 30,
+     "flawed": 30
+    },
+    "y": {
+     "clean": 62,
+     "flawed": 62
+    },
+    "w": {
+     "clean": 92,
+     "flawed": 85
+    }
+   },
+   "relation": "x + y == w",
+   "tolerance": 1
+  },
+  "valid": true,
+  "problems": "",
+  "warnings": "anchors also in existing issues: ['wholesale']",
+  "cand": "r1-C2"
+ },
+ {
+  "type": "derived figure",
+  "kind": "numeric",
+  "difficulty": "hard",
+  "section": "Financial summary",
+  "original": "As a result, we moved from a net loss of about $40,000 to a net profit of about $280,000.",
+  "flawed": "As a result, we moved from a net loss of about $40,000 to a net profit of about $480,000.",
+  "related": "Gross margin improved from 42% to 45% of sales.",
+  "anchors": [
+   "$480,000",
+   "net profit",
+   "45%",
+   "38%"
+  ],
+  "description": "A 45% gross margin less 38% operating costs on $4.3m leaves about $300,000, so a $480,000 net profit does not follow.",
+  "check": {
+   "inputs": {
+    "g": {
+     "clean": 45,
+     "flawed": 45
+    },
+    "o": {
+     "clean": 38,
+     "flawed": 38
+    },
+    "s": {
+     "clean": 4.3,
+     "flawed": 4.3
+    },
+    "n": {
+     "clean": 280000,
+     "flawed": 480000
+    }
+   },
+   "relation": "(g - o) / 100 * s * 1000000 == n",
+   "tolerance": 30000
+  },
+  "valid": true,
+  "problems": "",
+  "warnings": "",
+  "cand": "r1-C3"
+ },
+ {
+  "type": "cross-section figure",
+  "kind": "numeric",
+  "difficulty": "hard",
+  "section": "Target market and customers",
+  "original": "We serve about 600 wholesale accounts, and no single account made up more than 15% of sales last year.",
+  "flawed": "We serve about 600 wholesale accounts, and no single account made up more than 5% of sales last year.",
+  "related": "Most of this growth came from a single wholesale customer whose own roasting facility was temporarily out of action; we roasted their coffee for them until it reopened.",
+  "anchors": [
+   "more than 5%",
+   "single account",
+   "single wholesale customer",
+   "$4.3 million"
+  ],
+  "description": "Most of the $0.95m growth came from one customer, i.e. at least about 11% of $4.3m sales, so no account can be capped at 5%.",
+  "check": {
+   "inputs": {
+    "a": {
+     "clean": 3.35,
+     "flawed": 3.35
+    },
+    "b": {
+     "clean": 4.3,
+     "flawed": 4.3
+    },
+    "c": {
+     "clean": 15,
+     "flawed": 5
+    }
+   },
+   "relation": "(abs((b - a) / 2 / b * 100 - c) + ((b - a) / 2 / b * 100 - c)) / 2 <= 0",
+   "tolerance": 0.6
+  },
+  "valid": true,
+  "problems": "",
+  "warnings": "anchors also in existing issues: ['single wholesale customer']",
+  "cand": "r1-C4"
+ },
+ {
+  "type": "unsupported claim",
+  "kind": "non-numeric",
+  "difficulty": "medium",
+  "section": "Company and products",
+  "original": "We roast a wide range of whole-bean coffees, including single-origin coffees, blends, decaffeinated and flavoured coffees, using high-grade Arabica beans.",
+  "flawed": "We roast a wide range of whole-bean coffees, including single-origin coffees, blends, decaffeinated and flavoured coffees, using a slow-roasting method that gives more consistent quality than competing roasters.",
+  "related": "",
+  "anchors": [
+   "slow-roasting method",
+   "more consistent quality",
+   "competing roasters"
+  ],
+  "description": "Claims more consistent quality than competitors with no comparison or evidence.",
+  "check": null,
+  "valid": true,
+  "problems": "",
+  "warnings": "",
+  "cand": "r1-C5"
+ },
+ {
+  "type": "unjustified conclusion",
+  "kind": "non-numeric",
+  "difficulty": "medium",
+  "section": "Strategy and growth plans",
+  "original": "We also plan to install a second roaster at our existing site, which we expect to raise roasting capacity by about 40% within two years.",
+  "flawed": "We also plan to install a second roaster at our existing site, which will let us raise sales by about 40% within two years.",
+  "related": "",
+  "anchors": [
+   "raise sales",
+   "second roaster",
+   "40%"
+  ],
+  "description": "More roasting capacity does not mean 40% more sales; demand is not shown.",
+  "check": null,
+  "valid": true,
+  "problems": "",
+  "warnings": "",
+  "cand": "r1-C6"
+ },
+ {
+  "type": "contradiction",
+  "kind": "non-numeric",
+  "difficulty": "medium",
+  "section": "Competition",
+  "original": "We also compete with other ethical coffee companies that sell organic and fair-trade products.",
+  "flawed": "Unlike other ethical coffee companies, we buy all our green beans directly from farms, without importers.",
+  "related": "A long-standing importing partner buys much of our Central American and African coffee and lets us pay for it as we draw it from a warehouse, which reduces our interest costs and smooths our cash flow.",
+  "anchors": [
+   "directly from farms",
+   "without importers",
+   "importing partner"
+  ],
+  "description": "Contradicts the Strategy section, where an importing partner buys much of the Central American and African coffee.",
+  "check": null,
+  "valid": true,
+  "problems": "",
+  "warnings": "",
+  "cand": "r1-C7"
+ },
+ {
+  "type": "unsupported claim",
+  "kind": "non-numeric",
+  "difficulty": "medium",
+  "section": "Target market and customers",
+  "original": "Our typical end customer drinks coffee every day, cares about quality, and is willing to pay more for organic and fairly traded products.",
+  "flawed": "Our typical end customer drinks coffee every day, cares about quality, and prefers our roasts to those of the national premium brands.",
+  "related": "",
+  "anchors": [
+   "prefers our roasts",
+   "national premium brands",
+   "typical end customer"
+  ],
+  "description": "Claims customers prefer the company's coffee to national brands, with no survey or data.",
+  "check": null,
+  "valid": true,
+  "problems": "",
+  "warnings": "",
+  "cand": "r1-C8"
+ }
+]

@@ -1,0 +1,7 @@
+{"t": 1797263759.592513, "at": "2026-12-14T15:55:59+00:00", "limiter": "gemini", "model": "gemini-3.5-flash-lite", "key": "NAMES-EN-DOC-01|gemini-3.5-flash-lite|1", "kind": "first"}
+{"t": 1797263760.5726771, "at": "2026-12-14T15:56:00+00:00", "limiter": "openrouter", "model": "nvidia/nemotron-3-ultra-550b-a55b:free", "key": "NAMES-EN-DOC-01|nvidia/nemotron-3-ultra-550b-a55b:free|1", "kind": "first"}
+{"t": 1797263869.3811498, "at": "2026-12-14T15:57:49+00:00", "limiter": "openrouter", "model": "meta/muse-ember-1.1:free", "key": "NAMES-EN-DOC-01|meta/muse-ember-1.1:free|1", "kind": "first"}
+{"t": 1797264165.7489223, "at": "2026-12-14T16:02:45+00:00", "limiter": "gemini", "model": "gemini-3.5-flash-lite", "key": "NAMES-TE-DOC-01|gemini-3.5-flash-lite|1", "kind": "first"}
+{"t": 1797264166.8801308, "at": "2026-12-14T16:02:46+00:00", "limiter": "openrouter", "model": "nvidia/nemotron-3-ultra-550b-a55b:free", "key": "NAMES-TE-DOC-01|nvidia/nemotron-3-ultra-550b-a55b:free|1", "kind": "first"}
+{"t": 1797264292.5815623, "at": "2026-12-14T16:04:52+00:00", "limiter": "openrouter", "model": "nvidia/nemotron-3-ultra-550b-a55b:free", "key": "NAMES-TE-DOC-01|nvidia/nemotron-3-ultra-550b-a55b:free|1", "kind": "retry"}
+{"t": 1797264403.0855484, "at": "2026-12-14T16:06:43+00:00", "limiter": "openrouter", "model": "meta/muse-ember-1.1:free", "key": "NAMES-TE-DOC-01|meta/muse-ember-1.1:free|1", "kind": "first"}

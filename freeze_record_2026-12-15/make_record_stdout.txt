@@ -1,0 +1,162 @@
+PASS exists: corpus_main\study_config\prompt_v2.txt
+PASS exists: corpus_main\study_config\marking_scheme_v2.txt
+PASS exists: corpus_main\flaw_build\answer_key_study.json
+PASS exists: corpus_main\flaw_build\answer_key_study.sha256
+PASS exists: pilot5_english_free\run_pilot.py
+PASS exists: pilot5_english_free\parse_reply.py
+PASS exists: pilot5_english_free\run_config.json
+PASS exists: pilot5_english_free\rate_limits.json
+PASS exists: pilot5_english_free\run_order.json
+PASS exists: corpus_main\study_config\build_prompt.py
+PASS exists: names_check_2026-12-15\check_prompts.py
+PASS exists: corpus_main\flaw_build\prompt_hashes_2026-12-15.csv
+PASS exists: gemma_screen_2026-12-14\screen.py
+PASS exists: gemma_screen_2026-12-14\screen_results.csv
+PASS exists: gemma_screen_2026-12-14\doc17_s3_candidate_checks.csv
+PASS exists: gemma_screen_2026-12-14\bus21_sentence_flags.csv
+PASS exists: corpus_main\flaw_build\flawed\DOC-01\document.txt
+PASS exists: corpus_main\flaw_build\flawed\DOC-02\document.txt
+PASS exists: corpus_main\flaw_build\flawed\DOC-03\document.txt
+PASS exists: corpus_main\flaw_build\flawed\DOC-04\document.txt
+PASS exists: corpus_main\flaw_build\flawed\DOC-05\document.txt
+PASS exists: corpus_main\flaw_build\flawed\DOC-06\document.txt
+PASS exists: corpus_main\flaw_build\flawed\DOC-07\document.txt
+PASS exists: corpus_main\flaw_build\flawed\DOC-08\document.txt
+PASS exists: corpus_main\flaw_build\flawed\DOC-09\document.txt
+PASS exists: corpus_main\flaw_build\flawed\DOC-10\document.txt
+PASS exists: corpus_main\flaw_build\flawed\DOC-11\document.txt
+PASS exists: corpus_main\flaw_build\flawed\DOC-12\document.txt
+PASS exists: corpus_main\flaw_build\flawed\DOC-13\document.txt
+PASS exists: corpus_main\flaw_build\flawed\DOC-14\document.txt
+PASS exists: corpus_main\flaw_build\flawed\DOC-15\document.txt
+PASS exists: corpus_main\flaw_build\flawed\DOC-16\document.txt
+PASS exists: corpus_main\flaw_build\flawed\DOC-17\document.txt
+PASS exists: corpus_main\flaw_build\flawed\DOC-18\document.txt
+PASS exists: corpus_main\flaw_build\flawed\DOC-19\document.txt
+PASS exists: corpus_main\flaw_build\flawed\DOC-20\document.txt
+PASS exists: corpus_main\flaw_build\flawed\DOC-21\document.txt
+PASS exists: corpus_main\flaw_build\flawed\DOC-22\document.txt
+PASS exists: corpus_main\flaw_build\flawed\DOC-23\document.txt
+PASS exists: corpus_main\flaw_build\flawed\DOC-24\document.txt
+== expected values
+PASS answer key = f20201b5 (full)
+PASS .sha256 file holds the same value
+PASS run_pilot.py starts f4722ac7  [f4722ac72a1e764167fe136141a17b50cc2f928e74ccef3a662b217f4ef44d43]
+PASS run_config.json starts 07f9e17c  [07f9e17c83b0b7786748b4a30ec47279e1995d0e353e1f5c006366ca8e7b5534]
+PASS build_prompt.py starts 59eb6dc3  [59eb6dc319bbefa68232c06d99edc8dd3695df9a547689782973b8d585313b80]
+PASS run_config answer_key_sha256 = live key
+PASS 3 models in this order: flash-lite, Nemotron, Muse Ember 1.1
+PASS flash-lite on Google AI Studio
+PASS Nemotron on OpenRouter pinned to Nvidia
+PASS Muse Ember on OpenRouter pinned to Meta
+PASS runner sends allow_fallbacks False
+PASS RealClient.send: request body = prompt + max output tokens (+ provider pin); no temperature/top_p/top_k/seed/thinking
+PASS max output tokens 65,536 / 65,536 / 131,072
+PASS 5 replies per document and model
+PASS 24 documents DOC-01..24
+PASS calls at once: Nemotron 2, Muse Ember 3
+PASS Gemini runs one at a time (in the runner)
+PASS OpenRouter 18/min and 1,000/day for both together
+PASS Gemini 12/min and 450/day
+PASS spend rule in runner: above 0 or gone up -> stop for good
+PASS run order seed 4097292053, n 360
+PASS run order = seed shuffle recomputed here
+PASS 360 distinct calls = 24 x 3 x 5
+== documents and prompts
+PASS hash list has the 24 docs in order
+PASS DOC-01 document = hash list
+PASS DOC-01 prompt rebuilt now = hash list
+PASS DOC-02 document = hash list
+PASS DOC-02 prompt rebuilt now = hash list
+PASS DOC-03 document = hash list
+PASS DOC-03 prompt rebuilt now = hash list
+PASS DOC-04 document = hash list
+PASS DOC-04 prompt rebuilt now = hash list
+PASS DOC-05 document = hash list
+PASS DOC-05 prompt rebuilt now = hash list
+PASS DOC-06 document = hash list
+PASS DOC-06 prompt rebuilt now = hash list
+PASS DOC-07 document = hash list
+PASS DOC-07 prompt rebuilt now = hash list
+PASS DOC-08 document = hash list
+PASS DOC-08 prompt rebuilt now = hash list
+PASS DOC-09 document = hash list
+PASS DOC-09 prompt rebuilt now = hash list
+PASS DOC-10 document = hash list
+PASS DOC-10 prompt rebuilt now = hash list
+PASS DOC-11 document = hash list
+PASS DOC-11 prompt rebuilt now = hash list
+PASS DOC-12 document = hash list
+PASS DOC-12 prompt rebuilt now = hash list
+PASS DOC-13 document = hash list
+PASS DOC-13 prompt rebuilt now = hash list
+PASS DOC-14 document = hash list
+PASS DOC-14 prompt rebuilt now = hash list
+PASS DOC-15 document = hash list
+PASS DOC-15 prompt rebuilt now = hash list
+PASS DOC-16 document = hash list
+PASS DOC-16 prompt rebuilt now = hash list
+PASS DOC-17 document = hash list
+PASS DOC-17 prompt rebuilt now = hash list
+PASS DOC-18 document = hash list
+PASS DOC-18 prompt rebuilt now = hash list
+PASS DOC-19 document = hash list
+PASS DOC-19 prompt rebuilt now = hash list
+PASS DOC-20 document = hash list
+PASS DOC-20 prompt rebuilt now = hash list
+PASS DOC-21 document = hash list
+PASS DOC-21 prompt rebuilt now = hash list
+PASS DOC-22 document = hash list
+PASS DOC-22 prompt rebuilt now = hash list
+PASS DOC-23 document = hash list
+PASS DOC-23 prompt rebuilt now = hash list
+PASS DOC-24 document = hash list
+PASS DOC-24 prompt rebuilt now = hash list
+PASS DOC-17 prompt = c665a7b4  [c665a7b457d1a29bcd0fe22334046a9c3c6fb539f0e78da2355d2c28c8895743]
+== Gemma screen
+PASS 10 S1 rewrites, each site 0/5 and anchor 0/5
+PASS 21-C4 site 0/5 and anchor 0/5 (sentences taken from the live key)
+PASS 21-C4 checks file: all 14 pass
+== re-hash: live files unchanged while working
+PASS unchanged: corpus_main\study_config\prompt_v2.txt
+PASS unchanged: corpus_main\study_config\marking_scheme_v2.txt
+PASS unchanged: corpus_main\flaw_build\answer_key_study.json
+PASS unchanged: corpus_main\flaw_build\answer_key_study.sha256
+PASS unchanged: pilot5_english_free\run_pilot.py
+PASS unchanged: pilot5_english_free\parse_reply.py
+PASS unchanged: pilot5_english_free\run_config.json
+PASS unchanged: pilot5_english_free\rate_limits.json
+PASS unchanged: pilot5_english_free\run_order.json
+PASS unchanged: corpus_main\study_config\build_prompt.py
+PASS unchanged: names_check_2026-12-15\check_prompts.py
+PASS unchanged: corpus_main\flaw_build\prompt_hashes_2026-12-15.csv
+PASS unchanged: gemma_screen_2026-12-14\screen.py
+PASS unchanged: gemma_screen_2026-12-14\screen_results.csv
+PASS unchanged: gemma_screen_2026-12-14\doc17_s3_candidate_checks.csv
+PASS unchanged: gemma_screen_2026-12-14\bus21_sentence_flags.csv
+PASS unchanged: corpus_main\flaw_build\flawed\DOC-01\document.txt
+PASS unchanged: corpus_main\flaw_build\flawed\DOC-02\document.txt
+PASS unchanged: corpus_main\flaw_build\flawed\DOC-03\document.txt
+PASS unchanged: corpus_main\flaw_build\flawed\DOC-04\document.txt
+PASS unchanged: corpus_main\flaw_build\flawed\DOC-05\document.txt
+PASS unchanged: corpus_main\flaw_build\flawed\DOC-06\document.txt
+PASS unchanged: corpus_main\flaw_build\flawed\DOC-07\document.txt
+PASS unchanged: corpus_main\flaw_build\flawed\DOC-08\document.txt
+PASS unchanged: corpus_main\flaw_build\flawed\DOC-09\document.txt
+PASS unchanged: corpus_main\flaw_build\flawed\DOC-10\document.txt
+PASS unchanged: corpus_main\flaw_build\flawed\DOC-11\document.txt
+PASS unchanged: corpus_main\flaw_build\flawed\DOC-12\document.txt
+PASS unchanged: corpus_main\flaw_build\flawed\DOC-13\document.txt
+PASS unchanged: corpus_main\flaw_build\flawed\DOC-14\document.txt
+PASS unchanged: corpus_main\flaw_build\flawed\DOC-15\document.txt
+PASS unchanged: corpus_main\flaw_build\flawed\DOC-16\document.txt
+PASS unchanged: corpus_main\flaw_build\flawed\DOC-17\document.txt
+PASS unchanged: corpus_main\flaw_build\flawed\DOC-18\document.txt
+PASS unchanged: corpus_main\flaw_build\flawed\DOC-19\document.txt
+PASS unchanged: corpus_main\flaw_build\flawed\DOC-20\document.txt
+PASS unchanged: corpus_main\flaw_build\flawed\DOC-21\document.txt
+PASS unchanged: corpus_main\flaw_build\flawed\DOC-22\document.txt
+PASS unchanged: corpus_main\flaw_build\flawed\DOC-23\document.txt
+PASS unchanged: corpus_main\flaw_build\flawed\DOC-24\document.txt
+WROTE freeze_record.md and freeze_hashes.csv
+ALL CHECKS PASSED

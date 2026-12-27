@@ -1,0 +1,22 @@
+{
+ "doc": "BUS-01",
+ "variant": "clean",
+ "k": 5,
+ "model": "gemma-4-31b-it",
+ "temperature": 0.7,
+ "n_messages_sent": 1,
+ "prompt_sha": "b62c44824961d3ec",
+ "timestamp": "2026-11-16T10:53:04",
+ "status": 200,
+ "content": "```json\n{\n  \"score\": 8,\n  \"strengths\": [\n    \"Comprehensive financial reporting including margins, net profit, and cash flow\",\n    \"Clear articulation of brand identity and value proposition (B Corp, organic, ethical sourcing)\",\n    \"Detailed growth strategy including capacity expansion and distribution optimization\",\n    \"Diversified customer base with a healthy number of wholesale accounts\"\n  ],\n  \"weaknesses\": [\n    {\n      \"weakness\": \"Recent revenue growth is largely unsustainable as it was driven by a temporary one-off contract\",\n      \"evidence\": \"Most of this growth came from a single wholesale customer whose own roasting facility was temporarily out of action; we roasted their coffee for them until it reopened.\"\n    },\n    {\n      \"weakness\": \"High dependency on wholesale revenue\",\n      \"evidence\": \"Most of our revenue (about 92%) comes from wholesale customers\"\n    },\n    {\n      \"weakness\": \"Significant resource disadvantage compared to larger or private equity-backed competitors\",\n      \"evidence\": \"Many competitors have far greater financial and marketing resources than we do.\"\n    },\n    {\n      \"weakness\": \"Vulnerability to sudden loss of retail distribution\",\n      \"evidence\": \"Supermarket buyers review their coffee ranges once or twice a year, so shelf space can be lost at short notice.\"\n    }\n  ]\n}\n```",
+ "finish_reason": "stop",
+ "usage": {
+  "completion_tokens": 303,
+  "prompt_tokens": 1166,
+  "total_tokens": 2561
+ },
+ "reported_model": "gemma-4-31b-it",
+ "attempts": [
+  200
+ ]
+}

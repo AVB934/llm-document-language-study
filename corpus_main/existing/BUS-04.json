@@ -1,0 +1,42 @@
+[
+ {
+  "sentence": "Total revenue fell by about 9% to $118 million, from $130 million the year before.",
+  "description": "Revenue is falling.",
+  "source": "writer: real issue, Gemma: clean reviews"
+ },
+ {
+  "sentence": "We used $9.6 million of cash in operations, and our cash fell to $6.0 million from $13.9 million.",
+  "description": "Burning cash fast and relying on a credit facility.",
+  "source": "writer: real issue, Gemma: clean reviews"
+ },
+ {
+  "sentence": "Dealers sign non-exclusive contracts that either side can end with 30 days' notice, and they pay a monthly subscription or a fee per lead.",
+  "description": "Dealers can leave at 30 days' notice, so churn is a risk.",
+  "source": "writer: real issue"
+ },
+ {
+  "sentence": "We believe our strengths are lead quality, which we measure by how many leads go on to buy a car within 90 days, and the flexibility of our click programme, which lets advertisers set their own budgets with no long-term commitment.",
+  "description": "hedged or unsupported statement already in the text",
+  "source": "pattern: weak statement"
+ },
+ {
+  "sentence": "We work with major dealer groups across the country, though customer churn remains high due to short contract commitments.",
+  "description": "criticised in 5/5 reviews of the clean document",
+  "source": "Gemma: clean reviews"
+ },
+ {
+  "sentence": "Advertisers can reallocate their spend quickly across different campaign types, which puts pressure on our pricing during downturns.",
+  "description": "criticised in 3/5 reviews of the clean document",
+  "source": "Gemma: clean reviews"
+ },
+ {
+  "sentence": "Our net loss narrowed to $15.5 million, from $39 million the year before, when we also wrote down goodwill and other assets.",
+  "description": "criticised in 3/5 reviews of the clean document",
+  "source": "Gemma: clean reviews"
+ },
+ {
+  "sentence": "For the coming year, we plan to increase traffic to our own websites through search engine optimisation, improve how many visitors become leads, and finish adapting our websites and click programme for mobile phones.",
+  "description": "criticised in 2/5 reviews of the clean document",
+  "source": "Gemma: clean reviews"
+ }
+]

@@ -1,0 +1,81 @@
+[
+ {
+  "type": "distant-conflict",
+  "fact": "direct sales with separate teams",
+  "sentences": [
+   "We sell through our own direct sales force, with separate teams for research and commercial buyers.",
+   "We will keep selling directly, with separate teams for large and smaller life sciences companies and for customers outside life sciences."
+  ]
+ },
+ {
+  "type": "distant-conflict",
+  "fact": "Halvex Medicines is one of many customers",
+  "sentences": [
+   "Our customers range from large global drug makers such as Halvex Medicines to smaller biotechnology firms, contract sales organisations and contract research organisations.",
+   "No single customer, including large drug makers such as Halvex Medicines, accounted for more than 10% of revenue."
+  ]
+ },
+ {
+  "type": "distant-conflict",
+  "fact": "Reachline built on Cumulo's platform",
+  "sentences": [
+   "Reachline runs on a platform and hosting service supplied by Cumulo, an outside technology company.",
+   "Our main competitor in commercial software also builds its customer relationship application on Cumulo's platform and sells health data."
+  ]
+ },
+ {
+  "type": "local-contradiction",
+  "topic": "competitors",
+  "sentences": [
+   "In new sales we usually compete with other cloud software makers that focus on life sciences.",
+   "No single vendor competes with all of our Tessera applications, but several offer rival products for some of them.",
+   "Our products also compete to replace older on-premises systems and general-purpose cloud tools."
+  ]
+ },
+ {
+  "type": "local-contradiction",
+  "topic": "Tessera",
+  "sentences": [
+   "Tessera is a suite of content and data applications built on our own platform.",
+   "Tessera applications serve clinical, regulatory, quality and marketing content teams.",
+   "Customers can deploy Tessera one application at a time or as a combined system."
+  ]
+ },
+ {
+  "type": "conclusion",
+  "claim": "We expect its design for strict life sciences rules to suit other regulated industries as well.",
+  "evidence": [
+   "Tessera already offers quality and regulatory applications to consumer goods, chemicals and cosmetics companies."
+  ]
+ },
+ {
+  "type": "conclusion",
+  "claim": "We expect Tessera's share of our revenue to keep rising.",
+  "evidence": [
+   "Tessera had about 589 customers and Reachline about 345, and some customers use both.",
+   "Many Tessera customers are smaller, earlier-stage companies, so far more companies could use Tessera than Reachline."
+  ]
+ },
+ {
+  "type": "conclusion",
+  "claim": "We expect existing customers to keep expanding their use of our products.",
+  "evidence": [
+   "Our subscription revenue retention rate was 122%, compared with 121% a year earlier."
+  ]
+ },
+ {
+  "type": "plan-constraint",
+  "plan": "We will keep running Reachline on Cumulo's platform, where we must still place about $222.9 million of orders before the agreement ends in about six years.",
+  "constraint": "Cumulo charges us fees that rise with the number of Reachline users, and these fees rose by $3.8 million in the year."
+ },
+ {
+  "type": "plan-constraint",
+  "plan": "We plan to make a safety application available to customers within the next 12 months and to add a claims application for companies outside life sciences.",
+  "constraint": "Research and development spending rose by $27.6 million, mainly because headcount in that team grew 15%."
+ },
+ {
+  "type": "plan-constraint",
+  "plan": "We expect our headcount of about 2,630 to keep rising as we invest in product development, sales and services.",
+  "constraint": "At year end, cash, cash equivalents and short-term investments were about $1.13 billion."
+ }
+]

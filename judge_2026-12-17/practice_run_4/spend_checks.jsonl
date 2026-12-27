@@ -1,0 +1,4 @@
+{"at": "2026-12-17T12:16:27+00:00", "when": "before", "usage": 0, "usage_daily": 0, "limit": 15, "limit_remaining": 15, "is_free_tier": false, "free_model_daily_requests": {"used": 0, "limit": 1000, "remaining": 1000}}
+{"at": "2026-12-17T12:23:37+00:00", "when": "after 10 calls", "usage": 0, "usage_daily": 0, "limit": 15, "limit_remaining": 15, "is_free_tier": false, "free_model_daily_requests": {"used": 7, "limit": 1000, "remaining": 993}}
+{"at": "2026-12-17T12:26:20+00:00", "when": "after 20 calls", "usage": 0, "usage_daily": 0, "limit": 15, "limit_remaining": 15, "is_free_tier": false, "free_model_daily_requests": {"used": 18, "limit": 1000, "remaining": 982}}
+{"at": "2026-12-17T12:26:20+00:00", "when": "after", "usage": 0, "usage_daily": 0, "limit": 15, "limit_remaining": 15, "is_free_tier": false, "free_model_daily_requests": {"used": 18, "limit": 1000, "remaining": 982}}

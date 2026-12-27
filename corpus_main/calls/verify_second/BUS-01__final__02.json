@@ -1,0 +1,40 @@
+{
+ "doc": "BUS-01",
+ "variant": "final",
+ "k": 2,
+ "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+ "temperature": 0.7,
+ "n_messages_sent": 1,
+ "prompt_sha": "d2580e232ad1174d",
+ "timestamp": "2026-11-17T06:16:49",
+ "status": 200,
+ "content": "{\n  \"score\": 6,\n  \"strengths\": [\n    \"Clear mission-driven positioning as a certified B Corporation with 80% organic sales and direct relationships with small-scale farmer cooperatives in 10+ countries\",\n    \"Strong revenue growth of 28% to $4.3M and volume growth from 0.86M to 1.1M lbs\",\n    \"Profitable turnaround: moved from $40K net loss to $280K net profit with positive operating cash flow of $360K\",\n    \"Diversified product portfolio including single-origin, blends, decaf, flavored, charity-branded, private-label, and equipment resale\",\n    \"Broad wholesale base of ~600 accounts with no single account exceeding 15% of sales (per stated metric)\",\n    \"Effective green coffee cost management through purchasing team and warehouse financing arrangement reducing interest costs\",\n    \"Debt reduction: equipment loans decreased from $370K to $310K while growing operations\",\n    \"Strategic capacity expansion planned with second roaster (+40% capacity) at existing site\",\n    \"Favorable market tailwinds: specialty coffee share rising, led by younger consumers\",\n    \"Distinctive niche through charity partnerships for custom-branded fundraising coffees\"\n  ],\n  \"weaknesses\": [\n    {\n      \"weakness\": \"Internal inconsistency in reported employee headcount\",\n      \"evidence\": \"now employ around 25 full-time staff\"\n    },\n    {\n      \"weakness\": \"Internal inconsistency in reported employee headcount\",\n      \"evidence\": \"We are a certified B Corporation with about 40 full-time staff\"\n    },\n    {\n      \"weakness\": \"Contradiction between claimed customer concentration limit and actual growth driver\",\n      \"evidence\": \"no single account made up more than 15% of sales last year\"\n    },\n    {\n      \"weakness\": \"Contradiction between claimed customer concentration limit and actual growth driver\",\n      \"evidence\": \"Most of this growth came from a single wholesale customer whose own roasting facility was temporarily out of action; we roasted their coffee for them until it reopened.\"\n    },\n    {\n      \"weakness\": \"Revenue growth heavily dependent on a one-time, non-recurring co-roasting arrangement\",\n      \"evidence\": \"Most of this growth came from a single wholesale customer whose own roasting facility was temporarily out of action; we roasted their coffee for them until it reopened.\"\n    },\n    {\n      \"weakness\": \"Direct trade claim contradicted by reliance on importing partner for key origins\",\n      \"evidence\": \"Unlike other ethical coffee companies, we buy all our green beans directly from farms, without importers.\"\n    },\n    {\n      \"weakness\": \"Direct trade claim contradicted by reliance on importing partner for key origins\",\n      \"evidence\": \"A long-standing importing partner buys much of our Central American and African coffee and lets us pay for it as we draw it from a warehouse\"\n    },\n    {\n      \"weakness\": \"High competitive intensity with larger, better-resourced rivals and private equity consolidation\",\n      \"evidence\": \"Many competitors have far greater financial and marketing resources than we do.\"\n    },\n    {\n      \"weakness\": \"High competitive intensity with larger, better-resourced rivals and private equity consolidation\",\n      \"evidence\": \"larger groups backed by private equity are buying up smaller roasters\"\n    },\n    {\n      \"weakness\": \"Vulnerability to sudden loss of supermarket shelf space\",\n      \"evidence\": \"Supermarket buyers review their coffee ranges once or twice a year, so shelf space can be lost at short notice.\"\n    },\n    {\n      \"weakness\": \"Heavy wholesale channel concentration (92% of revenue) with minimal direct-to-consumer presence (8%)\",\n      \"evidence\": \"By location, about 30% of sales come from customers within 150 miles of our roastery, 62% from wholesale customers further away, and 8% from online orders.\"\n    },\n    {\n      \"weakness\": \"Thin margin structure: gross margin only 45% and operating expenses 38% of sales leaving limited net margin\",\n      \"evidence\": \"Gross margin improved from 42% to 45% of sales.\"\n    },\n    {\n      \"weakness\": \"Thin margin structure: gross margin only 45% and operating expenses 38% of sales leaving limited net margin\",\n      \"evidence\": \"Operating expenses rose by about 11% because of higher selling costs, but fell as a share of sales from 44% to 38%.\"\n    },\n    {\n      \"weakness\": \"Modest cash reserves relative to revenue scale and ongoing capital needs\",\n      \"evidence\": \"year-end cash was about $420,000\"\n    },\n    {\n      \"weakness\": \"Seasonal sales pattern creating cash flow variability\",\n      \"evidence\": \"Sales are seasonal, and the second half of the year is usually stronger than the first.\"\n    },\n    {\n      \"weakness\": \"Exposure to volatile green coffee prices as largest cost input\",\n      \"evidence\": \"Green coffee prices are likely to stay volatile, so we review our purchasing plan every quarter.\"\n    },\n    {\n      \"weakness\": \"Supply chain concentration risk with single importing partner for Central American and African coffees\",\n      \"evidence\": \"A long-standing importing partner buys much of our Central American and African coffee and lets us pay for it as we draw it from a warehouse\"\n    },\n    {\n      \"weakness\": \"Current roasting capacity constrained requiring significant capital investment to grow\",\n      \"evidence\": \"We also plan to install a second roaster at our existing site, which we expect to raise roasting capacity by about 40% within two years.\"\n    }\n  ]\n}",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 1225,
+  "completion_tokens": 2783,
+  "total_tokens": 4008,
+  "cost": 0,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0,
+   "upstream_inference_prompt_cost": 0,
+   "upstream_inference_completions_cost": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 1525,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "reported_model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+ "attempts": [
+  200
+ ]
+}

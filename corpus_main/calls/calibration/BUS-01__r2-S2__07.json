@@ -1,0 +1,24 @@
+{
+ "doc": "BUS-01",
+ "variant": "r2-S2",
+ "k": 7,
+ "model": "gemma-4-31b-it",
+ "temperature": 0.7,
+ "n_messages_sent": 1,
+ "prompt_sha": "c619ff234357c116",
+ "timestamp": "2026-11-16T14:17:21",
+ "status": 200,
+ "content": "```json\n{\n  \"score\": 8,\n  \"strengths\": [\n    \"Comprehensive coverage of business operations, including product range, target market, and competitive landscape.\",\n    \"Transparent financial reporting with specific figures for sales, gross margin, and net profit.\",\n    \"Clear articulation of the company's value proposition and niche (B Corp certification and charity partnerships).\",\n    \"Concrete growth plans with measurable targets, such as the 40% increase in roasting capacity.\",\n    \"Detailed breakdown of revenue streams and customer concentration.\"\n  ],\n  \"weaknesses\": [\n    {\n      \"weakness\": \"Recent revenue growth is largely unsustainable as it was driven by a temporary one-off event.\",\n      \"evidence\": \"Most of this growth came from a single wholesale customer whose own roasting facility was temporarily out of action; we roasted their coffee for them until it reopened.\"\n    },\n    {\n      \"weakness\": \"The company faces a significant resource disadvantage compared to larger, private-equity-backed competitors.\",\n      \"evidence\": \"Many competitors have far greater financial and marketing resources than we do.\"\n    },\n    {\n      \"weakness\": \"The business is vulnerable to fluctuations in raw material costs.\",\n      \"evidence\": \"Green coffee prices are likely to stay volatile, so we review our purchasing plan every quarter.\"\n    }\n  ]\n}\n```",
+ "finish_reason": "stop",
+ "usage": {
+  "completion_tokens": 297,
+  "prompt_tokens": 1190,
+  "total_tokens": 2426
+ },
+ "reported_model": "gemma-4-31b-it",
+ "attempts": [
+  503,
+  503,
+  200
+ ]
+}

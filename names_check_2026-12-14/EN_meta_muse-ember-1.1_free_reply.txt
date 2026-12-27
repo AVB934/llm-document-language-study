@@ -1,0 +1,12 @@
+Score: 17/20
+Company and products: 4/4
+Target market and customers: 4/4
+Competition: 3/4
+Strategy and growth plans: 3/4
+Financial summary: 3/4
+Problems:
+1. Final configuration of PrepMate terminals will stay at Redmesa, close to our software developers. - This contradicts the earlier sentence "Our headquarters, hardware engineering and the final configuration of PrepMate terminals are at our Ashford Falls site." The reader cannot tell whether final configuration is at Ashford Falls or Redmesa, and "stay" implies it is already at Redmesa.
+2. We face less direct competition for our casino promotion software, because each installation is configured for the operator's own slot floor. - Casino promotion software is mentioned only here; the product description does not explain what it does, who buys it, or how much it sells. No rivals are described for SlotLine or lottery printers either.
+3. To fund this, we stopped paying a quarterly dividend after the final payment in the fourth quarter. - The timing is unclear and apparently contradicts "Operating activities generated $4.9 million of cash, and we paid no dividends during the year." If the fourth-quarter payment was in the year under review, a dividend was paid during the year; if it was earlier, the year is not stated.
+4. Subscription income from PrepMate software more than tripled in the year, but the number of restaurant sites using it fell in two of the four quarters. - No figures or explanation are given for how income tripled while sites fell in half the quarters, or whether total sites rose over the year, so the reader cannot tell what drove the growth.
+5. Operating expenses fell 8% to $21.3 million from $19.7 million, mainly because of spending on the PrepMate launch. - $21.3 million is higher than $19.7 million, so operating expenses rose by about 8%, not fell. Extra launch spending also explains an increase, not a fall.

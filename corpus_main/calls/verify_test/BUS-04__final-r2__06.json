@@ -1,0 +1,23 @@
+{
+ "doc": "BUS-04",
+ "variant": "final-r2",
+ "k": 6,
+ "model": "gemma-4-31b-it",
+ "temperature": 0.7,
+ "n_messages_sent": 1,
+ "prompt_sha": "e36a05a383585344",
+ "timestamp": "2026-11-17T07:49:36",
+ "status": 200,
+ "content": "```json\n{\n  \"score\": 4,\n  \"strengths\": [\n    \"Clear diversification of revenue streams across lead generation, advertising, and software tools.\",\n    \"Strong focus on measurable KPIs, specifically tracking lead quality via 90-day conversion rates.\",\n    \"Transparent identification of competitive threats and strategic pivot from volume to quality.\",\n    \"Concrete growth roadmap including SEO, mobile optimization, and the development of new data products.\"\n  ],\n  \"weaknesses\": [\n    {\n      \"weakness\": \"Contradictory total revenue figures reported in different sections.\",\n      \"evidence\": \"wholesale leads brought in about $67.3 million of our $128 million revenue\"\n    },\n    {\n      \"weakness\": \"Contradictory total revenue figures reported in different sections.\",\n      \"evidence\": \"Total revenue fell by about 9% to $118 million\"\n    },\n    {\n      \"weakness\": \"Inconsistent reporting of current cash reserves.\",\n      \"evidence\": \"drawing on our $9.0 million of cash\"\n    },\n    {\n      \"weakness\": \"Inconsistent reporting of current cash reserves.\",\n      \"evidence\": \"our cash fell to $6.0 million from $13.9 million\"\n    },\n    {\n      \"weakness\": \"High customer attrition due to weak contract terms.\",\n      \"evidence\": \"customer churn remains high due to short contract commitments\"\n    },\n    {\n      \"weakness\": \"Intentional neglect of lead verification to reduce operational costs.\",\n      \"evidence\": \"To keep costs down, we pass consumer details to dealers without checking them first\"\n    },\n    {\n      \"weakness\": \"Significant resource disadvantage compared to primary competitors.\",\n      \"evidence\": \"Many of our competitors have significantly larger financial resources, higher traffic volumes, and greater brand recognition among online shoppers\"\n    },\n    {\n      \"weakness\": \"The company is currently unprofitable and burning cash.\",\n      \"evidence\": \"Our net loss narrowed to $15.5 million\"\n    }\n  ]\n}\n```",
+ "finish_reason": "stop",
+ "usage": {
+  "completion_tokens": 464,
+  "prompt_tokens": 1176,
+  "total_tokens": 2688
+ },
+ "reported_model": "gemma-4-31b-it",
+ "attempts": [
+  503,
+  200
+ ]
+}

@@ -1,0 +1,366 @@
+{
+ "doc_id": "BUS-05",
+ "writer": "claude-opus-5-5 (Claude Code research session)",
+ "saved_at": "2026-11-28T20:17:44",
+ "problems": [],
+ "below_minimum_after_audit": [],
+ "hooks": [
+  {
+   "type": "distant-conflict",
+   "detail": "location of PrepMate final configuration (Ashford Falls)",
+   "sentences": [
+    {
+     "text": "Our headquarters, hardware engineering and the final configuration of PrepMate terminals are at our Ashford Falls site.",
+     "section": "Company and products",
+     "section_no": 1,
+     "found": true
+    },
+    {
+     "text": "Final configuration of PrepMate terminals will stay at Ashford Falls, close to our hardware engineers.",
+     "section": "Strategy and growth plans",
+     "section_no": 4,
+     "found": true
+    }
+   ],
+   "valid": true,
+   "problems": "",
+   "gap": 3,
+   "valid_after_audit": true,
+   "flagged_sentences": []
+  },
+  {
+   "type": "distant-conflict",
+   "detail": "sales channel for PrepMate (own sales team)",
+   "sentences": [
+    {
+     "text": "We sell PrepMate directly to these customers through our own sales team, and we sell most other products through distributors, resellers and equipment makers.",
+     "section": "Company and products",
+     "section_no": 1,
+     "found": true
+    },
+    {
+     "text": "Restaurant and food service operators buy PrepMate from our own sales team, while most checkout printer buyers are served by distributors.",
+     "section": "Target market and customers",
+     "section_no": 2,
+     "found": true
+    }
+   ],
+   "valid": true,
+   "problems": "",
+   "gap": 1,
+   "valid_after_audit": true,
+   "flagged_sentences": []
+  },
+  {
+   "type": "distant-conflict",
+   "detail": "PrepMate customer type (restaurant and food service operators)",
+   "sentences": [
+    {
+     "text": "PrepMate buyers are mainly restaurant chains, convenience stores and contract caterers.",
+     "section": "Target market and customers",
+     "section_no": 2,
+     "found": true
+    },
+    {
+     "text": "Our main priority is to grow PrepMate subscriptions across restaurant and food service operators.",
+     "section": "Strategy and growth plans",
+     "section_no": 4,
+     "found": true
+    }
+   ],
+   "valid": true,
+   "problems": "",
+   "gap": 2,
+   "valid_after_audit": true,
+   "flagged_sentences": []
+  },
+  {
+   "type": "local-contradiction",
+   "detail": "competitors in checkout and kitchen technology",
+   "sentences": [
+    {
+     "text": "In restaurant checkout printing, Pell and Marsh Printing holds the largest share, and we are one of several smaller suppliers.",
+     "section": "Competition",
+     "section_no": 3,
+     "found": true
+    },
+    {
+     "text": "In kitchen technology, we compete with labelling suppliers such as Ostrand Labeling and with several younger software firms that sell food safety applications.",
+     "section": "Competition",
+     "section_no": 3,
+     "found": true
+    },
+    {
+     "text": "These software firms usually sell applications only, while PrepMate combines the software, the terminal and the labels from a single supplier.",
+     "section": "Competition",
+     "section_no": 3,
+     "found": true
+    },
+    {
+     "text": "Most of these rivals also sell to the large restaurant chains that PrepMate targets.",
+     "section": "Competition",
+     "section_no": 3,
+     "found": true
+    }
+   ],
+   "valid": true,
+   "problems": "",
+   "valid_after_audit": true,
+   "flagged_sentences": []
+  },
+  {
+   "type": "local-contradiction",
+   "detail": "the PrepMate offering",
+   "sentences": [
+    {
+     "text": "Our newest offering is PrepMate, a kitchen terminal sold with subscription software for food labelling, temperature checks and inventory tracking.",
+     "section": "Company and products",
+     "section_no": 1,
+     "found": true
+    },
+    {
+     "text": "PrepMate is aimed at restaurant chains, convenience stores and contract caterers.",
+     "section": "Company and products",
+     "section_no": 1,
+     "found": true
+    },
+    {
+     "text": "PrepMate and its related hardware produced sales of $13.2 million in the year, up 20% from $11.0 million a year earlier.",
+     "section": "Company and products",
+     "section_no": 1,
+     "found": true
+    }
+   ],
+   "valid": true,
+   "problems": "",
+   "valid_after_audit": true,
+   "flagged_sentences": []
+  },
+  {
+   "type": "conclusion",
+   "detail": "",
+   "sentences": [
+    {
+     "text": "We expect PrepMate sales to keep growing in the coming year as more of these sites add further applications.",
+     "section": "Strategy and growth plans",
+     "section_no": 4,
+     "found": true,
+     "role": "claim"
+    },
+    {
+     "text": "Subscription income from PrepMate software more than tripled in the year, and the number of restaurant sites using it rose in every quarter.",
+     "section": "Strategy and growth plans",
+     "section_no": 4,
+     "found": true,
+     "role": "evidence"
+    }
+   ],
+   "valid": true,
+   "problems": "",
+   "valid_after_audit": true,
+   "flagged_sentences": []
+  },
+  {
+   "type": "conclusion",
+   "detail": "",
+   "sentences": [
+    {
+     "text": "We expect casino printer sales to recover in the coming year as these models reach casinos.",
+     "section": "Target market and customers",
+     "section_no": 2,
+     "found": true,
+     "role": "claim"
+    },
+    {
+     "text": "Slot machine makers have announced several new cabinet models for the coming year, and most of them are designed around SlotLine printers.",
+     "section": "Target market and customers",
+     "section_no": 2,
+     "found": true,
+     "role": "evidence"
+    }
+   ],
+   "valid": true,
+   "problems": "",
+   "valid_after_audit": true,
+   "flagged_sentences": []
+  },
+  {
+   "type": "plan-constraint",
+   "detail": "",
+   "sentences": [
+    {
+     "text": "We plan to raise PrepMate terminal shipments by about a third in the coming year, from about 42,000 to about 56,000, within the capacity of our existing contract manufacturers.",
+     "section": "Strategy and growth plans",
+     "section_no": 4,
+     "found": true,
+     "role": "plan"
+    },
+    {
+     "text": "Together they can build about 60,000 terminals a year.",
+     "section": "Company and products",
+     "section_no": 1,
+     "found": true,
+     "role": "constraint"
+    }
+   ],
+   "valid": true,
+   "problems": "",
+   "valid_after_audit": true,
+   "flagged_sentences": []
+  },
+  {
+   "type": "plan-constraint",
+   "detail": "",
+   "sentences": [
+    {
+     "text": "We plan to fund about $3 million of extra PrepMate spending in the coming year from our $4.3 million of cash and from operating cash flow, without borrowing.",
+     "section": "Strategy and growth plans",
+     "section_no": 4,
+     "found": true,
+     "role": "plan"
+    },
+    {
+     "text": "We ended the year with $4.3 million in cash and no debt.",
+     "section": "Financial summary",
+     "section_no": 5,
+     "found": true,
+     "role": "constraint"
+    }
+   ],
+   "valid": true,
+   "problems": "",
+   "valid_after_audit": true,
+   "flagged_sentences": []
+  },
+  {
+   "type": "recurring-name",
+   "detail": "product: PrepMate",
+   "sentences": [
+    {
+     "text": "PrepMate",
+     "section": "Company and products",
+     "found": true
+    },
+    {
+     "text": "PrepMate",
+     "section": "Target market and customers",
+     "found": true
+    },
+    {
+     "text": "PrepMate",
+     "section": "Competition",
+     "found": true
+    },
+    {
+     "text": "PrepMate",
+     "section": "Strategy and growth plans",
+     "found": true
+    },
+    {
+     "text": "PrepMate",
+     "section": "Financial summary",
+     "found": true
+    }
+   ],
+   "valid": true,
+   "problems": "",
+   "valid_after_audit": true,
+   "flagged_sentences": []
+  },
+  {
+   "type": "recurring-name",
+   "detail": "product: SlotLine",
+   "sentences": [
+    {
+     "text": "SlotLine",
+     "section": "Company and products",
+     "found": true
+    },
+    {
+     "text": "SlotLine",
+     "section": "Target market and customers",
+     "found": true
+    }
+   ],
+   "valid": true,
+   "problems": "",
+   "valid_after_audit": true,
+   "flagged_sentences": []
+  },
+  {
+   "type": "recurring-name",
+   "detail": "site: Ashford Falls",
+   "sentences": [
+    {
+     "text": "Ashford Falls",
+     "section": "Company and products",
+     "found": true
+    },
+    {
+     "text": "Ashford Falls",
+     "section": "Strategy and growth plans",
+     "found": true
+    }
+   ],
+   "valid": true,
+   "problems": "",
+   "valid_after_audit": true,
+   "flagged_sentences": []
+  },
+  {
+   "type": "recurring-name",
+   "detail": "site: Redmesa",
+   "sentences": [
+    {
+     "text": "Redmesa",
+     "section": "Company and products",
+     "found": true
+    },
+    {
+     "text": "Redmesa",
+     "section": "Target market and customers",
+     "found": true
+    }
+   ],
+   "valid": true,
+   "problems": "",
+   "valid_after_audit": true,
+   "flagged_sentences": []
+  },
+  {
+   "type": "recurring-name",
+   "detail": "customer: Tollgate Lottery Systems",
+   "sentences": [
+    {
+     "text": "Tollgate Lottery Systems",
+     "section": "Target market and customers",
+     "found": true
+    },
+    {
+     "text": "Tollgate Lottery Systems",
+     "section": "Financial summary",
+     "found": true
+    }
+   ],
+   "valid": true,
+   "problems": "",
+   "valid_after_audit": true,
+   "flagged_sentences": []
+  },
+  {
+   "type": "recurring-name",
+   "detail": "customer: Brightway Burgers",
+   "sentences": [
+    {
+     "text": "Brightway Burgers",
+     "section": "Target market and customers",
+     "found": true
+    }
+   ],
+   "valid": false,
+   "problems": "in 1 section(s)",
+   "valid_after_audit": false,
+   "flagged_sentences": []
+  }
+ ]
+}

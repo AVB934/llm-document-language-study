@@ -1,0 +1,27 @@
+[
+ {
+  "sentence": "We compete with much larger companies whose resources and brand recognition pose significant challenges.",
+  "description": "Much larger competitors with greater resources and brand recognition.",
+  "source": "writer: real issue"
+ },
+ {
+  "sentence": "Gross profit from players fell 52%, mainly because of royalty accruals for intellectual property claims, lower selling prices and higher costs.",
+  "description": "Player gross profit halved on royalty accruals for IP claims and lower prices.",
+  "source": "writer: real issue, Gemma: clean reviews"
+ },
+ {
+  "sentence": "Our net loss widened to $61.7 million from $9.2 million.",
+  "description": "Net loss widened sharply despite 52% revenue growth.",
+  "source": "writer: real issue, Gemma: clean reviews"
+ },
+ {
+  "sentence": "Cash and cash equivalents were $531.0 million at year end, after we raised $340.4 million from share sales.",
+  "description": "criticised in 5/5 reviews of the clean document",
+  "source": "Gemma: clean reviews"
+ },
+ {
+  "sentence": "Calloway Electronics and the other two large retailers together made up 72% of player revenue, compared with 68% a year earlier.",
+  "description": "criticised in 5/5 reviews of the clean document",
+  "source": "Gemma: clean reviews"
+ }
+]

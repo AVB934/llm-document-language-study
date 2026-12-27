@@ -1,0 +1,29 @@
+PASS unusable kinds named 
+PASS unusable: one attempt each 
+PASS unusable: not re-sent by the main or the later round 
+PASS round480 stays closed with 22 usable 
+PASS 429, 5xx and timeouts: one retry, then usable 
+PASS waits: Retry-After for 429, 20 s otherwise 
+PASS 429 costs $0; 5xx and timeouts cost their worst case 
+PASS technical failures recorded as failed 
+PASS later round: 429/5xx/timeout and dropped-connection replies, one attempt each 
+PASS later round happens once per reply 
+PASS 3 failed in a row: stop, exit 3, 6 attempts 
+PASS a usable answer resets the row 
+PASS HTTP 302: stop at once, no retry, $0, reply stays unsent, key hidden 
+PASS HTTP 400: stop at once, no retry, $0, reply stays unsent, key hidden 
+PASS HTTP 401: stop at once, no retry, $0, reply stays unsent, key hidden 
+PASS HTTP 402: stop at once, no retry, $0, reply stays unsent, key hidden 
+PASS HTTP 403: stop at once, no retry, $0, reply stays unsent, key hidden 
+PASS HTTP 404: stop at once, no retry, $0, reply stays unsent, key hidden 
+PASS HTTP 418: stop at once, no retry, $0, reply stays unsent, key hidden 
+PASS HTTP 422: stop at once, no retry, $0, reply stays unsent, key hidden 
+PASS redirects not followed by the real opener 
+PASS another model named: alarm, exit 2, stop for good 
+PASS network never tried 
+PASS real key file never opened 
+PASS no write outside the test folder 
+PASS test folder removed; no real run folder made 
+PASS old files unchanged 
+
+part B: 27/27 passed | run_judge_v9.py sha256 db540868d99ccb6b8c0d6ad29f651c1f15d3acd8b0b9bac504e91cec3749152e

@@ -1,0 +1,366 @@
+{
+ "doc_id": "BUS-28",
+ "attempts": [
+  {
+   "at": "2026-11-28T19:30:06",
+   "errors": [],
+   "manual_sha": "e764b263e93aa92a"
+  },
+  {
+   "at": "2026-11-28T19:57:47",
+   "errors": [],
+   "manual_sha": "c16764171a389049"
+  }
+ ],
+ "final": {
+  "relations": [
+   {
+    "inputs": {
+     "d": 27.5,
+     "r19": 1.34,
+     "pct": 2.0
+    },
+    "relation": "d / (r19 * 1000 + d) * 100 == pct",
+    "tolerance": 0.06,
+    "sentences": [
+     "Restaurant revenue fell 2.0%, or $27.5 million, to about $1.34 billion."
+    ]
+   },
+   {
+    "inputs": {
+     "cl": 20.8,
+     "cp": 7.9,
+     "nw": 1.2,
+     "d": 27.5
+    },
+    "relation": "cl + cp - nw == d",
+    "tolerance": 0.06,
+    "sentences": [
+     "Closed restaurants reduced revenue by $20.8 million and comparable restaurants by $7.9 million, while newer restaurants added $1.2 million.",
+     "Restaurant revenue fell 2.0%, or $27.5 million, to about $1.34 billion."
+    ]
+   },
+   {
+    "inputs": {
+     "own": 468,
+     "fr": 105,
+     "tot": 573
+    },
+    "relation": "own + fr == tot",
+    "tolerance": 0.6,
+    "sentences": [
+     "We own 468 restaurants, and franchisees operate 105 under our standards, paying us royalties and fees.",
+     "Copperleaf Grill operates and franchises full-service casual restaurants known for gourmet burgers, with 573 restaurants across Arvenia and one province of a neighbouring country."
+    ]
+   }
+  ],
+  "real_issues": [
+   {
+    "sentence": "Restaurant operating costs rose to 82.1% of restaurant revenue from 81.0%, mainly because of higher labour and other operating costs.",
+    "description": "Restaurant operating costs rose 1.1 points of revenue."
+   },
+   {
+    "sentence": "Net loss widened to $8.1 million from $6.6 million, after a tax benefit of $14.7 million.",
+    "description": "Net loss widened."
+   },
+   {
+    "sentence": "At comparable restaurants, a 4.7% fall in guest numbers was partly offset by a higher average check from price rises and a richer menu mix.",
+    "description": "Guest numbers fell 4.7% at comparable restaurants."
+   },
+   {
+    "sentence": "Our competitors include well-established national chains with much larger marketing resources.",
+    "description": "Larger national chains with more marketing resources."
+   }
+  ],
+  "removed_identifiers": [
+   "Red Robin",
+   "Red Robin Royalty",
+   "Bottomless Steak Fries",
+   "Donatos",
+   "Red's Tavern",
+   "Seattle",
+   "Yakima",
+   "Delaware",
+   "British Columbia",
+   "Michigan",
+   "Ohio",
+   "Pennsylvania",
+   "Canada",
+   "North America",
+   "All the Fulls",
+   "Murphy",
+   "Muhtar",
+   "Captain D's",
+   "Burger King",
+   "ServSafe",
+   "United States"
+  ],
+  "document": "Copperleaf Grill - Business Overview\n\nCompany and products\nCopperleaf Grill operates and franchises full-service casual restaurants known for gourmet burgers, with 573 restaurants across Arvenia and one province of a neighbouring country. We own 468 restaurants, and franchisees operate 105 under our standards, paying us royalties and fees. Our signature product is a line of gourmet burgers made from fresh ground beef, served with all-you-can-eat fries. Besides beef burgers, we offer chicken, turkey, vegetarian and plant-based patties and a choice of buns and toppings. Burgers made up 66% of our entree sales in the year. We also serve appetisers, salads, soups, seafood, desserts, milkshakes and a range of drinks. Our restaurants offer a casual, playful and family-friendly atmosphere, and guests can set the pace of their visit. Our Ember Rewards loyalty programme lets us track how often members visit and what they buy. We have about 25,320 team members, and a typical restaurant employs about 57, most of them part-time.\n\nTarget market and customers\nOur guests are mainly middle-income, multi-generational families and groups in Arvenia. The average check per guest was $13.86 in the year, including drinks. Franchisees run 105 of our restaurants, and our two largest franchisees own 44 of them. Off-premise dining, including takeaway, catering and delivery, is a growing part of our sales, and from the coming year it will include Vellini Pizza. Our business is seasonal, so quarterly results and comparable sales can vary significantly. We reach guests through national television, digital and social media, email, loyalty offers and public relations. Ember Rewards members' visits and purchases help us target our marketing. Ground beef was about 14% of our food costs, potatoes 13% and poultry 9%, and about 60% of our food and drink purchases were under fixed-price contracts.\n\nCompetition\nThe restaurant industry is highly competitive. Our main competition is other sit-down casual dining restaurants. On some occasions we also compete with quick-service and fast-casual restaurants. We also compete for off-premise occasions, including online ordering, delivery, takeaway and catering. Supermarkets and other food retailers also compete for our guests' food spending. We compete on taste, quality, price and value, service, atmosphere, location and the overall dining experience. Our competitors include well-established national chains with much larger marketing resources. The number, size and strength of competitors vary by region, concept, market and even restaurant. We also compete with other restaurants and retailers for team members. Many of our costs, including wages, overtime, benefits and insurance, are shaped by labour laws and regulations.\n\nStrategy and growth plans\nWe are simplifying the menu to emphasise our core gourmet burgers, ingredient quality and innovation. Our new brand campaign stresses our family-friendly atmosphere and shareable dishes. The campaign has moved our messaging away from price toward the value of the experience. We expect it to improve guest engagement and restaurant traffic. In the coming year we will relaunch Ember Rewards as a new loyalty programme and add digital ordering and our own delivery to grow off-premise sales. Under a licence, our restaurants will make and serve Vellini Pizza for dine-in and off-premise guests, and we will pay royalties on those sales. We expect Vellini Pizza to add to sales and gross margin. We plan to offer Vellini Pizza in about 103 restaurants in the coming year and 155 in each of the following two years. We plan to use at least 50% of available cash flows to reduce debt. Under our new credit agreement, signed after year end, we will repay the term loan at 7% of its original amount a year.\n\nFinancial summary\nRestaurant revenue fell 2.0%, or $27.5 million, to about $1.34 billion. Closed restaurants reduced revenue by $20.8 million and comparable restaurants by $7.9 million, while newer restaurants added $1.2 million. At comparable restaurants, a 4.7% fall in guest numbers was partly offset by a higher average check from price rises and a richer menu mix. Franchise revenue rose 0.5%, helped by a 0.8% rise in comparable franchise restaurant sales. Restaurant operating costs rose to 82.1% of restaurant revenue from 81.0%, mainly because of higher labour and other operating costs. Selling, general and administrative costs rose 6.5%, and we recorded $15.6 million of impairment charges on 29 underperforming restaurants. Net loss widened to $8.1 million from $6.6 million, after a tax benefit of $14.7 million. Total debt rose to $213.1 million from $199.2 million. Operating cash flow fell to $59.6 million from $130.1 million. Cash rose to $31.0 million from $19.2 million, and we had $192.1 million of unused borrowing capacity at year end. We expect operating cash flow to cover debt service, capital spending and working capital for at least the next 12 months.",
+  "facts": {
+   "company": "Copperleaf Grill: full-service casual restaurant chain (gourmet burgers), owned and franchised",
+   "business_model": "consumer",
+   "products": [
+    "gourmet burgers with all-you-can-eat fries; other entrees, drinks",
+    "Ember Rewards: fictitious name for the filing's loyalty programme (relaunched next year)",
+    "Vellini Pizza: fictitious name for the filing's licensed partner pizza brand (Donatos)"
+   ],
+   "customers": [
+    "middle-income, multi-generational families and groups; average check $13.86"
+   ],
+   "channels": [
+    "468 owned and 105 franchised restaurants",
+    "off-premise: takeaway, catering, delivery"
+   ],
+   "locations": [
+    "Arvenia: fictitious name for the home country (the filing's U.S.); one province of a neighbouring country"
+   ],
+   "ownership": "independent listed company (not stated in the text)",
+   "competitors": [
+    "casual dining chains; quick-service and fast-casual; supermarkets (names removed)"
+   ],
+   "market_position": "larger national chains have more marketing resources",
+   "strategy_items": [
+    "simplify menu around core burgers",
+    "new brand campaign",
+    "new loyalty programme, digital ordering and delivery",
+    "Vellini Pizza in about 103 restaurants next year and 155 in each of the two years after",
+    "at least 50% of cash flows to reduce debt",
+    "term loan repaid at 7% a year"
+   ],
+   "constraints": [
+    "about 25,320 team members",
+    "total debt $213.1 million",
+    "operating cash flow $59.6 million"
+   ],
+   "key_figures": [
+    {
+     "name": "restaurant revenue",
+     "value": 1340,
+     "unit": "$m",
+     "note": "DERIVED: filing states '$1.3 billion' (rounded); moved by 3% = about 1.34 billion; the fall 26.7 moved = 27.5 gives 27.5 / 1,367.5 = 2.0% as stated"
+    },
+    {
+     "name": "revenue change",
+     "value": "-27.5 (-2.0%)",
+     "unit": "$m"
+    },
+    {
+     "name": "bridge",
+     "value": "-20.8 closed, -7.9 comparable, +1.2 new",
+     "unit": "$m",
+     "note": "filing -20.2, -7.7, +1.2, moved by 3%"
+    },
+    {
+     "name": "comparable guest count",
+     "value": -4.7,
+     "unit": "%"
+    },
+    {
+     "name": "franchise revenue",
+     "value": "+0.5% (comparable franchise sales +0.8%)",
+     "unit": "%"
+    },
+    {
+     "name": "restaurant operating costs",
+     "value": "82.1 (81.0 prior)",
+     "unit": "% of restaurant revenue"
+    },
+    {
+     "name": "SG&A change",
+     "value": 6.5,
+     "unit": "%"
+    },
+    {
+     "name": "impairment",
+     "value": "15.6 on 29 restaurants",
+     "unit": "$m",
+     "note": "filing 15.1, moved by 3%"
+    },
+    {
+     "name": "net loss",
+     "value": "8.1 (6.6 prior)",
+     "unit": "$m"
+    },
+    {
+     "name": "tax benefit",
+     "value": 14.7,
+     "unit": "$m"
+    },
+    {
+     "name": "total debt",
+     "value": "213.1 (199.2 prior)",
+     "unit": "$m"
+    },
+    {
+     "name": "operating cash flow",
+     "value": "59.6 (130.1 prior)",
+     "unit": "$m",
+     "note": "filing 57.9; prior DERIVED 57.9 + stated decrease 68.4 = 126.3, moved by 3%"
+    },
+    {
+     "name": "cash",
+     "value": "31.0 (19.2 prior)",
+     "unit": "$m"
+    },
+    {
+     "name": "unused borrowing capacity",
+     "value": 192.1,
+     "unit": "$m"
+    },
+    {
+     "name": "restaurants",
+     "value": "573 = 468 + 105",
+     "unit": "count",
+     "note": "filing 556 = 454 + 102, moved by 3%"
+    },
+    {
+     "name": "two largest franchisees",
+     "value": 44,
+     "unit": "restaurants",
+     "note": "filing 43, moved by 3%"
+    },
+    {
+     "name": "average check",
+     "value": 13.86,
+     "unit": "$",
+     "note": "filing 13.46, moved by 3%"
+    },
+    {
+     "name": "burger share of entree sales",
+     "value": 66,
+     "unit": "%"
+    },
+    {
+     "name": "food cost shares",
+     "value": "beef 14, potatoes 13, poultry 9; 60% fixed-price",
+     "unit": "%"
+    },
+    {
+     "name": "team members",
+     "value": "25,320; about 57 per restaurant",
+     "unit": "people",
+     "note": "filing 24,586 and about 55, moved by 3%"
+    },
+    {
+     "name": "pizza roll-out",
+     "value": "103 / 155 / 155",
+     "unit": "restaurants",
+     "note": "filing about 100 / 150 / 150, moved by 3%"
+    },
+    {
+     "name": "debt reduction share",
+     "value": 50,
+     "unit": "% of available cash flows"
+    },
+    {
+     "name": "term loan amortisation",
+     "value": 7,
+     "unit": "% a year"
+    }
+   ],
+   "names": [
+    {
+     "name": "Ember Rewards",
+     "kind": "product"
+    },
+    {
+     "name": "Arvenia",
+     "kind": "place"
+    },
+    {
+     "name": "Vellini Pizza",
+     "kind": "brand"
+    }
+   ],
+   "source_changes": "money figures and counts moved by about 3% and kept consistent; shares and rates kept; all names and places fictitious; the average-check rise (4.1%) is not given as a number because 0.953 x 1.041 implies -0.8%, not the filing's stated -0.6% comparable change"
+  },
+  "hooks": [
+   {
+    "type": "distant-conflict",
+    "fact": "gourmet burgers are the core product",
+    "sentences": [
+     "Our signature product is a line of gourmet burgers made from fresh ground beef, served with all-you-can-eat fries.",
+     "We are simplifying the menu to emphasise our core gourmet burgers, ingredient quality and innovation."
+    ]
+   },
+   {
+    "type": "distant-conflict",
+    "fact": "franchisees run and pay for part of the chain",
+    "sentences": [
+     "Franchisees run 105 of our restaurants, and our two largest franchisees own 44 of them.",
+     "Franchise revenue rose 0.5%, helped by a 0.8% rise in comparable franchise restaurant sales."
+    ]
+   },
+   {
+    "type": "distant-conflict",
+    "fact": "family-friendly atmosphere",
+    "sentences": [
+     "Our restaurants offer a casual, playful and family-friendly atmosphere, and guests can set the pace of their visit.",
+     "Our new brand campaign stresses our family-friendly atmosphere and shareable dishes."
+    ]
+   },
+   {
+    "type": "local-contradiction",
+    "topic": "competitors",
+    "sentences": [
+     "Our main competition is other sit-down casual dining restaurants.",
+     "On some occasions we also compete with quick-service and fast-casual restaurants.",
+     "We also compete for off-premise occasions, including online ordering, delivery, takeaway and catering."
+    ]
+   },
+   {
+    "type": "local-contradiction",
+    "topic": "our guests and how we reach them",
+    "sentences": [
+     "Our guests are mainly middle-income, multi-generational families and groups in Arvenia.",
+     "The average check per guest was $13.86 in the year, including drinks.",
+     "We reach guests through national television, digital and social media, email, loyalty offers and public relations."
+    ]
+   },
+   {
+    "type": "conclusion",
+    "claim": "We expect it to improve guest engagement and restaurant traffic.",
+    "evidence": [
+     "The campaign has moved our messaging away from price toward the value of the experience."
+    ]
+   },
+   {
+    "type": "conclusion",
+    "claim": "We expect Vellini Pizza to add to sales and gross margin.",
+    "evidence": [
+     "Under a licence, our restaurants will make and serve Vellini Pizza for dine-in and off-premise guests, and we will pay royalties on those sales."
+    ]
+   },
+   {
+    "type": "conclusion",
+    "claim": "We expect operating cash flow to cover debt service, capital spending and working capital for at least the next 12 months.",
+    "evidence": [
+     "Cash rose to $31.0 million from $19.2 million, and we had $192.1 million of unused borrowing capacity at year end."
+    ]
+   },
+   {
+    "type": "plan-constraint",
+    "plan": "We plan to use at least 50% of available cash flows to reduce debt.",
+    "constraint": "Total debt rose to $213.1 million from $199.2 million."
+   },
+   {
+    "type": "plan-constraint",
+    "plan": "We plan to offer Vellini Pizza in about 103 restaurants in the coming year and 155 in each of the following two years.",
+    "constraint": "We have about 25,320 team members, and a typical restaurant employs about 57, most of them part-time."
+   },
+   {
+    "type": "plan-constraint",
+    "plan": "Under our new credit agreement, signed after year end, we will repay the term loan at 7% of its original amount a year.",
+    "constraint": "Operating cash flow fell to $59.6 million from $130.1 million."
+   }
+  ]
+ },
+ "errors": [],
+ "warnings": [
+  "capitalised words also in the filing: Restaurant"
+ ],
+ "writer": "claude-opus-5-5 (Claude Code research session)",
+ "origin": "EDGAR 2019",
+ "structure": "financial",
+ "manual_sha": "c16764171a389049"
+}

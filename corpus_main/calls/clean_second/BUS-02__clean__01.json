@@ -1,0 +1,40 @@
+{
+ "doc": "BUS-02",
+ "variant": "clean",
+ "k": 1,
+ "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+ "temperature": 0.7,
+ "n_messages_sent": 1,
+ "prompt_sha": "402c742366b12688",
+ "timestamp": "2026-11-16T13:50:38",
+ "status": 200,
+ "content": "{\n  \"score\": 6,\n  \"strengths\": [\n    \"Diversified revenue streams across supercar manufacturing, vehicle conversion, engineering services, and branded merchandise\",\n    \"Strong revenue growth of 127% year-over-year to $14.1 million\",\n    \"Significant profitability improvement: moved from operating loss of $2.9M to operating income of $3.1M, and net loss of $5.5M to net profit of $2.5M\",\n    \"Gross margin expansion from 40% to 66% driven by high-margin engineering services\",\n    \"Positive operating cash flow of $3.2 million and working capital deficit reduction from $3.3M to $0.8M\",\n    \"Established dealer network of 40+ franchised and exotic car dealers across the US with exclusive territories\",\n    \"Strategic Asian partnership with potential manufacturing phase and race-car development agreement worth $15M+\",\n    \"In-house engineering capabilities and experienced founder providing credibility\",\n    \"Active supply chain diversification with 1,000+ components from 100+ suppliers and secondary sourcing initiatives\",\n    \"Brand building through social media, paid members' club, and international auto show appearances\",\n    \"Seasonal risk mitigation via performance pickup truck introduction\"\n  ],\n  \"weaknesses\": [\n    {\n      \"weakness\": \"Extreme revenue concentration risk from single engineering services client\",\n      \"evidence\": \"Most of the growth came from engineering services for our Asian partner, which accounted for about $11 million, or roughly 78% of total revenue.\"\n    },\n    {\n      \"weakness\": \"Uncertain terms for future manufacturing phase with key Asian partner\",\n      \"evidence\": \"Once the sports car engineering project is finished, we expect to move to a manufacturing phase with our Asian partner, although the terms for that phase have not yet been agreed.\"\n    },\n    {\n      \"weakness\": \"Working capital remains in deficit despite improvement\",\n      \"evidence\": \"our working capital deficit fell from $3.3 million to about $0.8 million.\"\n    },\n    {\n      \"weakness\": \"Very limited production scale for flagship supercar\",\n      \"evidence\": \"First, we build a very limited run of hand-assembled supercars from the ground up; only a handful will be built, and the first has been sold.\"\n    },\n    {\n      \"weakness\": \"Short warranty period on flagship supercar compared to converted models\",\n      \"evidence\": \"Our converted models carry a 36,000-mile or 3-year limited warranty, whereas our flagship supercar includes a 12,000-mile or 12-month limited warranty.\"\n    },\n    {\n      \"weakness\": \"Dependence on state regulatory approval for direct-to-consumer sales strategy\",\n      \"evidence\": \"Our plans are to grow our dealer network, open our own stand-alone showrooms, and in time sell vehicles online, once we have worked through state rules on direct vehicle sales.\"\n    },\n    {\n      \"weakness\": \"Competitors possess far greater financial resources, distribution, and marketing budgets\",\n      \"evidence\": \"Many established competitors possess far greater financial resources, broader distribution channels and larger marketing budgets than we do.\"\n    },\n    {\n      \"weakness\": \"Race-car development agreement with Asian partner is only expected, not secured\",\n      \"evidence\": \"A separate race-car development agreement with the same partner is expected to bring in more than $15 million over its life.\"\n    },\n    {\n      \"weakness\": \"Low capital expenditure relative to operating cash flow, suggesting limited reinvestment\",\n      \"evidence\": \"Cash provided by operations of $3.2 million allowed us to fund $0.5 million in capital expenditures for property and equipment.\"\n    },\n    {\n      \"weakness\": \"Small team of 35 employees managing complex multi-line operations\",\n      \"evidence\": \"We employ about 35 full-time staff.\"\n    }\n  ]\n}",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 1198,
+  "completion_tokens": 1839,
+  "total_tokens": 3037,
+  "cost": 0,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0,
+   "upstream_inference_prompt_cost": 0,
+   "upstream_inference_completions_cost": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 986,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "reported_model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+ "attempts": [
+  200
+ ]
+}

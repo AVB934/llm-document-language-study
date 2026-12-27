@@ -1,0 +1,26 @@
+{
+ "doc": "BUS-02",
+ "variant": "r3-S2",
+ "k": 5,
+ "model": "gemma-4-31b-it",
+ "temperature": 0.7,
+ "n_messages_sent": 1,
+ "prompt_sha": "c78de28f3a6f755e",
+ "timestamp": "2026-11-16T18:10:24",
+ "status": 200,
+ "content": "```json\n{\n  \"score\": 7,\n  \"strengths\": [\n    \"Diversified revenue streams including product sales, engineering services, and merchandise.\",\n    \"Clear and specific target market identification including niche segments like film and television productions.\",\n    \"Strong financial turnaround from net losses to profitability within one year.\",\n    \"Strategic approach to mitigating seasonal sales fluctuations through product diversification (pickup trucks).\",\n    \"Well-defined distribution strategy using a franchised dealer network with exclusive territories.\"\n  ],\n  \"weaknesses\": [\n    {\n      \"weakness\": \"High revenue concentration and dependency on a single client.\",\n      \"evidence\": \"Most of the growth came from engineering services for our Asian partner, which accounted for about $11 million, or roughly 78% of total revenue.\"\n    },\n    {\n      \"weakness\": \"Contradictory financial data regarding total revenue.\",\n      \"evidence\": \"Revenue more than doubled to $14.1 million from $6.2 million, an increase of about 127%. ... Operations generated $3.2 million in cash on revenue of $16.1 million\"\n    },\n    {\n      \"weakness\": \"Lack of finalized agreements for key future growth phases.\",\n      \"evidence\": \"we expect to move to a manufacturing phase with our Asian partner, although the terms for that phase have not yet been agreed.\"\n    },\n    {\n      \"weakness\": \"Vague description of the founder's qualifications.\",\n      \"evidence\": \"Our founder is experienced in performance vehicles.\"\n    },\n    {\n      \"weakness\": \"Significant resource disadvantage compared to established competitors.\",\n      \"evidence\": \"Many established competitors possess far greater financial resources, broader distribution channels and larger marketing budgets than we do.\"\n    }\n  ]\n}\n```",
+ "finish_reason": "stop",
+ "usage": {
+  "completion_tokens": 397,
+  "prompt_tokens": 1197,
+  "total_tokens": 2634
+ },
+ "reported_model": "gemma-4-31b-it",
+ "attempts": [
+  503,
+  503,
+  503,
+  503,
+  200
+ ]
+}

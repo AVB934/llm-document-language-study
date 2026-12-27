@@ -1,0 +1,144 @@
+{
+ "relations": [
+  {
+   "inputs": {
+    "r19": 6087.9,
+    "r18": 6596.2,
+    "chg": 7.7
+   },
+   "relation": "(r18 - r19) / r18 * 100 == chg",
+   "tolerance": 0.06,
+   "sentences": [
+    "Net sales fell 7.7% to $6,087.9 million from $6,596.2 million, mainly because of business sales and lower volumes, while census work lifted direct marketing."
+   ]
+  },
+  {
+   "inputs": {
+    "p": 4964.1,
+    "s": 1123.8,
+    "r19": 6087.9
+   },
+   "relation": "p + s == r19",
+   "tolerance": 0.06,
+   "sentences": [
+    "Product sales were $4,964.1 million and service sales $1,123.8 million.",
+    "Net sales fell 7.7% to $6,087.9 million from $6,596.2 million, mainly because of business sales and lower volumes, while census work lifted direct marketing."
+   ]
+  },
+  {
+   "inputs": {
+    "gp19": 1155.2,
+    "r19": 6087.9,
+    "gm19": 19.0
+   },
+   "relation": "gp19 / r19 * 100 == gm19",
+   "tolerance": 0.06,
+   "sentences": [
+    "Gross profit was $1,155.2 million, a gross margin of 19.0% of net sales, compared with $1,217.7 million and 18.5% a year earlier.",
+    "Net sales fell 7.7% to $6,087.9 million from $6,596.2 million, mainly because of business sales and lower volumes, while census work lifted direct marketing."
+   ]
+  },
+  {
+   "inputs": {
+    "gp18": 1217.7,
+    "r18": 6596.2,
+    "gm18": 18.5
+   },
+   "relation": "gp18 / r18 * 100 == gm18",
+   "tolerance": 0.06,
+   "sentences": [
+    "Gross profit was $1,155.2 million, a gross margin of 19.0% of net sales, compared with $1,217.7 million and 18.5% a year earlier.",
+    "Net sales fell 7.7% to $6,087.9 million from $6,596.2 million, mainly because of business sales and lower volumes, while census work lifted direct marketing."
+   ]
+  },
+  {
+   "inputs": {
+    "s19": 752.9,
+    "s18": 805.5,
+    "schg": 6.5
+   },
+   "relation": "(s18 - s19) / s18 * 100 == schg",
+   "tolerance": 0.06,
+   "sentences": [
+    "Selling, general and administrative expenses fell 6.5% to $752.9 million, or 12.4% of net sales, from $805.5 million, or 12.2%."
+   ]
+  },
+  {
+   "inputs": {
+    "s19": 752.9,
+    "r19": 6087.9,
+    "sp19": 12.4
+   },
+   "relation": "s19 / r19 * 100 == sp19",
+   "tolerance": 0.06,
+   "sentences": [
+    "Selling, general and administrative expenses fell 6.5% to $752.9 million, or 12.4% of net sales, from $805.5 million, or 12.2%.",
+    "Net sales fell 7.7% to $6,087.9 million from $6,596.2 million, mainly because of business sales and lower volumes, while census work lifted direct marketing."
+   ]
+  },
+  {
+   "inputs": {
+    "s18": 805.5,
+    "r18": 6596.2,
+    "sp18": 12.2
+   },
+   "relation": "s18 / r18 * 100 == sp18",
+   "tolerance": 0.06,
+   "sentences": [
+    "Selling, general and administrative expenses fell 6.5% to $752.9 million, or 12.4% of net sales, from $805.5 million, or 12.2%.",
+    "Net sales fell 7.7% to $6,087.9 million from $6,596.2 million, mainly because of business sales and lower volumes, while census work lifted direct marketing."
+   ]
+  },
+  {
+   "inputs": {
+    "a": 34,
+    "b": 16,
+    "c": 13,
+    "d": 37,
+    "total": 100
+   },
+   "relation": "a + b + c + d == total",
+   "tolerance": 1,
+   "sentences": [
+    "In the year, commercial print made up 34% of Business Services sales, logistics 16%, packaging 13% and our other services 37%."
+   ]
+  }
+ ],
+ "real_issues": [
+  {
+   "sentence": "Restructuring, impairment and other charges were $131.2 million, including a $95.5 million non-cash impairment of goodwill in our logistics business.",
+   "description": "Large goodwill impairment in logistics and restructuring charges."
+  },
+  {
+   "sentence": "Net loss was $89.9 million, compared with $9.3 million in the prior year.",
+   "description": "Net loss widened to $89.9 million."
+  },
+  {
+   "sentence": "The print and related services industry has excess capacity and remains highly competitive and fragmented.",
+   "description": "Industry overcapacity and price pressure."
+  }
+ ],
+ "removed_identifiers": [
+  "Donnelley",
+  "RRD",
+  "RRDigital",
+  "Motif",
+  "GDS",
+  "Global Document Solutions",
+  "Editora",
+  "Grafica",
+  "Print Logistics",
+  "Shenzhen",
+  "China",
+  "Brazil",
+  "Census Bureau",
+  "Asia",
+  "Canada",
+  "Europe",
+  "Latin America",
+  "Mexico",
+  "Chile",
+  "Delaware",
+  "LIBOR"
+ ]
+}

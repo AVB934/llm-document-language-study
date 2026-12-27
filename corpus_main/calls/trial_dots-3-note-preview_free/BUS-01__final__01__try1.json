@@ -1,0 +1,41 @@
+{
+ "doc": "BUS-01",
+ "k": 1,
+ "round": 1,
+ "model": "dots-studio/dots-3-note-preview:free",
+ "temperature": 0.7,
+ "max_tokens": 4000,
+ "prompt_sha": "d2580e232ad1174d",
+ "timestamp": "2026-11-17T08:09:32",
+ "status": 200,
+ "content": "{\"score\": 7, \"strengths\": [\"Certified B Corporation with a central social and environmental mission.\", \"Diverse product range including single-origin, blends, decaffeinated, flavoured coffees, and custom-branded products.\", \"Direct sourcing from small-scale farmer cooperatives in more than ten countries.\", \"Stable wholesale customer base with no single account exceeding 15% of sales.\", \"Significant financial improvement: sales grew by 28%, gross margin increased from 42% to 45%, and net profit turned from a loss to $280,000.\", \"Effective cost management through a purchasing team and importing partner, reducing interest costs.\", \"Expansion plans including installing a second roaster to increase capacity by 40% and using outside distributors for efficiency.\"], \"weaknesses\": [{\"weakness\": \"Highly competitive market with many specialty roasters and larger competitors acquiring smaller ones.\", \"evidence\": \"The specialty coffee market is highly competitive.\"}, {\"weakness\": \"Heavy reliance on wholesale customers, which account for about 92% of revenue.\", \"evidence\": \"Most of our revenue (about 92%) comes from wholesale customers\"}, {\"weakness\": \"Risk of losing shelf space in supermarkets due to frequent range reviews.\", \"evidence\": \"Supermarket buyers review their coffee ranges once or twice a year, so shelf space can be lost at short notice.\"}, {\"weakness\": \"Limited financial and marketing resources compared to larger competitors.\", \"evidence\": \"Many competitors have far greater financial and marketing resources than we do.\"}, {\"weakness\": \"Seasonal sales pattern, with the second half of the year stronger than the first.\", \"evidence\": \"Sales are seasonal, and the second half of the year is usually stronger than the first.\"}, {\"weakness\": \"Volatility in green coffee prices, which can impact profitability.\", \"evidence\": \"Green coffee prices are likely to stay volatile, so we review our purchasing plan every quarter.\"}, {\"weakness\": \"Recent sales growth was partly due to a one-time event, which may not be sustainable.\", \"evidence\": \"Most of this growth came from a single wholesale customer whose own roasting facility was temporarily out of action; we roasted their coffee for them until it reopened.\"}]}",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 1199,
+  "completion_tokens": 1929,
+  "total_tokens": 3128,
+  "cost": 0,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0,
+   "upstream_inference_prompt_cost": 0,
+   "upstream_inference_completions_cost": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 1762,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "reported_model": "dots-studio/dots-3-note-preview:free",
+ "attempts": [
+  200
+ ],
+ "outcome": "ok"
+}

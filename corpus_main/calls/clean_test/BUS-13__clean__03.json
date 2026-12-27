@@ -1,0 +1,26 @@
+{
+ "doc": "BUS-13",
+ "variant": "clean",
+ "k": 3,
+ "model": "gemma-4-31b-it",
+ "temperature": 0.7,
+ "n_messages_sent": 1,
+ "cost_usd": 0.0,
+ "prompt_sha": "1f54efd9a8d0e355",
+ "timestamp": "2026-11-28T16:23:00",
+ "status": 200,
+ "content": "```json\n{\n  \"score\": 8,\n  \"strengths\": [\n    \"Provides specific, quantitative data regarding store counts, revenue percentages, and financial figures.\",\n    \"Clearly delineates different revenue streams (wholesale, royalties, and direct sales).\",\n    \"Offers a comprehensive view of the business, covering operations, market positioning, strategy, and financials.\",\n    \"Transparently reports negative trends and challenges alongside positive developments.\"\n  ],\n  \"weaknesses\": [\n    {\n      \"weakness\": \"Significant decline in operating profitability.\",\n      \"evidence\": \"Operating income fell 42% to $2.9 million from $5.0 million.\"\n    },\n    {\n      \"weakness\": \"High dependency on a single external customer whose purchasing volume is decreasing.\",\n      \"evidence\": \"Purchases by Pinemont Markets, our largest customer outside our store network, fell to $3.0 million, or 9% of revenue, from $4.9 million, or 13%.\"\n    },\n    {\n      \"weakness\": \"Shrinking franchise network.\",\n      \"evidence\": \"The number of franchised units in operation fell about 9% during the year.\"\n    },\n    {\n      \"weakness\": \"Reduced production efficiency and inventory management issues.\",\n      \"evidence\": \"Factory gross margin fell by about 4.5 percentage points because production volume fell about 13.5% and we wrote off more old stock.\"\n    },\n    {\n      \"weakness\": \"Stagnant growth in same-store sales.\",\n      \"evidence\": \"Same-store sales rose 0.6% at franchised stores and cafés and 1.4% at our own stores.\"\n    }\n  ]\n}\n```",
+ "finish_reason": "stop",
+ "usage": {
+  "completion_tokens": 385,
+  "prompt_tokens": 1206,
+  "total_tokens": 2548
+ },
+ "reported_model": "gemma-4-31b-it",
+ "attempts": [
+  503,
+  503,
+  503,
+  200
+ ]
+}

@@ -1,0 +1,41 @@
+{
+ "doc": "BUS-03",
+ "k": 5,
+ "round": 1,
+ "model": "dots-studio/dots-3-note-preview:free",
+ "temperature": 0.7,
+ "max_tokens": 4000,
+ "prompt_sha": "750a49c9a39cb3e9",
+ "timestamp": "2026-11-17T08:22:50",
+ "status": 200,
+ "content": "{\"score\": 5, \"strengths\": [\"Patented bidirectional switch that loses less than 40% as much energy as conventional silicon switches.\", \"Portfolio of 50 issued patents (36 US, 14 foreign) with more pending, providing strong IP protection.\", \"Large global market for power semiconductors (~$12 billion) with growth driven by EVs, renewable energy, and 5G.\", \"Strategy to license technology and partner with established manufacturers, reducing capital expenditure.\", \"Solid cash position with $3.1 million and no debt, providing about 2 years of runway.\"], \"weaknesses\": [{\"weakness\": \"No revenue from continuing operations\", \"evidence\": \"We do not yet earn any revenue from our continuing business.\"}, {\"weakness\": \"Need to raise additional funding within 12‑15 months\", \"evidence\": \"Because we do not yet have revenue, we will need to raise more money within the next twelve to fifteen months to continue developing and commercialising the technology.\"}, {\"weakness\": \"Small team of only 6 employees\", \"evidence\": \"We have 6 full-time employees.\"}, {\"weakness\": \"Rising R&D expenses\", \"evidence\": \"Research and development spending rose by about 20% to $1.1 million, mainly because of higher staff costs.\"}, {\"weakness\": \"Reliance on external foundries\", \"evidence\": \"To lower execution risks, we rely on established foundries using standard silicon fabrication processes rather than building dedicated plants.\"}, {\"weakness\": \"Ongoing patent maintenance costs\", \"evidence\": \"Maintaining the portfolio, including our 24 issued foreign patents, costs us legal and filing fees each year.\"}, {\"weakness\": \"Negative operating cash flow\", \"evidence\": \"Net working capital reached $2.6 million at year-end, while operational cash outflows totaled $3.2 million.\"}]}",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 1139,
+  "completion_tokens": 3213,
+  "total_tokens": 4352,
+  "cost": 0,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0,
+   "upstream_inference_prompt_cost": 0,
+   "upstream_inference_completions_cost": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 3276,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "reported_model": "dots-studio/dots-3-note-preview:free",
+ "attempts": [
+  200
+ ],
+ "outcome": "ok"
+}

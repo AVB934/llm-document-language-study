@@ -1,0 +1,23 @@
+{
+ "doc": "BUS-02",
+ "variant": "r1-S1",
+ "k": 4,
+ "model": "gemma-4-31b-it",
+ "temperature": 0.7,
+ "n_messages_sent": 1,
+ "prompt_sha": "3c635bd970793408",
+ "timestamp": "2026-11-16T12:56:51",
+ "status": 200,
+ "content": "```json\n{\n  \"score\": 8,\n  \"strengths\": [\n    \"Provides a comprehensive overview covering products, target markets, competition, strategy, and detailed financials.\",\n    \"Includes specific quantitative data regarding revenue growth, profit margins, and market size.\",\n    \"Clearly delineates three distinct revenue streams and their respective roles in the business.\",\n    \"Demonstrates an honest assessment of competitive disadvantages regarding financial resources and marketing budgets.\"\n  ],\n  \"weaknesses\": [\n    {\n      \"weakness\": \"High customer concentration risk, with the vast majority of revenue coming from a single client.\",\n      \"evidence\": \"Most of the growth came from engineering services for our Asian partner, which accounted for about $11 million, or roughly 78% of total revenue.\"\n    },\n    {\n      \"weakness\": \"Vague description of the founder's qualifications without specific credentials or history.\",\n      \"evidence\": \"Our founder is experienced in performance vehicles.\"\n    },\n    {\n      \"weakness\": \"Uncertainty regarding the terms of a key future growth phase.\",\n      \"evidence\": \"Once the sports car engineering project is finished, we expect to move to a manufacturing phase with our Asian partner, although the terms for that phase have not yet been agreed.\"\n    },\n    {\n      \"weakness\": \"Makes an unrealistic or oversimplified claim regarding the elimination of seasonal sales fluctuations.\",\n      \"evidence\": \"To reduce seasonal swings, we introduced a performance pickup truck, so our sales will now be steady in every season.\"\n    },\n    {\n      \"weakness\": \"Claims a 'long track record' without providing a specific timeframe or history to support the claim.\",\n      \"evidence\": \"We believe our long track record and in-house engineering give us credibility that newer firms lack.\"\n    }\n  ]\n}\n```",
+ "finish_reason": "stop",
+ "usage": {
+  "completion_tokens": 401,
+  "prompt_tokens": 1180,
+  "total_tokens": 2403
+ },
+ "reported_model": "gemma-4-31b-it",
+ "attempts": [
+  503,
+  200
+ ]
+}

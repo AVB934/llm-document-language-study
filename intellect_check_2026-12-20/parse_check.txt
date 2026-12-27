@@ -1,0 +1,7 @@
+parser parse_reply_2026-12-16.py sha256 0f6a2a87
+
+EN: parse status ok | total 19 (stated 19) | scores Company and products 4, Target market and customers 4, Competition 4, Strategy and growth plans 4, Financial summary 3 | problems 4 | names new
+EN: issues 0
+EN: notes 0
+EN: Telugu letters: whole reply 0 | outside the problems list 0 | copied part 0 | explanation part 0 | problems with no ' - ' 0 (Telugu in them 0)
+TE: call status rate_limited; not parsed

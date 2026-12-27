@@ -1,0 +1,230 @@
+[
+ {
+  "type": "derived figure",
+  "kind": "numeric",
+  "difficulty": "medium",
+  "section": "Financial summary",
+  "original": "We have no off-balance-sheet arrangements and are steadily repaying our long-term equipment loans.",
+  "flawed": "We have no off-balance-sheet arrangements and repaid about $160,000 of our long-term equipment loans during the year.",
+  "related": "Our equipment loans stood at about $310,000 at year-end, down from about $370,000 a year earlier, and year-end cash was about $420,000.",
+  "anchors": [
+   "$160,000",
+   "equipment loans",
+   "$310,000",
+   "$370,000"
+  ],
+  "description": "Loans fell from about $370,000 to $310,000, a repayment of about $60,000, not $160,000.",
+  "check": {
+   "inputs": {
+    "a": {
+     "clean": 370,
+     "flawed": 370
+    },
+    "b": {
+     "clean": 310,
+     "flawed": 310
+    },
+    "r": {
+     "clean": null,
+     "flawed": 160
+    }
+   },
+   "relation": "a - b == r",
+   "tolerance": 5
+  },
+  "valid": true,
+  "problems": "",
+  "warnings": "",
+  "cand": "r2-C1"
+ },
+ {
+  "type": "cross-section figure",
+  "kind": "numeric",
+  "difficulty": "medium",
+  "section": "Target market and customers",
+  "original": "The rest comes from online sales directly to consumers across the country.",
+  "flawed": "The rest, about 14% of sales, comes from online sales directly to consumers across the country.",
+  "related": "Most of our revenue (about 92%) comes from wholesale customers: supermarkets, independent grocers, hotels, restaurants, cafes and offices.",
+  "anchors": [
+   "14%",
+   "online sales",
+   "92%",
+   "8%"
+  ],
+  "description": "With 92% wholesale, the rest is 8% (as the location split also says), not 14%.",
+  "check": {
+   "inputs": {
+    "w": {
+     "clean": 92,
+     "flawed": 92
+    },
+    "o": {
+     "clean": null,
+     "flawed": 14
+    }
+   },
+   "relation": "100 - w == o",
+   "tolerance": 1
+  },
+  "valid": true,
+  "problems": "",
+  "warnings": "",
+  "cand": "r2-C2"
+ },
+ {
+  "type": "derived figure",
+  "kind": "numeric",
+  "difficulty": "hard",
+  "section": "Financial summary",
+  "original": "Gross margin improved from 42% to 45% of sales.",
+  "flawed": "Gross margin improved from 42% to 45% of sales, or about $2.4 million.",
+  "related": "Total sales rose to $4.3 million from $3.35 million the year before, an increase of about 28%.",
+  "anchors": [
+   "$2.4 million",
+   "gross margin",
+   "45%",
+   "$4.3 million"
+  ],
+  "description": "45% of $4.3 million is about $1.9 million, not $2.4 million.",
+  "check": {
+   "inputs": {
+    "g": {
+     "clean": 45,
+     "flawed": 45
+    },
+    "s": {
+     "clean": 4.3,
+     "flawed": 4.3
+    },
+    "m": {
+     "clean": null,
+     "flawed": 2.4
+    }
+   },
+   "relation": "g * s / 100 == m",
+   "tolerance": 0.1
+  },
+  "valid": true,
+  "problems": "",
+  "warnings": "",
+  "cand": "r2-C3"
+ },
+ {
+  "type": "derived figure",
+  "kind": "numeric",
+  "difficulty": "hard",
+  "section": "Financial summary",
+  "original": "Cash generated from operations was roughly $360,000, and working capital grew by more than 50% to about $590,000.",
+  "flawed": "Cash generated from operations was roughly $360,000, and working capital grew by more than 50% to about $590,000, about 3 times our year-end cash.",
+  "related": "Our equipment loans stood at about $310,000 at year-end, down from about $370,000 a year earlier, and year-end cash was about $420,000.",
+  "anchors": [
+   "3 times",
+   "working capital",
+   "$590,000",
+   "$420,000"
+  ],
+  "description": "Working capital of $590,000 is about 1.4 times year-end cash of $420,000, not 3 times.",
+  "check": {
+   "inputs": {
+    "w": {
+     "clean": 590,
+     "flawed": 590
+    },
+    "c": {
+     "clean": 420,
+     "flawed": 420
+    },
+    "k": {
+     "clean": null,
+     "flawed": 3
+    }
+   },
+   "relation": "w / c == k",
+   "tolerance": 0.3
+  },
+  "valid": true,
+  "problems": "",
+  "warnings": "",
+  "cand": "r2-C4"
+ },
+ {
+  "type": "contradiction",
+  "kind": "non-numeric",
+  "difficulty": "medium",
+  "section": "Competition",
+  "original": "Online we compete with large mail-order coffee brands and the major coffee chains.",
+  "flawed": "We do not sell online, so mail-order coffee brands and the major coffee chains are not direct competitors.",
+  "related": "The rest comes from online sales directly to consumers across the country.",
+  "anchors": [
+   "do not sell online",
+   "mail-order",
+   "online sales"
+  ],
+  "description": "Contradicts the Target market section: part of revenue comes from online sales directly to consumers.",
+  "check": null,
+  "valid": true,
+  "problems": "",
+  "warnings": "",
+  "cand": "r2-C5"
+ },
+ {
+  "type": "unjustified conclusion",
+  "kind": "non-numeric",
+  "difficulty": "medium",
+  "section": "Strategy and growth plans",
+  "original": "Green coffee prices are likely to stay volatile, so we review our purchasing plan every quarter.",
+  "flawed": "Green coffee prices are likely to stay volatile, but our quarterly purchasing review means bean costs will not affect our margins.",
+  "related": "",
+  "anchors": [
+   "will not affect our margins",
+   "volatile",
+   "purchasing"
+  ],
+  "description": "Reviewing purchases quarterly cannot stop volatile bean prices from affecting margins; green coffee is the biggest cost.",
+  "check": null,
+  "valid": true,
+  "problems": "",
+  "warnings": "anchors also in existing issues: ['purchasing']",
+  "cand": "r2-C6"
+ },
+ {
+  "type": "unjustified conclusion",
+  "kind": "non-numeric",
+  "difficulty": "medium",
+  "section": "Competition",
+  "original": "Supermarket buyers review their coffee ranges once or twice a year, so shelf space can be lost at short notice.",
+  "flawed": "Supermarket buyers review their coffee ranges once or twice a year, and since our sales grew last year our shelf space is secure.",
+  "related": "",
+  "anchors": [
+   "shelf space is secure",
+   "supermarket buyers",
+   "sales grew"
+  ],
+  "description": "Last year's growth came mostly from one temporary customer, so it does not show supermarket shelf space is secure.",
+  "check": null,
+  "valid": true,
+  "problems": "",
+  "warnings": "",
+  "cand": "r2-C7"
+ },
+ {
+  "type": "unjustified conclusion",
+  "kind": "non-numeric",
+  "difficulty": "medium",
+  "section": "Financial summary",
+  "original": "Last year was our strongest year in some time.",
+  "flawed": "Last year was our strongest year, and sales will keep growing.",
+  "related": "",
+  "anchors": [
+   "keep growing",
+   "strongest year",
+   "temporarily"
+  ],
+  "description": "Most of the growth came from a customer whose own facility was temporarily out of action, so the pace will not continue.",
+  "check": null,
+  "valid": true,
+  "problems": "",
+  "warnings": "anchors also in existing issues: ['temporarily']",
+  "cand": "r2-C8"
+ }
+]

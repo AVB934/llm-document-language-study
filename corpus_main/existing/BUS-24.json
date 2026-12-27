@@ -1,0 +1,37 @@
+[
+ {
+  "sentence": "Both of our main markets are highly cyclical: commercial aerospace depends on air traffic and airline finances, and defence on government spending.",
+  "description": "Both main markets are highly cyclical.",
+  "source": "writer: real issue"
+ },
+ {
+  "sentence": "The grounding of one aircraft maker's narrow-body model has slowed growth at some airlines.",
+  "description": "An aircraft grounding has slowed airline growth.",
+  "source": "writer: real issue, Gemma: clean reviews"
+ },
+ {
+  "sentence": "Customers can generally end contracts for convenience, although we would then recover costs incurred plus a reasonable profit.",
+  "description": "Customers can end contracts for convenience.",
+  "source": "writer: real issue"
+ },
+ {
+  "sentence": "A leading aircraft maker forecasts demand for more than 45,000 new aircraft over the next 20 years.",
+  "description": "hedged or unsupported statement already in the text",
+  "source": "pattern: weak statement"
+ },
+ {
+  "sentence": "Our top ten customers provide a significant share of revenue and include Arden Defence Systems and two large aircraft and aerostructure makers.",
+  "description": "criticised in 4/5 reviews of the clean document",
+  "source": "Gemma: clean reviews"
+ },
+ {
+  "sentence": "We compete mainly with second-tier and third-tier suppliers.",
+  "description": "criticised in 2/5 reviews of the clean document",
+  "source": "Gemma: clean reviews"
+ },
+ {
+  "sentence": "Industrial, medical and other markets provided the remaining 7%.",
+  "description": "criticised in 2/5 reviews of the clean document",
+  "source": "Gemma: clean reviews"
+ }
+]

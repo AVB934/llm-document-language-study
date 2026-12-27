@@ -1,0 +1,13 @@
+{
+ "text_sha": "485ea3d2f8ea5986",
+ "version": "v1 (batch BUS-19 to BUS-22)",
+ "auditor": "claude-opus-5-5 (Claude Code research session), separate pass after drafting, AUDIT_PROMPT instructions",
+ "inconsistencies": [],
+ "checked": [
+  "net sales -8% (614.5 vs 667.6); gross profit -12%, 34.7% and 36.3%; opex -3%, 37.8% and 35.8%; 213.0 - 232.2 = -19.2 and 242.2 - 238.9 = 3.3: consistent",
+  "net loss 22.9 vs operating loss 19.2: gap covered by interest (filing 3.5, moved 3.6), not stated as a sum",
+  "digital share 53.1% (Financial) vs 'more than half' (Target); credit card 21% of sales vs 'most purchases by card' incl. debit and other cards: consistent",
+  "liquidity: cash plus availability 37.3 vs required minimum 10.3; covenants met; profit plan $5.2 million; capex cut below $9.1 million: consistent",
+  "no changes needed"
+ ]
+}

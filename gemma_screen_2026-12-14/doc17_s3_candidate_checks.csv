@@ -1,0 +1,15 @@
+﻿id,check,result
+21-C4 (proposed),site_once_clean,pass
+21-C4 (proposed),anchor_once_clean,pass
+21-C4 (proposed),site_once_flawed_DOC-17,pass
+21-C4 (proposed),anchor_once_flawed_DOC-17,pass
+21-C4 (proposed),change_differs,pass
+21-C4 (proposed),site_right_before_anchor,pass
+21-C4 (proposed),same_section,pass
+21-C4 (proposed),anchor_is_forward_conclusion,pass
+21-C4 (proposed),no_new_figures,pass
+21-C4 (proposed),gemma_site_0_or_1,pass
+21-C4 (proposed),gemma_anchor_0_or_1,pass
+21-C4 (proposed),not_a_real_issue,pass
+21-C4 (proposed),on_conclusion_hook,pass
+21-C4 (proposed),no_overlap_with_S1_S2_S4,pass

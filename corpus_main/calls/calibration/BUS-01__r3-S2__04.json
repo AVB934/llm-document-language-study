@@ -1,0 +1,22 @@
+{
+ "doc": "BUS-01",
+ "variant": "r3-S2",
+ "k": 4,
+ "model": "gemma-4-31b-it",
+ "temperature": 0.7,
+ "n_messages_sent": 1,
+ "prompt_sha": "d2629007443c5040",
+ "timestamp": "2026-11-16T17:50:51",
+ "status": 200,
+ "content": "```json\n{\n  \"score\": 5,\n  \"strengths\": [\n    \"Comprehensive coverage of business operations, including product lines and distribution channels.\",\n    \"Clear identification of target demographics and market trends.\",\n    \"Detailed competitive analysis that acknowledges both direct and indirect threats.\",\n    \"Specific and actionable growth plans, such as increasing roasting capacity and shifting to third-party distributors.\",\n    \"Strong financial transparency regarding margins, operating expenses, and debt repayment.\"\n  ],\n  \"weaknesses\": [\n    {\n      \"weakness\": \"Contradictory information regarding the number of full-time employees.\",\n      \"evidence\": \"employ around 25 full-time staff\"\n    },\n    {\n      \"weakness\": \"Contradictory information regarding the number of full-time employees.\",\n      \"evidence\": \"certified B Corporation with about 40 full-time staff\"\n    },\n    {\n      \"weakness\": \"Contradictory reporting of year-end cash balances.\",\n      \"evidence\": \"helped us end the year with about $620,000 in cash\"\n    },\n    {\n      \"weakness\": \"Contradictory reporting of year-end cash balances.\",\n      \"evidence\": \"year-end cash was about $420,000\"\n    },\n    {\n      \"weakness\": \"Significant portion of revenue growth is non-recurring and unsustainable.\",\n      \"evidence\": \"Most of this growth came from a single wholesale customer whose own roasting facility was temporarily out of action\"\n    }\n  ]\n}\n```",
+ "finish_reason": "stop",
+ "usage": {
+  "completion_tokens": 351,
+  "prompt_tokens": 1187,
+  "total_tokens": 3454
+ },
+ "reported_model": "gemma-4-31b-it",
+ "attempts": [
+  200
+ ]
+}

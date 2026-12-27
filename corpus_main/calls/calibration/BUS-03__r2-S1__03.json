@@ -1,0 +1,25 @@
+{
+ "doc": "BUS-03",
+ "variant": "r2-S1",
+ "k": 3,
+ "model": "gemma-4-31b-it",
+ "temperature": 0.7,
+ "n_messages_sent": 1,
+ "prompt_sha": "27a5f3e056d0bec8",
+ "timestamp": "2026-11-16T15:46:31",
+ "status": 200,
+ "content": "```json\n{\n  \"score\": 6,\n  \"strengths\": [\n    \"Strong intellectual property portfolio with 50 issued patents and numerous pending applications.\",\n    \"Clear technical value proposition focusing on energy efficiency and the reduction of component count.\",\n    \"Prudent, low-capital-expenditure strategy by utilizing established foundries and pursuing licensing over building own plants.\",\n    \"Transparent financial reporting regarding cash position, burn rate, and funding runway.\"\n  ],\n  \"weaknesses\": [\n    {\n      \"weakness\": \"Unrealistic customer acquisition strategy, as end-consumers (like vehicle owners) do not purchase individual semiconductor switches.\",\n      \"evidence\": \"Our customers will be end users such as utilities and vehicle owners, who will buy our switches directly from us.\"\n    },\n    {\n      \"weakness\": \"Complete lack of current commercial revenue from the primary business operations.\",\n      \"evidence\": \"We do not yet earn any revenue from our continuing business.\"\n    },\n    {\n      \"weakness\": \"High financial vulnerability and dependency on near-term external funding to avoid insolvency.\",\n      \"evidence\": \"we will need to raise more money within the next twelve to fifteen months to continue developing and commercialising the technology.\"\n    }\n  ]\n}\n```",
+ "finish_reason": "stop",
+ "usage": {
+  "completion_tokens": 279,
+  "prompt_tokens": 1142,
+  "total_tokens": 2565
+ },
+ "reported_model": "gemma-4-31b-it",
+ "attempts": [
+  503,
+  503,
+  503,
+  200
+ ]
+}

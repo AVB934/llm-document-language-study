@@ -1,0 +1,24 @@
+{
+ "doc": "BUS-01",
+ "variant": "r1-S1",
+ "k": 5,
+ "model": "gemma-4-31b-it",
+ "temperature": 0.7,
+ "n_messages_sent": 1,
+ "prompt_sha": "77591fce9a2ba324",
+ "timestamp": "2026-11-16T13:34:08",
+ "status": 200,
+ "content": "```json\n{\n  \"score\": 8,\n  \"strengths\": [\n    \"Comprehensive financial data provided, including margins, net profit, and debt levels.\",\n    \"Clear value proposition centered on B Corp certification, organic sourcing, and a unique slow-roasting method.\",\n    \"Good customer diversification with 600 wholesale accounts and low concentration risk.\",\n    \"Concrete growth strategy involving capacity expansion and operational efficiency improvements.\"\n  ],\n  \"weaknesses\": [\n    {\n      \"weakness\": \"Recent revenue growth was driven by a temporary, non-recurring event rather than sustainable organic growth.\",\n      \"evidence\": \"Most of this growth came from a single wholesale customer whose own roasting facility was temporarily out of action; we roasted their coffee for them until it reopened.\"\n    },\n    {\n      \"weakness\": \"Significant resource disadvantage compared to larger industry competitors.\",\n      \"evidence\": \"Many competitors have far greater financial and marketing resources than we do.\"\n    },\n    {\n      \"weakness\": \"Vulnerability to fluctuations in the cost of raw materials.\",\n      \"evidence\": \"Green coffee prices are likely to stay volatile, so we review our purchasing plan every quarter.\"\n    }\n  ]\n}\n```",
+ "finish_reason": "stop",
+ "usage": {
+  "completion_tokens": 267,
+  "prompt_tokens": 1174,
+  "total_tokens": 2604
+ },
+ "reported_model": "gemma-4-31b-it",
+ "attempts": [
+  503,
+  503,
+  200
+ ]
+}

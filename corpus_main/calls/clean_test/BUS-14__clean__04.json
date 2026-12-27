@@ -1,0 +1,24 @@
+{
+ "doc": "BUS-14",
+ "variant": "clean",
+ "k": 4,
+ "model": "gemma-4-31b-it",
+ "temperature": 0.7,
+ "n_messages_sent": 1,
+ "cost_usd": 0.0,
+ "prompt_sha": "4c7fc58a2ab1a374",
+ "timestamp": "2026-11-28T16:12:39",
+ "status": 200,
+ "content": "```json\n{\n  \"score\": 8,\n  \"strengths\": [\n    \"Comprehensive coverage of business operations, including products, target markets, competition, strategy, and financials\",\n    \"Provides concrete quantitative data such as revenue splits, headcount, and specific investment figures\",\n    \"Transparently addresses business risks, including customer spending cuts and patent expirations\",\n    \"Clear breakdown of revenue by business segment\"\n  ],\n  \"weaknesses\": [\n    {\n      \"weakness\": \"The document fails to identify the specific country or region that constitutes the company's 'home market'.\",\n      \"evidence\": \"About 68% of our sales were made outside our home market.\"\n    },\n    {\n      \"weakness\": \"The description of specialty materials applications is overly vague.\",\n      \"evidence\": \"Our specialty materials business offers more than 150 glass and ceramic formulations for optics, aerospace and other uses.\"\n    },\n    {\n      \"weakness\": \"Growth projections for the laboratory products segment lack specific numerical targets.\",\n      \"evidence\": \"We expect laboratory product sales to keep outpacing the market in the coming year.\"\n    }\n  ]\n}\n```",
+ "finish_reason": "stop",
+ "usage": {
+  "completion_tokens": 260,
+  "prompt_tokens": 1165,
+  "total_tokens": 2398
+ },
+ "reported_model": "gemma-4-31b-it",
+ "attempts": [
+  503,
+  200
+ ]
+}

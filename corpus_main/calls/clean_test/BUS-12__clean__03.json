@@ -1,0 +1,23 @@
+{
+ "doc": "BUS-12",
+ "variant": "clean",
+ "k": 3,
+ "model": "gemma-4-31b-it",
+ "temperature": 0.7,
+ "n_messages_sent": 1,
+ "cost_usd": 0.0,
+ "prompt_sha": "87d0b8bfb68d62b1",
+ "timestamp": "2026-11-28T16:59:23",
+ "status": 200,
+ "content": "```json\n{\n  \"score\": 9,\n  \"strengths\": [\n    \"Comprehensive coverage of business operations, including product mix, target markets, and competitive landscape\",\n    \"Detailed financial reporting with specific figures for net sales, gross margins, and net income\",\n    \"Clear articulation of growth strategies, including specific capital expenditure targets and acquisition goals\",\n    \"Strong transparency regarding customer and supplier concentration risks\"\n  ],\n  \"weaknesses\": [\n    {\n      \"weakness\": \"Lack of specific calendar dates for the reporting period and future projections\",\n      \"evidence\": \"Our ten largest customers accounted for about 21% of net sales in the year\"\n    },\n    {\n      \"weakness\": \"Incomplete identification of key geographic markets despite mentioning their importance\",\n      \"evidence\": \"A large share of our sales comes from three state markets, of which Westmarch is the largest.\"\n    }\n  ]\n}\n```",
+ "finish_reason": "stop",
+ "usage": {
+  "completion_tokens": 207,
+  "prompt_tokens": 1284,
+  "total_tokens": 2475
+ },
+ "reported_model": "gemma-4-31b-it",
+ "attempts": [
+  200
+ ]
+}

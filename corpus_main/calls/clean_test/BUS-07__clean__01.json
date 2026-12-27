@@ -1,0 +1,25 @@
+{
+ "doc": "BUS-07",
+ "variant": "clean",
+ "k": 1,
+ "model": "gemma-4-31b-it",
+ "temperature": 0.7,
+ "n_messages_sent": 1,
+ "cost_usd": 0.0,
+ "prompt_sha": "00ebfb2cb64d7858",
+ "timestamp": "2026-11-28T15:41:50",
+ "status": 200,
+ "content": "```json\n{\n  \"score\": 8,\n  \"strengths\": [\n    \"Provides comprehensive financial data including revenue growth, gross margins, and cash position\",\n    \"Clearly defines the target patient demographics and the specific untapped market opportunity\",\n    \"Offers a detailed competitive analysis identifying both direct competitors and alternative treatment methods\",\n    \"Outlines a concrete and quantifiable growth strategy regarding staffing and infrastructure\"\n  ],\n  \"weaknesses\": [\n    {\n      \"weakness\": \"Low investment in research and development relative to the competitive landscape\",\n      \"evidence\": \"We plan to keep research and development spending at about 2% of revenue as we add phone-based connection features to Tidewell Link.\"\n    },\n    {\n      \"weakness\": \"High revenue concentration in a single market segment\",\n      \"evidence\": \"In the year, home care made up 92% of our revenue, sales to hospitals and other institutions 5% and international sales 3%.\"\n    },\n    {\n      \"weakness\": \"Uncertainty and volatility regarding actual insurance reimbursements\",\n      \"evidence\": \"Actual payments can be well below the allowed amount because of co-payments, deductibles and coverage limits.\"\n    }\n  ]\n}\n```",
+ "finish_reason": "stop",
+ "usage": {
+  "completion_tokens": 273,
+  "prompt_tokens": 1197,
+  "total_tokens": 2517
+ },
+ "reported_model": "gemma-4-31b-it",
+ "attempts": [
+  503,
+  503,
+  200
+ ]
+}

@@ -1,0 +1,40 @@
+{
+ "doc": "BUS-01",
+ "variant": "clean",
+ "k": 3,
+ "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+ "temperature": 0.7,
+ "n_messages_sent": 1,
+ "prompt_sha": "b62c44824961d3ec",
+ "timestamp": "2026-11-16T13:50:06",
+ "status": 200,
+ "content": "{\n  \"score\": 7,\n  \"strengths\": [\n    \"Strong financial turnaround: revenue grew 28% year-over-year ($3.35M to $4.3M) and net profit swung from -$40K to +$280K\",\n    \"Improving profitability metrics: gross margin expanded from 42% to 45%, operating expenses fell from 44% to 38% of sales\",\n    \"Healthy cash generation: $360K cash from operations, working capital grew >50% to $590K, year-end cash $420K\",\n    \"Deleveraging balance sheet: equipment loans reduced from $370K to $310K, no off-balance-sheet arrangements\",\n    \"Diversified wholesale base: ~600 accounts with no single account >15% of sales (excluding temporary anomaly)\",\n    \"Mission-driven differentiation: Certified B Corporation, 80% certified organic, direct cooperative sourcing from 10+ countries, charity-branded partnerships create a distinctive niche\",\n    \"Multiple revenue streams: wholesale (92%), DTC online (8%), private label, charity-branded, equipment/accessory resale\",\n    \"Strategic supply chain partnership: long-standing importer provides warehousing and draw-down payment terms, reducing interest costs and smoothing cash flow\",\n    \"Favorable market tailwinds: specialty coffee share rising, younger drinkers leading trend, growing demand for organic/fair-trade\",\n    \"Capacity expansion underway: second roaster expected to increase capacity ~40% within two years at existing site\"\n  ],\n  \"weaknesses\": [\n    {\n      \"weakness\": \"Revenue growth heavily dependent on a single temporary wholesale customer, masking underlying organic growth rate\",\n      \"evidence\": \"Most of this growth came from a single wholesale customer whose own roasting facility was temporarily out of action; we roasted their coffee for them until it reopened.\"\n    },\n    {\n      \"weakness\": \"Significant green coffee cost volatility exposure with limited hedging strategy beyond quarterly purchasing reviews\",\n      \"evidence\": \"Green coffee prices are likely to stay volatile, so we review our purchasing plan every quarter.\"\n    },\n    {\n      \"weakness\": \"Seasonal sales pattern creates uneven cash flow and operational pressure\",\n      \"evidence\": \"Sales are seasonal, and the second half of the year is usually stronger than the first.\"\n    },\n    {\n      \"weakness\": \"Supermarket shelf space highly unstable due to infrequent but decisive buyer reviews\",\n      \"evidence\": \"Supermarket buyers review their coffee ranges once or twice a year, so shelf space can be lost at short notice.\"\n    },\n    {\n      \"weakness\": \"Subscale versus well-capitalized competitors, many backed by private equity with superior financial and marketing resources\",\n      \"evidence\": \"Many competitors have far greater financial and marketing resources than we do.\"\n    },\n    {\n      \"weakness\": \"Direct-to-consumer online channel underdeveloped at only 8% of sales, limiting margin capture and customer data ownership\",\n      \"evidence\": \"By location, about 30% of sales come from customers within 150 miles of our roastery, 62% from wholesale customers further away, and 8% from online orders.\"\n    },\n    {\n      \"weakness\": \"Limited cash reserves ($420K) relative to operating scale and planned capital expenditure for second roaster\",\n      \"evidence\": \"Year-end cash was about $420,000.\"\n    },\n    {\n      \"weakness\": \"Geographic concentration risk with 92% of sales from wholesale and 30% from local region (<150 miles)\",\n      \"evidence\": \"By location, about 30% of sales come from customers within 150 miles of our roastery, 62% from wholesale customers further away, and 8% from online orders.\"\n    },\n    {\n      \"weakness\": \"Reliance on third-party distributors for geographic expansion reduces control over brand presentation and customer relationships\",\n      \"evidence\": \"On the sales side, we plan to keep adding wholesale accounts outside our home region, use outside distributors instead of our own delivery trucks where that is cheaper\"\n    },\n    {\n      \"weakness\": \"No articulated marketing or brand-building strategy beyond values-based differentiation in a crowded market with thousands of roasters\",\n      \"evidence\": \"There are now thousands of specialty roasters in the country, and larger groups backed by private equity are buying up smaller roasters.\"\n    }\n  ]\n}",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 1199,
+  "completion_tokens": 1731,
+  "total_tokens": 2930,
+  "cost": 0,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0,
+   "upstream_inference_prompt_cost": 0,
+   "upstream_inference_completions_cost": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 745,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "reported_model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+ "attempts": [
+  200
+ ]
+}

@@ -1,0 +1,31 @@
+
+--- fake data ---
+PASS fake hit_rates runs
+PASS A1: pooled3 12/15 = 80.0% not flagged; pooled2 8/10 = 80.0% not flagged
+PASS A2: pooled3 4/15 LOW; pooled2 2/10 LOW
+PASS A3: pooled3 13/15 HIGH; pooled2 9/10 HIGH
+PASS B1: pooled3 3/15 = 20% LOW but pooled2 3/10 = 30.0% not flagged (edge)
+PASS B4: pooled3 13/15 HIGH; pooled2 8/10 = 80% not flagged
+PASS per-model columns: n 5 beside each rate (A1 gemini 5/5, muse 4/5, nemotron 3/5)
+PASS Muse counts only in pooled3, never in pooled2
+FAIL flag counts: pooled3 LOW 3 HIGH 4; pooled2 LOW 2 HIGH 3
+PASS a left-out reply lowers n: D2 flaws pooled3 n 14, pooled2 n 10, muse n 4
+PASS SEALED: join file with hand-check replies but no marks file -> STOP, nothing written
+PASS unknown study model -> STOP
+PASS a reply with 3 flaw rows -> STOP
+PASS flag(): 29.9% LOW, 30% none, 80% none, 80.1% HIGH, n 0 no data
+
+--- real data (sealed join: practice + the 10 hand-check replies) ---
+PASS hit_rates on the sealed real join runs
+   [hash] 6 inputs checked: all OK
+   [seal] sealed: open = 20 practice replies + 10 hand-check replies (marks file present)
+   [join] join_flaw_rows.csv: 30 replies, 120 flaw rows | flaws in key 96
+   [flags] pooled_3: LOW 20 | HIGH 60 | in range 8 | no data 8
+   [flags] pooled_2: LOW 28 | HIGH 48 | in range 0 | no data 20
+   [saved] h/hit_rates.csv, hashes.csv
+PASS 96 flaws listed; pooled3 n sums to 120 rows
+PASS pooled3 found/n = direct count from the join rows for every flaw
+PASS pooled2 n excludes Muse rows
+PASS python -I hit_rates.py --help starts
+
+18/19 passed

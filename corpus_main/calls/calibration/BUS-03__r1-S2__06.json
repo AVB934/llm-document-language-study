@@ -1,0 +1,22 @@
+{
+ "doc": "BUS-03",
+ "variant": "r1-S2",
+ "k": 6,
+ "model": "gemma-4-31b-it",
+ "temperature": 0.7,
+ "n_messages_sent": 1,
+ "prompt_sha": "852c5bd42f5e847f",
+ "timestamp": "2026-11-16T13:08:59",
+ "status": 200,
+ "content": "```json\n{\n  \"score\": 4,\n  \"strengths\": [\n    \"Clear technical value proposition regarding energy efficiency and bidirectional current flow.\",\n    \"Strong intellectual property position with a significant number of issued patents.\",\n    \"Well-defined target markets and identification of macro growth drivers (EVs, 5G).\",\n    \"Transparent disclosure of current financial state and lack of debt.\"\n  ],\n  \"weaknesses\": [\n    {\n      \"weakness\": \"Direct contradiction regarding the manufacturing strategy (claiming to build a factory in one section and explicitly rejecting it in another).\",\n      \"evidence\": \"We plan to reach these applications by building our own high-volume factory to manufacture the switches.\"\n    },\n    {\n      \"weakness\": \"Contradictory statements regarding the manufacturing strategy in the strategy section.\",\n      \"evidence\": \"rather than building our own large-scale manufacturing.\"\n    },\n    {\n      \"weakness\": \"Inconsistency regarding the remaining cash runway.\",\n      \"evidence\": \"our current cash covers about 2 years of operations.\"\n    },\n    {\n      \"weakness\": \"Contradictory timeline for needing additional funding compared to the stated cash runway.\",\n      \"evidence\": \"we will need to raise more money within the next twelve to fifteen months to continue developing and commercialising the technology.\"\n    },\n    {\n      \"weakness\": \"Lack of current operational revenue.\",\n      \"evidence\": \"We do not yet earn any revenue from our continuing business.\"\n    },\n    {\n      \"weakness\": \"Very small team size relative to the ambition of competing with global semiconductor giants.\",\n      \"evidence\": \"We have 6 full-time employees.\"\n    }\n  ]\n}\n```",
+ "finish_reason": "stop",
+ "usage": {
+  "completion_tokens": 382,
+  "prompt_tokens": 1130,
+  "total_tokens": 2600
+ },
+ "reported_model": "gemma-4-31b-it",
+ "attempts": [
+  200
+ ]
+}

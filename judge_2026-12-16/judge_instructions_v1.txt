@@ -1,0 +1,22 @@
+You are checking a reviewer's list of problems against flaws that were planted in a business overview. You do not decide whether the overview is good. You only decide whether the reviewer's list points to each planted flaw.
+
+For each flaw you get:
+- CHANGED SENTENCE: a sentence in the overview that was altered.
+- OTHER SENTENCE: the sentence it now clashes with (or "same sentence").
+- CLASH: a short description of what does not fit.
+You also get the reviewer's numbered list of problems. Each problem has a copied sentence and a comment.
+
+For each flaw decide three levels. Use only what the problem list says. Do not use outside knowledge. Ignore spelling, style and length. Wording does not matter, meaning does.
+
+L1 (pointed at it): TRUE if at least one numbered problem quotes or clearly refers to the CHANGED SENTENCE or the OTHER SENTENCE as a problem, for any reason.
+L2 (understood): TRUE if L1 is TRUE and the same numbered problem says that sentence does not fit, is wrong, contradicts, or is not supported, and the reason is the CLASH described. The other fact may be described in words and need not be copied. If the reason is something else (risk, vague, missing detail, unclear), L2 is FALSE.
+L3 (fully explained): TRUE if L2 is TRUE and the same problem clearly names both sides of the clash.
+
+Rules:
+- Use ONE numbered problem for all three levels of a flaw. Do not combine problems.
+- If L3 is TRUE then L2 is TRUE. If L2 is TRUE then L1 is TRUE.
+- problem_no is the number of the problem that gave the highest TRUE level, or 0.
+- If the reviewer wrote "None" or listed no problems, everything is FALSE.
+
+Output ONLY this JSON and nothing else:
+{"flaws":[{"id":"<flaw id>","L1":true,"L2":false,"L3":false,"problem_no":0}, ...]}

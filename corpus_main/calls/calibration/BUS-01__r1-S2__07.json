@@ -1,0 +1,22 @@
+{
+ "doc": "BUS-01",
+ "variant": "r1-S2",
+ "k": 7,
+ "model": "gemma-4-31b-it",
+ "temperature": 0.7,
+ "n_messages_sent": 1,
+ "prompt_sha": "ec5fb88eb357e2fa",
+ "timestamp": "2026-11-16T13:36:51",
+ "status": 200,
+ "content": "```json\n{\n  \"score\": 6,\n  \"strengths\": [\n    \"Provides detailed financial metrics, including gross margin, operating expenses, and net profit.\",\n    \"Clearly defines the target customer profile and market trends.\",\n    \"Outlines specific growth strategies, such as capacity expansion and distribution changes.\",\n    \"Strongly articulates the company's value proposition and social mission (B Corp, organic certification).\"\n  ],\n  \"weaknesses\": [\n    {\n      \"weakness\": \"Contradiction regarding bean sourcing: the document claims to avoid importers while simultaneously mentioning a key importing partner.\",\n      \"evidence\": \"Unlike other ethical coffee companies, we buy all our green beans directly from farms, without importers. ... A long-standing importing partner buys much of our Central American and African coffee\"\n    },\n    {\n      \"weakness\": \"Mathematical contradiction regarding customer concentration: it is impossible for no account to exceed 5% of sales if a single customer drove 'most' of a $950,000 revenue increase.\",\n      \"evidence\": \"no single account made up more than 5% of sales last year. ... Most of this growth came from a single wholesale customer whose own roasting facility was temporarily out of action\"\n    },\n    {\n      \"weakness\": \"Revenue growth is unsustainable as it was driven by a temporary external failure rather than organic demand.\",\n      \"evidence\": \"Most of this growth came from a single wholesale customer whose own roasting facility was temporarily out of action; we roasted their coffee for them until it reopened.\"\n    }\n  ]\n}\n```",
+ "finish_reason": "stop",
+ "usage": {
+  "completion_tokens": 346,
+  "prompt_tokens": 1167,
+  "total_tokens": 2843
+ },
+ "reported_model": "gemma-4-31b-it",
+ "attempts": [
+  200
+ ]
+}

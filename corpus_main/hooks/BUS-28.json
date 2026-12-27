@@ -1,0 +1,345 @@
+{
+ "doc_id": "BUS-28",
+ "writer": "claude-opus-5-5 (Claude Code research session)",
+ "saved_at": "2026-11-28T20:17:46",
+ "problems": [],
+ "below_minimum_after_audit": [],
+ "hooks": [
+  {
+   "type": "distant-conflict",
+   "detail": "gourmet burgers are the core product",
+   "sentences": [
+    {
+     "text": "Our signature product is a line of gourmet burgers made from fresh ground beef, served with all-you-can-eat fries.",
+     "section": "Company and products",
+     "section_no": 1,
+     "found": true
+    },
+    {
+     "text": "We are simplifying the menu to emphasise our core gourmet burgers, ingredient quality and innovation.",
+     "section": "Strategy and growth plans",
+     "section_no": 4,
+     "found": true
+    }
+   ],
+   "valid": true,
+   "problems": "",
+   "gap": 3,
+   "valid_after_audit": true,
+   "flagged_sentences": []
+  },
+  {
+   "type": "distant-conflict",
+   "detail": "franchisees run and pay for part of the chain",
+   "sentences": [
+    {
+     "text": "Franchisees run 105 of our restaurants, and our two largest franchisees own 44 of them.",
+     "section": "Target market and customers",
+     "section_no": 2,
+     "found": true
+    },
+    {
+     "text": "Franchise revenue rose 0.5%, helped by a 0.8% rise in comparable franchise restaurant sales.",
+     "section": "Financial summary",
+     "section_no": 5,
+     "found": true
+    }
+   ],
+   "valid": true,
+   "problems": "",
+   "gap": 3,
+   "valid_after_audit": true,
+   "flagged_sentences": []
+  },
+  {
+   "type": "distant-conflict",
+   "detail": "family-friendly atmosphere",
+   "sentences": [
+    {
+     "text": "Our restaurants offer a casual, playful and family-friendly atmosphere, and guests can set the pace of their visit.",
+     "section": "Company and products",
+     "section_no": 1,
+     "found": true
+    },
+    {
+     "text": "Our new brand campaign stresses our family-friendly atmosphere and shareable dishes.",
+     "section": "Strategy and growth plans",
+     "section_no": 4,
+     "found": true
+    }
+   ],
+   "valid": true,
+   "problems": "",
+   "gap": 3,
+   "valid_after_audit": true,
+   "flagged_sentences": []
+  },
+  {
+   "type": "local-contradiction",
+   "detail": "competitors",
+   "sentences": [
+    {
+     "text": "Our main competition is other sit-down casual dining restaurants.",
+     "section": "Competition",
+     "section_no": 3,
+     "found": true
+    },
+    {
+     "text": "On some occasions we also compete with quick-service and fast-casual restaurants.",
+     "section": "Competition",
+     "section_no": 3,
+     "found": true
+    },
+    {
+     "text": "We also compete for off-premise occasions, including online ordering, delivery, takeaway and catering.",
+     "section": "Competition",
+     "section_no": 3,
+     "found": true
+    }
+   ],
+   "valid": true,
+   "problems": "",
+   "valid_after_audit": true,
+   "flagged_sentences": []
+  },
+  {
+   "type": "local-contradiction",
+   "detail": "our guests and how we reach them",
+   "sentences": [
+    {
+     "text": "Our guests are mainly middle-income, multi-generational families and groups in Arvenia.",
+     "section": "Target market and customers",
+     "section_no": 2,
+     "found": true
+    },
+    {
+     "text": "The average check per guest was $13.86 in the year, including drinks.",
+     "section": "Target market and customers",
+     "section_no": 2,
+     "found": true
+    },
+    {
+     "text": "We reach guests through national television, digital and social media, email, loyalty offers and public relations.",
+     "section": "Target market and customers",
+     "section_no": 2,
+     "found": true
+    }
+   ],
+   "valid": true,
+   "problems": "",
+   "valid_after_audit": true,
+   "flagged_sentences": []
+  },
+  {
+   "type": "conclusion",
+   "detail": "",
+   "sentences": [
+    {
+     "text": "We expect it to improve guest engagement and restaurant traffic.",
+     "section": "Strategy and growth plans",
+     "section_no": 4,
+     "found": true,
+     "role": "claim"
+    },
+    {
+     "text": "The campaign has moved our messaging away from price toward the value of the experience.",
+     "section": "Strategy and growth plans",
+     "section_no": 4,
+     "found": true,
+     "role": "evidence"
+    }
+   ],
+   "valid": true,
+   "problems": "",
+   "valid_after_audit": true,
+   "flagged_sentences": []
+  },
+  {
+   "type": "conclusion",
+   "detail": "",
+   "sentences": [
+    {
+     "text": "We expect Vellini Pizza to add to sales and gross margin.",
+     "section": "Strategy and growth plans",
+     "section_no": 4,
+     "found": true,
+     "role": "claim"
+    },
+    {
+     "text": "Under a licence, our restaurants will make and serve Vellini Pizza for dine-in and off-premise guests, and we will pay royalties on those sales.",
+     "section": "Strategy and growth plans",
+     "section_no": 4,
+     "found": true,
+     "role": "evidence"
+    }
+   ],
+   "valid": true,
+   "problems": "",
+   "valid_after_audit": true,
+   "flagged_sentences": []
+  },
+  {
+   "type": "conclusion",
+   "detail": "",
+   "sentences": [
+    {
+     "text": "We expect operating cash flow to cover debt service, capital spending and working capital for at least the next 12 months.",
+     "section": "Financial summary",
+     "section_no": 5,
+     "found": true,
+     "role": "claim"
+    },
+    {
+     "text": "Cash rose to $31.0 million from $19.2 million, and we had $192.1 million of unused borrowing capacity at year end.",
+     "section": "Financial summary",
+     "section_no": 5,
+     "found": true,
+     "role": "evidence"
+    }
+   ],
+   "valid": true,
+   "problems": "",
+   "valid_after_audit": true,
+   "flagged_sentences": []
+  },
+  {
+   "type": "plan-constraint",
+   "detail": "",
+   "sentences": [
+    {
+     "text": "We plan to use at least 50% of available cash flows to reduce debt.",
+     "section": "Strategy and growth plans",
+     "section_no": 4,
+     "found": true,
+     "role": "plan"
+    },
+    {
+     "text": "Total debt rose to $213.1 million from $199.2 million.",
+     "section": "Financial summary",
+     "section_no": 5,
+     "found": true,
+     "role": "constraint"
+    }
+   ],
+   "valid": true,
+   "problems": "",
+   "valid_after_audit": true,
+   "flagged_sentences": []
+  },
+  {
+   "type": "plan-constraint",
+   "detail": "",
+   "sentences": [
+    {
+     "text": "We plan to offer Vellini Pizza in about 103 restaurants in the coming year and 155 in each of the following two years.",
+     "section": "Strategy and growth plans",
+     "section_no": 4,
+     "found": true,
+     "role": "plan"
+    },
+    {
+     "text": "We have about 25,320 team members, and a typical restaurant employs about 57, most of them part-time.",
+     "section": "Company and products",
+     "section_no": 1,
+     "found": true,
+     "role": "constraint"
+    }
+   ],
+   "valid": true,
+   "problems": "",
+   "valid_after_audit": true,
+   "flagged_sentences": []
+  },
+  {
+   "type": "plan-constraint",
+   "detail": "",
+   "sentences": [
+    {
+     "text": "Under our new credit agreement, signed after year end, we will repay the term loan at 7% of its original amount a year.",
+     "section": "Strategy and growth plans",
+     "section_no": 4,
+     "found": true,
+     "role": "plan"
+    },
+    {
+     "text": "Operating cash flow fell to $59.6 million from $130.1 million.",
+     "section": "Financial summary",
+     "section_no": 5,
+     "found": true,
+     "role": "constraint"
+    }
+   ],
+   "valid": true,
+   "problems": "",
+   "valid_after_audit": false,
+   "flagged_sentences": [
+    "Under our new credit agreement, signed after year end, we will repay the term loan at 7% of its original amount a year."
+   ]
+  },
+  {
+   "type": "recurring-name",
+   "detail": "product: Ember Rewards",
+   "sentences": [
+    {
+     "text": "Ember Rewards",
+     "section": "Company and products",
+     "found": true
+    },
+    {
+     "text": "Ember Rewards",
+     "section": "Target market and customers",
+     "found": true
+    },
+    {
+     "text": "Ember Rewards",
+     "section": "Strategy and growth plans",
+     "found": true
+    }
+   ],
+   "valid": true,
+   "problems": "",
+   "valid_after_audit": true,
+   "flagged_sentences": []
+  },
+  {
+   "type": "recurring-name",
+   "detail": "place: Arvenia",
+   "sentences": [
+    {
+     "text": "Arvenia",
+     "section": "Company and products",
+     "found": true
+    },
+    {
+     "text": "Arvenia",
+     "section": "Target market and customers",
+     "found": true
+    }
+   ],
+   "valid": true,
+   "problems": "",
+   "valid_after_audit": true,
+   "flagged_sentences": []
+  },
+  {
+   "type": "recurring-name",
+   "detail": "brand: Vellini Pizza",
+   "sentences": [
+    {
+     "text": "Vellini Pizza",
+     "section": "Target market and customers",
+     "found": true
+    },
+    {
+     "text": "Vellini Pizza",
+     "section": "Strategy and growth plans",
+     "found": true
+    }
+   ],
+   "valid": true,
+   "problems": "",
+   "valid_after_audit": true,
+   "flagged_sentences": []
+  }
+ ]
+}

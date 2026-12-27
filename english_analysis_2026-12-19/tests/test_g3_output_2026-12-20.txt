@@ -1,0 +1,15 @@
+PASS bin_of: 1-4 own bin, 5-6, 7+
+PASS fake run works (sealed mode, open practice replies only)
+PASS no reply with 0 problems -> no '0' bin
+PASS Gemini bins: 1 [1] 0.0, 2 [1] 1.0, 3 [1] 1.0, 4 [2] 1.0, 5-6 [2] 2.0, 7+ [2] 3.5
+PASS Gemini fewer than 4: 3/9 = 33.3%, mean problems 4.56, mean found 1.67
+PASS Nemotron: all 5 in 7+ (mean 1.0), other bins 0 / blank, fewer than 4: 0/5 0.0%
+PASS Muse with no replies: n 0, share blank
+PASS all 3 pooled: 3/14 = 21.4%; 7+ bin 7 replies mean 1.71
+PASS output files written
+PASS a reply with 0 problems -> '0' bin shown (Gemini 0 [1] 0.0, 1 [0])
+PASS model in join differs from parsed file -> STOP, nothing written
+PASS SEALED: a sealed reply in the join file -> STOP, nothing written
+PASS python -I list_length.py --help starts
+
+13/13 passed

@@ -1,0 +1,23 @@
+{
+ "doc": "BUS-01",
+ "variant": "r2-S2",
+ "k": 4,
+ "model": "gemma-4-31b-it",
+ "temperature": 0.7,
+ "n_messages_sent": 1,
+ "prompt_sha": "c619ff234357c116",
+ "timestamp": "2026-11-16T14:16:06",
+ "status": 200,
+ "content": "```json\n{\n  \"score\": 8,\n  \"strengths\": [\n    \"Comprehensive financial disclosure including revenue, gross margin, net profit, and debt levels.\",\n    \"Clear definition of target market segments and customer demographics.\",\n    \"Strong articulation of the company's unique value proposition and competitive niche (B Corp status, charity partnerships).\",\n    \"Detailed operational strategy for managing costs and cash flow through strategic partnerships and purchasing teams.\"\n  ],\n  \"weaknesses\": [\n    {\n      \"weakness\": \"The recent revenue growth is primarily driven by a non-recurring, temporary event, making future growth projections unreliable.\",\n      \"evidence\": \"Most of this growth came from a single wholesale customer whose own roasting facility was temporarily out of action; we roasted their coffee for them until it reopened.\"\n    },\n    {\n      \"weakness\": \"The claim that sales will continue to grow is an unsupported assertion given that the previous year's growth was artificial.\",\n      \"evidence\": \"Last year was our strongest year, and sales will keep growing.\"\n    },\n    {\n      \"weakness\": \"Lack of detail regarding the current management structure or leadership team.\",\n      \"evidence\": \"We started as a family partnership several decades ago and now employ around 25 full-time staff.\"\n    }\n  ]\n}\n```",
+ "finish_reason": "stop",
+ "usage": {
+  "completion_tokens": 290,
+  "prompt_tokens": 1190,
+  "total_tokens": 2532
+ },
+ "reported_model": "gemma-4-31b-it",
+ "attempts": [
+  503,
+  200
+ ]
+}

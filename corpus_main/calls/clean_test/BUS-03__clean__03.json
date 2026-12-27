@@ -1,0 +1,23 @@
+{
+ "doc": "BUS-03",
+ "variant": "clean",
+ "k": 3,
+ "model": "gemma-4-31b-it",
+ "temperature": 0.7,
+ "n_messages_sent": 1,
+ "prompt_sha": "86dfe204259683db",
+ "timestamp": "2026-11-16T10:48:57",
+ "status": 200,
+ "content": "```json\n{\n  \"score\": 7,\n  \"strengths\": [\n    \"Clear and compelling value proposition regarding energy efficiency and bi-directional current flow\",\n    \"Strong intellectual property protection with a substantial number of issued patents\",\n    \"Scalable, low-capex business model focusing on licensing and strategic partnerships rather than owning manufacturing plants\",\n    \"Detailed identification of target markets and growth drivers (EVs, 5G, renewable energy)\"\n  ],\n  \"weaknesses\": [\n    {\n      \"weakness\": \"Lack of current revenue from the company's primary business activities\",\n      \"evidence\": \"We do not yet earn any revenue from our continuing business.\"\n    },\n    {\n      \"weakness\": \"High burn rate relative to remaining cash reserves\",\n      \"evidence\": \"We ended the year with $3.1 million in cash and no debt... while operational cash outflows totaled $3.2 million.\"\n    },\n    {\n      \"weakness\": \"Critical dependence on near-term external funding to avoid insolvency\",\n      \"evidence\": \"we will need to raise more money within the next twelve to fifteen months to continue developing and commercialising the technology.\"\n    },\n    {\n      \"weakness\": \"Very small workforce for the technical complexity of the semiconductor industry\",\n      \"evidence\": \"We have 6 full-time employees.\"\n    }\n  ]\n}\n```",
+ "finish_reason": "stop",
+ "usage": {
+  "completion_tokens": 308,
+  "prompt_tokens": 1116,
+  "total_tokens": 2618
+ },
+ "reported_model": "gemma-4-31b-it",
+ "attempts": [
+  503,
+  200
+ ]
+}

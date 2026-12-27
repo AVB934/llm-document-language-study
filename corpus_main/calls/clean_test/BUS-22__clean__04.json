@@ -1,0 +1,23 @@
+{
+ "doc": "BUS-22",
+ "variant": "clean",
+ "k": 4,
+ "model": "gemma-4-31b-it",
+ "temperature": 0.7,
+ "n_messages_sent": 1,
+ "cost_usd": 0.0,
+ "prompt_sha": "c3719a821fe73ab5",
+ "timestamp": "2026-11-28T18:33:07",
+ "status": 200,
+ "content": "```json\n{\n  \"score\": 9,\n  \"strengths\": [\n    \"Provides comprehensive quantitative data on growth (accounts, streaming hours, and revenue).\",\n    \"Clearly defines a multi-sided business model involving viewers, publishers, advertisers, and hardware partners.\",\n    \"Transparently addresses financial challenges, including net losses and gross profit declines in specific segments.\",\n    \"Outlines a clear strategic direction and specific growth levers like the Fernway Channel and software integration.\"\n  ],\n  \"weaknesses\": [\n    {\n      \"weakness\": \"Increasing net losses despite revenue growth.\",\n      \"evidence\": \"Our net loss widened to $61.7 million from $9.2 million.\"\n    },\n    {\n      \"weakness\": \"High customer concentration risk regarding hardware sales.\",\n      \"evidence\": \"Calloway Electronics and the other two large retailers together made up 72% of player revenue, compared with 68% a year earlier.\"\n    },\n    {\n      \"weakness\": \"Significant decline in profitability for the player segment due to IP claims and costs.\",\n      \"evidence\": \"Gross profit from players fell 52%, mainly because of royalty accruals for intellectual property claims, lower selling prices and higher costs.\"\n    },\n    {\n      \"weakness\": \"Reliance on equity financing rather than operational cash flow to maintain cash reserves.\",\n      \"evidence\": \"Cash and cash equivalents were $531.0 million at year end, after we raised $340.4 million from share sales.\"\n    }\n  ]\n}\n```",
+ "finish_reason": "stop",
+ "usage": {
+  "completion_tokens": 345,
+  "prompt_tokens": 1178,
+  "total_tokens": 2677
+ },
+ "reported_model": "gemma-4-31b-it",
+ "attempts": [
+  200
+ ]
+}

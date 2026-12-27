@@ -1,0 +1,24 @@
+{
+ "doc": "BUS-03",
+ "variant": "r3-S2",
+ "k": 9,
+ "model": "gemma-4-31b-it",
+ "temperature": 0.7,
+ "n_messages_sent": 1,
+ "prompt_sha": "282d0585c08d9fb8",
+ "timestamp": "2026-11-16T18:36:46",
+ "status": 200,
+ "content": "```json\n{\n  \"score\": 4,\n  \"strengths\": [\n    \"Clear technical value proposition explaining the benefit of bidirectional power switches over conventional silicon switches\",\n    \"Strong intellectual property position with a detailed count of issued and pending patents\",\n    \"Well-defined target markets and a realistic go-to-market strategy utilizing a fabless model\"\n  ],\n  \"weaknesses\": [\n    {\n      \"weakness\": \"Contradictory statements regarding the company's current cash balance\",\n      \"evidence\": \"which our $5.1 million of cash could not fund. ... We ended the year with $3.1 million in cash and no debt.\"\n    },\n    {\n      \"weakness\": \"Inconsistent reporting of current year research and development spending\",\n      \"evidence\": \"Next year we expect research and development spending to rise modestly from this year's $1.4 million, ... Research and development spending rose by about 20% to $1.1 million\"\n    },\n    {\n      \"weakness\": \"Lack of current revenue from the core business operations\",\n      \"evidence\": \"We do not yet earn any revenue from our continuing business.\"\n    }\n  ]\n}\n```",
+ "finish_reason": "stop",
+ "usage": {
+  "completion_tokens": 270,
+  "prompt_tokens": 1129,
+  "total_tokens": 2665
+ },
+ "reported_model": "gemma-4-31b-it",
+ "attempts": [
+  503,
+  503,
+  200
+ ]
+}

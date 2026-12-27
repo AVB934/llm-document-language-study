@@ -1,0 +1,26 @@
+{
+ "doc": "BUS-15",
+ "variant": "clean",
+ "k": 2,
+ "model": "gemma-4-31b-it",
+ "temperature": 0.7,
+ "n_messages_sent": 1,
+ "cost_usd": 0.0,
+ "prompt_sha": "801f589a71abf69c",
+ "timestamp": "2026-11-28T17:23:30",
+ "status": 200,
+ "content": "```json\n{\n  \"score\": 8,\n  \"strengths\": [\n    \"Comprehensive structure covering all critical business areas: products, target market, competition, strategy, and financials.\",\n    \"Provides precise quantitative data, including specific revenue figures, percentage changes, and budget allocations.\",\n    \"Clear segmentation of brand identity and sales channels (Direct vs. Retail).\",\n    \"Transparent disclosure of financial losses and the specific cause of increased operating expenses.\"\n  ],\n  \"weaknesses\": [\n    {\n      \"weakness\": \"High supply chain vulnerability due to reliance on single-source suppliers.\",\n      \"evidence\": \"we usually choose one factory as the main supplier of each product.\"\n    },\n    {\n      \"weakness\": \"Significant customer concentration risk involving a small number of retail partners.\",\n      \"evidence\": \"Two retailers, an online retailer and a sporting goods chain, each accounted for more than 10% of net sales.\"\n    },\n    {\n      \"weakness\": \"Severe decline in financial performance and profitability.\",\n      \"evidence\": \"Net loss was $90.0 million, compared with net income of $14.3 million in the prior year.\"\n    },\n    {\n      \"weakness\": \"Vague description of the company's distribution network.\",\n      \"evidence\": \"Our own distribution centres at Ashby Crossing and one other site\"\n    }\n  ]\n}\n```",
+ "finish_reason": "stop",
+ "usage": {
+  "completion_tokens": 310,
+  "prompt_tokens": 1167,
+  "total_tokens": 2791
+ },
+ "reported_model": "gemma-4-31b-it",
+ "attempts": [
+  503,
+  503,
+  503,
+  200
+ ]
+}

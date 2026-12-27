@@ -1,0 +1,217 @@
+{
+ "company": "Northvale Respiratory: designs, makes and sells high-frequency chest wall oscillation (airway clearance) vest systems",
+ "business_model": "consumer",
+ "products": [
+  "Tidewell system (vest, single hose, programmable air pulse generator)",
+  "Tidewell Q (current model; about 25% smaller and 30% lighter than the older model, which is being phased out)",
+  "Tidewell Link wireless treatment portal (in some Q units)",
+  "Tidewell Solo single-use vest for hospitals"
+ ],
+ "customers": [
+  "patients with bronchiectasis, cystic fibrosis or neuromuscular conditions (prescription needed)",
+  "hospitals (single-use Tidewell Solo)",
+  "international distributors",
+  "payers: private insurers and public health programmes (allowed amount about $12,400; payment over up to 15 months)",
+  "no named customers in the filing"
+ ],
+ "channels": [
+  "own field sales staff working with lung specialists; delivery to patients' homes (main channel)",
+  "two equipment dealers (one national, one regional) from after the year end",
+  "about 260 independent respiratory therapists train patients"
+ ],
+ "locations": [
+  "Halden Prairie site: assembly, testing and shipment of every Tidewell system; engineering; building being expanded",
+  "many component suppliers within about 100 miles"
+ ],
+ "ownership": "independent listed company (not stated in the text)",
+ "competitors": [
+  "Calloway Medical (part of a large hospital equipment group; first vest; disc-based portable system; direct to patients)",
+  "Brenner Health (owned by a large electronics company; direct to patients; plans to use dealers)",
+  "Ostergaard Devices (sells through equipment dealers)",
+  "alternatives: hand-held devices, breathing techniques, chest physiotherapy"
+ ],
+ "market_position": "smaller than the two main rivals; competes on comfort, ease of use, insurance support and outcome studies",
+ "strategy_items": [
+  "grow adult bronchiectasis referrals",
+  "own sales force stays the main home care channel; two dealers added",
+  "add about six clinical area managers (field team 41 to about 47)",
+  "complete the Halden Prairie expansion in the first quarter (about $1.6 million), paid from operating cash flow or the credit line",
+  "keep R&D at about 2% of revenue; add phone-based connection features to Tidewell Link"
+ ],
+ "constraints": [
+  "field sales team of 41 (35 clinical area managers)",
+  "operating cash flow $2.7 million",
+  "credit line $2.6 million, undrawn",
+  "R&D $0.6 million (1.9% of revenue)"
+ ],
+ "key_figures": [
+  {
+   "name": "revenue",
+   "value": 32.2,
+   "unit": "$m"
+  },
+  {
+   "name": "revenue prior year",
+   "value": 29.2,
+   "unit": "$m"
+  },
+  {
+   "name": "revenue change",
+   "value": 10,
+   "unit": "%"
+  },
+  {
+   "name": "home care revenue",
+   "value": 29.7,
+   "unit": "$m"
+  },
+  {
+   "name": "home care revenue prior year",
+   "value": 26.9,
+   "unit": "$m"
+  },
+  {
+   "name": "revenue mix home care / institutional / international",
+   "value": "92 / 5 / 3",
+   "unit": "%",
+   "note": "institutional and international split derived from the filing's growth figures (documented 2026-11-29)",
+   "filing_inputs": {
+    "home care": "filing: increased 10.3%, or approximately $2,693,000 -> prior 2.693 / 0.103 = $26.15m, current $28.84m",
+    "institutional": "filing: increased 3.4%, or approximately $53,000 -> prior 0.053 / 0.034 = $1.56m, current $1.61m",
+    "international": "filing: approximately $747,000 (prior $500,000); filing also states approximately 2.4% of net revenues (1.8% prior year)",
+    "total": "28.84 + 1.61 + 0.75 = $31.20m (check: filing's US revenue $30.6m vs 28.84 + 1.61 = $30.45m; filing's US split approximately 95% home care / 5% hospital)",
+    "shares": "home care 28.84 / 31.20 = 92.4%; institutional 1.61 / 31.20 = 5.2%; international 0.75 / 31.20 = 2.4%",
+    "rounding": "92.4 / 5.2 / 2.4 rounds to 92 / 5 / 2 (sum 99); text uses 92 / 5 / 3 to sum to 100, so international is stated as 3% against the filing's 2.4%",
+    "document check": "document's own figures: home care 29.7 / 32.2 = 92.2%; the remaining 7.8% is split 5 / 3 in the text (filing shares give 5.2 / 2.4)"
+   }
+  },
+  {
+   "name": "gross profit",
+   "value": 24.5,
+   "unit": "$m"
+  },
+  {
+   "name": "gross profit prior year",
+   "value": 22.4,
+   "unit": "$m"
+  },
+  {
+   "name": "gross margin",
+   "value": 76.1,
+   "unit": "%"
+  },
+  {
+   "name": "gross margin prior year",
+   "value": 76.7,
+   "unit": "%"
+  },
+  {
+   "name": "operating expenses incl. R&D",
+   "value": 21.7,
+   "unit": "$m"
+  },
+  {
+   "name": "operating expenses prior year",
+   "value": 19.7,
+   "unit": "$m"
+  },
+  {
+   "name": "R&D",
+   "value": 0.6,
+   "unit": "$m"
+  },
+  {
+   "name": "R&D prior year",
+   "value": 0.26,
+   "unit": "$m"
+  },
+  {
+   "name": "operating income",
+   "value": 2.8,
+   "unit": "$m"
+  },
+  {
+   "name": "operating income prior year",
+   "value": 2.7,
+   "unit": "$m"
+  },
+  {
+   "name": "net income",
+   "value": 2.0,
+   "unit": "$m"
+  },
+  {
+   "name": "net income prior year",
+   "value": 1.9,
+   "unit": "$m"
+  },
+  {
+   "name": "operating cash flow",
+   "value": 2.7,
+   "unit": "$m"
+  },
+  {
+   "name": "capital spending",
+   "value": 1.4,
+   "unit": "$m"
+  },
+  {
+   "name": "credit line (undrawn)",
+   "value": 2.6,
+   "unit": "$m"
+  },
+  {
+   "name": "year-end cash",
+   "value": 8.1,
+   "unit": "$m",
+   "note": "added detail (the filing's text gives working capital but not year-end cash)"
+  },
+  {
+   "name": "working capital",
+   "value": 21.5,
+   "unit": "$m"
+  },
+  {
+   "name": "field sales team",
+   "value": 41,
+   "unit": "people"
+  },
+  {
+   "name": "clinical area managers",
+   "value": 35,
+   "unit": "people"
+  },
+  {
+   "name": "clinical area managers to add",
+   "value": 6,
+   "unit": "people",
+   "note": "added detail (the filing plans more sales staff without a number)"
+  },
+  {
+   "name": "planned field sales team",
+   "value": 47,
+   "unit": "people",
+   "note": "added detail"
+  },
+  {
+   "name": "building expansion cost",
+   "value": 1.6,
+   "unit": "$m"
+  }
+ ],
+ "names": [
+  {
+   "name": "Tidewell",
+   "kind": "product"
+  },
+  {
+   "name": "Halden Prairie",
+   "kind": "site"
+  },
+  {
+   "name": "Tidewell Link",
+   "kind": "product line"
+  }
+ ],
+ "source_changes": "figures moved by about 3% from the filing and kept consistent; all names, places and competitors are fictitious"
+}

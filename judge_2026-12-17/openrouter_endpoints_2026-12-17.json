@@ -1,0 +1,518 @@
+{
+ "z-ai/glm-5.3:free": {
+  "data": {
+   "id": "z-ai/glm-5.3:free",
+   "name": "Z.ai: GLM 5.3 (free)",
+   "created": 1787086655,
+   "description": "GLM-5.3 is a large-scale reasoning model from Z.ai, built for complex software engineering and long-horizon agent tasks. It supports text input and output with a 1M-token context window, and improves...",
+   "architecture": {
+    "tokenizer": "Other",
+    "instruct_type": null,
+    "modality": "text->text",
+    "input_modalities": [
+     "text"
+    ],
+    "output_modalities": [
+     "text"
+    ]
+   },
+   "endpoints": [
+    {
+     "name": "Decart | z-ai/glm-5.3-20260816:free",
+     "model_id": "z-ai/glm-5.3:free",
+     "model_name": "Z.ai: GLM 5.3",
+     "context_length": 1048576,
+     "pricing": {
+      "prompt": "0",
+      "completion": "0",
+      "discount": 0
+     },
+     "provider_name": "Decart",
+     "tag": "decart/fp4",
+     "service_tier": null,
+     "quantization": "fp4",
+     "max_completion_tokens": 943718,
+     "max_prompt_tokens": null,
+     "supported_parameters": [
+      "reasoning",
+      "include_reasoning",
+      "temperature",
+      "top_p",
+      "top_k",
+      "min_p",
+      "frequency_penalty",
+      "presence_penalty",
+      "repetition_penalty",
+      "stop",
+      "seed",
+      "max_tokens",
+      "response_format",
+      "structured_outputs",
+      "tools",
+      "tool_choice",
+      "reasoning_effort"
+     ],
+     "supports_tool_choice": {
+      "none": true,
+      "auto": true,
+      "required": true,
+      "function": true
+     },
+     "status": -2,
+     "uptime_last_30m": 60,
+     "uptime_last_5m": 80,
+     "uptime_last_1d": 78.05555555555556,
+     "supports_implicit_caching": false,
+     "native_tools": {},
+     "supports_voice_cloning": false,
+     "supports_multiple_audio_references": false,
+     "supports_image_reference": false,
+     "supports_diarization": false,
+     "latency_last_30m": null,
+     "throughput_last_30m": null
+    }
+   ]
+  }
+ },
+ "~z-ai/glm-latest:free": {
+  "data": {
+   "id": "~z-ai/glm-latest:free",
+   "name": "Z.ai: GLM Latest (free)",
+   "created": 1787151053,
+   "description": "This model always redirects to the latest GLM model from Z.ai.",
+   "architecture": {
+    "tokenizer": "Router",
+    "instruct_type": null,
+    "modality": "text->text",
+    "input_modalities": [
+     "text"
+    ],
+    "output_modalities": [
+     "text"
+    ]
+   },
+   "endpoints": []
+  }
+ },
+ "recursive/flint-v1.1:free": {
+  "data": {
+   "id": "recursive/flint-v1.1:free",
+   "name": "Recursive: Flint 1.1 (free)",
+   "created": 1796248465,
+   "description": "Flint 1.1 is an open-weight mixture-of-experts model from Recursive, with about 2.5B active parameters out of 39.8B total, built for coding agents. It improves agentic coding, multi-turn tool use, and...",
+   "architecture": {
+    "tokenizer": "Other",
+    "instruct_type": null,
+    "modality": "text->text",
+    "input_modalities": [
+     "text"
+    ],
+    "output_modalities": [
+     "text"
+    ]
+   },
+   "endpoints": [
+    {
+     "name": "Recursive | recursive/flint-v1.1-20261202:free",
+     "model_id": "recursive/flint-v1.1:free",
+     "model_name": "Recursive: Flint 1.1",
+     "context_length": 262144,
+     "pricing": {
+      "prompt": "0",
+      "completion": "0",
+      "discount": 0
+     },
+     "provider_name": "Recursive",
+     "tag": "recursive/bf16",
+     "service_tier": null,
+     "quantization": "bf16",
+     "max_completion_tokens": 235929,
+     "max_prompt_tokens": null,
+     "supported_parameters": [
+      "reasoning",
+      "include_reasoning",
+      "max_tokens",
+      "temperature",
+      "top_p",
+      "stop",
+      "seed",
+      "tools",
+      "response_format",
+      "logprobs",
+      "top_logprobs"
+     ],
+     "supports_tool_choice": {
+      "none": true,
+      "auto": true,
+      "required": true,
+      "function": true
+     },
+     "status": 0,
+     "uptime_last_30m": 100,
+     "uptime_last_5m": 100,
+     "uptime_last_1d": 89.09722222222223,
+     "supports_implicit_caching": false,
+     "native_tools": {},
+     "supports_voice_cloning": false,
+     "supports_multiple_audio_references": false,
+     "supports_image_reference": false,
+     "supports_diarization": false,
+     "latency_last_30m": null,
+     "throughput_last_30m": null
+    }
+   ]
+  }
+ },
+ "nvidia/nemotron-3.5-super-vl:free": {
+  "data": {
+   "id": "nvidia/nemotron-3.5-super-vl:free",
+   "name": "NVIDIA: Nemotron 3.5 Super VL (free)",
+   "created": 1792076662,
+   "description": "NVIDIA Nemotron 3.5 Super VL is an open multimodal mixture-of-experts model from NVIDIA, with 12B active parameters out of 120B total. It takes text, images, documents, GUI screenshots, and video...",
+   "architecture": {
+    "tokenizer": "Other",
+    "instruct_type": null,
+    "modality": "text+image+video->text",
+    "input_modalities": [
+     "text",
+     "image",
+     "video"
+    ],
+    "output_modalities": [
+     "text"
+    ]
+   },
+   "endpoints": [
+    {
+     "name": "Nvidia | nvidia/nemotron-3.5-super-vl-20261015:free",
+     "model_id": "nvidia/nemotron-3.5-super-vl:free",
+     "model_name": "NVIDIA: Nemotron 3.5 Super VL",
+     "context_length": 1000000,
+     "pricing": {
+      "prompt": "0",
+      "completion": "0",
+      "discount": 0
+     },
+     "provider_name": "Nvidia",
+     "tag": "nvidia",
+     "service_tier": null,
+     "quantization": "unknown",
+     "max_completion_tokens": 131072,
+     "max_prompt_tokens": 868928,
+     "supported_parameters": [
+      "reasoning",
+      "include_reasoning",
+      "temperature",
+      "max_tokens",
+      "seed",
+      "top_p",
+      "tools",
+      "tool_choice",
+      "response_format",
+      "structured_outputs"
+     ],
+     "supports_tool_choice": {
+      "none": true,
+      "auto": true,
+      "required": true,
+      "function": true
+     },
+     "status": 0,
+     "uptime_last_30m": 100,
+     "uptime_last_5m": 100,
+     "uptime_last_1d": 100,
+     "supports_implicit_caching": false,
+     "native_tools": {},
+     "supports_voice_cloning": false,
+     "supports_multiple_audio_references": false,
+     "supports_image_reference": false,
+     "supports_diarization": false,
+     "latency_last_30m": null,
+     "throughput_last_30m": null
+    }
+   ]
+  }
+ },
+ "google/gemma-4-26b-a4b-it:free": {
+  "data": {
+   "id": "google/gemma-4-26b-a4b-it:free",
+   "name": "Google: Gemma 4 26B A4B  (free)",
+   "created": 1775227989,
+   "description": "Gemma 4 26B A4B IT is an instruction-tuned Mixture-of-Experts (MoE) model from Google DeepMind. Despite 25.2B total parameters, only 3.8B activate per token during inference — delivering near-31B quality at...",
+   "architecture": {
+    "tokenizer": "Gemma",
+    "instruct_type": null,
+    "modality": "text+image+video->text",
+    "input_modalities": [
+     "image",
+     "text",
+     "video"
+    ],
+    "output_modalities": [
+     "text"
+    ]
+   },
+   "endpoints": [
+    {
+     "name": "Google AI Studio | google/gemma-4-26b-a4b-it-20260403:free",
+     "model_id": "google/gemma-4-26b-a4b-it:free",
+     "model_name": "Google: Gemma 4 26B A4B ",
+     "context_length": 262144,
+     "pricing": {
+      "prompt": "0",
+      "completion": "0",
+      "discount": 0
+     },
+     "provider_name": "Google AI Studio",
+     "tag": "google-ai-studio",
+     "service_tier": null,
+     "quantization": "unknown",
+     "max_completion_tokens": 32768,
+     "max_prompt_tokens": null,
+     "supported_parameters": [
+      "reasoning",
+      "include_reasoning",
+      "max_tokens",
+      "temperature",
+      "top_p",
+      "seed",
+      "response_format",
+      "tools",
+      "tool_choice"
+     ],
+     "supports_tool_choice": {
+      "none": true,
+      "auto": true,
+      "required": true,
+      "function": true
+     },
+     "status": 0,
+     "uptime_last_30m": null,
+     "uptime_last_5m": null,
+     "uptime_last_1d": 100,
+     "supports_implicit_caching": false,
+     "native_tools": {},
+     "supports_voice_cloning": false,
+     "supports_multiple_audio_references": false,
+     "supports_image_reference": false,
+     "supports_diarization": false,
+     "latency_last_30m": null,
+     "throughput_last_30m": null
+    }
+   ]
+  }
+ },
+ "google/gemma-4-31b-it:free": {
+  "data": {
+   "id": "google/gemma-4-31b-it:free",
+   "name": "Google: Gemma 4 31B (free)",
+   "created": 1775148486,
+   "description": "Gemma 4 31B Instruct is Google DeepMind's 30.7B dense multimodal model supporting text and image input with text output. Features a 256K token context window, configurable thinking/reasoning mode, native function...",
+   "architecture": {
+    "tokenizer": "Gemma",
+    "instruct_type": null,
+    "modality": "text+image+video->text",
+    "input_modalities": [
+     "image",
+     "text",
+     "video"
+    ],
+    "output_modalities": [
+     "text"
+    ]
+   },
+   "endpoints": [
+    {
+     "name": "Google AI Studio | google/gemma-4-31b-it-20260402:free",
+     "model_id": "google/gemma-4-31b-it:free",
+     "model_name": "Google: Gemma 4 31B",
+     "context_length": 262144,
+     "pricing": {
+      "prompt": "0",
+      "completion": "0",
+      "discount": 0
+     },
+     "provider_name": "Google AI Studio",
+     "tag": "google-ai-studio",
+     "service_tier": null,
+     "quantization": "unknown",
+     "max_completion_tokens": 32768,
+     "max_prompt_tokens": null,
+     "supported_parameters": [
+      "reasoning",
+      "include_reasoning",
+      "max_tokens",
+      "temperature",
+      "top_p",
+      "seed",
+      "response_format",
+      "tools",
+      "tool_choice"
+     ],
+     "supports_tool_choice": {
+      "none": true,
+      "auto": true,
+      "required": true,
+      "function": true
+     },
+     "status": 0,
+     "uptime_last_30m": null,
+     "uptime_last_5m": null,
+     "uptime_last_1d": 100,
+     "supports_implicit_caching": false,
+     "native_tools": {},
+     "supports_voice_cloning": false,
+     "supports_multiple_audio_references": false,
+     "supports_image_reference": false,
+     "supports_diarization": false,
+     "latency_last_30m": null,
+     "throughput_last_30m": null
+    }
+   ]
+  }
+ },
+ "liquid/lfm-3-1.7b:free": {
+  "data": {
+   "id": "liquid/lfm-3-1.7b:free",
+   "name": "LiquidAI: LFM3-1.7B (free)",
+   "created": 1794009477,
+   "description": "A compact 1.7B-parameter text model with a 256K-token context, post-trained for agents, tool calling, and structured outputs. It reasons before it answers. Prompts and outputs may be retained and used...",
+   "architecture": {
+    "tokenizer": "Other",
+    "instruct_type": null,
+    "modality": "text->text",
+    "input_modalities": [
+     "text"
+    ],
+    "output_modalities": [
+     "text"
+    ]
+   },
+   "endpoints": [
+    {
+     "name": "Liquid | liquid/lfm-3-1.7b-20261106:free",
+     "model_id": "liquid/lfm-3-1.7b:free",
+     "model_name": "LiquidAI: LFM3-1.7B",
+     "context_length": 262144,
+     "pricing": {
+      "prompt": "0",
+      "completion": "0",
+      "discount": 0
+     },
+     "provider_name": "Liquid",
+     "tag": "liquid",
+     "service_tier": null,
+     "quantization": "unknown",
+     "max_completion_tokens": 8192,
+     "max_prompt_tokens": null,
+     "supported_parameters": [
+      "reasoning",
+      "include_reasoning",
+      "max_tokens",
+      "temperature",
+      "top_p",
+      "stop",
+      "frequency_penalty",
+      "presence_penalty",
+      "seed",
+      "top_k",
+      "min_p",
+      "repetition_penalty",
+      "tools",
+      "tool_choice",
+      "response_format",
+      "structured_outputs",
+      "logprobs",
+      "top_logprobs",
+      "max_completion_tokens"
+     ],
+     "supports_tool_choice": {
+      "none": false,
+      "auto": true,
+      "required": true,
+      "function": true
+     },
+     "status": 0,
+     "uptime_last_30m": 100,
+     "uptime_last_5m": 100,
+     "uptime_last_1d": 99.93055555555556,
+     "supports_implicit_caching": false,
+     "native_tools": {},
+     "supports_voice_cloning": false,
+     "supports_multiple_audio_references": false,
+     "supports_image_reference": false,
+     "supports_diarization": false,
+     "latency_last_30m": null,
+     "throughput_last_30m": null
+    }
+   ]
+  }
+ },
+ "nvidia/nemotron-3-ultra-550b-a55b:free": {
+  "data": {
+   "id": "nvidia/nemotron-3-ultra-550b-a55b:free",
+   "name": "NVIDIA: Nemotron 3 Ultra (free)",
+   "created": 1780551208,
+   "description": "NVIDIA Nemotron 3 Ultra is an open frontier-reasoning and orchestration model from NVIDIA, with 55B active parameters out of 550B total (MoE). Built on a hybrid Transformer-Mamba mixture-of-experts architecture, it...",
+   "architecture": {
+    "tokenizer": "Other",
+    "instruct_type": null,
+    "modality": "text->text",
+    "input_modalities": [
+     "text"
+    ],
+    "output_modalities": [
+     "text"
+    ]
+   },
+   "endpoints": [
+    {
+     "name": "Nvidia | nvidia/nemotron-3-ultra-550b-a55b-20260604:free",
+     "model_id": "nvidia/nemotron-3-ultra-550b-a55b:free",
+     "model_name": "NVIDIA: Nemotron 3 Ultra",
+     "context_length": 1000000,
+     "pricing": {
+      "prompt": "0",
+      "completion": "0",
+      "discount": 0
+     },
+     "provider_name": "Nvidia",
+     "tag": "nvidia",
+     "service_tier": null,
+     "quantization": "unknown",
+     "max_completion_tokens": 65536,
+     "max_prompt_tokens": null,
+     "supported_parameters": [
+      "reasoning",
+      "include_reasoning",
+      "temperature",
+      "max_tokens",
+      "seed",
+      "top_p",
+      "tools",
+      "tool_choice",
+      "reasoning_effort"
+     ],
+     "supports_tool_choice": {
+      "none": true,
+      "auto": true,
+      "required": true,
+      "function": true
+     },
+     "status": 0,
+     "uptime_last_30m": 100,
+     "uptime_last_5m": 100,
+     "uptime_last_1d": 83.81944444444444,
+     "supports_implicit_caching": false,
+     "native_tools": {},
+     "supports_voice_cloning": false,
+     "supports_multiple_audio_references": false,
+     "supports_image_reference": false,
+     "supports_diarization": false,
+     "latency_last_30m": null,
+     "throughput_last_30m": null
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,99 @@
+{
+ "relations": [
+  {
+   "inputs": {
+    "r19": 8.35,
+    "r18": 6.807,
+    "chg": 23
+   },
+   "relation": "(r19 - r18) / r18 * 100 == chg",
+   "tolerance": 0.6,
+   "sentences": [
+    "Net sales rose 23% to $8.35 billion from $6.807 billion, mainly because of the Corran Snacks acquisition."
+   ]
+  },
+  {
+   "inputs": {
+    "r19": 8.35,
+    "r18": 6.807,
+    "m19": 10.4,
+    "m18": 11.0,
+    "mg": 16
+   },
+   "relation": "(m19 * r19) / (m18 * r18) * 100 - 100 == mg",
+   "tolerance": 0.6,
+   "sentences": [
+    "Marketing and selling expenses rose 16% and were 10.4% of sales, compared with 11.0%, while administrative expenses rose 8% and were 7.5% of sales, compared with 8.5%.",
+    "Net sales rose 23% to $8.35 billion from $6.807 billion, mainly because of the Corran Snacks acquisition."
+   ]
+  },
+  {
+   "inputs": {
+    "r19": 8.35,
+    "r18": 6.807,
+    "a19": 7.5,
+    "a18": 8.5,
+    "ag": 8
+   },
+   "relation": "(a19 * r19) / (a18 * r18) * 100 - 100 == ag",
+   "tolerance": 0.6,
+   "sentences": [
+    "Marketing and selling expenses rose 16% and were 10.4% of sales, compared with 11.0%, while administrative expenses rose 8% and were 7.5% of sales, compared with 8.5%.",
+    "Net sales rose 23% to $8.35 billion from $6.807 billion, mainly because of the Corran Snacks acquisition."
+   ]
+  }
+ ],
+ "real_issues": [
+  {
+   "sentence": "Gross margin fell to 33.2% from 35.9%, mainly because of cost inflation, higher supply chain costs and the effect of acquisitions.",
+   "description": "Gross margin fell 2.7 points on inflation, supply chain costs and acquisitions."
+  },
+  {
+   "sentence": "Interest expense rose to $366.7 million from $188.5 million because of higher debt from the acquisition and higher interest rates.",
+   "description": "Interest expense nearly doubled with acquisition debt."
+  },
+  {
+   "sentence": "Earnings from continuing operations fell to $488.2 million from $745.7 million, and the effective tax rate rose to 24.2% from 12.8%.",
+   "description": "Earnings from continuing operations fell by about a third."
+  },
+  {
+   "sentence": "Halcott Stores, our largest customer, took about 20% of net sales, compared with 22% a year earlier, and our second-largest customer took about 9%.",
+   "description": "One retailer takes about a fifth of net sales."
+  }
+ ],
+ "removed_identifiers": [
+  "Campbell",
+  "Campbell's",
+  "Snyder's-Lance",
+  "Snyder's",
+  "Pacific Foods",
+  "Garden Fresh",
+  "Bolthouse",
+  "Kelsen",
+  "Arnott's",
+  "Arnott",
+  "Pepperidge Farm",
+  "Pepperidge",
+  "Swanson",
+  "Prego",
+  "Goldfish",
+  "Milano",
+  "Cape Cod",
+  "Kettle Brand",
+  "Late July",
+  "Snack Factory",
+  "Pop Secret",
+  "Wal-Mart",
+  "Walmart",
+  "Kroger",
+  "Camden",
+  "New Jersey",
+  "Oregon",
+  "Canada",
+  "Australia",
+  "Asia Pacific",
+  "Latin America",
+  "Hanover",
+  "United States"
+ ]
+}

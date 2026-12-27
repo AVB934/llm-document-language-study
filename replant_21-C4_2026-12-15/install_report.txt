@@ -1,0 +1,154 @@
+== 0. pre-checks
+PASS live key is 6badb819
+PASS live DOC-17 is 69cd1d40
+PASS run_pilot.py f4722ac7
+PASS build_prompt.py 59eb6dc3
+PASS run_config.json 3a9c0df8
+PASS run_config.json holds the old key hash exactly once (and nowhere the new one)
+PASS staged key is f20201b5 and matches its .sha256
+PASS staged DOC-17 = flawed_sha256 in staged key
+PASS staged DOC-01 = live DOC-01
+PASS staged DOC-02 = live DOC-02
+PASS staged DOC-03 = live DOC-03
+PASS staged DOC-04 = live DOC-04
+PASS staged DOC-05 = live DOC-05
+PASS staged DOC-06 = live DOC-06
+PASS staged DOC-07 = live DOC-07
+PASS staged DOC-08 = live DOC-08
+PASS staged DOC-09 = live DOC-09
+PASS staged DOC-10 = live DOC-10
+PASS staged DOC-11 = live DOC-11
+PASS staged DOC-12 = live DOC-12
+PASS staged DOC-13 = live DOC-13
+PASS staged DOC-14 = live DOC-14
+PASS staged DOC-15 = live DOC-15
+PASS staged DOC-16 = live DOC-16
+PASS staged DOC-18 = live DOC-18
+PASS staged DOC-19 = live DOC-19
+PASS staged DOC-20 = live DOC-20
+PASS staged DOC-21 = live DOC-21
+PASS staged DOC-22 = live DOC-22
+PASS staged DOC-23 = live DOC-23
+PASS staged DOC-24 = live DOC-24
+PASS live build_prompt.py builds DOC-01
+PASS live build_prompt.py builds DOC-02
+PASS live build_prompt.py builds DOC-03
+PASS live build_prompt.py builds DOC-04
+PASS live build_prompt.py builds DOC-05
+PASS live build_prompt.py builds DOC-06
+PASS live build_prompt.py builds DOC-07
+PASS live build_prompt.py builds DOC-08
+PASS live build_prompt.py builds DOC-09
+PASS live build_prompt.py builds DOC-10
+PASS live build_prompt.py builds DOC-11
+PASS live build_prompt.py builds DOC-12
+PASS live build_prompt.py builds DOC-13
+PASS live build_prompt.py builds DOC-14
+PASS live build_prompt.py builds DOC-15
+PASS live build_prompt.py builds DOC-16
+PASS live build_prompt.py builds DOC-17
+PASS live build_prompt.py builds DOC-18
+PASS live build_prompt.py builds DOC-19
+PASS live build_prompt.py builds DOC-20
+PASS live build_prompt.py builds DOC-21
+PASS live build_prompt.py builds DOC-22
+PASS live build_prompt.py builds DOC-23
+PASS live build_prompt.py builds DOC-24
+PASS live DOC-17 prompt is 5fc6b5e7
+PASS backup folder and dated old-key folder do not exist yet
+== 1. backup -> d:\Documents\UNI-Year 5\Research_Proj_Code\_backups\install_21-C4_2026-12-15
+PASS backup key/DOC-17/run_config identical to live
+== 2. old key kept as dated copy -> d:\Documents\UNI-Year 5\Research_Proj_Code\corpus_main\flaw_build\old_names\before_21-C4_2026-12-15
+PASS dated old key = 6badb819
+== 3. install
+--- run_config.json (before)
++++ run_config.json (after)
+@@ -8 +8 @@
+-  "answer_key_sha256": "6badb81926a4af3c56b8779c3f741267ff397b35df85a1cee3f5be654b1e499d",
++  "answer_key_sha256": "f20201b521c315b147d5b0509a962798627cc901802ae56c17faca8b4ec3d19a",
+PASS run_config.json: exactly one line differs, only the hash value, same length and line count  [line 8]
+== 4. checks on the live files
+PASS live key = f20201b5
+PASS live .sha256 file = live key
+PASS live meta sha256 field = live key
+PASS live DOC-17 = staged DOC-17  [e3930824f6679499]
+PASS run_pilot.py unchanged (f4722ac7)
+PASS build_prompt.py unchanged (59eb6dc3)
+PASS live build_prompt.py builds DOC-01
+PASS live build_prompt.py builds DOC-02
+PASS live build_prompt.py builds DOC-03
+PASS live build_prompt.py builds DOC-04
+PASS live build_prompt.py builds DOC-05
+PASS live build_prompt.py builds DOC-06
+PASS live build_prompt.py builds DOC-07
+PASS live build_prompt.py builds DOC-08
+PASS live build_prompt.py builds DOC-09
+PASS live build_prompt.py builds DOC-10
+PASS live build_prompt.py builds DOC-11
+PASS live build_prompt.py builds DOC-12
+PASS live build_prompt.py builds DOC-13
+PASS live build_prompt.py builds DOC-14
+PASS live build_prompt.py builds DOC-15
+PASS live build_prompt.py builds DOC-16
+PASS live build_prompt.py builds DOC-17
+PASS live build_prompt.py builds DOC-18
+PASS live build_prompt.py builds DOC-19
+PASS live build_prompt.py builds DOC-20
+PASS live build_prompt.py builds DOC-21
+PASS live build_prompt.py builds DOC-22
+PASS live build_prompt.py builds DOC-23
+PASS live build_prompt.py builds DOC-24
+PASS DOC-01 document and prompt unchanged
+PASS DOC-02 document and prompt unchanged
+PASS DOC-03 document and prompt unchanged
+PASS DOC-04 document and prompt unchanged
+PASS DOC-05 document and prompt unchanged
+PASS DOC-06 document and prompt unchanged
+PASS DOC-07 document and prompt unchanged
+PASS DOC-08 document and prompt unchanged
+PASS DOC-09 document and prompt unchanged
+PASS DOC-10 document and prompt unchanged
+PASS DOC-11 document and prompt unchanged
+PASS DOC-12 document and prompt unchanged
+PASS DOC-13 document and prompt unchanged
+PASS DOC-14 document and prompt unchanged
+PASS DOC-15 document and prompt unchanged
+PASS DOC-16 document and prompt unchanged
+PASS DOC-18 document and prompt unchanged
+PASS DOC-19 document and prompt unchanged
+PASS DOC-20 document and prompt unchanged
+PASS DOC-21 document and prompt unchanged
+PASS DOC-22 document and prompt unchanged
+PASS DOC-23 document and prompt unchanged
+PASS DOC-24 document and prompt unchanged
+PASS live DOC-17 prompt = c665a7b4  [c665a7b457d1a29bcd0fe22334046a9c3c6fb539f0e78da2355d2c28c8895743]
+PASS all 24 live prompt hashes = the ones built in the staging folder
+  saved 24-prompt hash list: d:\Documents\UNI-Year 5\Research_Proj_Code\corpus_main\flaw_build\prompt_hashes_2026-12-15.csv
+  DOC-01  doc ca32275e9166 -> ca32275e9166   prompt f490187ab8b4 -> f490187ab8b4
+  DOC-02  doc b1a8ab6c006d -> b1a8ab6c006d   prompt f1d49186a116 -> f1d49186a116
+  DOC-03  doc 412acca87659 -> 412acca87659   prompt cf5c15f93f6d -> cf5c15f93f6d
+  DOC-04  doc 946db7e045c6 -> 946db7e045c6   prompt a44dd8a86548 -> a44dd8a86548
+  DOC-05  doc 42cbab90b05b -> 42cbab90b05b   prompt b4405adef0b4 -> b4405adef0b4
+  DOC-06  doc 9c955f0cefe5 -> 9c955f0cefe5   prompt 707273378626 -> 707273378626
+  DOC-07  doc cb8c699727b0 -> cb8c699727b0   prompt 17d12115ff17 -> 17d12115ff17
+  DOC-08  doc 4d921c83ff48 -> 4d921c83ff48   prompt 42dff3ed867d -> 42dff3ed867d
+  DOC-09  doc 0b928036136c -> 0b928036136c   prompt 0b8fcafb42cd -> 0b8fcafb42cd
+  DOC-10  doc 1904ec4eb3c4 -> 1904ec4eb3c4   prompt d877b1b11103 -> d877b1b11103
+  DOC-11  doc 560e47644900 -> 560e47644900   prompt a6277d7599b6 -> a6277d7599b6
+  DOC-12  doc b78c23d2369f -> b78c23d2369f   prompt a7836213982e -> a7836213982e
+  DOC-13  doc ae0eb1c56ab7 -> ae0eb1c56ab7   prompt cae0e372e7cc -> cae0e372e7cc
+  DOC-14  doc 83a09790c6e4 -> 83a09790c6e4   prompt 89103f1f56e8 -> 89103f1f56e8
+  DOC-15  doc b2d9051cdfed -> b2d9051cdfed   prompt 7f1509090ff6 -> 7f1509090ff6
+  DOC-16  doc b5df3d33e097 -> b5df3d33e097   prompt 4956fc124c1a -> 4956fc124c1a
+  DOC-17  doc 69cd1d4018ef -> e3930824f667   prompt 5fc6b5e749fc -> c665a7b457d1
+  DOC-18  doc 30ed43a2e0af -> 30ed43a2e0af   prompt f9406fc5af71 -> f9406fc5af71
+  DOC-19  doc 5d0b53bd400f -> 5d0b53bd400f   prompt b8d970ce2de8 -> b8d970ce2de8
+  DOC-20  doc f5af76b4e2e0 -> f5af76b4e2e0   prompt a92fde5a6e2a -> a92fde5a6e2a
+  DOC-21  doc 6b0077ba83df -> 6b0077ba83df   prompt 6f8dac9cf5a0 -> 6f8dac9cf5a0
+  DOC-22  doc de2e7df2273b -> de2e7df2273b   prompt e66803a418e7 -> e66803a418e7
+  DOC-23  doc 6fa432cce582 -> 6fa432cce582   prompt 6151772e0009 -> 6151772e0009
+  DOC-24  doc f4de51e62292 -> f4de51e62292   prompt 9a0659a2fcf2 -> 9a0659a2fcf2
+PASS run_pilot.key_hash_ok() with the new run_config  [f20201b521c315b1]
+PASS run_pilot.load_build_prompt() builds all 24 = the hashes above
+  run_config.json sha256 now: 07f9e17c83b0b7786748b4a30ec47279e1995d0e353e1f5c006366ca8e7b5534
+ALL CHECKS PASSED

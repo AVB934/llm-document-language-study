@@ -1,0 +1,13 @@
+Traceback (most recent call last):
+  File "D:\Documents\UNI-Year 5\Research_Proj_Code\paid_round_2026-12-22\tests\test_parse_round.py", line 221, in <module>
+    code, out = go(d)
+                ~~^^^
+  File "D:\Documents\UNI-Year 5\Research_Proj_Code\paid_round_2026-12-22\tests\test_parse_round.py", line 184, in go
+    code = PR.run(list(extra), round_dir=d, log_pins=None, real_dir=real_dir if real_dir is not None else HERE)
+  File "D:\Documents\UNI-Year 5\Research_Proj_Code\paid_round_2026-12-22\parse_round.py", line 361, in run
+    files, leaks, lines = build(rows)
+                          ~~~~~^^^^^^
+  File "D:\Documents\UNI-Year 5\Research_Proj_Code\paid_round_2026-12-22\parse_round.py", line 319, in build
+    f"copied exact {sum(t[-6] for t in tr)}/{sum(t[-7] for t in tr)} | all quotes found TRUE "
+                                             ~~~^^^^^^^^^^^^^^^^^^^
+TypeError: unsupported operand type(s) for +: 'int' and 'str'

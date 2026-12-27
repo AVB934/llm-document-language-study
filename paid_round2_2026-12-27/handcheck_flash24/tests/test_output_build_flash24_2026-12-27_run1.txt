@@ -1,0 +1,19 @@
+PASS refused without --i-approve 
+PASS 24 replies, 24 documents, all with problems 
+PASS none of the 10 already marked 
+PASS same seed, same files 
+PASS over 300 other seeds every allowed reply is drawn and no marked or empty one 
+PASS same layout: every part equals what the first sheet's code makes, except the file properties 
+PASS same styles and column widths as the template, right heading 
+PASS 96 empty mark boxes that take 0 to 3 
+PASS no model name or reply id on the sheet 
+PASS the screen names no picked reply 
+PASS a second sheet is refused 
+PASS changed blind file: STOP 
+PASS changed first-check list: STOP 
+PASS 9 marked replies in the list: STOP 
+PASS a marked reply that is not in the blind file: STOP 
+PASS a document without a usable new reply: STOP 
+PASS a model name in a reply: STOP 
+PASS no judge answer, key, result or outside file touched 
+18/18 passed

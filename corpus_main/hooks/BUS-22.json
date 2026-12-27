@@ -1,0 +1,342 @@
+{
+ "doc_id": "BUS-22",
+ "writer": "claude-opus-5-5 (Claude Code research session)",
+ "saved_at": "2026-11-28T20:17:46",
+ "problems": [],
+ "below_minimum_after_audit": [],
+ "hooks": [
+  {
+   "type": "distant-conflict",
+   "detail": "TV brand partners license the operating system",
+   "sentences": [
+    {
+     "text": "Television brand partners license Ostrel OS and our reference designs to make and sell co-branded smart TVs.",
+     "section": "Company and products",
+     "section_no": 1,
+     "found": true
+    },
+    {
+     "text": "We will keep growing accounts through co-branded TVs made by licensing partners, alongside sales of our own players.",
+     "section": "Strategy and growth plans",
+     "section_no": 4,
+     "found": true
+    }
+   ],
+   "valid": true,
+   "problems": "",
+   "gap": 3,
+   "valid_after_audit": true,
+   "flagged_sentences": []
+  },
+  {
+   "type": "distant-conflict",
+   "detail": "three large retailers sell most players",
+   "sentences": [
+    {
+     "text": "Calloway Electronics is one of three retailers that each account for more than 10% of our player revenue.",
+     "section": "Target market and customers",
+     "section_no": 2,
+     "found": true
+    },
+    {
+     "text": "Calloway Electronics and the other two large retailers together made up 72% of player revenue, compared with 68% a year earlier.",
+     "section": "Financial summary",
+     "section_no": 5,
+     "found": true
+    }
+   ],
+   "valid": true,
+   "problems": "",
+   "gap": 3,
+   "valid_after_audit": false,
+   "flagged_sentences": [
+    "Calloway Electronics and the other two large retailers together made up 72% of player revenue, compared with 68% a year earlier."
+   ]
+  },
+  {
+   "type": "distant-conflict",
+   "detail": "Fernway Channel is free and ad-supported",
+   "sentences": [
+    {
+     "text": "Our own Fernway Channel offers free, ad-supported films and shows, mostly licensed from other content owners.",
+     "section": "Company and products",
+     "section_no": 1,
+     "found": true
+    },
+    {
+     "text": "We will keep building the Fernway Channel as a free, ad-supported service and a growing source of advertising space.",
+     "section": "Strategy and growth plans",
+     "section_no": 4,
+     "found": true
+    }
+   ],
+   "valid": true,
+   "problems": "",
+   "gap": 3,
+   "valid_after_audit": true,
+   "flagged_sentences": []
+  },
+  {
+   "type": "local-contradiction",
+   "detail": "competitors",
+   "sentences": [
+    {
+     "text": "We compete with traditional and pay television services for viewers.",
+     "section": "Competition",
+     "section_no": 3,
+     "found": true
+    },
+    {
+     "text": "We also compete with makers of other streaming devices and with companies that license operating systems for smart TVs.",
+     "section": "Competition",
+     "section_no": 3,
+     "found": true
+    },
+    {
+     "text": "Television brands with their own streaming systems, game consoles and set-top boxes compete with us too.",
+     "section": "Competition",
+     "section_no": 3,
+     "found": true
+    }
+   ],
+   "valid": true,
+   "problems": "",
+   "valid_after_audit": true,
+   "flagged_sentences": []
+  },
+  {
+   "type": "local-contradiction",
+   "detail": "publishers and advertisers",
+   "sentences": [
+    {
+     "text": "Content publishers use our platform to reach viewers who no longer watch traditional or pay television.",
+     "section": "Target market and customers",
+     "section_no": 2,
+     "found": true
+    },
+    {
+     "text": "Publishers can earn money through rentals, subscriptions or advertising, and we can handle their billing.",
+     "section": "Target market and customers",
+     "section_no": 2,
+     "found": true
+    },
+    {
+     "text": "Advertisers, including brands, agencies and publishers, use our data to target their ads and measure the results.",
+     "section": "Target market and customers",
+     "section_no": 2,
+     "found": true
+    }
+   ],
+   "valid": true,
+   "problems": "",
+   "valid_after_audit": true,
+   "flagged_sentences": []
+  },
+  {
+   "type": "conclusion",
+   "detail": "",
+   "sentences": [
+    {
+     "text": "We expect advertisers to move more of their budgets to streaming as viewers follow.",
+     "section": "Company and products",
+     "section_no": 1,
+     "found": true,
+     "role": "claim"
+    },
+    {
+     "text": "Many large media companies launched new streaming services during the year and invested more in content made for streaming.",
+     "section": "Company and products",
+     "section_no": 1,
+     "found": true,
+     "role": "evidence"
+    }
+   ],
+   "valid": true,
+   "problems": "",
+   "valid_after_audit": true,
+   "flagged_sentences": []
+  },
+  {
+   "type": "conclusion",
+   "detail": "",
+   "sentences": [
+    {
+     "text": "We expect streaming hours to keep growing, although probably more slowly than in this year.",
+     "section": "Target market and customers",
+     "section_no": 2,
+     "found": true,
+     "role": "claim"
+    },
+    {
+     "text": "Streaming hours on our platform rose 68% to 41.5 billion.",
+     "section": "Target market and customers",
+     "section_no": 2,
+     "found": true,
+     "role": "evidence"
+    }
+   ],
+   "valid": true,
+   "problems": "",
+   "valid_after_audit": true,
+   "flagged_sentences": []
+  },
+  {
+   "type": "conclusion",
+   "detail": "",
+   "sentences": [
+    {
+     "text": "We expect co-branded TVs to remain our fastest-growing source of new accounts.",
+     "section": "Strategy and growth plans",
+     "section_no": 4,
+     "found": true,
+     "role": "claim"
+    },
+    {
+     "text": "Licensing partners and service operators provided 56% of new accounts in the year, up from 50%.",
+     "section": "Strategy and growth plans",
+     "section_no": 4,
+     "found": true,
+     "role": "evidence"
+    }
+   ],
+   "valid": true,
+   "problems": "",
+   "valid_after_audit": true,
+   "flagged_sentences": []
+  },
+  {
+   "type": "plan-constraint",
+   "detail": "",
+   "sentences": [
+    {
+     "text": "We plan to integrate the advertising software company we bought for $152.9 million, which lets advertisers plan and buy television and streaming campaigns in one place.",
+     "section": "Strategy and growth plans",
+     "section_no": 4,
+     "found": true,
+     "role": "plan"
+    },
+    {
+     "text": "Cash and cash equivalents were $531.0 million at year end, after we raised $340.4 million from share sales.",
+     "section": "Financial summary",
+     "section_no": 5,
+     "found": true,
+     "role": "constraint"
+    }
+   ],
+   "valid": true,
+   "problems": "",
+   "valid_after_audit": false,
+   "flagged_sentences": [
+    "Cash and cash equivalents were $531.0 million at year end, after we raised $340.4 million from share sales."
+   ]
+  },
+  {
+   "type": "plan-constraint",
+   "detail": "",
+   "sentences": [
+    {
+     "text": "We will start repaying our $103.0 million term loan in quarterly instalments in the coming year.",
+     "section": "Strategy and growth plans",
+     "section_no": 4,
+     "found": true,
+     "role": "plan"
+    },
+    {
+     "text": "Operating cash flow was $14.1 million, compared with $14.3 million.",
+     "section": "Financial summary",
+     "section_no": 5,
+     "found": true,
+     "role": "constraint"
+    }
+   ],
+   "valid": true,
+   "problems": "",
+   "valid_after_audit": true,
+   "flagged_sentences": []
+  },
+  {
+   "type": "plan-constraint",
+   "detail": "",
+   "sentences": [
+    {
+     "text": "We plan to keep expanding our offices and facilities, after spending $79.5 million on property and equipment in the year.",
+     "section": "Strategy and growth plans",
+     "section_no": 4,
+     "found": true,
+     "role": "plan"
+    },
+    {
+     "text": "We have about 1,700 full-time employees, about 875 of them in research and development.",
+     "section": "Company and products",
+     "section_no": 1,
+     "found": true,
+     "role": "constraint"
+    }
+   ],
+   "valid": true,
+   "problems": "",
+   "valid_after_audit": true,
+   "flagged_sentences": []
+  },
+  {
+   "type": "recurring-name",
+   "detail": "product: Fernway Channel",
+   "sentences": [
+    {
+     "text": "Fernway Channel",
+     "section": "Company and products",
+     "found": true
+    },
+    {
+     "text": "Fernway Channel",
+     "section": "Strategy and growth plans",
+     "found": true
+    }
+   ],
+   "valid": true,
+   "problems": "",
+   "valid_after_audit": true,
+   "flagged_sentences": []
+  },
+  {
+   "type": "recurring-name",
+   "detail": "site: Tolland Bay",
+   "sentences": [
+    {
+     "text": "Tolland Bay",
+     "section": "Company and products",
+     "found": true
+    },
+    {
+     "text": "Tolland Bay",
+     "section": "Target market and customers",
+     "found": true
+    }
+   ],
+   "valid": true,
+   "problems": "",
+   "valid_after_audit": true,
+   "flagged_sentences": []
+  },
+  {
+   "type": "recurring-name",
+   "detail": "customer: Calloway Electronics",
+   "sentences": [
+    {
+     "text": "Calloway Electronics",
+     "section": "Target market and customers",
+     "found": true
+    },
+    {
+     "text": "Calloway Electronics",
+     "section": "Financial summary",
+     "found": true
+    }
+   ],
+   "valid": true,
+   "problems": "",
+   "valid_after_audit": true,
+   "flagged_sentences": []
+  }
+ ]
+}

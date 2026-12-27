@@ -1,0 +1,29 @@
+PASS B2 log name is check_B2_log.jsonl (separate from check B)
+PASS 51 names: status, count, all 51 names sorted one per line, exit 0
+PASS 51 names: exactly one request, GET, models URL, no body, timeout 60
+PASS no other field of the list is printed
+PASS log: one record, only count + names (+ run facts), names sorted, no other field, no headers
+PASS rerun after success: REFUSED, exit 2, nothing sent, refusal logged
+PASS zero names: count 0, 'names: none', exit 0
+PASS 401: status, scrubbed error, STOP, exit 1
+PASS rerun after 401 allowed; timeout: no response, STOP, exit 1
+PASS 200 with a non-text name: unreadable list, STOP, exit 1
+PASS after 3 failures a run is still allowed and succeeds
+PASS odd names: line breaks/tabs/bell -> '?', non-ASCII escaped, cut to 120, duplicates kept, sorted
+PASS odd names: no printed line can pose as another line (each name stays on one '[B2] name:' line)
+PASS odd names: log holds the same safe names
+PASS a name holding a 10-char key piece is scrubbed on screen
+PASS ... and in the log
+PASS no key: STOP, nothing sent, exit 1
+PASS a successful check B does not block B2
+PASS B2 does not write to check B's log
+PASS allowlist unchanged after all B2 runs (exactly mistral-5-nano)
+PASS CLI --check B2 runs B2
+PASS CLI --model with B2 -> REFUSED
+PASS every B2 screen line has one of the fixed B2 formats
+PASS no B2 screen line holds the fake key or any 6-character piece of it
+PASS no B2 log or file holds the key or any 6-character piece of it
+PASS the real urlopen was never used
+PASS source: still one print(), key file path named once, no chat URL inside run_b2
+
+27/27 passed

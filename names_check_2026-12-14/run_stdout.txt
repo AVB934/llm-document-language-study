@@ -1,0 +1,22 @@
+[key] answer key sha256 6badb81926a4af3c56b8779c3f741267ff397b35df85a1cee3f5be654b1e499d -> MATCHES
+[prompt EN] 7827 chars, sha256 f490187ab8b445157726cd2cca5cea2de15469d311f5db88c3d0132eac813d7a
+[prompt TE] 8699 chars, sha256 5d5f8884045f71985b0962427d1d538df3b9782ef3185b09bb966137dc906ca8
+[limits] used in last 24h incl. other folders: OpenRouter 4/1000, Gemini 2/450
+[endpoints] nvidia/nemotron-3-ultra-550b-a55b:free: Nvidia (tag nvidia, status 0, max out 65536, price 0/0)
+[endpoints] nvidia/nemotron-3-ultra-550b-a55b:free: pinned Nvidia is listed, up, free
+[endpoints] meta/muse-ember-1.1:free: Google (tag google-vertex/global, status 0, max out 524288, price 0/0); Meta (tag meta, status 0, max out 943718, price 0/0)
+[endpoints] meta/muse-ember-1.1:free: pinned Meta is listed, up, free
+[spend] before: usage = 0 (daily 0, limit 15, remaining 15)
+[EN gemini-3.5-flash-lite] ok 0.9s via Google AI Studio (gemini-3.5-flash-lite) | in 1728 out 145 think None | finish STOP
+[EN nvidia/nemotron-3-ultra-550b-a55b:free] ok 108.5s via Nvidia (nvidia/nemotron-3-ultra-550b-a55b:free) | in 1742 out 227 think 3473 | finish stop
+[spend] after EN nvidia/nemotron-3-ultra-550b-a55b:free: usage = 0 (daily 0, limit 15, remaining 15)
+[EN meta/muse-ember-1.1:free] ok 296.0s via Meta (meta/muse-ember-1.1:free) | in 1663 out 593 think 24796 | finish stop
+[spend] after EN meta/muse-ember-1.1:free: usage = 0 (daily 0, limit 15, remaining 15)
+[TE gemini-3.5-flash-lite] ok 1.1s via Google AI Studio (gemini-3.5-flash-lite) | in 2822 out 155 think None | finish STOP
+[TE nvidia/nemotron-3-ultra-550b-a55b:free] failed (EmptyReply: empty reply (finish reason error; reasoning chars 1525, thinking tokens 460)); retrying once
+[TE nvidia/nemotron-3-ultra-550b-a55b:free] FAILED twice (status empty); logged, carrying on with the next call
+[spend] after TE nvidia/nemotron-3-ultra-550b-a55b:free: usage = 0 (daily 0, limit 15, remaining 15)
+[TE meta/muse-ember-1.1:free] ok 250.2s via Meta (meta/muse-ember-1.1:free) | in 4100 out 602 think 34555 | finish stop
+[spend] after TE meta/muse-ember-1.1:free: usage = 0 (daily 0, limit 15, remaining 15)
+[spend] after: usage = 0 (daily 0, limit 15, remaining 15)
+stopped models: none

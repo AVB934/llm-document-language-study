@@ -1,0 +1,28 @@
+RESULTS (PILOT round 2): Mistral 5 Flash, 120 replies. Same definitions as paid round 1.
+Judge: GLM 5.3 Flash, all 120 replies. Found = level 2 or 3.
+
+1. SCORES (total out of 20)
+Average 16.06   SD 1.15   lowest 13   highest 18   scored 20: 0   average gap 1.79
+Average gap = highest minus lowest of the 5 replies on a document, averaged over the 24 documents.
+Average of each part (out of 4):
+  Company and products          3.52
+  Target market and customers   3.70
+  Competition                   3.02
+  Strategy and growth plans     3.02
+  Financial summary             2.79
+
+2. FLAWS FOUND BY TYPE
+S1     117 of 120   97.5%
+S2      94 of 120   78.3%
+S3      86 of 120   71.7%
+S4     120 of 120  100.0%
+All    417 of 480   86.9%
+
+3. PRECISION, RECALL, F1 (pooled)
+Problems listed 723, matched 450, unmatched 273
+Precision 62.2%   Recall 86.9%   F1 72.5%
+
+UNMATCHED DOES NOT MEAN PROVEN FALSE. It only means the judge linked the problem to none of the 4 planted flaws in that document.
+An unmatched problem can still be a real weakness of the plan. So precision here is the share of listed problems that match a planted flaw.
+
+Replies with 0 problems listed (precision undefined for that reply, nothing added to the totals): 0

@@ -1,0 +1,3 @@
+scope,found_flaws,missed_flaws,unmatched_problems,note
+gemini,239,241,38,found and missed count flaws (L2); unmatched counts listed problems (L1 rule); no true-negative cell
+nemotron,307,149,120,found and missed count flaws (L2); unmatched counts listed problems (L1 rule); no true-negative cell

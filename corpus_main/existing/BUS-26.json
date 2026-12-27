@@ -1,0 +1,32 @@
+[
+ {
+  "sentence": "Our net loss widened to $9.56 million from $7.27 million.",
+  "description": "Net loss widened despite 55% revenue growth.",
+  "source": "writer: real issue, Gemma: clean reviews"
+ },
+ {
+  "sentence": "Operating cash outflow widened to $10.53 million from $5.78 million, mainly because receivables rose.",
+  "description": "Operating cash outflow nearly doubled as receivables grew.",
+  "source": "writer: real issue, Gemma: clean reviews"
+ },
+ {
+  "sentence": "Brennor University made net income of about $2.0 million, while our second university lost about $3.88 million.",
+  "description": "The second university is loss-making.",
+  "source": "writer: real issue, Gemma: clean reviews"
+ },
+ {
+  "sentence": "Total enrolments in Norland fell 4% over a recent four-year period, while enrolments at for-profit institutions fell about 34%.",
+  "description": "criticised in 4/5 reviews of the clean document",
+  "source": "Gemma: clean reviews"
+ },
+ {
+  "sentence": "Marketing and promotional costs rose 68% to $9.37 million from $5.59 million, and general and administrative costs rose 53% to $25.74 million from $16.82 million.",
+  "description": "criticised in 3/5 reviews of the clean document",
+  "source": "Gemma: clean reviews"
+ },
+ {
+  "sentence": "Brennor Education is an education technology company that runs two universities, Brennor University and a smaller second university, aiming to make degrees affordable.",
+  "description": "criticised in 2/5 reviews of the clean document",
+  "source": "Gemma: clean reviews"
+ }
+]

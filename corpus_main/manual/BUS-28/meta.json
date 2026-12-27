@@ -1,0 +1,84 @@
+{
+ "relations": [
+  {
+   "inputs": {
+    "d": 27.5,
+    "r19": 1.34,
+    "pct": 2.0
+   },
+   "relation": "d / (r19 * 1000 + d) * 100 == pct",
+   "tolerance": 0.06,
+   "sentences": [
+    "Restaurant revenue fell 2.0%, or $27.5 million, to about $1.34 billion."
+   ]
+  },
+  {
+   "inputs": {
+    "cl": 20.8,
+    "cp": 7.9,
+    "nw": 1.2,
+    "d": 27.5
+   },
+   "relation": "cl + cp - nw == d",
+   "tolerance": 0.06,
+   "sentences": [
+    "Closed restaurants reduced revenue by $20.8 million and comparable restaurants by $7.9 million, while newer restaurants added $1.2 million.",
+    "Restaurant revenue fell 2.0%, or $27.5 million, to about $1.34 billion."
+   ]
+  },
+  {
+   "inputs": {
+    "own": 468,
+    "fr": 105,
+    "tot": 573
+   },
+   "relation": "own + fr == tot",
+   "tolerance": 0.6,
+   "sentences": [
+    "We own 468 restaurants, and franchisees operate 105 under our standards, paying us royalties and fees.",
+    "Copperleaf Grill operates and franchises full-service casual restaurants known for gourmet burgers, with 573 restaurants across Arvenia and one province of a neighbouring country."
+   ]
+  }
+ ],
+ "real_issues": [
+  {
+   "sentence": "Restaurant operating costs rose to 82.1% of restaurant revenue from 81.0%, mainly because of higher labour and other operating costs.",
+   "description": "Restaurant operating costs rose 1.1 points of revenue."
+  },
+  {
+   "sentence": "Net loss widened to $8.1 million from $6.6 million, after a tax benefit of $14.7 million.",
+   "description": "Net loss widened."
+  },
+  {
+   "sentence": "At comparable restaurants, a 4.7% fall in guest numbers was partly offset by a higher average check from price rises and a richer menu mix.",
+   "description": "Guest numbers fell 4.7% at comparable restaurants."
+  },
+  {
+   "sentence": "Our competitors include well-established national chains with much larger marketing resources.",
+   "description": "Larger national chains with more marketing resources."
+  }
+ ],
+ "removed_identifiers": [
+  "Red Robin",
+  "Red Robin Royalty",
+  "Bottomless Steak Fries",
+  "Donatos",
+  "Red's Tavern",
+  "Seattle",
+  "Yakima",
+  "Delaware",
+  "British Columbia",
+  "Michigan",
+  "Ohio",
+  "Pennsylvania",
+  "Canada",
+  "North America",
+  "All the Fulls",
+  "Murphy",
+  "Muhtar",
+  "Captain D's",
+  "Burger King",
+  "ServSafe",
+  "United States"
+ ]
+}

@@ -1,0 +1,12 @@
+Score: 18/20
+Company and products: 4/4
+Target market and customers: 4/4
+Competition: 4/4
+Strategy and growth plans: 3/4
+Financial summary: 3/4
+Problems:
+1. Operating expenses fell 8% to $21.3 million from $19.7 million, mainly because of spending on the PrepMate launch. - The numbers are inconsistent: $21.3 million is higher than $19.7 million, so expenses did not fall; and spending on the PrepMate launch would tend to increase expenses, not reduce them.
+2. To fund this, we stopped paying a quarterly dividend after the final payment in the fourth quarter. - This implies a dividend was paid in the fourth quarter, but the later financial summary says no dividends were paid during the year.
+3. We paid no dividends during the year. - This contradicts the earlier statement that the final dividend payment was in the fourth quarter.
+4. Final configuration of PrepMate terminals will stay at Redmesa, close to our software developers. - This contradicts the earlier statement that the final configuration is at Ashford Falls.
+5. We plan to raise PrepMate terminal shipments by about a third in the coming year, from about 42,000 to about 56,000, within the capacity of our existing contract manufacturers. - This conflicts with the earlier statement that the two contract manufacturers have no long-term supply agreement with the company.

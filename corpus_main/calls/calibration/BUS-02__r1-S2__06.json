@@ -1,0 +1,23 @@
+{
+ "doc": "BUS-02",
+ "variant": "r1-S2",
+ "k": 6,
+ "model": "gemma-4-31b-it",
+ "temperature": 0.7,
+ "n_messages_sent": 1,
+ "prompt_sha": "67b4b9e0a9c4c54d",
+ "timestamp": "2026-11-16T13:01:58",
+ "status": 200,
+ "content": "```json\n{\n  \"score\": 6,\n  \"strengths\": [\n    \"Detailed breakdown of the three distinct revenue streams.\",\n    \"Provides specific operational data such as staff count and facility square footage.\",\n    \"Includes comprehensive financial metrics, including gross margins, operating income, and net profit.\",\n    \"Clear description of the distribution model via franchised dealers.\"\n  ],\n  \"weaknesses\": [\n    {\n      \"weakness\": \"Direct contradiction regarding the nature of engineering clients.\",\n      \"evidence\": \"Our engineering services customers are private collectors rather than manufacturers.\"\n    },\n    {\n      \"weakness\": \"Mathematical error in calculating product revenue growth ($2.3M - $1.2M is $1.1M, not $1.9M).\",\n      \"evidence\": \"Product sales of converted cars, supercars and accessories contributed $2.3 million to our top line, compared with $1.2 million in the prior year. This product revenue growth of $1.9 million reflects expanding demand across our dealer network.\"\n    },\n    {\n      \"weakness\": \"Inconsistent figures reported for cash provided by operations within the same paragraph.\",\n      \"evidence\": \"Operations generated $3.2 million in cash, and our working capital deficit fell from $3.3 million to about $0.8 million. Cash provided by operations of $4.2 million allowed us to fund $0.5 million in capital expenditures\"\n    },\n    {\n      \"weakness\": \"Vague and unsubstantiated claim regarding the founder's qualifications.\",\n      \"evidence\": \"Our founder is experienced in performance vehicles.\"\n    }\n  ]\n}\n```",
+ "finish_reason": "stop",
+ "usage": {
+  "completion_tokens": 366,
+  "prompt_tokens": 1181,
+  "total_tokens": 2661
+ },
+ "reported_model": "gemma-4-31b-it",
+ "attempts": [
+  503,
+  200
+ ]
+}

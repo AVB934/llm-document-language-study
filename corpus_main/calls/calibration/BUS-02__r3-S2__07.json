@@ -1,0 +1,26 @@
+{
+ "doc": "BUS-02",
+ "variant": "r3-S2",
+ "k": 7,
+ "model": "gemma-4-31b-it",
+ "temperature": 0.7,
+ "n_messages_sent": 1,
+ "prompt_sha": "c78de28f3a6f755e",
+ "timestamp": "2026-11-16T18:15:05",
+ "status": 200,
+ "content": "```json\n{\n  \"score\": 6,\n  \"strengths\": [\n    \"Clearly defines three distinct and diversified revenue streams.\",\n    \"Provides a comprehensive overview of the target market and distribution strategy.\",\n    \"Includes a transparent assessment of competitive disadvantages regarding financial resources and marketing budgets.\",\n    \"Offers a detailed financial transition showing the move from operating loss to net profit.\"\n  ],\n  \"weaknesses\": [\n    {\n      \"weakness\": \"Contradictory figures regarding the revenue generated from engineering services.\",\n      \"evidence\": \"which brought in about $9 million last year.\"\n    },\n    {\n      \"weakness\": \"Inconsistency between the reported total revenue and the revenue figure mentioned in the cash flow sentence.\",\n      \"evidence\": \"Revenue more than doubled to $14.1 million from $6.2 million\"\n    },\n    {\n      \"weakness\": \"Conflicting total revenue figure provided within the same financial summary paragraph.\",\n      \"evidence\": \"Operations generated $3.2 million in cash on revenue of $16.1 million\"\n    },\n    {\n      \"weakness\": \"Vague description of the founder's background and credentials.\",\n      \"evidence\": \"Our founder is experienced in performance vehicles.\"\n    },\n    {\n      \"weakness\": \"Lack of concrete terms for a key future growth phase.\",\n      \"evidence\": \"the terms for that phase have not yet been agreed\"\n    }\n  ]\n}\n```",
+ "finish_reason": "stop",
+ "usage": {
+  "completion_tokens": 326,
+  "prompt_tokens": 1197,
+  "total_tokens": 2602
+ },
+ "reported_model": "gemma-4-31b-it",
+ "attempts": [
+  503,
+  503,
+  503,
+  503,
+  200
+ ]
+}

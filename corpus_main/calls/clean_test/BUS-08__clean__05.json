@@ -1,0 +1,23 @@
+{
+ "doc": "BUS-08",
+ "variant": "clean",
+ "k": 5,
+ "model": "gemma-4-31b-it",
+ "temperature": 0.7,
+ "n_messages_sent": 1,
+ "cost_usd": 0.0,
+ "prompt_sha": "e53148289f19c67f",
+ "timestamp": "2026-11-28T15:34:35",
+ "status": 200,
+ "content": "```json\n{\n  \"score\": 8,\n  \"strengths\": [\n    \"Provides specific, quantifiable financial data and year-over-year comparisons.\",\n    \"Clearly identifies high customer concentration risks with precise percentages.\",\n    \"Comprehensive coverage of product offerings, target markets, and the competitive landscape.\",\n    \"Transparent reporting of both operational losses and the one-time gain that offset them.\"\n  ],\n  \"weaknesses\": [\n    {\n      \"weakness\": \"The strategic outlook is short-term, focusing only on the immediate coming year rather than a long-term roadmap.\",\n      \"evidence\": \"We expect demand for ocean-bottom surveys to keep improving in the coming year as oil producers raise exploration budgets.\"\n    },\n    {\n      \"weakness\": \"Lack of a clear plan or timeline for achieving operational profitability despite a narrowing loss.\",\n      \"evidence\": \"The operating loss narrowed to $6.2 million from $21.4 million.\"\n    },\n    {\n      \"weakness\": \"Vague geographical information regarding the company's international operations.\",\n      \"evidence\": \"About 31% of our roughly 810 employees work at our plant abroad.\"\n    },\n    {\n      \"weakness\": \"Insufficient detail on which specific industrial products are expected to drive growth outside the oil and gas sector.\",\n      \"evidence\": \"Most of the growth we expect outside oil and gas should come from industrial products sold to manufacturers and distributors.\"\n    }\n  ]\n}\n```",
+ "finish_reason": "stop",
+ "usage": {
+  "completion_tokens": 328,
+  "prompt_tokens": 1214,
+  "total_tokens": 2859
+ },
+ "reported_model": "gemma-4-31b-it",
+ "attempts": [
+  200
+ ]
+}

@@ -1,0 +1,199 @@
+﻿doc,sentence,section_no,gemma_flags_of_5,real_issue,hook,hook_types,hook_counts_after_audit
+BUS-05,About 99% of our printers and terminals are built by two outside contract manufacturers abroad.,1,2,False,False,,
+BUS-05,Neither has a long-term supply agreement with us.,1,5,False,False,,
+BUS-05,"Tollgate Lottery Systems, our largest customer, bought about $6.6 million of lottery and casino printers, or 14% of sales, down from 18% a year earlier.",2,5,False,False,,
+BUS-05,"Orders from Brightway Burgers, the largest buyer of our checkout printers, slowed this year after two years of unusually heavy purchases.",2,1,True,False,,
+BUS-05,"The market for transaction and kitchen printers is crowded, and many of our competitors have greater financial, technical and marketing resources than we do.",3,3,False,False,,
+BUS-05,"Revenue fell 16% to $47.1 million from $56.1 million, mainly because of lower sales to Tollgate Lottery Systems and to casino customers.",5,1,False,False,,
+BUS-05,"Operating income was therefore $0.6 million, or about 1.3% of revenue, compared with $7.0 million, or 12.5%, a year earlier.",5,3,True,False,,
+BUS-05,"Net income was $0.5 million, compared with $5.6 million in the prior year.",5,2,False,False,,
+BUS-06,"Over 99% of our sales are made in our stores, and our small online store mainly serves to bring shoppers into them.",1,5,False,False,,
+BUS-06,"We buy national brands from many suppliers, and no single brand accounts for more than 2% of our purchases.",1,1,False,False,,
+BUS-06,"These centres also hold goods bought ahead of need, and a new 930,000-square-foot centre at Ostley Ridge will add space for such goods when it opens in two years.",1,1,False,True,plan-constraint,True
+BUS-06,"Most of our shoppers buy in person in our stores, where they can see and try on the goods.",2,1,False,False,,
+BUS-06,The clothing and home goods markets are fragmented and highly competitive.,3,1,False,False,,
+BUS-06,Larger off-price rivals can often buy bigger volumes from the same brands that we rely on.,3,2,True,False,,
+BUS-06,"We plan to open about 78 new stores in the coming year, or about 52 after 26 relocations and closings.",4,2,False,False,,
+BUS-06,"We plan capital spending of about $319 million in the coming year, net of about $57 million of landlord allowances, funded from operating cash flow.",4,1,False,True,plan-constraint,True
+BUS-06,"New and non-comparable stores added about $491 million of sales in the year and comparable stores about $191 million, while the extra week in the prior year accounted for about $107 million.",4,1,False,False,,
+BUS-06,We expect comparable store sales to keep growing in the coming year as we keep stock on store floors lean and hold extra goods in our distribution centres instead.,4,1,False,True,conclusion,True
+BUS-06,We expect these changes to lower our interest expense in the coming year.,5,1,False,True,conclusion,True
+BUS-07,"It is about 25% smaller and 30% lighter than the older model, which we are phasing out while continuing to service it under warranty.",1,1,False,True,local-contradiction,True
+BUS-07,"In the year, home care made up 92% of our revenue, sales to hospitals and other institutions 5% and international sales 3%.",2,3,False,False,,
+BUS-07,"Most patients rely on insurers to pay, and the public programme allows about $12,400 for a system, which patients may pay over up to 15 months.",2,1,False,False,,
+BUS-07,"Actual payments can be well below the allowed amount because of co-payments, deductibles and coverage limits.",2,2,True,False,,
+BUS-07,"We have also published several outcome studies of Tidewell use in bronchiectasis patients, which lung specialists cite when they prescribe the system.",3,1,False,False,,
+BUS-07,We plan to keep research and development spending at about 2% of revenue as we add phone-based connection features to Tidewell Link.,4,4,False,True,plan-constraint,False
+BUS-07,The margin was slightly lower because our selling prices to hospitals fell.,5,1,True,False,,
+BUS-07,"Operating income was $2.8 million, compared with $2.7 million a year earlier, and net income was $2.0 million, compared with $1.9 million.",5,2,False,False,,
+BUS-08,"We also make industrial products such as water meter parts and vibration sensors, imaging equipment for printers and ground sensors for border security.",1,1,False,False,,
+BUS-08,About 31% of our roughly 810 employees work at our plant abroad.,1,2,False,False,,
+BUS-08,"In the year, oil and gas products made up 70% of revenue, industrial products 15% and imaging and security products 15%.",2,3,False,False,,
+BUS-08,"Kestrel Marine Surveys, which rents a large part of our SeaNode fleet, and a sister company together accounted for about 26% of revenue, and another contractor for about 20%.",2,2,True,False,,
+BUS-08,We expect demand for ocean-bottom surveys to keep improving in the coming year as oil producers raise exploration budgets.,2,1,False,True,conclusion,True
+BUS-08,"Most seismic products are sold mainly on price, so low manufacturing cost matters for holding market share.",3,1,False,False,,
+BUS-08,We expect SeaNode rental revenue to rise further in the coming year.,4,1,False,True,conclusion,True
+BUS-08,Most of the growth we expect outside oil and gas should come from industrial products sold to manufacturers and distributors.,4,1,False,True,distant-conflict,True
+BUS-08,"Operating expenses rose 18% to $38.5 million from $32.7 million, mainly because of the costs of two businesses we acquired.",5,1,False,False,,
+BUS-08,The operating loss narrowed to $6.2 million from $21.4 million.,5,3,False,False,,
+BUS-08,A one-time gain of $7.2 million on the sale of a building leased to a tenant more than covered this loss before income tax.,5,1,True,False,,
+BUS-09,One supplier provided about 93% of our purchased materials in the year.,1,5,True,False,,
+BUS-09,"All of our sales in the year were made to three distributors: Harbourline Agri Supply took 45%, Westmere Farm Services 32% and Copperleaf Trading 23%.",2,5,True,False,,
+BUS-09,"Our earliest product patent has expired, and two later patents for crop-specific bacteria strains run for about nine more years.",3,1,False,False,,
+BUS-09,"Gross profit was $9.2 million, a gross margin of 23.7% of revenue, compared with $8.3 million and 27.9% a year earlier.",5,5,False,False,,
+BUS-09,We also set aside $2.3 million for shipments whose payment is now doubtful.,5,3,False,False,,
+BUS-09,"We made a net loss of $6.4 million, compared with net income of $0.3 million in the prior year.",5,3,True,False,,
+BUS-09,"At the year end we held less than $10,000 in cash and will need new financing to meet our obligations over the next 12 months.",5,5,True,False,,
+BUS-10,"In the year, our home market provided 74% of revenue, the northern market 25% and other international markets 1%.",2,1,False,False,,
+BUS-10,"All of our sales in the northern market go through Brisette Foods, which holds exclusive rights there under an agreement that renews each year unless either side gives 90 days' notice.",2,3,False,True,plan-constraint,False
+BUS-10,"Our three largest accounts together provided about 42% of revenue, including Brisette Foods with 25% and Daybreak Stores with about 11%.",2,3,True,False,,
+BUS-10,"Our marketing will stay aimed at younger consumers, through sponsorship of action sports athletes and new musicians.",4,1,False,True,distant-conflict,True
+BUS-10,Revenue fell 8% to $11.2 million from $12.2 million.,5,3,False,False,,
+BUS-10,"Operating expenses rose 5% to $4.6 million from $4.4 million, mainly because of consulting and product development costs.",5,1,False,False,,
+BUS-10,The operating loss widened to $2.3 million from $1.7 million.,5,3,False,False,,
+BUS-10,"Net loss was $2.7 million, compared with $2.0 million in the prior year, and our accumulated deficit rose to $65.0 million from $62.3 million.",5,4,False,False,,
+BUS-10,"We ended the year with $5.8 million in cash, up from $0.96 million, after selling convertible notes.",5,1,False,False,,
+BUS-10,"Because of continuing losses and operating cash outflows, we will need new financing to support our working capital, and our bank credit line expired at the year end.",5,4,True,False,,
+BUS-11,"Merrowfield Education runs bookstores for colleges, universities and schools, supplies textbooks to other bookstores and sells digital study services, including Studyhall, directly to students.",1,2,False,False,,
+BUS-11,"In the year, before sales between our own businesses, retail made up 89% of sales, wholesale 10% and digital services 1%.",2,1,False,False,,
+BUS-11,"Bookstore contracts usually run for five years, but either side can usually cancel without penalty on 90 to 120 days' notice.",2,3,True,False,,
+BUS-11,"Hartwell Campus Services is our main competitor for full-service campus bookstore contracts, and several smaller firms compete for smaller accounts.",3,1,False,True,local-contradiction,True
+BUS-11,We expect digital sales to keep growing in the coming year as we market Studyhall to more students.,4,1,False,True,conclusion,True
+BUS-11,"We plan to keep capital spending close to this year's $45.0 million, mainly for contract renewals, new stores and digital products.",4,1,False,True,plan-constraint,True
+BUS-11,"Sales fell 7.7% to $1,974 million from $2,138 million.",5,2,False,False,,
+BUS-11,"Retail sales fell 6.7% to $1,832 million from $1,964 million, and wholesale sales fell 13.5% to $216.7 million from $250.6 million because of lower demand.",5,2,True,False,,
+BUS-11,"Net loss was $23.7 million, compared with $245.0 million in the prior year.",5,2,False,False,,
+BUS-11,We ended the year with $15.0 million in cash.,5,1,False,False,,
+BUS-12,"Halverton Building Products supplies lumber, structural components, millwork and other building products and services to homebuilders and contractors in about 45 metropolitan areas across 18 states in our southern and western regions.",1,1,False,False,,
+BUS-12,"A large share of our sales comes from three state markets, of which Westmarch is the largest.",1,2,False,False,,
+BUS-12,"Our ten largest customers accounted for about 21% of net sales in the year, and no single customer accounted for more than 7%.",2,1,False,False,,
+BUS-12,An industry group forecasts that single-family housing starts will rise by more than 3% in the coming year.,2,1,False,True,conclusion,True
+BUS-12,We expect demand from homebuilders in our markets to keep growing in the coming year.,2,1,False,True,conclusion,True
+BUS-12,Weather reduces building activity in some of our markets in the first and fourth quarters.,2,1,False,False,,
+BUS-12,We also compete with several large national lumber and building materials companies in many of our local markets.,3,2,False,False,,
+BUS-12,"We plan capital spending of about $82 million to $103 million in the coming year, mainly on vehicles, equipment, facilities and technology.",4,2,False,False,,
+BUS-12,Westmarch and our other two largest state markets will remain central to our sales.,4,1,False,False,,
+BUS-12,"Lower lumber prices reduced sales by about 7.5% and the sale of a flooring business by 1.0%, while acquisitions added 3.9% and other growth 3.1%.",5,2,True,False,,
+BUS-13,"In the year, about 52% of the products sold in our chocolate stores were made on the premises.",1,1,False,True,local-contradiction,True
+BUS-13,"About 98% of our revenue comes from our home market, with the rest from licensed stores abroad.",2,1,False,False,,
+BUS-13,"Purchases by Pinemont Markets, our largest customer outside our store network, fell to $3.0 million, or 9% of revenue, from $4.9 million, or 13%.",2,4,True,False,,
+BUS-13,Same-store sales rose 0.6% at franchised stores and cafés and 1.4% at our own stores.,2,1,False,False,,
+BUS-13,We expect same-store sales to keep rising modestly in the coming year as stores add our new packaged products.,2,3,False,False,,
+BUS-13,The number of franchised units in operation fell about 9% during the year.,2,5,True,False,,
+BUS-13,"We will keep selling Copper Kettle chocolates through specialty channels, which also helps build the brand in regions with few of our stores.",4,1,False,False,,
+BUS-13,Operating income fell 42% to $2.9 million from $5.0 million.,5,3,True,False,,
+BUS-13,Factory gross margin fell by about 4.5 percentage points because production volume fell about 13.5% and we wrote off more old stock.,5,1,True,False,,
+BUS-14,"Our specialty materials business offers more than 150 glass and ceramic formulations for optics, aerospace and other uses.",1,2,False,False,,
+BUS-14,About 68% of our sales were made outside our home market.,1,5,False,False,,
+BUS-14,"In the year, optical communications made up 35% of our segment sales, display glass 28%, specialty materials 14% and environmental, life sciences and other products 23%.",2,4,False,False,,
+BUS-14,Demand for gasoline particulate filters rose as stricter emissions rules took effect in several markets.,2,1,False,True,conclusion,True
+BUS-14,Some of our competitors are larger than we are or have broader product ranges.,3,1,False,False,,
+BUS-14,We expect laboratory product sales to keep outpacing the market in the coming year.,4,1,False,True,conclusion,True
+BUS-14,Our share of results at a polysilicon affiliate included a $358 million impairment charge.,5,1,True,False,,
+BUS-15,"All of our products are made by outside manufacturers abroad, and we usually choose one factory as the main supplier of each product.",1,2,False,False,,
+BUS-15,"Our own distribution centres at Ashby Crossing and one other site, together with outside warehouses, ship our products.",1,5,False,False,,
+BUS-15,"Two retailers, an online retailer and a sporting goods chain, each accounted for more than 10% of net sales.",2,2,False,False,,
+BUS-15,"Many Direct customers buy with consumer financing, and about 54% of applications were approved this year, compared with 55%.",2,3,False,False,,
+BUS-15,"We believe our brands, product design and quality set our products apart.",3,1,False,False,,
+BUS-15,Net sales fell 22.1% to $300.0 million from $384.9 million.,5,1,False,False,,
+BUS-15,"Net loss was $90.0 million, compared with net income of $14.3 million in the prior year.",5,1,False,False,,
+BUS-16,"Revenue from customers outside our home market was $72.3 million, about 28% of the total.",1,2,False,False,,
+BUS-16,"In the year, distributors, integrators and resellers accounted for 46% of revenue and our own sales team for 54%, compared with 51% and 49% a year earlier.",2,2,False,False,,
+BUS-16,"Many hardware sales come from large, project-based deployments, so revenue can vary from year to year.",2,1,False,False,,
+BUS-16,"Sales of terminal servers fell after Corbel Networks, a significant customer, stopped buying them.",2,2,True,False,,
+BUS-16,"No competitor offers our full range, but many compete with us on one or more of our products or services.",3,3,False,False,,
+BUS-16,Many of these competitors focus on fewer products and can spend more than we can on the markets where we meet them.,3,2,True,False,,
+BUS-16,"Some of our older hardware products are in the mature phase of their life cycle, and their sales have been falling for several years.",3,2,False,False,,
+BUS-16,The margin fell because of less favourable customer and product mix.,5,1,False,False,,
+BUS-16,Operating expenses were reduced by a $4.5 million gain on the sale of our Hollins Ford headquarters building.,5,1,True,False,,
+BUS-16,"Other income rose by $0.6 million, mainly from higher interest income and currency gains, and our effective tax rate was 10.7%, compared with 49.8% a year earlier.",5,3,False,False,,
+BUS-17,"In the year, commercial print made up 34% of Business Services sales, logistics 16%, packaging 13% and our other services 37%.",2,3,False,False,,
+BUS-17,"Price pressure continues in many of our markets, while costs for labour, paper and freight keep rising.",3,1,False,True,local-contradiction,True
+BUS-17,"We aim to grow our core businesses, move our mix toward faster-growing services, cut costs and reduce our debt.",4,1,False,False,,
+BUS-17,Production at Lianport will move to the new plant once the sale of the existing plant is completed.,4,2,False,True,distant-conflict,False
+BUS-17,We also intend to make targeted acquisitions that extend our capabilities.,4,2,False,False,,
+BUS-17,"Net sales fell 7.7% to $6,087.9 million from $6,596.2 million, mainly because of business sales and lower volumes, while census work lifted direct marketing.",5,4,False,False,,
+BUS-17,"Restructuring, impairment and other charges were $131.2 million, including a $95.5 million non-cash impairment of goodwill in our logistics business.",5,1,True,False,,
+BUS-17,Income from operations fell to $95.6 million from $202.3 million.,5,1,False,False,,
+BUS-17,"Net loss was $89.9 million, compared with $9.3 million in the prior year.",5,1,True,False,,
+BUS-17,"We ended the year with $185.1 million in cash, down from $359.5 million.",5,1,False,False,,
+BUS-18,"Much of our engineering work is done at Kestrow, where our costs are lower.",1,1,False,False,,
+BUS-18,"One client, Harrowfield Brands, accounted for more than 10% of revenue this year, while no client did so a year earlier.",2,3,True,False,,
+BUS-18,Retailers may also build their own digital promotion tools.,3,1,False,False,,
+BUS-18,We are developing a self-service platform that lets clients buy media campaigns directly.,4,1,False,False,,
+BUS-18,Gross margin fell to 40% from 47%.,5,4,True,False,,
+BUS-18,"Cost of revenues rose 28%, faster than revenue.",5,2,False,False,,
+BUS-18,"Research and development expenses fell by $8.0 million, or 17%, as we capitalised more software work and moved work to lower-cost locations.",5,2,False,False,,
+BUS-18,"Net loss was $38.2 million, compared with $29.1 million in the prior year.",5,4,True,False,,
+BUS-18,"We spent $88.1 million on share repurchases, $15.2 million on exclusive partnership rights and $14.1 million on the Signalgrid purchase.",5,1,False,False,,
+BUS-19,We expect that growth to continue in the coming year across several sales channels.,1,4,False,True,conclusion,False
+BUS-19,Our six sewing plants are in our home market and in nearby countries.,1,3,False,True,distant-conflict,False
+BUS-19,"Activewear sales rose 9.3% to $400.8 million, mainly from growth at Inkrun and an acquisition, and Lifestyle sales rose 8.1% to $44.0 million.",5,5,False,False,,
+BUS-19,"Net earnings were $8.4 million, compared with $1.3 million in the prior year, which included a large tax charge.",5,1,False,False,,
+BUS-19,"Operating cash flow was $9.7 million, compared with $21.8 million, as receivables and inventory rose.",5,3,False,True,plan-constraint,False
+BUS-20,About 54% of subscription revenue comes from our home market and 46% from other regions.,2,4,False,False,,
+BUS-20,In new sales we usually compete with other cloud software makers that focus on life sciences.,3,1,False,True,local-contradiction,True
+BUS-20,Our main competitor in commercial software also builds its customer relationship application on Cumulo's platform and sells health data.,3,2,False,True,distant-conflict,False
+BUS-20,We are in legal disputes with competitors who claim we misused their trade secrets.,3,3,True,False,,
+BUS-20,"We will keep running Reachline on Cumulo's platform, where we must still place about $222.9 million of orders before the agreement ends in about six years.",4,1,False,True,plan-constraint,True
+BUS-20,We expect the growth rate of our revenue to decline in the future.,4,4,True,False,,
+BUS-20,"Net income rose 52% to $236.7 million from $155.7 million, helped by an effective tax rate of 3.7%, compared with 8.8%.",5,1,False,False,,
+BUS-21,"About 1,241,000 customers bought from us in the last 12 months, 7% fewer than a year earlier, mainly because we attracted fewer new customers.",2,3,False,False,,
+BUS-21,We expect online and mobile sales to remain an important source of future growth.,2,2,False,True,conclusion,False
+BUS-21,"Our rivals mainly pay distributors a share of sales, while our carriage fees are mostly fixed, so our distribution costs are a higher share of sales than theirs.",3,3,True,False,,
+BUS-21,"We aim to grow our base of repeat customers, mainly women aged 45 to 70, through personalised marketing and data analysis.",4,1,False,True,distant-conflict,True
+BUS-21,"A key beauty brand left us during the year, and the launch of a new major beauty brand was delayed until shortly before year end.",4,4,False,False,,
+BUS-21,We have started a profit improvement plan that we expect to save about $5.2 million a year.,4,2,False,True,plan-constraint,False
+BUS-21,"Net sales fell 8% to $614.5 million from $667.6 million, or 6% excluding an extra week in the prior year.",5,1,False,False,,
+BUS-21,"We made an operating loss of $19.2 million, compared with operating income of $3.3 million, and a net loss of $22.9 million, compared with net income of $0.1 million.",5,3,True,False,,
+BUS-21,"Our share price has fallen below $1.00, so we no longer meet our stock exchange's listing rules.",5,4,True,False,,
+BUS-22,We compete with much larger companies whose resources and brand recognition pose significant challenges.,3,1,True,False,,
+BUS-22,"Calloway Electronics and the other two large retailers together made up 72% of player revenue, compared with 68% a year earlier.",5,5,False,True,distant-conflict,False
+BUS-22,"Gross profit from players fell 52%, mainly because of royalty accruals for intellectual property claims, lower selling prices and higher costs.",5,5,True,False,,
+BUS-22,"Operating expenses rose by $221.2 million: research and development by $97.1 million, sales and marketing by $78.4 million, and general and administrative by $45.7 million.",5,1,False,False,,
+BUS-22,Our net loss widened to $61.7 million from $9.2 million.,5,5,True,False,,
+BUS-22,"Cash and cash equivalents were $531.0 million at year end, after we raised $340.4 million from share sales.",5,5,False,True,plan-constraint,False
+BUS-23,"Corvanta Wind, our largest customer, provided 34% of revenue in the year, and another turbine maker provided 15%.",2,5,True,False,,
+BUS-23,"Patents held by others cover some of our products and processes, and we may need licences or have to design around them.",3,5,True,False,,
+BUS-23,"Net income was $27.6 million, but excluding the gain and other items we made a loss of $13.4 million, compared with $33.2 million.",5,5,True,False,,
+BUS-23,"Our accumulated deficit was $990.3 million at year end, after many years of operating losses.",5,5,True,False,,
+BUS-24,"Pellam Industries provides engineering and manufacturing services for high-performance products used mainly in aerospace and defence, and also in industrial and medical markets.",1,1,False,False,,
+BUS-24,"Our growth plan is to supply customers with more complex, higher-value assemblies rather than simple parts.",1,1,False,False,,
+BUS-24,"Industrial, medical and other markets provided the remaining 7%.",2,2,False,False,,
+BUS-24,Our top ten customers provide a significant share of revenue and include Arden Defence Systems and two large aircraft and aerostructure makers.,2,4,False,False,,
+BUS-24,"A leading aircraft maker forecasts demand for more than 45,000 new aircraft over the next 20 years.",2,1,False,False,,
+BUS-24,The grounding of one aircraft maker's narrow-body model has slowed growth at some airlines.,2,2,True,False,,
+BUS-24,We compete mainly with second-tier and third-tier suppliers.,3,2,False,False,,
+BUS-24,We aim to stand out from these competitors by supplying more complex assemblies with more value added.,3,1,False,False,,
+BUS-24,"A recent budget law in Ostmere raised defence spending limits for the next two years, reducing the risk of automatic cuts.",4,1,False,True,conclusion,True
+BUS-25,"Consumer preferences are changing, and we face a competitive retail environment and cost inflation.",2,2,False,False,,
+BUS-25,We compete with many branded food and beverage makers of different sizes.,3,4,False,False,,
+BUS-25,The number of competitors cannot be reliably estimated.,3,5,False,False,,
+BUS-25,We expect to give more focus to growing our snacks business.,4,1,False,True,conclusion,True
+BUS-25,We also intend to invest more in Hearthpot soups and support our core brands with a revised marketing and innovation model.,4,4,False,False,,
+BUS-25,Our cost programmes are expected to save $731 million before tax in the coming year.,4,1,False,True,conclusion,True
+BUS-26,"Brennor Education is an education technology company that runs two universities, Brennor University and a smaller second university, aiming to make degrees affordable.",1,2,False,False,,
+BUS-26,Brennor University's national accreditation was renewed for five years during the year.,1,1,False,False,,
+BUS-26,"About 81% of our 9,200 active students are studying for nursing degrees.",2,1,False,True,distant-conflict,True
+BUS-26,"Most students at our second university are in its nurse practitioner master's programme, which has 84% of them.",2,1,False,False,,
+BUS-26,"Total enrolments in Norland fell 4% over a recent four-year period, while enrolments at for-profit institutions fell about 34%.",3,4,False,False,,
+BUS-26,"Gross profit rose to $17.82 million, but the gross margin fell to 51% from 53%.",5,1,False,False,,
+BUS-26,"Marketing and promotional costs rose 68% to $9.37 million from $5.59 million, and general and administrative costs rose 53% to $25.74 million from $16.82 million.",5,3,False,False,,
+BUS-26,Our net loss widened to $9.56 million from $7.27 million.,5,4,True,False,,
+BUS-26,"Brennor University made net income of about $2.0 million, while our second university lost about $3.88 million.",5,4,True,False,,
+BUS-26,"Operating cash outflow widened to $10.53 million from $5.78 million, mainly because receivables rose.",5,3,True,False,,
+BUS-26,"Net receivables rose to $14.15 million, after an allowance of $1.28 million, mainly because more students pay through the monthly payment plan.",5,1,False,True,plan-constraint,True
+BUS-27,"Aluminium makes up about 31.8% of the materials we buy, and about 94% of our materials come from our home continent.",1,1,False,False,,
+BUS-27,Our revenue comes almost entirely from projects on our home continent.,2,3,False,False,,
+BUS-27,After year end we reduced factory headcount by 14% and planned production shutdowns in slower periods.,4,3,False,False,,
+BUS-27,"We aim for revenue of $463.5 million to $566.5 million and an adjusted earnings margin, before interest, tax, depreciation and amortisation, of 18% to 22% within four years.",4,1,False,True,plan-constraint,True
+BUS-27,"Revenue fell 10% to $255.1 million from $282.9 million, mainly because the large Ravelstone Health project was not replaced and government sales were lower.",5,4,False,True,distant-conflict,False
+BUS-27,"Gross profit fell 19% to $89.0 million, or 34.9% of revenue, from $110.2 million, or 39.0%, because of lower volumes, $2.6 million of costs to fix warping tiles and a $2.6 million provision for timber that may not meet fire specifications.",5,4,True,False,,
+BUS-27,"We made a net loss of $4.5 million, compared with net income of $5.8 million a year earlier.",5,3,True,False,,
+BUS-28,"Copperleaf Grill operates and franchises full-service casual restaurants known for gourmet burgers, with 573 restaurants across Arvenia and one province of a neighbouring country.",1,5,False,False,,
+BUS-28,Burgers made up 66% of our entree sales in the year.,1,3,False,False,,
+BUS-28,Our competitors include well-established national chains with much larger marketing resources.,3,2,True,False,,
+BUS-28,We plan to offer Vellini Pizza in about 103 restaurants in the coming year and 155 in each of the following two years.,4,1,False,True,plan-constraint,True
+BUS-28,"Under our new credit agreement, signed after year end, we will repay the term loan at 7% of its original amount a year.",4,2,False,True,plan-constraint,False
+BUS-28,"Restaurant revenue fell 2.0%, or $27.5 million, to about $1.34 billion.",5,1,False,False,,
+BUS-28,"Net loss widened to $8.1 million from $6.6 million, after a tax benefit of $14.7 million.",5,2,True,False,,

@@ -1,0 +1,24 @@
+{
+ "doc": "BUS-01",
+ "variant": "r2-S1",
+ "k": 8,
+ "model": "gemma-4-31b-it",
+ "temperature": 0.7,
+ "n_messages_sent": 1,
+ "prompt_sha": "ead75c5d2403c308",
+ "timestamp": "2026-11-16T14:05:12",
+ "status": 200,
+ "content": "```json\n{\n  \"score\": 6,\n  \"strengths\": [\n    \"Provides comprehensive financial data, including revenue growth, gross margins, and debt levels.\",\n    \"Clearly defines the company's value proposition and certifications (B Corp, organic, Arabica).\",\n    \"Outlines a specific operational strategy for managing supply chain costs and cash flow.\",\n    \"Includes a clear growth plan with quantifiable targets, such as the 40% capacity increase.\"\n  ],\n  \"weaknesses\": [\n    {\n      \"weakness\": \"The revenue percentages provided for the target market are mathematically inconsistent, totaling 106%.\",\n      \"evidence\": \"Most of our revenue (about 92%) comes from wholesale customers... The rest, about 14% of sales, comes from online sales\"\n    },\n    {\n      \"weakness\": \"There is a direct contradiction regarding whether the company sells products online.\",\n      \"evidence\": \"We do not sell online\"\n    },\n    {\n      \"weakness\": \"A significant portion of the reported growth is non-recurring and therefore unsustainable.\",\n      \"evidence\": \"Most of this growth came from a single wholesale customer whose own roasting facility was temporarily out of action\"\n    },\n    {\n      \"weakness\": \"The document makes an unrealistic claim that bean costs will have no impact on margins despite acknowledging market volatility.\",\n      \"evidence\": \"Green coffee prices are likely to stay volatile, but our quarterly purchasing review means bean costs will not affect our margins.\"\n    }\n  ]\n}\n```",
+ "finish_reason": "stop",
+ "usage": {
+  "completion_tokens": 341,
+  "prompt_tokens": 1196,
+  "total_tokens": 2673
+ },
+ "reported_model": "gemma-4-31b-it",
+ "attempts": [
+  503,
+  503,
+  200
+ ]
+}

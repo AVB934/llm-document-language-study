@@ -1,0 +1,11 @@
+scope,item,got,docs,tolerance,result
+gemini,flaws,480,480,0,ok
+gemini,found,239,239,0,ok
+gemini,found_pct,49.8,49.8,0,ok
+gemini,mean_listed,2.56,2.56,0,ok
+gemini,share_matched,87.6,88,1.0,ok
+nemotron,flaws,456,456,0,ok
+nemotron,found,307,307,0,ok
+nemotron,found_pct,67.3,67.3,0,ok
+nemotron,mean_listed,4.06,4.06,0,ok
+nemotron,share_matched,74.1,74,1.0,ok

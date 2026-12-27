@@ -1,0 +1,13 @@
+[start] 2026-12-20T17:19:29+00:00 argv ['--run', '--i-approve']
+[files] 10 pinned files match
+[endpoints] recursive/flint-v1.1:free: provider 'Recursive', status 0, price 0/0, max out 235929 -> OK
+[prompt EN] 7827 chars, sha256 f490187ab8b445157726cd2cca5cea2de15469d311f5db88c3d0132eac813d7a (same as the intellect test)
+[prompt TE] 8699 chars, sha256 5d5f8884045f71985b0962427d1d538df3b9782ef3185b09bb966137dc906ca8 (same as the intellect test)
+[limits] OpenRouter ':free' attempts in the last 24 h (local files): 22/1000; this run adds at most 10
+[spend] before: usage = 0 (daily 0) | free_model_daily_requests {'used': 3, 'limit': 1000, 'remaining': 997}
+[EN 1/5] ok 1247.6s via Recursive (recursive/flint-v1.1:free) | in 1652 out -2879 think 26012 | finish stop
+[spend] after EN: usage = 0 (daily 0) | free_model_daily_requests {'used': 3, 'limit': 1000, 'remaining': 997}
+[TE 1/5] EMPTY after 1802.3s | Retry-After None | EmptyReply: empty reply (finish reason error; reasoning chars 44138, thinking tokens 21819) | stop: not_a_429
+[spend] after TE: usage = 0 (daily 0) | free_model_daily_requests {'used': 4, 'limit': 1000, 'remaining': 996}
+[done] model requests sent 2 | EN ok, TE empty | stop: not_a_429
+[end] 2026-12-20T18:10:20+00:00 exit 1

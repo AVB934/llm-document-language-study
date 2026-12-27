@@ -1,0 +1,14 @@
+{
+ "text_sha": "5a65ab75269ccd0d",
+ "version": "v1 (batch BUS-19 to BUS-22)",
+ "auditor": "claude-opus-5-5 (Claude Code research session), separate pass after drafting, AUDIT_PROMPT instructions",
+ "inconsistencies": [],
+ "checked": [
+  "net sales +9.2% (444.8 vs 407.4); segments 400.8 + 44.0 = 444.8; prior segments 400.8/1.093 + 44.0/1.081 = 407.4; SG&A +4.8%, 16.3% and 16.9% of sales: consistent",
+  "Inkrun: 7 facilities, 3 combined with distribution centres (Company) vs 2 new combined facilities this year (Strategy): consistent",
+  "fixed: 'our largest distribution centre is at Harlow Ridge' was not supported by the filing -> 'We run nine distribution centres, including one at Harlow Ridge'",
+  "fixed: 'Competition for our Lifestyle brands' (plural) vs one Lifestyle brand named in Company -> 'Competition in our Lifestyle segment'",
+  "fixed: net earnings up (8.4 vs 1.3) while operating income fell had no stated reason -> restored 'which included a large tax charge' (filing: 89.5% effective rate from the tax law change)",
+  "plans: capex $26-29 million vs operating cash flow $9.7 million; repurchases up to $9.8 million vs $16.6 million unrestricted retained earnings: no conflict stated"
+ ]
+}

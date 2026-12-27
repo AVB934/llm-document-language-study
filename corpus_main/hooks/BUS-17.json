@@ -1,0 +1,297 @@
+{
+ "doc_id": "BUS-17",
+ "writer": "claude-opus-5-5 (Claude Code research session)",
+ "saved_at": "2026-11-28T20:17:45",
+ "problems": [],
+ "below_minimum_after_audit": [],
+ "hooks": [
+  {
+   "type": "distant-conflict",
+   "detail": "Lianport plant replacement",
+   "sentences": [
+    {
+     "text": "We are building a new printing plant near Lianport to replace the one we have agreed to sell there.",
+     "section": "Company and products",
+     "section_no": 1,
+     "found": true
+    },
+    {
+     "text": "Production at Lianport will move to the new plant once the sale of the existing plant is completed.",
+     "section": "Strategy and growth plans",
+     "section_no": 4,
+     "found": true
+    }
+   ],
+   "valid": true,
+   "problems": "",
+   "gap": 3,
+   "valid_after_audit": false,
+   "flagged_sentences": [
+    "Production at Lianport will move to the new plant once the sale of the existing plant is completed."
+   ]
+  },
+  {
+   "type": "distant-conflict",
+   "detail": "census client in direct marketing",
+   "sentences": [
+    {
+     "text": "Our direct marketing business holds a contract with the National Statistics Office for the coming national census.",
+     "section": "Target market and customers",
+     "section_no": 2,
+     "found": true
+    },
+    {
+     "text": "Direct marketing sales rose, mainly because of work for the National Statistics Office.",
+     "section": "Financial summary",
+     "section_no": 5,
+     "found": true
+    }
+   ],
+   "valid": true,
+   "problems": "",
+   "gap": 3,
+   "valid_after_audit": true,
+   "flagged_sentences": []
+  },
+  {
+   "type": "distant-conflict",
+   "detail": "logistics uses outside carriers",
+   "sentences": [
+    {
+     "text": "Our logistics business uses outside carriers to provide freight, international mail and parcel, and courier services.",
+     "section": "Company and products",
+     "section_no": 1,
+     "found": true
+    },
+    {
+     "text": "Logistics will continue to rely on outside carriers rather than a fleet of our own.",
+     "section": "Strategy and growth plans",
+     "section_no": 4,
+     "found": true
+    }
+   ],
+   "valid": true,
+   "problems": "",
+   "gap": 3,
+   "valid_after_audit": true,
+   "flagged_sentences": []
+  },
+  {
+   "type": "local-contradiction",
+   "detail": "competition",
+   "sentences": [
+    {
+     "text": "We compete with many printers, marketing service firms and logistics providers, most of them smaller and focused on fewer services.",
+     "section": "Competition",
+     "section_no": 3,
+     "found": true
+    },
+    {
+     "text": "Digital channels such as email and online statements also replace some printed products each year.",
+     "section": "Competition",
+     "section_no": 3,
+     "found": true
+    },
+    {
+     "text": "Price pressure continues in many of our markets, while costs for labour, paper and freight keep rising.",
+     "section": "Competition",
+     "section_no": 3,
+     "found": true
+    }
+   ],
+   "valid": true,
+   "problems": "",
+   "valid_after_audit": true,
+   "flagged_sentences": []
+  },
+  {
+   "type": "local-contradiction",
+   "detail": "Business Services products",
+   "sentences": [
+    {
+     "text": "Our commercial print business produces manuals, brochures, business cards, posters and other branded materials.",
+     "section": "Company and products",
+     "section_no": 1,
+     "found": true
+    },
+    {
+     "text": "Our packaging and label businesses supply boxes, in-box materials and labels to makers of electronics, medicines, cosmetics and consumer goods.",
+     "section": "Company and products",
+     "section_no": 1,
+     "found": true
+    },
+    {
+     "text": "Our statement business produces bills, financial statements and insurance documents in print and digital form.",
+     "section": "Company and products",
+     "section_no": 1,
+     "found": true
+    }
+   ],
+   "valid": true,
+   "problems": "",
+   "valid_after_audit": true,
+   "flagged_sentences": []
+  },
+  {
+   "type": "conclusion",
+   "detail": "",
+   "sentences": [
+    {
+     "text": "We expect demand for our combined print, digital and data services to keep growing as clients make this shift.",
+     "section": "Target market and customers",
+     "section_no": 2,
+     "found": true,
+     "role": "claim"
+    },
+    {
+     "text": "Clients are changing how they create, deliver and measure their communications, moving more of them to digital channels.",
+     "section": "Target market and customers",
+     "section_no": 2,
+     "found": true,
+     "role": "evidence"
+    }
+   ],
+   "valid": true,
+   "problems": "",
+   "valid_after_audit": true,
+   "flagged_sentences": []
+  },
+  {
+   "type": "conclusion",
+   "detail": "",
+   "sentences": [
+    {
+     "text": "We expect capital spending to be significantly lower in the coming year.",
+     "section": "Strategy and growth plans",
+     "section_no": 4,
+     "found": true,
+     "role": "claim"
+    },
+    {
+     "text": "Capital spending this year included the new plant near Lianport and equipment for the census work, neither of which will recur.",
+     "section": "Strategy and growth plans",
+     "section_no": 4,
+     "found": true,
+     "role": "evidence"
+    }
+   ],
+   "valid": true,
+   "problems": "",
+   "valid_after_audit": true,
+   "flagged_sentences": []
+  },
+  {
+   "type": "plan-constraint",
+   "detail": "",
+   "sentences": [
+    {
+     "text": "We plan to use the remaining deposit of about $23 million from the Lianport plant sale, and proceeds from selling other facilities, to reduce debt.",
+     "section": "Strategy and growth plans",
+     "section_no": 4,
+     "found": true,
+     "role": "plan"
+    },
+    {
+     "text": "Our borrowings include a term loan of $533.5 million, and we also have an asset-based credit facility of up to $776 million.",
+     "section": "Financial summary",
+     "section_no": 5,
+     "found": true,
+     "role": "constraint"
+    }
+   ],
+   "valid": true,
+   "problems": "",
+   "valid_after_audit": true,
+   "flagged_sentences": []
+  },
+  {
+   "type": "plan-constraint",
+   "detail": "",
+   "sentences": [
+    {
+     "text": "We plan to keep paying a quarterly dividend of $0.03 per share.",
+     "section": "Strategy and growth plans",
+     "section_no": 4,
+     "found": true,
+     "role": "plan"
+    },
+    {
+     "text": "Operating activities generated $135.1 million of cash, compared with $197.4 million a year earlier.",
+     "section": "Financial summary",
+     "section_no": 5,
+     "found": true,
+     "role": "constraint"
+    }
+   ],
+   "valid": true,
+   "problems": "",
+   "valid_after_audit": true,
+   "flagged_sentences": []
+  },
+  {
+   "type": "recurring-name",
+   "detail": "product: Keepsake",
+   "sentences": [
+    {
+     "text": "Keepsake",
+     "section": "Company and products",
+     "found": true
+    },
+    {
+     "text": "Keepsake",
+     "section": "Target market and customers",
+     "found": true
+    },
+    {
+     "text": "Keepsake",
+     "section": "Strategy and growth plans",
+     "found": true
+    }
+   ],
+   "valid": true,
+   "problems": "",
+   "valid_after_audit": true,
+   "flagged_sentences": []
+  },
+  {
+   "type": "recurring-name",
+   "detail": "site: Lianport",
+   "sentences": [
+    {
+     "text": "Lianport",
+     "section": "Company and products",
+     "found": true
+    },
+    {
+     "text": "Lianport",
+     "section": "Strategy and growth plans",
+     "found": true
+    }
+   ],
+   "valid": true,
+   "problems": "",
+   "valid_after_audit": true,
+   "flagged_sentences": []
+  },
+  {
+   "type": "recurring-name",
+   "detail": "customer: National Statistics Office",
+   "sentences": [
+    {
+     "text": "National Statistics Office",
+     "section": "Target market and customers",
+     "found": true
+    },
+    {
+     "text": "National Statistics Office",
+     "section": "Financial summary",
+     "found": true
+    }
+   ],
+   "valid": true,
+   "problems": "",
+   "valid_after_audit": true,
+   "flagged_sentences": []
+  }
+ ]
+}

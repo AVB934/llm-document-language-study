@@ -1,0 +1,464 @@
+{
+ "doc_id": "BUS-12",
+ "attempts": [
+  {
+   "at": "2026-11-28T16:52:12",
+   "errors": [],
+   "manual_sha": "190e34cd9694ef94"
+  },
+  {
+   "at": "2026-11-28T16:58:26",
+   "errors": [],
+   "manual_sha": "59af800b4951d9ec"
+  }
+ ],
+ "final": {
+  "relations": [
+   {
+    "inputs": {
+     "r19": 3735.4,
+     "r18": 3792.9,
+     "chg": 1.5
+    },
+    "relation": "(r18 - r19) / r18 * 100 == chg",
+    "tolerance": 0.06,
+    "sentences": [
+     "Net sales fell 1.5% to $3,735.4 million from $3,792.9 million."
+    ]
+   },
+   {
+    "inputs": {
+     "lum": 7.5,
+     "disp": 1.0,
+     "acq": 3.9,
+     "org": 3.1,
+     "chg": 1.5
+    },
+    "relation": "acq + org - lum - disp + chg == 0",
+    "tolerance": 0.06,
+    "sentences": [
+     "Lower lumber prices reduced sales by about 7.5% and the sale of a flooring business by 1.0%, while acquisitions added 3.9% and other growth 3.1%.",
+     "Net sales fell 1.5% to $3,735.4 million from $3,792.9 million."
+    ]
+   },
+   {
+    "inputs": {
+     "gp19": 979.8,
+     "r19": 3735.4,
+     "gm19": 26.2
+    },
+    "relation": "gp19 / r19 * 100 == gm19",
+    "tolerance": 0.06,
+    "sentences": [
+     "Gross profit rose to $979.8 million, a gross margin of 26.2% of sales, compared with $936.5 million and 24.7% a year earlier.",
+     "Net sales fell 1.5% to $3,735.4 million from $3,792.9 million."
+    ]
+   },
+   {
+    "inputs": {
+     "gp18": 936.5,
+     "r18": 3792.9,
+     "gm18": 24.7
+    },
+    "relation": "gp18 / r18 * 100 == gm18",
+    "tolerance": 0.06,
+    "sentences": [
+     "Gross profit rose to $979.8 million, a gross margin of 26.2% of sales, compared with $936.5 million and 24.7% a year earlier.",
+     "Net sales fell 1.5% to $3,735.4 million from $3,792.9 million."
+    ]
+   },
+   {
+    "inputs": {
+     "s19": 749.4,
+     "s18": 700.7,
+     "schg": 7.0
+    },
+    "relation": "(s19 - s18) / s18 * 100 == schg",
+    "tolerance": 0.06,
+    "sentences": [
+     "Selling, general and administrative expenses rose 7.0% to $749.4 million from $700.7 million, mainly because of acquisitions and wage increases."
+    ]
+   },
+   {
+    "inputs": {
+     "pt": 150.9,
+     "tax": 37.7,
+     "rate": 25.0
+    },
+    "relation": "tax / pt * 100 == rate",
+    "tolerance": 0.06,
+    "sentences": [
+     "Income before tax was about $150.9 million and income tax was $37.7 million, an effective rate of 25.0%, leaving net income of about $113.2 million, compared with about $123.3 million a year earlier."
+    ]
+   },
+   {
+    "inputs": {
+     "pt": 150.9,
+     "tax": 37.7,
+     "ni": 113.2
+    },
+    "relation": "pt - tax == ni",
+    "tolerance": 0.06,
+    "sentences": [
+     "Income before tax was about $150.9 million and income tax was $37.7 million, an effective rate of 25.0%, leaving net income of about $113.2 million, compared with about $123.3 million a year earlier."
+    ]
+   },
+   {
+    "inputs": {
+     "a": 75,
+     "b": 12,
+     "c": 13,
+     "total": 100
+    },
+    "relation": "a + b + c == total",
+    "tolerance": 1,
+    "sentences": [
+     "We estimate that new single-family construction made up 75% of our net sales, professional remodelling contractors 12% and multi-family, commercial and other contractors 13%."
+    ]
+   }
+  ],
+  "real_issues": [
+   {
+    "sentence": "Lower lumber prices reduced sales by about 7.5% and the sale of a flooring business by 1.0%, while acquisitions added 3.9% and other growth 3.1%.",
+    "description": "Sales depend on volatile lumber prices; price deflation cut sales by about 7.5%."
+   },
+   {
+    "sentence": "Selling, general and administrative expenses rose 7.0% to $749.4 million from $700.7 million, mainly because of acquisitions and wage increases.",
+    "description": "Overheads rose 7.0% while sales fell 1.5%."
+   },
+   {
+    "sentence": "Income from operations fell to $160.8 million from $175.4 million.",
+    "description": "Operating income fell despite a higher gross margin."
+   }
+  ],
+  "removed_identifiers": [
+   "BMC",
+   "BMCH",
+   "Ready-Frame",
+   "Coleman Floor",
+   "Shone",
+   "BMHC",
+   "SBS",
+   "D.R. Horton",
+   "Horton",
+   "Hovnanian",
+   "Lennar",
+   "PulteGroup",
+   "Pulte",
+   "Toll Brothers",
+   "TRI Pointe",
+   "84 Lumber",
+   "Builders FirstSource",
+   "Carter Lumber",
+   "US LBM",
+   "Home Depot",
+   "Lowe",
+   "Boise Cascade",
+   "Hampton Lumber",
+   "LP Building",
+   "Interfor",
+   "Norbord",
+   "West Fraser",
+   "Weyerhaeuser",
+   "James Hardie",
+   "JELD-WEN",
+   "Masonite",
+   "Metrie",
+   "MI Windows",
+   "Texas",
+   "California",
+   "Georgia",
+   "Arkansas",
+   "Delaware",
+   "Census Bureau",
+   "NAHB",
+   "Case-Shiller",
+   "Nasdaq"
+  ],
+  "document": "Halverton Building Products - Business Overview\n\nCompany and products\nHalverton Building Products supplies lumber, structural components, millwork and other building products and services to homebuilders and contractors in about 45 metropolitan areas across 18 states in our southern and western regions. Most of our products are delivered directly to the job site from our local yards and plants, which we place close to our main customers. We make floor and roof trusses and wall panels in our own plants, often designed and cut for each house. We also pre-hang interior and exterior doors and supply windows, trim, stairs and cabinets. Our other products include hardware, gypsum, insulation, roofing, siding and flooring, along with design help and installation services. We design, pre-cut, label and bundle lumber into ready-to-assemble framing packages sold under the FrameKit name. Structural components and millwork, doors and windows made up 47% of net sales and carry higher margins than lumber. A large share of our sales comes from three state markets, of which Westmarch is the largest.\n\nTarget market and customers\nOur customers are mainly large production homebuilders, custom homebuilders, multi-family builders and professional remodelling contractors. Large production homebuilders, including Fenmore Homes and Larwood Communities, are our largest customers. Our ten largest customers accounted for about 21% of net sales in the year, and no single customer accounted for more than 7%. We estimate that new single-family construction made up 75% of our net sales, professional remodelling contractors 12% and multi-family, commercial and other contractors 13%. The states we serve accounted for about 66% of single-family housing permits in the year. An industry group forecasts that single-family housing starts will rise by more than 3% in the coming year. We expect demand from homebuilders in our markets to keep growing in the coming year. Weather reduces building activity in some of our markets in the first and fourth quarters.\n\nCompetition\nThe lumber and building materials distribution industry is highly fragmented, and many of our competitors are small, privately owned lumberyards, truss plants and local distributors. We also compete with several large national lumber and building materials companies in many of our local markets. In professional remodelling, we compete with other distributors and with large home improvement retail chains. Builders choose suppliers mainly on long-term relationships, on-time delivery of a full product range, trade credit, price and services such as structural components and installation. Many smaller competitors have limited access to capital and lack large-scale purchasing and modern IT systems. Our size lets us supply customers at lower cost, which also makes them less likely to move to a competitor. We buy from more than 2,000 suppliers, and no supplier accounted for more than 10% of our purchases.\n\nStrategy and growth plans\nWe will keep placing yards and plants close to our main builder customers and delivering directly to their job sites. Large production homebuilders such as Fenmore Homes will remain our main customers, alongside custom builders and remodelling contractors. FrameKit is one of our fastest-growing products, because it saves builders time and labour and improves job-site safety. We expect FrameKit sales to keep growing as more builders use factory-made framing. We plan capital spending of about $82 million to $103 million in the coming year, mainly on vehicles, equipment, facilities and technology. We plan to keep acquiring local building materials suppliers, as we did this year at a total price of about $136.5 million. We plan to fund this growth from cash flow and our revolving credit facility, whose total commitment was raised this year to about $438 million. Our about 1,130 sales professionals will keep advising builders on costs, products and delivery schedules. Westmarch and our other two largest state markets will remain central to our sales. We will also keep offering design and installation services, which help us win and keep builder customers.\n\nFinancial summary\nNet sales fell 1.5% to $3,735.4 million from $3,792.9 million. Lower lumber prices reduced sales by about 7.5% and the sale of a flooring business by 1.0%, while acquisitions added 3.9% and other growth 3.1%. Sales to single-family homebuilders and remodelling contractors fell 3.3%, while sales to multi-family, commercial and other contractors rose 11.8%. Gross profit rose to $979.8 million, a gross margin of 26.2% of sales, compared with $936.5 million and 24.7% a year earlier. Selling, general and administrative expenses rose 7.0% to $749.4 million from $700.7 million, mainly because of acquisitions and wage increases. Income from operations fell to $160.8 million from $175.4 million. Income before tax was about $150.9 million and income tax was $37.7 million, an effective rate of 25.0%, leaving net income of about $113.2 million, compared with about $123.3 million a year earlier. Operating activities generated $253.3 million of cash, compared with $216.3 million a year earlier. At the year end we had $170.5 million in cash and $373.2 million of unused borrowing capacity under our revolving credit facility.",
+  "facts": {
+   "company": "Halverton Building Products: supplier and maker of lumber, structural components, millwork and building products for homebuilders and contractors",
+   "business_model": "b2b",
+   "products": [
+    "structural components (trusses, wall panels) made in own plants",
+    "lumber and sheet goods",
+    "millwork, doors and windows (pre-hung doors)",
+    "other products and installation services",
+    "FrameKit pre-cut framing packages (fictitious name for the filing's branded framing product)"
+   ],
+   "customers": [
+    "large production homebuilders (largest customers), custom homebuilders, multi-family builders, professional remodelling contractors",
+    "Fenmore Homes and Larwood Communities: fictitious names for two of the six large production homebuilders named in the filing",
+    "top ten customers about 21% of net sales; no single customer above 7% (as in the filing)",
+    "mix: new single-family 75%, remodelling contractors 12% (filing 11.6%), multi-family/commercial/other 13% (derived as the remainder)"
+   ],
+   "channels": [
+    "direct delivery to job sites from local yards and plants close to customers",
+    "about 1,130 sales professionals"
+   ],
+   "locations": [
+    "about 45 metropolitan areas in 18 states in the southern and western regions",
+    "Westmarch: fictitious name for the largest of the three main state markets (Company, Strategy)"
+   ],
+   "ownership": "independent listed company (not stated in the text)",
+   "competitors": [
+    "small private lumberyards, truss plants and local distributors (fragmented industry)",
+    "several large national lumber and building materials companies",
+    "home improvement retail chains (remodelling)"
+   ],
+   "market_position": "scale advantages over small rivals; more than 2,000 suppliers, none above 10% of purchases",
+   "strategy_items": [
+    "keep yards near customers, deliver to job sites",
+    "large production homebuilders remain main customers",
+    "grow FrameKit",
+    "capital spending about $82-103 million next year",
+    "keep acquiring local suppliers (about $136.5 million this year)",
+    "fund growth from cash flow and the revolving facility (commitment raised to about $438 million)"
+   ],
+   "constraints": [
+    "operating cash flow $253.3 million",
+    "cash $170.5 million and $373.2 million unused revolving capacity"
+   ],
+   "key_figures": [
+    {
+     "name": "net sales",
+     "value": 3735.4,
+     "unit": "$m"
+    },
+    {
+     "name": "net sales prior year",
+     "value": 3792.9,
+     "unit": "$m"
+    },
+    {
+     "name": "sales change",
+     "value": -1.5,
+     "unit": "%"
+    },
+    {
+     "name": "sales bridge: lumber prices / disposal / acquisitions / other",
+     "value": "-7.5 / -1.0 / +3.9 / +3.1",
+     "unit": "%"
+    },
+    {
+     "name": "gross profit",
+     "value": 979.8,
+     "unit": "$m"
+    },
+    {
+     "name": "gross profit prior year",
+     "value": 936.5,
+     "unit": "$m"
+    },
+    {
+     "name": "gross margin",
+     "value": 26.2,
+     "unit": "%"
+    },
+    {
+     "name": "gross margin prior year",
+     "value": 24.7,
+     "unit": "%"
+    },
+    {
+     "name": "SG&A",
+     "value": 749.4,
+     "unit": "$m"
+    },
+    {
+     "name": "SG&A prior year",
+     "value": 700.7,
+     "unit": "$m"
+    },
+    {
+     "name": "income from operations",
+     "value": 160.8,
+     "unit": "$m"
+    },
+    {
+     "name": "same, prior year",
+     "value": 175.4,
+     "unit": "$m"
+    },
+    {
+     "name": "income before tax",
+     "value": 150.9,
+     "unit": "$m",
+     "note": "DERIVED: tax 37.7 / 25.0% (filing: 36.6 / 0.25 = about 146.4)"
+    },
+    {
+     "name": "income tax",
+     "value": 37.7,
+     "unit": "$m"
+    },
+    {
+     "name": "effective tax rate",
+     "value": 25.0,
+     "unit": "%"
+    },
+    {
+     "name": "net income",
+     "value": 113.2,
+     "unit": "$m",
+     "note": "DERIVED, not stated in the MD&A text: filing tax $36.6m at 25.0% -> pre-tax about $146.4m -> net about $109.8m; moved by about 3%"
+    },
+    {
+     "name": "net income prior year",
+     "value": 123.3,
+     "unit": "$m",
+     "note": "DERIVED: filing prior-year tax $37.2m at 23.7% (moved by about 3%)"
+    },
+    {
+     "name": "operating cash flow",
+     "value": 253.3,
+     "unit": "$m"
+    },
+    {
+     "name": "operating cash flow prior year",
+     "value": 216.3,
+     "unit": "$m"
+    },
+    {
+     "name": "year-end cash",
+     "value": 170.5,
+     "unit": "$m"
+    },
+    {
+     "name": "unused revolving capacity",
+     "value": 373.2,
+     "unit": "$m"
+    },
+    {
+     "name": "revolving facility commitment",
+     "value": 438,
+     "unit": "$m"
+    },
+    {
+     "name": "planned capital spending",
+     "value": "82-103",
+     "unit": "$m"
+    },
+    {
+     "name": "acquisitions price",
+     "value": 136.5,
+     "unit": "$m"
+    },
+    {
+     "name": "structural + millwork share",
+     "value": 47,
+     "unit": "%"
+    },
+    {
+     "name": "top ten customers",
+     "value": 21,
+     "unit": "%"
+    },
+    {
+     "name": "largest single customer, at most",
+     "value": 7,
+     "unit": "%"
+    },
+    {
+     "name": "customer mix",
+     "value": "75 / 12 / 13",
+     "unit": "%",
+     "note": "13% derived as remainder"
+    },
+    {
+     "name": "sales professionals",
+     "value": 1130,
+     "unit": "people"
+    }
+   ],
+   "names": [
+    {
+     "name": "FrameKit",
+     "kind": "product"
+    },
+    {
+     "name": "Westmarch",
+     "kind": "place"
+    },
+    {
+     "name": "Fenmore Homes",
+     "kind": "customer"
+    }
+   ],
+   "source_changes": "figures moved by about 3% from the filing and kept consistent (customer shares 21% and 7% kept as in the filing); all names and places are fictitious; no real homebuilder names in the text"
+  },
+  "hooks": [
+   {
+    "type": "distant-conflict",
+    "fact": "delivery model (local yards near customers, job-site delivery)",
+    "sentences": [
+     "Most of our products are delivered directly to the job site from our local yards and plants, which we place close to our main customers.",
+     "We will keep placing yards and plants close to our main builder customers and delivering directly to their job sites."
+    ]
+   },
+   {
+    "type": "distant-conflict",
+    "fact": "customer types (homebuilders, remodelling and multi-family contractors)",
+    "sentences": [
+     "Our customers are mainly large production homebuilders, custom homebuilders, multi-family builders and professional remodelling contractors.",
+     "Sales to single-family homebuilders and remodelling contractors fell 3.3%, while sales to multi-family, commercial and other contractors rose 11.8%."
+    ]
+   },
+   {
+    "type": "distant-conflict",
+    "fact": "largest customers are large production homebuilders",
+    "sentences": [
+     "Large production homebuilders, including Fenmore Homes and Larwood Communities, are our largest customers.",
+     "Large production homebuilders such as Fenmore Homes will remain our main customers, alongside custom builders and remodelling contractors."
+    ]
+   },
+   {
+    "type": "local-contradiction",
+    "topic": "competitors",
+    "sentences": [
+     "The lumber and building materials distribution industry is highly fragmented, and many of our competitors are small, privately owned lumberyards, truss plants and local distributors.",
+     "Many smaller competitors have limited access to capital and lack large-scale purchasing and modern IT systems.",
+     "In professional remodelling, we compete with other distributors and with large home improvement retail chains."
+    ]
+   },
+   {
+    "type": "local-contradiction",
+    "topic": "product range",
+    "sentences": [
+     "We make floor and roof trusses and wall panels in our own plants, often designed and cut for each house.",
+     "We also pre-hang interior and exterior doors and supply windows, trim, stairs and cabinets.",
+     "Our other products include hardware, gypsum, insulation, roofing, siding and flooring, along with design help and installation services."
+    ]
+   },
+   {
+    "type": "conclusion",
+    "claim": "We expect demand from homebuilders in our markets to keep growing in the coming year.",
+    "evidence": [
+     "An industry group forecasts that single-family housing starts will rise by more than 3% in the coming year."
+    ]
+   },
+   {
+    "type": "conclusion",
+    "claim": "We expect FrameKit sales to keep growing as more builders use factory-made framing.",
+    "evidence": [
+     "FrameKit is one of our fastest-growing products, because it saves builders time and labour and improves job-site safety."
+    ]
+   },
+   {
+    "type": "plan-constraint",
+    "plan": "We plan to keep acquiring local building materials suppliers, as we did this year at a total price of about $136.5 million.",
+    "constraint": "Operating activities generated $253.3 million of cash, compared with $216.3 million a year earlier."
+   },
+   {
+    "type": "plan-constraint",
+    "plan": "We plan to fund this growth from cash flow and our revolving credit facility, whose total commitment was raised this year to about $438 million.",
+    "constraint": "At the year end we had $170.5 million in cash and $373.2 million of unused borrowing capacity under our revolving credit facility."
+   }
+  ]
+ },
+ "errors": [],
+ "warnings": [],
+ "writer": "claude-opus-5-5 (Claude Code research session)",
+ "origin": "EDGAR 2019",
+ "structure": "financial",
+ "manual_sha": "59af800b4951d9ec"
+}

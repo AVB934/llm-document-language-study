@@ -1,0 +1,22 @@
+{
+ "doc": "BUS-03",
+ "variant": "r1-S1",
+ "k": 8,
+ "model": "gemma-4-31b-it",
+ "temperature": 0.7,
+ "n_messages_sent": 1,
+ "prompt_sha": "70e00aa679770475",
+ "timestamp": "2026-11-16T11:55:57",
+ "status": 200,
+ "content": "```json\n{\n  \"score\": 7,\n  \"strengths\": [\n    \"Clear and compelling technical value proposition regarding energy efficiency and component reduction.\",\n    \"Strong intellectual property position with a significant number of issued patents.\",\n    \"Well-defined target markets with clear growth drivers like EVs and 5G.\",\n    \"Prudent operational strategy by using established foundries to avoid high capital expenditure on plants.\",\n    \"Transparent disclosure of financial losses and cash runway.\"\n  ],\n  \"weaknesses\": [\n    {\n      \"weakness\": \"Administrative expenses are disproportionately high compared to research and development spending for a technology-focused company.\",\n      \"evidence\": \"Research and development spending rose by about 20% to $1.1 million, mainly because of higher staff costs. General and administrative costs fell by about 40% to $2.7 million as a result of cost cutting and lower legal fees.\"\n    },\n    {\n      \"weakness\": \"The company currently has no income from its core ongoing business activities.\",\n      \"evidence\": \"We do not yet earn any revenue from our continuing business.\"\n    },\n    {\n      \"weakness\": \"The company has a limited cash runway and is dependent on near-term external funding to survive.\",\n      \"evidence\": \"we will need to raise more money within the next twelve to fifteen months to continue developing and commercialising the technology.\"\n    }\n  ]\n}\n```",
+ "finish_reason": "stop",
+ "usage": {
+  "completion_tokens": 314,
+  "prompt_tokens": 1130,
+  "total_tokens": 3147
+ },
+ "reported_model": "gemma-4-31b-it",
+ "attempts": [
+  200
+ ]
+}

@@ -1,0 +1,40 @@
+{
+ "doc": "BUS-01",
+ "variant": "final",
+ "k": 3,
+ "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+ "temperature": 0.7,
+ "n_messages_sent": 1,
+ "prompt_sha": "d2580e232ad1174d",
+ "timestamp": "2026-11-17T06:15:07",
+ "status": 200,
+ "content": "{\n  \"score\": 6,\n  \"strengths\": [\n    \"Strong revenue growth of 28% year-over-year, reaching $4.3 million\",\n    \"Improved profitability: moved from net loss to net profit (~$280K) with gross margin expansion from 42% to 45%\",\n    \"Healthy cash position: $420K year-end cash, $360K cash from operations, working capital grew >50% to $590K\",\n    \"Diversified wholesale base: 600 accounts with no single customer >15% of sales (excluding temporary anomaly)\",\n    \"Certified B Corporation with social/environmental mission central to brand identity\",\n    \"Direct trade relationships with small-scale farmer cooperatives in 10+ countries\",\n    \"Distinctive niche through charity-branded coffee partnerships for fundraising\",\n    \"Multiple revenue streams: wholesale, DTC online, private label, charity brands, equipment resale\",\n    \"Planned capacity expansion (second roaster) to increase output ~40% within two years\",\n    \"No off-balance-sheet arrangements; steadily repaying long-term equipment loans\"\n  ],\n  \"weaknesses\": [\n    {\n      \"weakness\": \"Revenue growth heavily dependent on a single temporary wholesale arrangement\",\n      \"evidence\": \"Most of this growth came from a single wholesale customer whose own roasting facility was temporarily out of action; we roasted their coffee for them until it reopened.\"\n    },\n    {\n      \"weakness\": \"Contradictory staff count figures undermine credibility\",\n      \"evidence\": \"now employ around 25 full-time staff\"\n    },\n    {\n      \"weakness\": \"Contradictory staff count figures undermine credibility\",\n      \"evidence\": \"We are a certified B Corporation with about 40 full-time staff\"\n    },\n    {\n      \"weakness\": \"Claim of buying all green beans directly without importers contradicted by reliance on importing partner\",\n      \"evidence\": \"Unlike other ethical coffee companies, we buy all our green beans directly from farms, without importers.\"\n    },\n    {\n      \"weakness\": \"Claim of buying all green beans directly without importers contradicted by reliance on importing partner\",\n      \"evidence\": \"A long-standing importing partner buys much of our Central American and African coffee and lets us pay for it as we draw it from a warehouse\"\n    },\n    {\n      \"weakness\": \"High vulnerability to loss of supermarket shelf space at short notice\",\n      \"evidence\": \"Supermarket buyers review their coffee ranges once or twice a year, so shelf space can be lost at short notice.\"\n    },\n    {\n      \"weakness\": \"Intense competition from well-capitalized private equity-backed consolidators\",\n      \"evidence\": \"There are now thousands of specialty roasters in the country, and larger groups backed by private equity are buying up smaller roasters. Many competitors have far greater financial and marketing resources than we do.\"\n    },\n    {\n      \"weakness\": \"Heavy reliance on wholesale channel (92% of revenue) with limited direct-to-consumer presence\",\n      \"evidence\": \"Most of our revenue (about 92%) comes from wholesale customers\"\n    },\n    {\n      \"weakness\": \"Seasonal sales pattern creates uneven cash flow\",\n      \"evidence\": \"Sales are seasonal, and the second half of the year is usually stronger than the first.\"\n    },\n    {\n      \"weakness\": \"Exposure to volatile green coffee prices threatens margins\",\n      \"evidence\": \"Green coffee prices are likely to stay volatile, so we review our purchasing plan every quarter.\"\n    }\n  ]\n}",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 1225,
+  "completion_tokens": 1562,
+  "total_tokens": 2787,
+  "cost": 0,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0,
+   "upstream_inference_prompt_cost": 0,
+   "upstream_inference_completions_cost": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 786,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "reported_model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+ "attempts": [
+  200
+ ]
+}

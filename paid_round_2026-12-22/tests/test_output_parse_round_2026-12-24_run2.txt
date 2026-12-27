@@ -1,0 +1,110 @@
+[PASS] happy: exit 0
+[PASS] happy: 480 parsed records
+[PASS] happy: 120 per model
+[PASS] happy: each id once
+[PASS] happy: parsed record layout = to_parsed_record keys in order
+[PASS] happy: 480 distinct codes, all P-XXXX
+[PASS] happy: no code clashes with R-/H2-/SP- prefixes
+[PASS] happy: the 11 Qwen 429 ids use attempt 2
+[PASS] happy: other Qwen ids use attempt 1
+[PASS] happy: 479 judge inputs (needs-a-look reply left out)
+[PASS] happy: judge input keys exactly
+[PASS] happy: no model id / model name / call id in judge inputs
+[PASS] happy: no score names as field names in judge inputs (any level)
+[PASS] score-name check: an added score field is caught (12 names x 3 levels)
+[PASS] score-name check: the word 'competition' in quoted text alone is not a hit
+[PASS] happy: judge_order is 1..479
+[PASS] happy: judge order is not in model blocks (first 20 come from >= 3 models)
+[PASS] happy: user_sha256 = sha of judge_input_v3.user_message; problems equal parsed
+[PASS] happy: left_out lists the needs-a-look reply only
+[PASS] happy: left_out has no model column
+[PASS] table: 0 problems -> all_quotes_found n/a, exact share n/a
+[PASS] table: 1 of 2 not found -> FALSE, exact 1, share 0.500
+[PASS] table: normal reply -> TRUE, 3/3, share 1.000, total 15
+[PASS] table: needs-a-look reply marked left_out and its total empty
+[PASS] table: 480 rows with code column
+[PASS] happy: fake OpenRouter user id from the 429 bodies is in no output
+[PASS] happy: hashes.csv lists every output file
+[PASS] happy: screen shows 480 and 120 per model
+[PASS] summary: exit 0
+[PASS] summary: every number on the screen line of 'qwen/qwen4-35b-a3b' = hand value
+[PASS] summary: every number on the screen line of 'mistral-5-nano' = hand value
+[PASS] summary: every number on the screen line of 'google/gemini-3.8-flash' = hand value
+[PASS] summary: every number on the screen line of 'google/gemini-3.5-flash-lite' = hand value
+[PASS] summary: every number on the screen line of 'total' = hand value
+[PASS] summary: the same five lines stand in report.txt
+[PASS] summary: qwen/qwen4-35b-a3b: copied_total / exact / loose / no separator column sums = hand values
+[PASS] summary: qwen/qwen4-35b-a3b: all number columns have different sums (a wrong column cannot pass)
+[PASS] summary: mistral-5-nano: copied_total / exact / loose / no separator column sums = hand values
+[PASS] summary: mistral-5-nano: all number columns have different sums (a wrong column cannot pass)
+[PASS] summary: google/gemini-3.8-flash: copied_total / exact / loose / no separator column sums = hand values
+[PASS] summary: google/gemini-3.8-flash: all number columns have different sums (a wrong column cannot pass)
+[PASS] summary: google/gemini-3.5-flash-lite: copied_total / exact / loose / no separator column sums = hand values
+[PASS] summary: google/gemini-3.5-flash-lite: all number columns have different sums (a wrong column cannot pass)
+[PASS] repeat: second fake run gives byte-identical outputs
+[PASS] exists: refused (exit 2) when parsed/ exists
+[PASS] exists: existing outputs unchanged
+[PASS] missing_id: STOP (exit 2)
+[PASS] missing_id: message mentions 'missing'
+[PASS] missing_id: nothing written
+[PASS] two_answered: STOP (exit 2)
+[PASS] two_answered: message mentions 'answered attempts'
+[PASS] two_answered: nothing written
+[PASS] started_no_result: STOP (exit 2)
+[PASS] started_no_result: message mentions 'no result'
+[PASS] started_no_result: nothing written
+[PASS] raw_hash: STOP (exit 2)
+[PASS] raw_hash: message mentions 'raw sha256'
+[PASS] raw_hash: nothing written
+[PASS] parse_differs: STOP (exit 2)
+[PASS] parse_differs: message mentions 'parse differs'
+[PASS] parse_differs: nothing written
+[PASS] copy_differs: STOP (exit 2)
+[PASS] copy_differs: message mentions 'copy check differs'
+[PASS] copy_differs: nothing written
+[PASS] reply_differs: STOP (exit 2)
+[PASS] reply_differs: message mentions 'reply text differs'
+[PASS] reply_differs: nothing written
+[PASS] extra_raw: STOP (exit 2)
+[PASS] extra_raw: message mentions 'raw files'
+[PASS] extra_raw: nothing written
+[PASS] extra_id: STOP (exit 2)
+[PASS] extra_id: message mentions 'not in run_order'
+[PASS] extra_id: nothing written
+[PASS] lock: STOP (exit 2)
+[PASS] lock: message mentions 'round.lock'
+[PASS] lock: nothing written
+[PASS] alarm: STOP (exit 2)
+[PASS] alarm: message mentions 'ALARM_STOP.json'
+[PASS] alarm: nothing written
+[PASS] no_log: STOP (exit 2)
+[PASS] no_log: message mentions 'log missing'
+[PASS] no_log: nothing written
+[PASS] bad_log_line: STOP (exit 2)
+[PASS] bad_log_line: message mentions 'unreadable line'
+[PASS] bad_log_line: nothing written
+[PASS] order_changed: STOP (exit 2)
+[PASS] order_changed: message mentions 'run_order.json'
+[PASS] order_changed: nothing written
+[PASS] not_answered: STOP (exit 2)
+[PASS] not_answered: message mentions 'answered attempts'
+[PASS] not_answered: nothing written
+[PASS] leak: STOP (exit 2) on a whole-word model name
+[PASS] leak: shows the word and the code
+[PASS] leak: nothing written
+[PASS] leak: whole-word rule: 'flashlight', 'Nanotech', 'elite' are not hits
+[PASS] guard: real folder without --i-approve refused
+[PASS] guard: nothing written
+[PASS] guard: with --i-approve it runs (fake folder standing in for the real one)
+[PASS] pins: log hash differs -> STOP, nothing written
+[PASS] module: run_round_rev1.py pinned hash is the CHANGES.md value
+[PASS] module: real log pins = final hashes in CHANGES.md
+[before/after] real files hashed: 536 before, 536 after
+[before/after] digest before 75490f65732e31b9f6e9c2a97d47ecc1064920590ad5ffc857d064170a91a0b4
+[before/after] digest after  75490f65732e31b9f6e9c2a97d47ecc1064920590ad5ffc857d064170a91a0b4
+[PASS] real files: every real input, log, raw file and prompt_v3 file unchanged
+[PASS] real files: the 24 documents parse_round.py reads are in the before/after check
+[PASS] real files: no real parsed/ or judge_inputs/ folder made
+[PASS] temp folder removed
+
+105/105 passed

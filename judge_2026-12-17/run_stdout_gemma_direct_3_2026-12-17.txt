@@ -1,0 +1,24 @@
+[hash] instructions: d022b766... OK
+[hash] clash: f80117f4... OK
+[hash] judge_inputs: 0e67d3cf... OK
+[hash] code_key: 42b5e308... OK
+[hash] validator: 5773aca9... OK
+[hash] parsed_replies: 561ca541... OK
+[hash] answer_key: f20201b5... OK
+[hash] hand_levels: 03305c96... OK
+[messages] 20 replies x 3 models = 60 calls | system message sha256 d022b766... (= judge_instructions_v1.txt)
+[leak check] hidden words found in any message: none
+[leak check] soft words that occur only inside reviewers' own problem text (allowed, unchanged): none
+[endpoints] z-ai/glm-5.3:free: Decart (tag decart/fp4, status 0, uptime 30 min 100, max out 943718, price 0/0, temperature True, response_format True)
+[endpoints] google/gemma-4-31b-it:free: Google AI Studio (tag google-ai-studio, status 0, uptime 30 min 100, max out 32768, price 0/0, temperature True, response_format True)
+[spend] before: usage 0 (daily 0) | free daily requests {'used': 0, 'limit': 1000, 'remaining': 1000}
+[gemma-4-31b-it] R-3RCP: http_error 503; retrying ONCE in 20s
+[gemma-4-31b-it] R-3RCP: FAILED twice (1 in a row)
+[gemma-4-31b-it] R-UWMA: http_error 503; retrying ONCE in 20s
+[gemma-4-31b-it] R-UWMA: FAILED twice (2 in a row)
+[gemma-4-31b-it] R-PWKU: http_error 503; retrying ONCE in 20s
+[gemma-4-31b-it] R-PWKU: FAILED twice (3 in a row)
+*** STOPPING gemma-4-31b-it: 3 calls failed in a row
+[spend] after: usage 0 (daily 0) | free daily requests {'used': 0, 'limit': 1000, 'remaining': 1000}
+
+=== summary === stopped: {'gemma-4-31b-it': '3 calls failed in a row'}

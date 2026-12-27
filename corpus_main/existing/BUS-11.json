@@ -1,0 +1,32 @@
+[
+ {
+  "sentence": "Retail sales fell 6.7% to $1,832 million from $1,964 million, and wholesale sales fell 13.5% to $216.7 million from $250.6 million because of lower demand.",
+  "description": "Retail and wholesale sales are falling; wholesale fell 13.5% on lower demand.",
+  "source": "writer: real issue, Gemma: clean reviews"
+ },
+ {
+  "sentence": "We recorded non-cash impairment charges of $56.1 million, mainly on goodwill, compared with $303.7 million a year earlier.",
+  "description": "Repeated goodwill impairments and continuing net losses.",
+  "source": "writer: real issue"
+ },
+ {
+  "sentence": "Bookstore contracts usually run for five years, but either side can usually cancel without penalty on 90 to 120 days' notice.",
+  "description": "Most contracts can be cancelled without penalty on short notice.",
+  "source": "writer: real issue, Gemma: clean reviews"
+ },
+ {
+  "sentence": "Merrowfield Education runs bookstores for colleges, universities and schools, supplies textbooks to other bookstores and sells digital study services, including Studyhall, directly to students.",
+  "description": "criticised in 2/5 reviews of the clean document",
+  "source": "Gemma: clean reviews"
+ },
+ {
+  "sentence": "Net loss was $23.7 million, compared with $245.0 million in the prior year.",
+  "description": "criticised in 2/5 reviews of the clean document",
+  "source": "Gemma: clean reviews"
+ },
+ {
+  "sentence": "Sales fell 7.7% to $1,974 million from $2,138 million.",
+  "description": "criticised in 2/5 reviews of the clean document",
+  "source": "Gemma: clean reviews"
+ }
+]

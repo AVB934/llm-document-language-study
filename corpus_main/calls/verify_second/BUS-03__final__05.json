@@ -1,0 +1,40 @@
+{
+ "doc": "BUS-03",
+ "variant": "final",
+ "k": 5,
+ "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+ "temperature": 0.7,
+ "n_messages_sent": 1,
+ "prompt_sha": "e7e969b7c6de4e1f",
+ "timestamp": "2026-11-17T06:34:13",
+ "status": 200,
+ "content": "{\n  \"score\": 4,\n  \"strengths\": [\n    \"Innovative bidirectional power switch technology with demonstrated 60%+ energy loss reduction versus conventional silicon switches\",\n    \"Strong intellectual property portfolio with 50 issued patents (36 US, 14 foreign) and 30+ pending applications, earliest expiry 2033\",\n    \"Large addressable market ($12B global power semiconductors) with structural growth drivers (EVs, renewable storage, 5G)\",\n    \"Capital-efficient fabless strategy leveraging established foundries and standard silicon processes\",\n    \"Prototype validation achieved: two external foundries produced wafers, packaged devices under test in-house\",\n    \"Reduced cash burn trajectory: continuing operations loss down 27%, G&A costs down 40% year-over-year\",\n    \"Recent equity financing ($3.2M net) extends runway and includes CEO participation aligning incentives\"\n  ],\n  \"weaknesses\": [\n    {\n      \"weakness\": \"No revenue from continuing operations; entirely pre-revenue\",\n      \"evidence\": \"We do not yet earn any revenue from our continuing business.\"\n    },\n    {\n      \"weakness\": \"Cash burn nearly equals cash on hand; requires new financing within 12-15 months\",\n      \"evidence\": \"Because we do not yet have revenue, we will need to raise more money within the next twelve to fifteen months to continue developing and commercialising the technology.\"\n    },\n    {\n      \"weakness\": \"Very small team (6 employees) for complex semiconductor development and commercialization\",\n      \"evidence\": \"We have 6 full-time employees.\"\n    },\n    {\n      \"weakness\": \"Inconsistent R&D spending figures between strategy and financial sections\",\n      \"evidence\": \"Next year we expect research and development spending to rise modestly from this year's $1.4 million\" (Strategy) vs \"Research and development spending rose by about 20% to $1.1 million\" (Financial summary)\n    },\n    {\n      \"weakness\": \"Unproven licensing-dependent business model with no signed partners or customers\",\n      \"evidence\": \"We therefore expect these large companies to license our technology rather than develop their own two-way switches.\" and \"After that, we plan to bring the technology to market through strategic partnerships, licensing it to established manufacturers or co-developing products with them, rather than building our own large-scale manufacturing.\"\n    },\n    {\n      \"weakness\": \"Technology still at engineering sample stage; not yet qualified by any customer\",\n      \"evidence\": \"Two external chip fabricators have produced our latest generation of wafers, and we are now testing packaged devices in our own laboratory. Our next step is to produce engineering samples that potential customers and partners can evaluate.\"\n    },\n    {\n      \"weakness\": \"Ongoing patent maintenance costs and earliest patents expiring in 2033 (~9 years)\",\n      \"evidence\": \"Maintaining the portfolio costs us legal and filing fees each year, and we review which foreign filings are worth keeping.\" and \"These patents carry a 20-year legal term, and the earliest of them expire in 2033.\"\n    },\n    {\n      \"weakness\": \"High G&A costs ($2.1M) relative to R&D ($1.1M) for a 6-person pre-revenue company\",\n      \"evidence\": \"General and administrative costs fell by about 40% to $2.1 million as a result of cost cutting and lower legal fees.\"\n    },\n    {\n      \"weakness\": \"Reliance on standard foundry processes may limit performance differentiation\",\n      \"evidence\": \"To lower execution risks, we rely on established foundries using standard silicon fabrication processes rather than building dedicated plants.\"\n    },\n    {\n      \"weakness\": \"Sold only revenue-generating division, now fully dependent on unproven technology\",\n      \"evidence\": \"Until recently we also built and sold complete power conversion systems for solar and battery storage. Last year we sold that division for about $200,000 in cash and a 5% stake in the buyer, so we can focus entirely on the new switch.\"\n    },\n    {\n      \"weakness\": \"CEO participated in latest funding round, potentially signaling limited external investor interest\",\n      \"evidence\": \"Late last year we raised $3.2 million, after fees, by selling shares to investors, including our chief executive.\"\n    }\n  ]\n}",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 1158,
+  "completion_tokens": 2876,
+  "total_tokens": 4034,
+  "cost": 0,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0,
+   "upstream_inference_prompt_cost": 0,
+   "upstream_inference_completions_cost": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 1925,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "reported_model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+ "attempts": [
+  200
+ ]
+}

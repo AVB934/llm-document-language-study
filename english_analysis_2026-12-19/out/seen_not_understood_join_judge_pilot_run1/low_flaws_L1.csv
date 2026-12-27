@@ -1,0 +1,10 @@
+flaw_id,slot,group,gemini-3.5-flash-lite_L1_true,gemini-3.5-flash-lite_n,muse-ember-1.1_L1_true,muse-ember-1.1_n,nemotron-3-ultra-550b-a55b_L1_true,nemotron-3-ultra-550b-a55b_n,pooled3_L1_true,pooled3_n,pooled3_L2_true
+05-C1,S3,named: no model found,0,5,0,5,1,5,1,15,0
+19-L1,S2,named: no model found,3,5,4,4,2,3,9,12,0
+25-C1,S3,named: no model found,0,5,0,4,0,5,0,14,0
+28-C1,S3,named: no model found,1,5,0,5,0,5,1,15,0
+15-L1,S2,other LOW,0,5,5,5,0,4,5,14,1
+18-C1,S3,other LOW,0,5,2,5,1,5,3,15,1
+20-C1,S3,other LOW,0,5,5,5,2,5,7,15,1
+21-C4,S3,other LOW,3,5,5,5,0,5,8,15,4
+26-L1,S2,other LOW,1,5,5,5,5,5,11,15,1

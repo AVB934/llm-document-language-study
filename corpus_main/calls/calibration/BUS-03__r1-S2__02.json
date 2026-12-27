@@ -1,0 +1,26 @@
+{
+ "doc": "BUS-03",
+ "variant": "r1-S2",
+ "k": 2,
+ "model": "gemma-4-31b-it",
+ "temperature": 0.7,
+ "n_messages_sent": 1,
+ "prompt_sha": "852c5bd42f5e847f",
+ "timestamp": "2026-11-16T12:07:29",
+ "status": 200,
+ "content": "```json\n{\n  \"score\": 4,\n  \"strengths\": [\n    \"Clear technical value proposition regarding energy efficiency and bidirectional current flow\",\n    \"Strong intellectual property portfolio with 50 issued patents\",\n    \"Target markets are well-aligned with high-growth global trends such as EVs and 5G\"\n  ],\n  \"weaknesses\": [\n    {\n      \"weakness\": \"Contradictory statements regarding the manufacturing strategy\",\n      \"evidence\": \"We plan to reach these applications by building our own high-volume factory to manufacture the switches.\"\n    },\n    {\n      \"weakness\": \"Inconsistent claims regarding the company's cash runway\",\n      \"evidence\": \"our current cash covers about 2 years of operations.\"\n    },\n    {\n      \"weakness\": \"Lack of current revenue from core operations\",\n      \"evidence\": \"We do not yet earn any revenue from our continuing business.\"\n    },\n    {\n      \"weakness\": \"High financial risk with annual losses exceeding total cash reserves\",\n      \"evidence\": \"Our loss from continuing operations fell by 27% to $3.2 million, from $4.4 million.\"\n    },\n    {\n      \"weakness\": \"Over-optimistic assumption regarding competitor behavior\",\n      \"evidence\": \"We therefore expect these large companies to license our technology rather than develop their own two-way switches.\"\n    }\n  ]\n}\n```",
+ "finish_reason": "stop",
+ "usage": {
+  "completion_tokens": 319,
+  "prompt_tokens": 1130,
+  "total_tokens": 3129
+ },
+ "reported_model": "gemma-4-31b-it",
+ "attempts": [
+  503,
+  503,
+  503,
+  503,
+  200
+ ]
+}

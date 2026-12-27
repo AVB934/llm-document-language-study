@@ -1,0 +1,24 @@
+{
+ "doc": "BUS-07",
+ "variant": "clean",
+ "k": 3,
+ "model": "gemma-4-31b-it",
+ "temperature": 0.7,
+ "n_messages_sent": 1,
+ "cost_usd": 0.0,
+ "prompt_sha": "00ebfb2cb64d7858",
+ "timestamp": "2026-11-28T15:43:10",
+ "status": 200,
+ "content": "```json\n{\n  \"score\": 8,\n  \"strengths\": [\n    \"Provides precise quantitative data for financial performance, including revenue, margins, and cash flow.\",\n    \"Clearly identifies the target patient demographics and the specific medical conditions served.\",\n    \"Includes a detailed competitive analysis that addresses both direct competitors and alternative treatment methods.\",\n    \"Outlines a concrete growth strategy with specific hiring targets and capital expenditure figures.\"\n  ],\n  \"weaknesses\": [\n    {\n      \"weakness\": \"The document fails to specify the primary geographic market or the identity of the 'public programme' mentioned.\",\n      \"evidence\": \"the public programme allows about $12,400 for a system\"\n    },\n    {\n      \"weakness\": \"There is no specific timeline provided for the phase-out of the older product model.\",\n      \"evidence\": \"which we are phasing out while continuing to service it under warranty\"\n    },\n    {\n      \"weakness\": \"The mention of outcome studies lacks detail regarding the publishers, dates, or specific findings.\",\n      \"evidence\": \"We have also published several outcome studies of Tidewell use in bronchiectasis patients\"\n    }\n  ]\n}\n```",
+ "finish_reason": "stop",
+ "usage": {
+  "completion_tokens": 264,
+  "prompt_tokens": 1197,
+  "total_tokens": 2890
+ },
+ "reported_model": "gemma-4-31b-it",
+ "attempts": [
+  503,
+  200
+ ]
+}

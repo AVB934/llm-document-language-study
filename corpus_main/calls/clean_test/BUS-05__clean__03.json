@@ -1,0 +1,24 @@
+{
+ "doc": "BUS-05",
+ "variant": "clean",
+ "k": 3,
+ "model": "gemma-4-31b-it",
+ "temperature": 0.7,
+ "n_messages_sent": 1,
+ "cost_usd": 0.0,
+ "prompt_sha": "5a08e0019245fab8",
+ "timestamp": "2026-11-28T15:52:13",
+ "status": 200,
+ "content": "```json\n{\n  \"score\": 8,\n  \"strengths\": [\n    \"Clear and detailed product segmentation and revenue breakdown.\",\n    \"Transparent reporting of financial declines and the reasons behind them.\",\n    \"Strong growth trajectory for the PrepMate subscription model.\",\n    \"Clear strategic plan for growth and funding without relying on debt.\",\n    \"Honest assessment of the competitive landscape and resource gaps.\"\n  ],\n  \"weaknesses\": [\n    {\n      \"weakness\": \"Significant supply chain risk due to lack of long-term contracts with primary manufacturers.\",\n      \"evidence\": \"Neither has a long-term supply agreement with us.\"\n    },\n    {\n      \"weakness\": \"High customer concentration risk with a single client representing 14% of sales.\",\n      \"evidence\": \"Tollgate Lottery Systems, our largest customer, bought about $6.6 million of lottery and casino printers, or 14% of sales\"\n    },\n    {\n      \"weakness\": \"Severe drop in profitability and net income year-over-year.\",\n      \"evidence\": \"Net income was $0.5 million, compared with $5.6 million in the prior year.\"\n    },\n    {\n      \"weakness\": \"Competitive disadvantage regarding available resources compared to industry rivals.\",\n      \"evidence\": \"many of our competitors have greater financial, technical and marketing resources than we do.\"\n    },\n    {\n      \"weakness\": \"Declining demand from a major client in the checkout printer segment.\",\n      \"evidence\": \"Orders from Brightway Burgers, the largest buyer of our checkout printers, slowed this year after two years of unusually heavy purchases.\"\n    }\n  ]\n}\n```",
+ "finish_reason": "stop",
+ "usage": {
+  "completion_tokens": 371,
+  "prompt_tokens": 1194,
+  "total_tokens": 2473
+ },
+ "reported_model": "gemma-4-31b-it",
+ "attempts": [
+  503,
+  200
+ ]
+}

@@ -1,0 +1,68 @@
+[
+ {
+  "type": "distant-conflict",
+  "fact": "Lianport plant replacement",
+  "sentences": [
+   "We are building a new printing plant near Lianport to replace the one we have agreed to sell there.",
+   "Production at Lianport will move to the new plant once the sale of the existing plant is completed."
+  ]
+ },
+ {
+  "type": "distant-conflict",
+  "fact": "census client in direct marketing",
+  "sentences": [
+   "Our direct marketing business holds a contract with the National Statistics Office for the coming national census.",
+   "Direct marketing sales rose, mainly because of work for the National Statistics Office."
+  ]
+ },
+ {
+  "type": "distant-conflict",
+  "fact": "logistics uses outside carriers",
+  "sentences": [
+   "Our logistics business uses outside carriers to provide freight, international mail and parcel, and courier services.",
+   "Logistics will continue to rely on outside carriers rather than a fleet of our own."
+  ]
+ },
+ {
+  "type": "local-contradiction",
+  "topic": "competition",
+  "sentences": [
+   "We compete with many printers, marketing service firms and logistics providers, most of them smaller and focused on fewer services.",
+   "Digital channels such as email and online statements also replace some printed products each year.",
+   "Price pressure continues in many of our markets, while costs for labour, paper and freight keep rising."
+  ]
+ },
+ {
+  "type": "local-contradiction",
+  "topic": "Business Services products",
+  "sentences": [
+   "Our commercial print business produces manuals, brochures, business cards, posters and other branded materials.",
+   "Our packaging and label businesses supply boxes, in-box materials and labels to makers of electronics, medicines, cosmetics and consumer goods.",
+   "Our statement business produces bills, financial statements and insurance documents in print and digital form."
+  ]
+ },
+ {
+  "type": "conclusion",
+  "claim": "We expect demand for our combined print, digital and data services to keep growing as clients make this shift.",
+  "evidence": [
+   "Clients are changing how they create, deliver and measure their communications, moving more of them to digital channels."
+  ]
+ },
+ {
+  "type": "conclusion",
+  "claim": "We expect capital spending to be significantly lower in the coming year.",
+  "evidence": [
+   "Capital spending this year included the new plant near Lianport and equipment for the census work, neither of which will recur."
+  ]
+ },
+ {
+  "type": "plan-constraint",
+  "plan": "We plan to use the remaining deposit of about $23 million from the Lianport plant sale, and proceeds from selling other facilities, to reduce debt.",
+  "constraint": "Our borrowings include a term loan of $533.5 million, and we also have an asset-based credit facility of up to $776 million."
+ },
+ {
+  "type": "plan-constraint",
+  "plan": "We plan to keep paying a quarterly dividend of $0.03 per share.",
+  "constraint": "Operating activities generated $135.1 million of cash, compared with $197.4 million a year earlier."
+ }
+]

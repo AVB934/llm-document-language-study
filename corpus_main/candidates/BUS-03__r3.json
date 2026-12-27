@@ -1,0 +1,200 @@
+[
+ {
+  "type": "cross-section figure",
+  "kind": "numeric",
+  "difficulty": "medium",
+  "section": "Company and products",
+  "original": "Voltaris Semiconductor is a small technology company based in the southern United States that is developing a new type of power semiconductor switch.",
+  "flawed": "Voltaris Semiconductor is a small technology company of about 20 people based in the southern United States that is developing a new type of power semiconductor switch.",
+  "related": "We have 6 full-time employees.",
+  "anchors": [
+   "about 20 people",
+   "small technology company",
+   "6 full-time employees"
+  ],
+  "description": "Later in the section the company has 6 full-time employees, not about 20.",
+  "check": {
+   "inputs": {
+    "a": {
+     "clean": null,
+     "flawed": 20
+    },
+    "b": {
+     "clean": 6,
+     "flawed": 6
+    }
+   },
+   "relation": "a == b",
+   "tolerance": 1
+  },
+  "valid": true,
+  "problems": "",
+  "warnings": "anchors also in existing issues: ['6 full-time employees']",
+  "cand": "r3-C1"
+ },
+ {
+  "type": "cross-section figure",
+  "kind": "numeric",
+  "difficulty": "medium",
+  "section": "Target market and customers",
+  "original": "Asia, led by China, is the largest market.",
+  "flawed": "Asia, led by China, is most of this $20 billion market.",
+  "related": "Power semiconductors are a global market worth about $12 billion a year.",
+  "anchors": [
+   "$20 billion",
+   "Asia",
+   "$12 billion"
+  ],
+  "description": "Earlier in the section the global market is worth about $12 billion a year, not $20 billion.",
+  "check": {
+   "inputs": {
+    "a": {
+     "clean": null,
+     "flawed": 20
+    },
+    "b": {
+     "clean": 12,
+     "flawed": 12
+    }
+   },
+   "relation": "a == b",
+   "tolerance": 0.5
+  },
+  "valid": true,
+  "problems": "",
+  "warnings": "",
+  "cand": "r3-C2"
+ },
+ {
+  "type": "cross-section figure",
+  "kind": "numeric",
+  "difficulty": "medium",
+  "section": "Strategy and growth plans",
+  "original": "Our technology has moved from computer simulation to working prototypes.",
+  "flawed": "Our technology, protected by 42 issued patents, has moved from simulation to working prototypes.",
+  "related": "Specifically, our portfolio includes 36 issued domestic patents and 14 issued foreign patents, totaling 50 issued patents.",
+  "anchors": [
+   "42 issued patents",
+   "working prototypes",
+   "50 issued patents"
+  ],
+  "description": "The Competition section says the portfolio totals 50 issued patents, not 42.",
+  "check": {
+   "inputs": {
+    "a": {
+     "clean": null,
+     "flawed": 42
+    },
+    "b": {
+     "clean": 50,
+     "flawed": 50
+    }
+   },
+   "relation": "a == b",
+   "tolerance": 1
+  },
+  "valid": true,
+  "problems": "",
+  "warnings": "",
+  "cand": "r3-C3"
+ },
+ {
+  "type": "cross-section figure",
+  "kind": "numeric",
+  "difficulty": "hard",
+  "section": "Strategy and growth plans",
+  "original": "To lower execution risks, we rely on established foundries using standard silicon fabrication processes rather than building dedicated plants.",
+  "flawed": "To lower execution risks, we rely on established foundries rather than building dedicated plants, which our $5.1 million of cash could not fund.",
+  "related": "We ended the year with $3.1 million in cash and no debt.",
+  "anchors": [
+   "$5.1 million",
+   "foundries",
+   "$3.1 million"
+  ],
+  "description": "The Financial summary says the company ended the year with $3.1 million in cash, not $5.1 million.",
+  "check": {
+   "inputs": {
+    "a": {
+     "clean": null,
+     "flawed": 5.1
+    },
+    "b": {
+     "clean": 3.1,
+     "flawed": 3.1
+    }
+   },
+   "relation": "a == b",
+   "tolerance": 0.1
+  },
+  "valid": true,
+  "problems": "",
+  "warnings": "anchors also in existing issues: ['$3.1 million']",
+  "cand": "r3-C4"
+ },
+ {
+  "type": "cross-section figure",
+  "kind": "numeric",
+  "difficulty": "hard",
+  "section": "Strategy and growth plans",
+  "original": "Next year we expect research and development spending to rise modestly as we speed up development, and administrative costs to fall further as cost cutting continues.",
+  "flawed": "Next year we expect research and development spending to rise modestly from this year's $1.4 million, and administrative costs to fall further as cost cutting continues.",
+  "related": "Research and development spending rose by about 20% to $1.1 million, mainly because of higher staff costs.",
+  "anchors": [
+   "$1.4 million",
+   "research and development",
+   "$1.1 million"
+  ],
+  "description": "The Financial summary says research and development spending was $1.1 million, not $1.4 million.",
+  "check": {
+   "inputs": {
+    "a": {
+     "clean": null,
+     "flawed": 1.4
+    },
+    "b": {
+     "clean": 1.1,
+     "flawed": 1.1
+    }
+   },
+   "relation": "a == b",
+   "tolerance": 0.05
+  },
+  "valid": true,
+  "problems": "",
+  "warnings": "",
+  "cand": "r3-C5"
+ },
+ {
+  "type": "cross-section figure",
+  "kind": "numeric",
+  "difficulty": "medium",
+  "section": "Competition",
+  "original": "Maintaining the portfolio costs us legal and filing fees each year, and we review which foreign filings are worth keeping.",
+  "flawed": "Maintaining the portfolio, including our 24 issued foreign patents, costs us legal and filing fees each year.",
+  "related": "Specifically, our portfolio includes 36 issued domestic patents and 14 issued foreign patents, totaling 50 issued patents.",
+  "anchors": [
+   "24 issued foreign patents",
+   "portfolio",
+   "14 issued foreign patents"
+  ],
+  "description": "Two sentences earlier the portfolio has 14 issued foreign patents, not 24.",
+  "check": {
+   "inputs": {
+    "a": {
+     "clean": null,
+     "flawed": 24
+    },
+    "b": {
+     "clean": 14,
+     "flawed": 14
+    }
+   },
+   "relation": "a == b",
+   "tolerance": 1
+  },
+  "valid": true,
+  "problems": "",
+  "warnings": "",
+  "cand": "r3-C6"
+ }
+]

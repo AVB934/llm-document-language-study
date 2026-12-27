@@ -1,0 +1,123 @@
+{
+ "relations": [
+  {
+   "inputs": {
+    "r19": 35.05,
+    "r18": 22.68,
+    "chg": 55
+   },
+   "relation": "(r19 - r18) / r18 * 100 == chg",
+   "tolerance": 0.6,
+   "sentences": [
+    "Revenue rose 55% to $35.05 million from $22.68 million."
+   ]
+  },
+  {
+   "inputs": {
+    "g19": 17.82,
+    "r19": 35.05,
+    "gm": 51
+   },
+   "relation": "g19 / r19 * 100 == gm",
+   "tolerance": 0.6,
+   "sentences": [
+    "Gross profit rose to $17.82 million, but the gross margin fell to 51% from 53%.",
+    "Revenue rose 55% to $35.05 million from $22.68 million."
+   ]
+  },
+  {
+   "inputs": {
+    "m19": 9.37,
+    "m18": 5.59,
+    "mg": 68
+   },
+   "relation": "(m19 - m18) / m18 * 100 == mg",
+   "tolerance": 0.6,
+   "sentences": [
+    "Marketing and promotional costs rose 68% to $9.37 million from $5.59 million, and general and administrative costs rose 53% to $25.74 million from $16.82 million."
+   ]
+  },
+  {
+   "inputs": {
+    "a19": 25.74,
+    "a18": 16.82,
+    "ag": 53
+   },
+   "relation": "(a19 - a18) / a18 * 100 == ag",
+   "tolerance": 0.6,
+   "sentences": [
+    "Marketing and promotional costs rose 68% to $9.37 million from $5.59 million, and general and administrative costs rose 53% to $25.74 million from $16.82 million."
+   ]
+  },
+  {
+   "inputs": {
+    "s19": 9200,
+    "s18": 7269,
+    "sg": 27
+   },
+   "relation": "(s19 - s18) / s18 * 100 == sg",
+   "tolerance": 0.6,
+   "sentences": [
+    "About 81% of our 9,200 active students are studying for nursing degrees.",
+    "Active students rose 27% from 7,269, and Brennor University's student body rose 20% to 8,018."
+   ]
+  },
+  {
+   "inputs": {
+    "p": 5566,
+    "s": 8018,
+    "x": 69
+   },
+   "relation": "p / s * 100 == x",
+   "tolerance": 0.6,
+   "sentences": [
+    "Brennor University students paying through the monthly plan rose 19% to 5,566.",
+    "Active students rose 27% from 7,269, and Brennor University's student body rose 20% to 8,018.",
+    "About 69% of Brennor University students pay through a monthly payment plan of $260, $335 or $385 a month, depending on the degree level."
+   ]
+  }
+ ],
+ "real_issues": [
+  {
+   "sentence": "Our net loss widened to $9.56 million from $7.27 million.",
+   "description": "Net loss widened despite 55% revenue growth."
+  },
+  {
+   "sentence": "Operating cash outflow widened to $10.53 million from $5.78 million, mainly because receivables rose.",
+   "description": "Operating cash outflow nearly doubled as receivables grew."
+  },
+  {
+   "sentence": "Brennor University made net income of about $2.0 million, while our second university lost about $3.88 million.",
+   "description": "The second university is loss-making."
+  }
+ ],
+ "removed_identifiers": [
+  "Aspen",
+  "Aspen Group",
+  "Aspen University",
+  "Aspen Nursing",
+  "United States University",
+  "USU",
+  "HonorHealth",
+  "Phoenix",
+  "Arizona",
+  "Colorado",
+  "California",
+  "Florida",
+  "Delaware",
+  "DEAC",
+  "WSCUC",
+  "CHEA",
+  "AACN",
+  "Babson",
+  "American Public Education",
+  "Adtalem",
+  "Grand Canyon",
+  "Strategic Education",
+  "Apollo",
+  "University of Phoenix",
+  "Runway Growth",
+  "Mathews",
+  "United States"
+ ]
+}

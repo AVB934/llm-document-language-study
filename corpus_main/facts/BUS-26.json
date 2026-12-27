@@ -1,0 +1,247 @@
+{
+ "doc_id": "BUS-26",
+ "writer": "claude-opus-5-5 (Claude Code research session)",
+ "saved_at": "2026-11-28T20:17:46",
+ "facts": {
+  "company": "Brennor Education: education technology company running two mainly online universities focused on nursing",
+  "business_model": "consumer",
+  "products": [
+   "Brennor University: fictitious name for the filing's main university (Aspen University)",
+   "a smaller second university (USU in the filing; not named)",
+   "hybrid pre-licensure nursing programme at the Sallow Creek campus",
+   "monthly payment plans ($260 / $335 / $385 a month)"
+  ],
+  "customers": [
+   "students, mostly working adults; 81% in nursing degrees; 9,200 active students"
+  ],
+  "channels": [
+   "own internet marketing (no lead generation firms)",
+   "local radio near the campus"
+  ],
+  "locations": [
+   "Sallow Creek: fictitious name for the filing's first campus city (Phoenix)",
+   "Norland: fictitious name for the home country"
+  ],
+  "ownership": "independent listed company (not stated in the text)",
+  "competitors": [
+   "online universities with 39,000-93,000 students each; public and private universities (names removed)"
+  ],
+  "market_position": "low tuition; fragmented market",
+  "strategy_items": [
+   "nursing focus",
+   "own lead generation plus local radio",
+   "enrolment advisers +10-20%",
+   "second campus with Alderwood Care about 5 months after year end",
+   "new nurse practitioner plan $385 x 24 months"
+  ],
+  "constraints": [
+   "239 full-time employees and 417 adjuncts",
+   "cash about $5.67 million and unused $5.15 million revolving facility",
+   "net receivables $14.15 million"
+  ],
+  "partners": [
+   "Alderwood Care: fictitious name for the filing's hospital-system partner for the second campus (HonorHealth)"
+  ],
+  "key_figures": [
+   {
+    "name": "revenue",
+    "value": 35.05,
+    "unit": "$m",
+    "note": "filing 34.03, moved by 3%"
+   },
+   {
+    "name": "revenue prior year",
+    "value": 22.68,
+    "unit": "$m",
+    "note": "filing 22.02, moved by 3%"
+   },
+   {
+    "name": "revenue change",
+    "value": 55,
+    "unit": "%"
+   },
+   {
+    "name": "revenue shares",
+    "value": "second university 20, campus programme 4",
+    "unit": "%"
+   },
+   {
+    "name": "gross profit",
+    "value": 17.82,
+    "unit": "$m",
+    "note": "filing 17.30, moved by 3%"
+   },
+   {
+    "name": "gross margin",
+    "value": "51 (53 prior)",
+    "unit": "%"
+   },
+   {
+    "name": "marketing",
+    "value": "9.37 (5.59 prior), +68%",
+    "unit": "$m"
+   },
+   {
+    "name": "G&A",
+    "value": "25.74 (16.82 prior), +53%",
+    "unit": "$m"
+   },
+   {
+    "name": "net loss",
+    "value": "9.56 (7.27 prior)",
+    "unit": "$m"
+   },
+   {
+    "name": "university results",
+    "value": "Brennor +2.0, second university -3.88",
+    "unit": "$m"
+   },
+   {
+    "name": "operating cash outflow",
+    "value": "10.53 (5.78 prior)",
+    "unit": "$m"
+   },
+   {
+    "name": "net receivables",
+    "value": 14.15,
+    "unit": "$m"
+   },
+   {
+    "name": "allowance",
+    "value": 1.28,
+    "unit": "$m"
+   },
+   {
+    "name": "cash after year end",
+    "value": 5.67,
+    "unit": "$m"
+   },
+   {
+    "name": "revolving facility",
+    "value": 5.15,
+    "unit": "$m"
+   },
+   {
+    "name": "Q4 revenue",
+    "value": 10.52,
+    "unit": "$m",
+    "note": "filing 10.21, moved by 3%"
+   },
+   {
+    "name": "Q1 revenue guidance",
+    "value": 10.3,
+    "unit": "$m",
+    "note": "filing 'at least $10 million', moved by 3%"
+   },
+   {
+    "name": "active students",
+    "value": "9,200 (7,269 prior), +27%",
+    "unit": "students",
+    "note": "filing 8,932 (7,057), moved by 3%"
+   },
+   {
+    "name": "Brennor University students",
+    "value": "8,018, +20%",
+    "unit": "students"
+   },
+   {
+    "name": "nursing share",
+    "value": 81,
+    "unit": "%"
+   },
+   {
+    "name": "monthly plan students",
+    "value": "5,566, +19%",
+    "unit": "students",
+    "note": "filing 5,404, moved by 3%"
+   },
+   {
+    "name": "second university FNP share",
+    "value": 84,
+    "unit": "%"
+   },
+   {
+    "name": "monthly plan share",
+    "value": 69,
+    "unit": "%"
+   },
+   {
+    "name": "campus credits online",
+    "value": "83 of 120 (69%)",
+    "unit": "credits"
+   },
+   {
+    "name": "credit prices",
+    "value": "155 / 335",
+    "unit": "$ per credit hour",
+    "note": "filing 150 / 325, moved by 3%"
+   },
+   {
+    "name": "total programme cost",
+    "value": 51500,
+    "unit": "$",
+    "note": "filing below $50,000, moved by 3%"
+   },
+   {
+    "name": "campus enrolments",
+    "value": "446 new, 408 active",
+    "unit": "students"
+   },
+   {
+    "name": "first cohort",
+    "value": "123 of 127 still enrolled",
+    "unit": "students",
+    "note": "kept"
+   },
+   {
+    "name": "lifetime value",
+    "value": 30900,
+    "unit": "$",
+    "note": "filing about $30,000, moved by 3%"
+   },
+   {
+    "name": "monthly plan prices",
+    "value": "260 / 335 / 385",
+    "unit": "$ a month",
+    "note": "filing 250 / 325 / 375, moved by 3%"
+   },
+   {
+    "name": "applicants turned away",
+    "value": 58000,
+    "unit": "applicants",
+    "note": "filing 56,397, moved by 3%"
+   },
+   {
+    "name": "institutions",
+    "value": 4700,
+    "unit": "count",
+    "note": "filing more than 4,600, moved by 3%"
+   },
+   {
+    "name": "employees",
+    "value": "239 full-time, 417 adjuncts",
+    "unit": "people"
+   },
+   {
+    "name": "adviser staffing increase",
+    "value": "10-20",
+    "unit": "%"
+   }
+  ],
+  "names": [
+   {
+    "name": "Brennor University",
+    "kind": "product"
+   },
+   {
+    "name": "Sallow Creek",
+    "kind": "site"
+   },
+   {
+    "name": "Norland",
+    "kind": "place"
+   }
+  ],
+  "source_changes": "money figures and counts moved by about 3% and kept consistent; shares, margins and rates kept; all names and places fictitious; instructional costs and depreciation left out because the filing's gross profit does not equal revenue less its listed cost lines"
+ }
+}

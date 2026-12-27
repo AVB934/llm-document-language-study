@@ -1,0 +1,140 @@
+{
+ "relations": [
+  {
+   "inputs": {
+    "r19": 1162.8,
+    "r18": 764.8,
+    "chg": 52
+   },
+   "relation": "(r19 - r18) / r18 * 100 == chg",
+   "tolerance": 0.6,
+   "sentences": [
+    "Revenue rose 52% to $1,162.8 million from $764.8 million."
+   ]
+  },
+  {
+   "inputs": {
+    "p19": 761.4,
+    "q19": 401.4,
+    "r19": 1162.8
+   },
+   "relation": "p19 + q19 == r19",
+   "tolerance": 0.06,
+   "sentences": [
+    "Platform revenue, mainly from advertising and content distribution, rose 78% to $761.4 million, and player revenue rose 19% to $401.4 million.",
+    "Revenue rose 52% to $1,162.8 million from $764.8 million."
+   ]
+  },
+  {
+   "inputs": {
+    "p19": 761.4,
+    "pg": 78,
+    "q19": 401.4,
+    "qg": 19,
+    "r18": 764.8
+   },
+   "relation": "p19 / (1 + pg / 100) + q19 / (1 + qg / 100) == r18",
+   "tolerance": 0.6,
+   "sentences": [
+    "Platform revenue, mainly from advertising and content distribution, rose 78% to $761.4 million, and player revenue rose 19% to $401.4 million.",
+    "Revenue rose 52% to $1,162.8 million from $764.8 million."
+   ]
+  },
+  {
+   "inputs": {
+    "g19": 510.1,
+    "g18": 342.1,
+    "gchg": 49
+   },
+   "relation": "(g19 - g18) / g18 * 100 == gchg",
+   "tolerance": 0.6,
+   "sentences": [
+    "Gross profit rose 49% to $510.1 million from $342.1 million, a gross margin of 43.9% compared with 44.7%."
+   ]
+  },
+  {
+   "inputs": {
+    "g19": 510.1,
+    "r19": 1162.8,
+    "gm19": 43.9
+   },
+   "relation": "g19 / r19 * 100 == gm19",
+   "tolerance": 0.06,
+   "sentences": [
+    "Gross profit rose 49% to $510.1 million from $342.1 million, a gross margin of 43.9% compared with 44.7%.",
+    "Revenue rose 52% to $1,162.8 million from $764.8 million."
+   ]
+  },
+  {
+   "inputs": {
+    "g18": 342.1,
+    "r18": 764.8,
+    "gm18": 44.7
+   },
+   "relation": "g18 / r18 * 100 == gm18",
+   "tolerance": 0.06,
+   "sentences": [
+    "Gross profit rose 49% to $510.1 million from $342.1 million, a gross margin of 43.9% compared with 44.7%.",
+    "Revenue rose 52% to $1,162.8 million from $764.8 million."
+   ]
+  },
+  {
+   "inputs": {
+    "rd": 97.1,
+    "sm": 78.4,
+    "ga": 45.7,
+    "tot": 221.2
+   },
+   "relation": "rd + sm + ga == tot",
+   "tolerance": 0.06,
+   "sentences": [
+    "Operating expenses rose by $221.2 million: research and development by $97.1 million, sales and marketing by $78.4 million, and general and administrative by $45.7 million."
+   ]
+  }
+ ],
+ "real_issues": [
+  {
+   "sentence": "We compete with much larger companies whose resources and brand recognition pose significant challenges.",
+   "description": "Much larger competitors with greater resources and brand recognition."
+  },
+  {
+   "sentence": "Gross profit from players fell 52%, mainly because of royalty accruals for intellectual property claims, lower selling prices and higher costs.",
+   "description": "Player gross profit halved on royalty accruals for IP claims and lower prices."
+  },
+  {
+   "sentence": "Our net loss widened to $61.7 million from $9.2 million.",
+   "description": "Net loss widened sharply despite 52% revenue growth."
+  }
+ ],
+ "removed_identifiers": [
+  "Roku",
+  "Roku OS",
+  "Roku TV",
+  "Roku Channel",
+  "The Roku Channel",
+  "Roku Powered",
+  "dataxu",
+  "HBO",
+  "Showtime",
+  "Starz",
+  "Epix",
+  "Amazon",
+  "Best Buy",
+  "Walmart",
+  "Citigroup",
+  "Morgan Stanley",
+  "Delaware",
+  "California",
+  "England",
+  "United Kingdom",
+  "Canada",
+  "France",
+  "Ireland",
+  "Mexico",
+  "Brazil",
+  "China",
+  "South East Asia",
+  "Hollywood",
+  "United States"
+ ]
+}

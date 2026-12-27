@@ -1,0 +1,4 @@
+scope,listed,matched,share_matched_pct,reference_pct,gap_pp,note
+gemini,307,269,87.6,90,-2.4,"reference for comparison only, not a target"
+nemotron,463,343,74.1,90,-15.9,"reference for comparison only, not a target"
+gemini+nemotron,770,612,79.5,90,-10.5,"reference for comparison only, not a target"

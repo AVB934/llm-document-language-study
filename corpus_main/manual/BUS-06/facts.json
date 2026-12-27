@@ -1,0 +1,250 @@
+{
+ "company": "Wrenfield Stores: off-price retailer of branded clothing, footwear, accessories, home goods, toys and gifts; began as a single coat store",
+ "business_model": "consumer",
+ "products": [
+  "branded clothing, footwear and accessories",
+  "home goods, toys and gifts",
+  "Little Wren baby shops inside many stores (cribs, car seats)",
+  "small online store"
+ ],
+ "customers": [
+  "core shopper: woman aged 25 to 49 buying for herself, her family and her home",
+  "household incomes $26,000 to $103,000; mid-sized and large cities; brand- and price-conscious",
+  "selected stores offer layaway and professional tailoring (from the filing)"
+ ],
+ "channels": [
+  "stores: over 99% of sales",
+  "online store: very small, mainly drives store visits"
+ ],
+ "locations": [
+  "695 stores",
+  "two eastern distribution centres at Millbrook",
+  "two western distribution centres at Calder Springs",
+  "new distribution centre at Ostley Ridge, 930,000 square feet, opening in two years, to serve western stores"
+ ],
+ "ownership": "listed company with a term loan (not stated beyond the term loan)",
+ "competitors": [
+  "online sellers of discounted branded clothing",
+  "department stores",
+  "other off-price retailers (some larger, with more buying power)",
+  "specialty stores",
+  "discount stores",
+  "wholesale clubs",
+  "outlet stores",
+  "full-price chains with their own off-price stores"
+ ],
+ "market_position": "off-price retailer; prices on comparable brands set below department stores; smaller buying volumes than larger off-price rivals",
+ "strategy_items": [
+  "open about 78 new stores (52 net of 26 relocations and closings)",
+  "keep store inventories lean and fresh",
+  "advertising aimed at women aged 25 to 49",
+  "raise goods bought ahead to about a third of inventory once Ostley Ridge (930,000 square feet) opens",
+  "capital spending of about $319 million next year, net of about $57 million of landlord allowances, funded from operating cash flow (from the filing, moved by about 3%)"
+ ],
+ "constraints": [
+  "seasonal and weather-dependent sales",
+  "Ostley Ridge centre (930,000 square feet) opens in two years",
+  "operating cash flow $659 million; capital spending $307 million this year"
+ ],
+ "key_figures": [
+  {
+   "name": "stores at year end",
+   "value": 695,
+   "unit": "stores"
+  },
+  {
+   "name": "net new stores in the year",
+   "value": 47,
+   "unit": "stores"
+  },
+  {
+   "name": "share of sales in stores",
+   "value": 99,
+   "unit": "% (over)"
+  },
+  {
+   "name": "largest brand share of purchases",
+   "value": 2,
+   "unit": "% (at most)"
+  },
+  {
+   "name": "units shipped via distribution centres",
+   "value": 98,
+   "unit": "%"
+  },
+  {
+   "name": "units drop-shipped",
+   "value": 2,
+   "unit": "%"
+  },
+  {
+   "name": "net sales",
+   "value": 6842,
+   "unit": "$m"
+  },
+  {
+   "name": "net sales prior year",
+   "value": 6267,
+   "unit": "$m"
+  },
+  {
+   "name": "net sales growth",
+   "value": 9.2,
+   "unit": "%"
+  },
+  {
+   "name": "gross profit",
+   "value": 2880,
+   "unit": "$m"
+  },
+  {
+   "name": "gross profit prior year",
+   "value": 2620,
+   "unit": "$m"
+  },
+  {
+   "name": "gross margin",
+   "value": 42.1,
+   "unit": "%"
+  },
+  {
+   "name": "gross margin prior year",
+   "value": 41.8,
+   "unit": "%"
+  },
+  {
+   "name": "SG&A",
+   "value": 2059,
+   "unit": "$m"
+  },
+  {
+   "name": "SG&A growth",
+   "value": 8.4,
+   "unit": "%"
+  },
+  {
+   "name": "SG&A share",
+   "value": 30.1,
+   "unit": "%"
+  },
+  {
+   "name": "SG&A share prior year",
+   "value": 30.3,
+   "unit": "%"
+  },
+  {
+   "name": "net income",
+   "value": 427,
+   "unit": "$m"
+  },
+  {
+   "name": "net income prior year",
+   "value": 396,
+   "unit": "$m"
+  },
+  {
+   "name": "operating cash flow",
+   "value": 659,
+   "unit": "$m"
+  },
+  {
+   "name": "capital spending",
+   "value": 307,
+   "unit": "$m"
+  },
+  {
+   "name": "inventory",
+   "value": 983,
+   "unit": "$m"
+  },
+  {
+   "name": "inventory prior year",
+   "value": 775,
+   "unit": "$m"
+  },
+  {
+   "name": "goods held ahead share of inventory",
+   "value": 30,
+   "unit": "%"
+  },
+  {
+   "name": "same, prior year",
+   "value": 25,
+   "unit": "%"
+  },
+  {
+   "name": "early term loan repayment",
+   "value": 155,
+   "unit": "$m"
+  },
+  {
+   "name": "sales from new and non-comparable stores",
+   "value": 491,
+   "unit": "$m"
+  },
+  {
+   "name": "comparable store sales added",
+   "value": 191,
+   "unit": "$m"
+  },
+  {
+   "name": "extra week in prior year",
+   "value": 107,
+   "unit": "$m"
+  },
+  {
+   "name": "comparable store sales growth",
+   "value": 3.3,
+   "unit": "%"
+  },
+  {
+   "name": "planned gross openings",
+   "value": 78,
+   "unit": "stores"
+  },
+  {
+   "name": "planned relocations and closings",
+   "value": 26,
+   "unit": "stores"
+  },
+  {
+   "name": "planned net openings",
+   "value": 52,
+   "unit": "stores"
+  },
+  {
+   "name": "Ostley Ridge size",
+   "value": 930000,
+   "unit": "square feet"
+  },
+  {
+   "name": "planned capital spending, net of allowances",
+   "value": 319,
+   "unit": "$m"
+  },
+  {
+   "name": "landlord allowances",
+   "value": 57,
+   "unit": "$m"
+  }
+ ],
+ "names": [
+  {
+   "name": "Little Wren",
+   "kind": "product"
+  },
+  {
+   "name": "Millbrook",
+   "kind": "site"
+  },
+  {
+   "name": "Calder Springs",
+   "kind": "site"
+  },
+  {
+   "name": "Ostley Ridge",
+   "kind": "site"
+  }
+ ],
+ "source_changes": "figures moved by about 3% from the filing and kept consistent; all names and places are fictitious; no invented customers"
+}

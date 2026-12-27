@@ -1,0 +1,295 @@
+{
+ "doc_id": "BUS-09",
+ "writer": "claude-opus-5-5 (Claude Code research session)",
+ "saved_at": "2026-11-28T20:17:45",
+ "problems": [],
+ "below_minimum_after_audit": [],
+ "hooks": [
+  {
+   "type": "distant-conflict",
+   "detail": "sales channel (agricultural distributors)",
+   "sentences": [
+    {
+     "text": "We sell our products through agricultural distributors, which resell them to farms and farm supply stores.",
+     "section": "Company and products",
+     "section_no": 1,
+     "found": true
+    },
+    {
+     "text": "Our sales effort will stay focused on large distributors such as Harbourline Agri Supply, which place large recurring orders.",
+     "section": "Strategy and growth plans",
+     "section_no": 4,
+     "found": true
+    }
+   ],
+   "valid": true,
+   "problems": "",
+   "gap": 3,
+   "valid_after_audit": true,
+   "flagged_sentences": []
+  },
+  {
+   "type": "distant-conflict",
+   "detail": "new plant location (Ashgrove Valley)",
+   "sentences": [
+    {
+     "text": "Our new plant is being built on about 9 acres at Ashgrove Valley, in a local agricultural technology zone.",
+     "section": "Company and products",
+     "section_no": 1,
+     "found": true
+    },
+    {
+     "text": "The Ashgrove Valley plant will also house our research institute and storage for finished products.",
+     "section": "Strategy and growth plans",
+     "section_no": 4,
+     "found": true
+    }
+   ],
+   "valid": true,
+   "problems": "",
+   "gap": 3,
+   "valid_after_audit": true,
+   "flagged_sentences": []
+  },
+  {
+   "type": "distant-conflict",
+   "detail": "Rootwell Drip made by a contract manufacturer",
+   "sentences": [
+    {
+     "text": "A contract manufacturer now produces Rootwell Drip for us.",
+     "section": "Company and products",
+     "section_no": 1,
+     "found": true
+    },
+    {
+     "text": "The unit cost of Rootwell Drip fell 3%, partly because it is now made for us by a contract manufacturer.",
+     "section": "Financial summary",
+     "section_no": 5,
+     "found": true
+    }
+   ],
+   "valid": true,
+   "problems": "",
+   "gap": 4,
+   "valid_after_audit": true,
+   "flagged_sentences": []
+  },
+  {
+   "type": "local-contradiction",
+   "detail": "competitors",
+   "sentences": [
+    {
+     "text": "Our main competitors include Greenhollow Farm Products, Tanbrook Agritech and several smaller makers of microbial fertilisers.",
+     "section": "Competition",
+     "section_no": 3,
+     "found": true
+    },
+    {
+     "text": "Some of these competitors have reached more farms than we have, often because they started as makers of chemical fertilisers.",
+     "section": "Competition",
+     "section_no": 3,
+     "found": true
+    },
+    {
+     "text": "Other competitors entered the market more recently than we did and have fewer financial resources.",
+     "section": "Competition",
+     "section_no": 3,
+     "found": true
+    }
+   ],
+   "valid": true,
+   "problems": "",
+   "valid_after_audit": true,
+   "flagged_sentences": []
+  },
+  {
+   "type": "local-contradiction",
+   "detail": "the Rootwell product range",
+   "sentences": [
+    {
+     "text": "Rootwell Base supplies living microorganisms and nutrients to the soil and helps prevent soil-borne crop diseases.",
+     "section": "Company and products",
+     "section_no": 1,
+     "found": true
+    },
+    {
+     "text": "Rootwell Plus adds nitrogen, phosphorus and potassium to the organic base, so that plants absorb more of these nutrients.",
+     "section": "Company and products",
+     "section_no": 1,
+     "found": true
+    },
+    {
+     "text": "Rootwell Drip is a powder that dissolves in water for drip irrigation, and it sells at a higher average price than Rootwell Base.",
+     "section": "Company and products",
+     "section_no": 1,
+     "found": true
+    }
+   ],
+   "valid": true,
+   "problems": "",
+   "valid_after_audit": true,
+   "flagged_sentences": []
+  },
+  {
+   "type": "conclusion",
+   "detail": "",
+   "sentences": [
+    {
+     "text": "We expect demand for biological fertilisers to keep growing as these policies take effect.",
+     "section": "Target market and customers",
+     "section_no": 2,
+     "found": true,
+     "role": "claim"
+    },
+    {
+     "text": "Government policies continue to encourage farmers to replace chemical fertilisers with organic and biological products on vegetables, fruit and tea.",
+     "section": "Target market and customers",
+     "section_no": 2,
+     "found": true,
+     "role": "evidence"
+    }
+   ],
+   "valid": true,
+   "problems": "",
+   "valid_after_audit": true,
+   "flagged_sentences": []
+  },
+  {
+   "type": "conclusion",
+   "detail": "",
+   "sentences": [
+    {
+     "text": "We expect sales volumes to keep rising in the coming year as more farms adopt biological fertilisers.",
+     "section": "Target market and customers",
+     "section_no": 2,
+     "found": true,
+     "role": "claim"
+    },
+    {
+     "text": "The quantity of products our distributors bought rose strongly during the year, which more than offset average selling prices that were 2% to 5% lower.",
+     "section": "Target market and customers",
+     "section_no": 2,
+     "found": true,
+     "role": "evidence"
+    }
+   ],
+   "valid": true,
+   "problems": "",
+   "valid_after_audit": true,
+   "flagged_sentences": []
+  },
+  {
+   "type": "plan-constraint",
+   "detail": "",
+   "sentences": [
+    {
+     "text": "We plan to complete the first phase of the Ashgrove Valley plant in the coming year, giving us capacity for about 58,000 tons of core microbes a year.",
+     "section": "Strategy and growth plans",
+     "section_no": 4,
+     "found": true,
+     "role": "plan"
+    },
+    {
+     "text": "The zone has approved the land for the plant and agreed to give us incentives of about $420,000 and tax relief for the first three years of production.",
+     "section": "Company and products",
+     "section_no": 1,
+     "found": true,
+     "role": "constraint"
+    }
+   ],
+   "valid": true,
+   "problems": "",
+   "valid_after_audit": true,
+   "flagged_sentences": []
+  },
+  {
+   "type": "plan-constraint",
+   "detail": "",
+   "sentences": [
+    {
+     "text": "We plan to fund the rest of the plant's cost, beyond incentives of about $420,000, through new share sales, bank loans and support from our largest shareholder.",
+     "section": "Strategy and growth plans",
+     "section_no": 4,
+     "found": true,
+     "role": "plan"
+    },
+    {
+     "text": "During the year we sold 12% convertible notes with a total face value of $1.85 million.",
+     "section": "Financial summary",
+     "section_no": 5,
+     "found": true,
+     "role": "constraint"
+    }
+   ],
+   "valid": true,
+   "problems": "",
+   "valid_after_audit": true,
+   "flagged_sentences": []
+  },
+  {
+   "type": "recurring-name",
+   "detail": "product: Rootwell",
+   "sentences": [
+    {
+     "text": "Rootwell",
+     "section": "Company and products",
+     "found": true
+    },
+    {
+     "text": "Rootwell",
+     "section": "Strategy and growth plans",
+     "found": true
+    },
+    {
+     "text": "Rootwell",
+     "section": "Financial summary",
+     "found": true
+    }
+   ],
+   "valid": true,
+   "problems": "",
+   "valid_after_audit": true,
+   "flagged_sentences": []
+  },
+  {
+   "type": "recurring-name",
+   "detail": "site: Ashgrove Valley",
+   "sentences": [
+    {
+     "text": "Ashgrove Valley",
+     "section": "Company and products",
+     "found": true
+    },
+    {
+     "text": "Ashgrove Valley",
+     "section": "Strategy and growth plans",
+     "found": true
+    }
+   ],
+   "valid": true,
+   "problems": "",
+   "valid_after_audit": true,
+   "flagged_sentences": []
+  },
+  {
+   "type": "recurring-name",
+   "detail": "customer: Harbourline Agri Supply",
+   "sentences": [
+    {
+     "text": "Harbourline Agri Supply",
+     "section": "Target market and customers",
+     "found": true
+    },
+    {
+     "text": "Harbourline Agri Supply",
+     "section": "Strategy and growth plans",
+     "found": true
+    }
+   ],
+   "valid": true,
+   "problems": "",
+   "valid_after_audit": true,
+   "flagged_sentences": []
+  }
+ ]
+}

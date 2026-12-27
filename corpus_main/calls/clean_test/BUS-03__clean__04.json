@@ -1,0 +1,22 @@
+{
+ "doc": "BUS-03",
+ "variant": "clean",
+ "k": 4,
+ "model": "gemma-4-31b-it",
+ "temperature": 0.7,
+ "n_messages_sent": 1,
+ "prompt_sha": "86dfe204259683db",
+ "timestamp": "2026-11-16T10:54:02",
+ "status": 200,
+ "content": "```json\n{\n  \"score\": 7,\n  \"strengths\": [\n    \"Clear and concise technical value proposition explaining the benefit of bi-directional switches.\",\n    \"Strong intellectual property position with a specific count of issued and pending patents.\",\n    \"Well-defined target market segments and specific application areas.\",\n    \"Transparent disclosure of financial health, including burn rate and cash runway.\",\n    \"Prudent operational strategy by using a fabless model to reduce capital expenditure.\"\n  ],\n  \"weaknesses\": [\n    {\n      \"weakness\": \"The company currently has no income from its primary business activities.\",\n      \"evidence\": \"We do not yet earn any revenue from our continuing business.\"\n    },\n    {\n      \"weakness\": \"Administrative expenses are disproportionately high compared to research and development for a small team of six.\",\n      \"evidence\": \"Research and development spending rose by about 20% to $1.1 million, mainly because of higher staff costs. General and administrative costs fell by about 40% to $2.1 million\"\n    },\n    {\n      \"weakness\": \"The product is still in the prototype phase and has not yet been provided to customers for validation.\",\n      \"evidence\": \"Our next step is to produce engineering samples that potential customers and partners can evaluate.\"\n    },\n    {\n      \"weakness\": \"The cash reserve is barely sufficient to cover one year of operational losses.\",\n      \"evidence\": \"We ended the year with $3.1 million in cash and no debt. ... Our loss from continuing operations fell by 27% to $3.2 million, from $4.4 million.\"\n    },\n    {\n      \"weakness\": \"The claim regarding the lack of competition is based on a lack of awareness rather than a comprehensive market analysis.\",\n      \"evidence\": \"we are not aware of any other company offering a high-efficiency switch that works in both directions.\"\n    }\n  ]\n}\n```",
+ "finish_reason": "stop",
+ "usage": {
+  "completion_tokens": 431,
+  "prompt_tokens": 1116,
+  "total_tokens": 3048
+ },
+ "reported_model": "gemma-4-31b-it",
+ "attempts": [
+  200
+ ]
+}

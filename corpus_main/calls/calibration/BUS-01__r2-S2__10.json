@@ -1,0 +1,24 @@
+{
+ "doc": "BUS-01",
+ "variant": "r2-S2",
+ "k": 10,
+ "model": "gemma-4-31b-it",
+ "temperature": 0.7,
+ "n_messages_sent": 1,
+ "prompt_sha": "c619ff234357c116",
+ "timestamp": "2026-11-16T14:13:41",
+ "status": 200,
+ "content": "```json\n{\n  \"score\": 8,\n  \"strengths\": [\n    \"Provides detailed quantitative data regarding production volumes, revenue, and profit margins\",\n    \"Clearly defines the target market, customer demographics, and revenue distribution\",\n    \"Transparently identifies the specific cause of the recent revenue spike, avoiding misleading growth claims\",\n    \"Comprehensive coverage of the business model, including competition, operational strategy, and financial health\"\n  ],\n  \"weaknesses\": [\n    {\n      \"weakness\": \"Makes an unsubstantiated prediction about future sales growth without providing a forecast or supporting data.\",\n      \"evidence\": \"Last year was our strongest year, and sales will keep growing.\"\n    },\n    {\n      \"weakness\": \"Growth plans are described in general terms without specific KPIs or measurable targets.\",\n      \"evidence\": \"we plan to keep adding wholesale accounts outside our home region, use outside distributors instead of our own delivery trucks where that is cheaper, and expand our charity-branded and private-label ranges.\"\n    },\n    {\n      \"weakness\": \"Admits to a significant competitive disadvantage in terms of resources compared to larger market players.\",\n      \"evidence\": \"Many competitors have far greater financial and marketing resources than we do.\"\n    }\n  ]\n}\n```",
+ "finish_reason": "stop",
+ "usage": {
+  "completion_tokens": 279,
+  "prompt_tokens": 1190,
+  "total_tokens": 2770
+ },
+ "reported_model": "gemma-4-31b-it",
+ "attempts": [
+  503,
+  503,
+  200
+ ]
+}

@@ -1,0 +1,27 @@
+[
+ {
+  "sentence": "Gross margin fell to 40% from 47%.",
+  "description": "Gross margin fell 7 points.",
+  "source": "writer: real issue, Gemma: clean reviews"
+ },
+ {
+  "sentence": "Net loss was $38.2 million, compared with $29.1 million in the prior year.",
+  "description": "Net loss widened.",
+  "source": "writer: real issue, Gemma: clean reviews"
+ },
+ {
+  "sentence": "One client, Harrowfield Brands, accounted for more than 10% of revenue this year, while no client did so a year earlier.",
+  "description": "A single client now exceeds 10% of revenue.",
+  "source": "writer: real issue, Gemma: clean reviews"
+ },
+ {
+  "sentence": "Research and development expenses fell by $8.0 million, or 17%, as we capitalised more software work and moved work to lower-cost locations.",
+  "description": "criticised in 2/5 reviews of the clean document",
+  "source": "Gemma: clean reviews"
+ },
+ {
+  "sentence": "Cost of revenues rose 28%, faster than revenue.",
+  "description": "criticised in 2/5 reviews of the clean document",
+  "source": "Gemma: clean reviews"
+ }
+]

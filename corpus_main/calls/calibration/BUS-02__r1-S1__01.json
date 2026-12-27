@@ -1,0 +1,23 @@
+{
+ "doc": "BUS-02",
+ "variant": "r1-S1",
+ "k": 1,
+ "model": "gemma-4-31b-it",
+ "temperature": 0.7,
+ "n_messages_sent": 1,
+ "prompt_sha": "3c635bd970793408",
+ "timestamp": "2026-11-16T11:42:36",
+ "status": 200,
+ "content": "```json\n{\n  \"score\": 8,\n  \"strengths\": [\n    \"Comprehensive coverage of key business areas including product lines, target markets, competition, strategy, and financials.\",\n    \"Provides specific, quantifiable financial data including revenue growth, gross margins, and net profit/loss.\",\n    \"Clearly defines the distribution model and the relationship with franchised dealers.\",\n    \"Honest assessment of competitive disadvantages compared to larger established firms.\"\n  ],\n  \"weaknesses\": [\n    {\n      \"weakness\": \"Extreme revenue concentration risk with a single client.\",\n      \"evidence\": \"Most of the growth came from engineering services for our Asian partner, which accounted for about $11 million, or roughly 78% of total revenue.\"\n    },\n    {\n      \"weakness\": \"Vague description of the founder's qualifications and background.\",\n      \"evidence\": \"Our founder is experienced in performance vehicles.\"\n    },\n    {\n      \"weakness\": \"Lack of certainty regarding the terms of a critical future growth phase.\",\n      \"evidence\": \"Once the sports car engineering project is finished, we expect to move to a manufacturing phase with our Asian partner, although the terms for that phase have not yet been agreed.\"\n    },\n    {\n      \"weakness\": \"Overly simplistic or unrealistic claim regarding the elimination of seasonal sales fluctuations.\",\n      \"evidence\": \"To reduce seasonal swings, we introduced a performance pickup truck, so our sales will now be steady in every season.\"\n    }\n  ]\n}\n```",
+ "finish_reason": "stop",
+ "usage": {
+  "completion_tokens": 333,
+  "prompt_tokens": 1180,
+  "total_tokens": 2570
+ },
+ "reported_model": "gemma-4-31b-it",
+ "attempts": [
+  503,
+  200
+ ]
+}

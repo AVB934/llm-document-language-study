@@ -1,0 +1,27 @@
+{
+ "doc": "BUS-28",
+ "variant": "clean",
+ "k": 4,
+ "model": "gemma-4-31b-it",
+ "temperature": 0.7,
+ "n_messages_sent": 1,
+ "cost_usd": 0.0,
+ "prompt_sha": "14917b44c0db5adb",
+ "timestamp": "2026-11-28T19:55:49",
+ "status": 200,
+ "content": "```json\n{\n  \"score\": 8,\n  \"strengths\": [\n    \"Provides comprehensive quantitative data regarding restaurant counts, revenue, and food costs\",\n    \"Clearly defines the business model, including the split between company-owned and franchised locations\",\n    \"Outlines a concrete growth strategy with specific targets for the Vellini Pizza rollout\",\n    \"Transparently reports financial declines and losses alongside operational challenges\"\n  ],\n  \"weaknesses\": [\n    {\n      \"weakness\": \"Fails to specify the actual calendar year for the reported data\",\n      \"evidence\": \"Burgers made up 66% of our entree sales in the year.\"\n    },\n    {\n      \"weakness\": \"Lacks specific geographical names for international operations\",\n      \"evidence\": \"one province of a neighbouring country.\"\n    },\n    {\n      \"weakness\": \"Does not identify specific competitors by name, providing only general categories\",\n      \"evidence\": \"Our competitors include well-established national chains with much larger marketing resources.\"\n    }\n  ]\n}\n```",
+ "finish_reason": "stop",
+ "usage": {
+  "completion_tokens": 236,
+  "prompt_tokens": 1231,
+  "total_tokens": 2230
+ },
+ "reported_model": "gemma-4-31b-it",
+ "attempts": [
+  503,
+  503,
+  503,
+  503,
+  200
+ ]
+}

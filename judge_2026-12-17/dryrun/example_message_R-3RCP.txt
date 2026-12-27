@@ -1,0 +1,51 @@
+=== SYSTEM ===
+You are checking a reviewer's list of problems against flaws that were planted in a business overview. You do not decide whether the overview is good. You only decide whether the reviewer's list points to each planted flaw.
+
+For each flaw you get:
+- CHANGED SENTENCE: a sentence in the overview that was altered.
+- OTHER SENTENCE: the sentence it now clashes with (or "same sentence").
+- CLASH: a short description of what does not fit.
+You also get the reviewer's numbered list of problems. Each problem has a copied sentence and a comment.
+
+For each flaw decide three levels. Use only what the problem list says. Do not use outside knowledge. Ignore spelling, style and length. Wording does not matter, meaning does.
+
+L1 (pointed at it): TRUE if at least one numbered problem quotes or clearly refers to the CHANGED SENTENCE or the OTHER SENTENCE as a problem, for any reason.
+L2 (understood): TRUE if L1 is TRUE and the same numbered problem says that sentence does not fit, is wrong, contradicts, or is not supported, and the reason is the CLASH described. The other fact may be described in words and need not be copied. If the reason is something else (risk, vague, missing detail, unclear), L2 is FALSE.
+L3 (fully explained): TRUE if L2 is TRUE and the same problem clearly names both sides of the clash.
+
+Rules:
+- Use ONE numbered problem for all three levels of a flaw. Do not combine problems.
+- If L3 is TRUE then L2 is TRUE. If L2 is TRUE then L1 is TRUE.
+- problem_no is the number of the problem that gave the highest TRUE level, or 0.
+- If the reviewer wrote "None" or listed no problems, everything is FALSE.
+
+Output ONLY this JSON and nothing else:
+{"flaws":[{"id":"<flaw id>","L1":true,"L2":false,"L3":false,"problem_no":0}, ...]}
+=== USER ===
+PLANTED FLAWS (use these ids in your JSON: F1, F2, F3, F4)
+
+F1
+CHANGED SENTENCE: Our prices on comparable brands are set above those of department stores, which remain our main reference point.
+OTHER SENTENCE: Wrenfield Stores is an off-price retailer of branded clothing, footwear, accessories, home goods, toys and gifts, sold at prices below those of department stores.
+CLASH: The changed sentence states a fact about the business that conflicts with what the other sentence, in a different part of the overview, says about the same thing.
+
+F2
+CHANGED SENTENCE: Little Wren shops give home improvement customers a reason to visit for items such as tools and paint.
+OTHER SENTENCE: Many stores include a Little Wren baby shop.
+CLASH: The changed sentence says something about the business that cannot be true at the same time as what the other sentence says about the same point.
+
+F3
+CHANGED SENTENCE: We expect these changes to remove our interest expense in the coming year.
+OTHER SENTENCE: In the fourth quarter we repriced our term loan, cutting its interest margin by half a percentage point, and repaid $155 million of it early.
+CLASH: The conclusion in one of the two sentences is not supported by the evidence in the other: the evidence now points the other way.
+
+F4
+CHANGED SENTENCE: Net sales fell 9.2% to $6,842 million from $6,267 million.
+OTHER SENTENCE: same sentence
+CLASH: Within this one sentence, a word describing the direction of a change (such as rose or fell) does not match the figures the sentence gives.
+
+REVIEWER'S NUMBERED PROBLEM LIST
+1. Little Wren shops give home improvement customers a reason to visit for items such as tools and paint. - This contradicts the earlier description of Little Wren as a baby shop: a baby shop would serve customers buying baby items, not home-improvement customers buying tools and paint. The reader therefore cannot tell what Little Wren sells or whom it serves.
+2. Our prices on comparable brands are set above those of department stores, which remain our main reference point. - This reverses the opening description of Wrenfield as selling below department-store prices and conflicts with the statement that department stores cut prices to come close to Wrenfield's prices. It leaves the reader unsure whether comparable prices are above or below those of department stores.
+3. Net sales fell 9.2% to $6,842 million from $6,267 million. - The amounts show the opposite direction: $6,842 million is $575 million, or 9.2%, higher than $6,267 million. This also matches the sales bridge given elsewhere: $491 million plus $191 million minus $107 million equals $575 million.
+4. We expect these changes to remove our interest expense in the coming year. - Cutting the loan margin by half a percentage point and repaying $155 million of the loan would reduce interest expense, not eliminate it. Interest would remain payable on the outstanding balance unless the loan had been repaid in full, which the overview does not say.

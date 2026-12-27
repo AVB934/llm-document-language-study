@@ -1,0 +1,71 @@
+== settings
+PASS caps: GLM $10, Flash $3, tests $1.50 in all 
+PASS max output 256,000 and 128,000; timeout 3,600 s 
+PASS prices per token 
+PASS run order: 120 different replies per model, 24 documents x 5; test order 2 per model 
+PASS the worst case of both test calls fits each test cap 
+== the 4 test calls
+PASS dry runs work, send nothing, write nothing 
+PASS refused without --i-approve 
+PASS a study run is refused before the test calls 
+PASS exactly 4 calls, Flash first, then GLM; exit 0 
+PASS the request holds only model, messages, max_tokens, response_format (no thinking setting) 
+PASS strict v3 schema, one user message, Mistral address, 3,600 s 
+PASS the report shows tokens, thinking, finish and cost 
+PASS cost from tokens: 2 x (2,200 in + 10,000 out) per model 
+PASS a second --test-calls sends nothing 
+PASS test calls are not counted as study replies 
+PASS test call problem (cut): 1 call per model, exit 1, the study run stays refused 
+PASS test call problem (wrong model): 1 call per model, exit 1, the study run stays refused 
+PASS test call problem (HTTP 400): 1 call per model, exit 1, the study run stays refused 
+PASS test call problem (timeout): 1 call per model, exit 1, the study run stays refused 
+PASS key not accepted: one call only, then everything stops 
+PASS Flash refused, GLM fine: GLM is still tested and only GLM may run 
+== the study run
+PASS the first session needs --max-calls 10 or less 
+PASS refused without --i-approve; other models refused 
+PASS after 4 replies, 7 more are refused and 6 allowed 
+PASS then the projection is shown ($5.65 for 120 at 10,000 tokens, fits) 
+PASS the rest: 120 replies in all, each once, in the fixed order 
+PASS the log names this script's hash and the pilot label 
+PASS Flash: 120 replies too 
+PASS projection warns when 120 replies would not fit 
+PASS GLM stops BEFORE a call that could pass $10 
+PASS 2 cut-off replies stop the model, and it stays stopped 
+PASS a timeout counts at its worst case and is never sent again 
+PASS after a crash the lock is gone and that reply is not sent again 
+PASS 3 x HTTP 429 in a row stop; they cost $0 and may be sent again 
+PASS a second run is refused while round.lock exists 
+PASS missing thinking counts are said, not hidden 
+PASS a redirect is refused (the key goes nowhere else) 
+== parsing
+PASS parsing is refused before the logs are frozen, and without --i-approve 
+PASS freezing is refused while replies are missing 
+PASS logs frozen after 2 x 120 answers 
+PASS 240 blind replies, codes Q-XXXX, all different 
+PASS the judge's file names no model, reply id, score or total 
+PASS parsing twice is refused 
+PASS a log changed after freezing: STOP, nothing written 
+PASS the word GLM in a reply: STOP and shown, nothing written 
+== judge
+PASS same judge and settings as v9; only the cap differs ($1) 
+PASS refused: no parsed replies; no dry run yet; wrong model; no --i-approve 
+PASS dry run: 240 messages, nothing sent 
+PASS 5 judge calls with the frozen settings 
+PASS the judge gets the same instructions, and no code or model name 
+PASS the rest: 240 in all, none twice 
+PASS a further run sends nothing 
+PASS 3 failed replies in a row stop the judge (one retry each) 
+PASS the later round sends only those 3 
+PASS the judge stops before it could pass $1 
+PASS another judge model answering: alarm after one call, later runs refused 
+PASS no judge answer is ever shown 
+== safety
+PASS the key, or any 6 characters of it, is in no screen line and no file 
+PASS the real key file was never opened 
+PASS no network was tried 
+PASS nothing was written outside the test folder 
+PASS no existing project file was changed, added or removed 
+PASS this folder is unchanged too (no logs, no raw files) 
+
+63/63 passed

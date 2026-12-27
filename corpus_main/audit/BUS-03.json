@@ -1,0 +1,12 @@
+{
+ "rounds": [
+  {
+   "inconsistencies": [],
+   "at": "2026-11-16T10:39:43",
+   "by": "Claude (Opus 5.5), research session 2026-11-16",
+   "note": "manual audit: every relation recomputed by code (all hold); no contradictions found. Earlier Flash-Lite findings fixed (BUS-02 revenue parts, BUS-03 licence wording, BUS-04 breakdown) or judged not inconsistent (rounding, net vs operating result, cash change vs operating cash use)."
+  }
+ ],
+ "inconsistencies": [],
+ "done": true
+}

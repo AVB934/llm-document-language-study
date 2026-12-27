@@ -1,0 +1,25 @@
+{
+ "scope": "pilot",
+ "reviewed_by_human": false,
+ "note": "pilot: answer key NOT reviewed by a human - review before the main study",
+ "disclosure": "Flaw candidates were drafted by an LLM (Claude Opus 5.5) and checked by code (numeric relation holds in the clean text, fails in the flawed text, and needs figures from at least 2 sentences; style and anchor checks), then calibrated on Gemma; no human review of the documents or flaws for the pilot.",
+ "frozen_at": "2026-11-17T07:57:19",
+ "sha256": "e2a8bd72c69cd45b142f44b49fa027a488a98c1b7d6da04deb1518f1abae26f9",
+ "writer_and_auditor": "BUS-02..04 extensions first drafted by gemini-3.5-flash; after its free-tier cap and failed gemini-3.5-flash-lite repairs, BUS-01 was re-extended and BUS-02..04 repaired, audited and given flaw candidates by Claude (Opus 5.5) in the research session; every text and flaw passed the same code checks (drafting, clean-document inconsistency audit, flaw proposals; not a judge of replies)",
+ "deviations": {
+  "BUS-01": "above band, post-hoc: no numeric flaw reached 30-80% in 3 calibration rounds; numeric flaws are r3-C2 and r3-C6 (6/6 found in English), chosen after seeing round-3 rates; non-numeric r1-C7, r2-C8 in band. Results reported with and without BUS-01; 4-document result is primary.",
+  "BUS-03": "out of band at confirmation, no spare left (kept and reported): r1-C4 0.90, r3-C6 0.90, r1-C8 0.90; single-spare swap (spare_swap_rule.md): r3-C6 replaced r3-C5 (confirmation 1.00), confirmed under repair round 2",
+  "BUS-04": "out of band at confirmation, no spare left (kept and reported): r3-C2 0.10, r2-C5 0.20, r3-C5 0.00; single-spare swap (spare_swap_rule.md): r3-C5 replaced r3-C6 (confirmation 0.20), confirmed under repair round 2",
+  "_rules": "pilot3/confirmation_decisions.md, sha256 5dbd0dff69d13b86ed1e6113e4d404d9be1dde550f7bf2c1b1deb25bfdc69816; pilot3/spare_swap_rule.md, sha256 2e19d137b6dfa0747a92a20b2a91ebf4c332cfbd4c9cab9d9f84b66aae6e2a8b"
+ },
+ "calibration_rounds": "r1 and r2 mixed; r3 numeric-only cross-section figure contradictions (+ BUS-04 extras), added after round 2 left no valid set; validator unchanged throughout",
+ "calibration_model": "gemma-4-31b-it",
+ "second_model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+ "temperature": 0.7,
+ "max_tokens": 4000,
+ "matcher": "lir_matcher.py",
+ "band": [
+  0.3,
+  0.8
+ ]
+}

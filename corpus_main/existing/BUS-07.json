@@ -1,0 +1,32 @@
+[
+ {
+  "sentence": "Actual payments can be well below the allowed amount because of co-payments, deductibles and coverage limits.",
+  "description": "Revenue depends on insurers, and actual payments can fall well short of the allowed amount.",
+  "source": "writer: real issue, Gemma: clean reviews"
+ },
+ {
+  "sentence": "Both Calloway Medical and Brenner Health have much greater financial resources than we do.",
+  "description": "The two main rivals belong to much larger groups with far greater resources.",
+  "source": "writer: real issue"
+ },
+ {
+  "sentence": "The margin was slightly lower because our selling prices to hospitals fell.",
+  "description": "Gross margin slipped because hospital selling prices fell.",
+  "source": "writer: real issue"
+ },
+ {
+  "sentence": "In the year, home care made up 92% of our revenue, sales to hospitals and other institutions 5% and international sales 3%.",
+  "description": "criticised in 3/5 reviews of the clean document",
+  "source": "Gemma: clean reviews"
+ },
+ {
+  "sentence": "We plan to keep research and development spending at about 2% of revenue as we add phone-based connection features to Tidewell Link.",
+  "description": "criticised in 4/5 reviews of the clean document",
+  "source": "Gemma: clean reviews"
+ },
+ {
+  "sentence": "Operating income was $2.8 million, compared with $2.7 million a year earlier, and net income was $2.0 million, compared with $1.9 million.",
+  "description": "criticised in 2/5 reviews of the clean document",
+  "source": "Gemma: clean reviews"
+ }
+]

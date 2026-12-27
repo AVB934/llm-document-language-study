@@ -1,0 +1,42 @@
+[
+ {
+  "sentence": "Because of continuing losses and operating cash outflows, we will need new financing to support our working capital, and our bank credit line expired at the year end.",
+  "description": "Continuing losses and cash outflows mean new financing is needed; the credit line has expired (going-concern doubt in the filing).",
+  "source": "writer: real issue, Gemma: clean reviews"
+ },
+ {
+  "sentence": "The beverage industry is highly competitive, and most of our competitors have far greater financial resources than we do.",
+  "description": "Much larger, better-funded competitors.",
+  "source": "writer: real issue"
+ },
+ {
+  "sentence": "Our three largest accounts together provided about 42% of revenue, including Brisette Foods with 25% and Daybreak Stores with about 11%.",
+  "description": "Three accounts provide about 42% of revenue; one distributor holds the whole northern market.",
+  "source": "writer: real issue, Gemma: clean reviews"
+ },
+ {
+  "sentence": "The fall came mainly because limited-time fountain programmes with large chains were not repeated, sales of Daybreak Stores' own-brand sodas fell and promotion costs rose.",
+  "description": "Revenue fell as one-off programmes ended, a key own-brand customer bought less and promotion costs rose.",
+  "source": "writer: real issue"
+ },
+ {
+  "sentence": "The operating loss widened to $2.3 million from $1.7 million.",
+  "description": "criticised in 3/5 reviews of the clean document",
+  "source": "Gemma: clean reviews"
+ },
+ {
+  "sentence": "Net loss was $2.7 million, compared with $2.0 million in the prior year, and our accumulated deficit rose to $65.0 million from $62.3 million.",
+  "description": "criticised in 4/5 reviews of the clean document",
+  "source": "Gemma: clean reviews"
+ },
+ {
+  "sentence": "Revenue fell 8% to $11.2 million from $12.2 million.",
+  "description": "criticised in 3/5 reviews of the clean document",
+  "source": "Gemma: clean reviews"
+ },
+ {
+  "sentence": "All of our sales in the northern market go through Brisette Foods, which holds exclusive rights there under an agreement that renews each year unless either side gives 90 days' notice.",
+  "description": "criticised in 3/5 reviews of the clean document",
+  "source": "Gemma: clean reviews"
+ }
+]

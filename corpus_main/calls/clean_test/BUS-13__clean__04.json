@@ -1,0 +1,25 @@
+{
+ "doc": "BUS-13",
+ "variant": "clean",
+ "k": 4,
+ "model": "gemma-4-31b-it",
+ "temperature": 0.7,
+ "n_messages_sent": 1,
+ "cost_usd": 0.0,
+ "prompt_sha": "1f54efd9a8d0e355",
+ "timestamp": "2026-11-28T16:22:26",
+ "status": 200,
+ "content": "```json\n{\n  \"score\": 8,\n  \"strengths\": [\n    \"Comprehensive financial transparency including revenue, operating income, and net income\",\n    \"Clear breakdown of revenue streams and customer concentration\",\n    \"Detailed operational description of the business model and production process\",\n    \"Honest reporting of negative performance trends and losses\"\n  ],\n  \"weaknesses\": [\n    {\n      \"weakness\": \"Lack of geographic specificity regarding the location of the home market\",\n      \"evidence\": \"About 98% of our revenue comes from our home market, with the rest from licensed stores abroad.\"\n    },\n    {\n      \"weakness\": \"Failure to provide the cause or reason for the significant decline in franchised units\",\n      \"evidence\": \"The number of franchised units in operation fell about 9% during the year.\"\n    },\n    {\n      \"weakness\": \"Lack of explanation for the decrease in spending by the company's largest external customer\",\n      \"evidence\": \"Purchases by Pinemont Markets, our largest customer outside our store network, fell to $3.0 million, or 9% of revenue, from $4.9 million, or 13%.\"\n    },\n    {\n      \"weakness\": \"Absence of a specific calendar year to contextualize the financial and operational data\",\n      \"evidence\": \"In the year, about 52% of the products sold in our chocolate stores were made on the premises.\"\n    }\n  ]\n}\n```",
+ "finish_reason": "stop",
+ "usage": {
+  "completion_tokens": 333,
+  "prompt_tokens": 1206,
+  "total_tokens": 3271
+ },
+ "reported_model": "gemma-4-31b-it",
+ "attempts": [
+  503,
+  503,
+  200
+ ]
+}

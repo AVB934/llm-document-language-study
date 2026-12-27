@@ -1,0 +1,22 @@
+{
+ "doc": "BUS-03",
+ "variant": "r2-S2",
+ "k": 1,
+ "model": "gemma-4-31b-it",
+ "temperature": 0.7,
+ "n_messages_sent": 1,
+ "prompt_sha": "0dbee2f8c862546f",
+ "timestamp": "2026-11-16T14:53:40",
+ "status": 200,
+ "content": "```json\n{\n  \"score\": 6,\n  \"strengths\": [\n    \"Clear technical value proposition regarding energy efficiency and bidirectional current flow\",\n    \"Strong intellectual property portfolio with a significant number of issued and pending patents\",\n    \"Well-defined target markets and identification of key industry growth drivers\",\n    \"Transparent financial disclosure regarding the company's burn rate and funding requirements\"\n  ],\n  \"weaknesses\": [\n    {\n      \"weakness\": \"Unrealistic assessment of competitive dynamics, specifically regarding the advantage of scale held by established firms.\",\n      \"evidence\": \"We will compete with large, well-established semiconductor companies in Europe, the United States and Japan, but their size gives them little advantage over us.\"\n    },\n    {\n      \"weakness\": \"Overly optimistic assumption that customers will adopt the product immediately upon availability, ignoring industry qualification and testing cycles.\",\n      \"evidence\": \"manufacturers will switch to our device as soon as samples are available.\"\n    },\n    {\n      \"weakness\": \"Precarious financial runway, as annual operational cash outflows roughly equal the total cash remaining.\",\n      \"evidence\": \"We ended the year with $3.1 million in cash and no debt. ... operational cash outflows totaled $3.2 million.\"\n    }\n  ]\n}\n```",
+ "finish_reason": "stop",
+ "usage": {
+  "completion_tokens": 285,
+  "prompt_tokens": 1119,
+  "total_tokens": 2565
+ },
+ "reported_model": "gemma-4-31b-it",
+ "attempts": [
+  200
+ ]
+}

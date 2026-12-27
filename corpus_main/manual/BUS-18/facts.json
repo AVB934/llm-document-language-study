@@ -1,0 +1,187 @@
+{
+ "company": "Tallymark Digital: digital promotions and media programmes for packaged goods brands and retailers",
+ "business_model": "b2b",
+ "products": [
+  "SaveSpot coupon website and apps (fictitious name for the filing's consumer brand)",
+  "ShelfSync retailer platform (co-branded or white-labelled)",
+  "specialty retail coupon codes",
+  "media campaigns; Signalgrid media platform (acquired)"
+ ],
+ "customers": [
+  "about 720 packaged goods companies (about 2,000 brands), retailers, advertising agencies",
+  "Harrowfield Brands: fictitious name for the one client above 10% of revenue (unnamed in the filing)",
+  "retail partners: grocery, drug, dollar, club, mass merchandise"
+ ],
+ "channels": [
+  "own network and retailer properties; fees paid to retailers and publishers"
+ ],
+ "locations": [
+  "Kestrow: fictitious name for the lower-cost location where engineering work is being scaled"
+ ],
+ "ownership": "independent listed company (not stated in the text)",
+ "competitors": [
+  "traditional coupon services and print media",
+  "online promotion, advertising and data companies",
+  "new entrants; retailers' own tools"
+ ],
+ "market_position": "network of brands, retailers and shoppers",
+ "strategy_items": [
+  "ShelfSync under retailer brands",
+  "packaged goods companies and retailers stay the main clients",
+  "grow media; self-service media platform",
+  "shift engineering to Kestrow",
+  "repurchase up to $51.5 million of shares",
+  "meet about $38.6 million of purchase commitments"
+ ],
+ "constraints": [
+  "cash $231.5 million",
+  "operating cash flow $32.8 million"
+ ],
+ "key_figures": [
+  {
+   "name": "revenue",
+   "value": 449.3,
+   "unit": "$m"
+  },
+  {
+   "name": "revenue prior year",
+   "value": 398.6,
+   "unit": "$m"
+  },
+  {
+   "name": "revenue change",
+   "value": 13,
+   "unit": "%"
+  },
+  {
+   "name": "gross margin",
+   "value": 40,
+   "unit": "%"
+  },
+  {
+   "name": "gross margin prior year",
+   "value": 47,
+   "unit": "%"
+  },
+  {
+   "name": "revenue mix promotion / media",
+   "value": "57 / 43 (prior 63 / 37)",
+   "unit": "%"
+  },
+  {
+   "name": "sales and marketing increase",
+   "value": 11.5,
+   "unit": "$m"
+  },
+  {
+   "name": "G&A increase",
+   "value": 8.8,
+   "unit": "$m"
+  },
+  {
+   "name": "R&D decrease",
+   "value": 8.0,
+   "unit": "$m"
+  },
+  {
+   "name": "net loss",
+   "value": 38.2,
+   "unit": "$m"
+  },
+  {
+   "name": "net loss prior year",
+   "value": 29.1,
+   "unit": "$m"
+  },
+  {
+   "name": "operating cash flow",
+   "value": 32.8,
+   "unit": "$m"
+  },
+  {
+   "name": "operating cash flow prior year",
+   "value": 22.8,
+   "unit": "$m"
+  },
+  {
+   "name": "share repurchases",
+   "value": 88.1,
+   "unit": "$m"
+  },
+  {
+   "name": "remaining repurchase authority",
+   "value": 51.5,
+   "unit": "$m"
+  },
+  {
+   "name": "partnership rights paid",
+   "value": 15.2,
+   "unit": "$m"
+  },
+  {
+   "name": "acquisition paid",
+   "value": 14.1,
+   "unit": "$m"
+  },
+  {
+   "name": "cash",
+   "value": 231.5,
+   "unit": "$m"
+  },
+  {
+   "name": "purchase commitments",
+   "value": 38.6,
+   "unit": "$m"
+  },
+  {
+   "name": "second-half revenue share",
+   "value": "54 (57 expected)",
+   "unit": "%"
+  },
+  {
+   "name": "clients",
+   "value": 720,
+   "unit": "companies"
+  },
+  {
+   "name": "employees",
+   "value": 1100,
+   "unit": "people"
+  },
+  {
+   "name": "promotion and marketing spend by packaged goods companies",
+   "value": 230,
+   "unit": "$bn a year"
+  },
+  {
+   "name": "cost of revenues change",
+   "value": 28,
+   "unit": "%"
+  },
+  {
+   "name": "capitalised software",
+   "value": "4.3 (1.0 prior)",
+   "unit": "$m"
+  },
+  {
+   "name": "income tax",
+   "value": 0.7,
+   "unit": "$m"
+  }
+ ],
+ "names": [
+  {
+   "name": "ShelfSync",
+   "kind": "product"
+  },
+  {
+   "name": "Kestrow",
+   "kind": "place"
+  },
+  {
+   "name": "Harrowfield Brands",
+   "kind": "customer"
+  }
+ ],
+ "source_changes": "figures moved by about 3% from the filing and kept consistent (percentages kept); all names and places are fictitious; operating expense totals are not stated, only the filing's own changes"
+}

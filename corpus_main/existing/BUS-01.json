@@ -1,0 +1,48 @@
+[
+ {
+  "sentence": "Most of this growth came from a single wholesale customer whose own roasting facility was temporarily out of action; we roasted their coffee for them until it reopened.",
+  "description": "Last year's growth came mostly from one temporary customer, so it is unlikely to repeat.",
+  "source": "writer: real issue, Gemma: clean reviews"
+ },
+ {
+  "sentence": "To control our biggest cost, green coffee, we set up a purchasing team that plans buying across the year.",
+  "description": "Exposed to green-coffee price swings (its biggest cost).",
+  "source": "writer: real issue"
+ },
+ {
+  "sentence": "Many competitors have far greater financial and marketing resources than we do.",
+  "description": "Small firm against much larger, better-funded competitors.",
+  "source": "writer: real issue"
+ },
+ {
+  "sentence": "Industry surveys show that the share of people choosing specialty coffee over standard coffee keeps rising, with younger drinkers leading the trend.",
+  "description": "hedged or unsupported statement already in the text",
+  "source": "pattern: weak statement"
+ },
+ {
+  "sentence": "We started as a family partnership several decades ago and now employ around 25 full-time staff.",
+  "description": "criticised in 2/5 reviews of the clean document",
+  "source": "Gemma: clean reviews"
+ },
+ {
+  "sentence": "We compete on product quality, packaging and our social and environmental values, and our charity partnerships give us a distinctive niche.",
+  "description": "criticised in 2/5 reviews of the clean document",
+  "source": "Gemma: clean reviews"
+ },
+ {
+  "sentence": "Operating expenses rose by about 11% because of higher selling costs, but fell as a share of sales from 44% to 38%.",
+  "description": "criticised in 2/5 reviews of the clean document",
+  "source": "Gemma: clean reviews"
+ },
+ {
+  "sentence": "On the sales side, we plan to keep adding wholesale accounts outside our home region, use outside distributors instead of our own delivery trucks where that is cheaper, and expand our charity-branded and private-label ranges.",
+  "description": "criticised in 2/5 reviews of the clean document",
+  "source": "Gemma: clean reviews"
+ },
+ {
+  "sentence": "Most of this growth came from a single wholesale customer whose own roasting facility was temporarily out of action; we roasted their coffee for them until it reopened.",
+  "description": "Gemma raises 'temporary / non-recurring growth' on this sentence in 4 of 5 reviews of the clean document and 7 of 10 confirmation reviews of the flawed one. It sits next to planted flaw BUS-01 r2-C8 (F4, 'Last year was our strongest year, and sales will keep growing.'), so a reply criticising temporary growth is an existing-issue mention, not a detection of r2-C8 (matcher verdict 'not found' is correct).",
+  "source": "matcher spot check 2026-11-18 (post-freeze note; the frozen answer key is unchanged)",
+  "related_flaw": "BUS-01 r2-C8 (F4)"
+ }
+]

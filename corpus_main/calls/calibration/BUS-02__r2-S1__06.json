@@ -1,0 +1,22 @@
+{
+ "doc": "BUS-02",
+ "variant": "r2-S1",
+ "k": 6,
+ "model": "gemma-4-31b-it",
+ "temperature": 0.7,
+ "n_messages_sent": 1,
+ "prompt_sha": "44ea2bb327e543a9",
+ "timestamp": "2026-11-16T14:22:50",
+ "status": 200,
+ "content": "```json\n{\n  \"score\": 4,\n  \"strengths\": [\n    \"Comprehensive structure covering product lines, target markets, competition, strategy, and financials.\",\n    \"Provides specific financial metrics including gross margins, operating income, and net profit.\",\n    \"Clear diversification of revenue streams between B2B engineering services and B2C vehicle sales.\"\n  ],\n  \"weaknesses\": [\n    {\n      \"weakness\": \"Contradictory reporting of product revenue between the target market and financial sections.\",\n      \"evidence\": \"Product sales of converted cars, supercars and accessories contributed $3.1 million to our top line, compared with $1.2 million in the prior year.\"\n    },\n    {\n      \"weakness\": \"Financial inconsistency where the sum of individual revenue streams exceeds the stated total revenue.\",\n      \"evidence\": \"Revenue more than doubled to $14.1 million from $6.2 million... engineering services... accounted for about $11 million... Sales of converted cars also grew strongly, to about $5.1 million.\"\n    },\n    {\n      \"weakness\": \"Vague description of the founder's credentials.\",\n      \"evidence\": \"Our founder is experienced in performance vehicles.\"\n    },\n    {\n      \"weakness\": \"Overstated financial stability that ignores high client concentration and a remaining working capital deficit.\",\n      \"evidence\": \"our engineering income means we no longer face any real funding risk.\"\n    },\n    {\n      \"weakness\": \"Lack of concrete agreements for a primary growth objective.\",\n      \"evidence\": \"we expect to move to a manufacturing phase with our Asian partner, although the terms for that phase have not yet been agreed.\"\n    }\n  ]\n}\n```",
+ "finish_reason": "stop",
+ "usage": {
+  "completion_tokens": 380,
+  "prompt_tokens": 1177,
+  "total_tokens": 3074
+ },
+ "reported_model": "gemma-4-31b-it",
+ "attempts": [
+  200
+ ]
+}

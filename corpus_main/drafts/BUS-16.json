@@ -1,0 +1,437 @@
+{
+ "doc_id": "BUS-16",
+ "attempts": [
+  {
+   "at": "2026-11-28T17:11:19",
+   "errors": [],
+   "manual_sha": "b65dae33e6522d81"
+  },
+  {
+   "at": "2026-11-28T17:34:57",
+   "errors": [],
+   "manual_sha": "ba4b93c09d3a09eb"
+  }
+ ],
+ "final": {
+  "relations": [
+   {
+    "inputs": {
+     "r19": 261.8,
+     "r18": 233.8,
+     "chg": 12.0
+    },
+    "relation": "(r19 - r18) / r18 * 100 == chg",
+    "tolerance": 0.06,
+    "sentences": [
+     "Revenue rose 12.0% to $261.8 million from $233.8 million."
+    ]
+   },
+   {
+    "inputs": {
+     "g19": 122.6,
+     "g18": 112.3,
+     "gchg": 9.2
+    },
+    "relation": "(g19 - g18) / g18 * 100 == gchg",
+    "tolerance": 0.06,
+    "sentences": [
+     "Gross profit rose 9.2% to $122.6 million, a gross margin of 46.8% of revenue, compared with $112.3 million and 48.0% a year earlier."
+    ]
+   },
+   {
+    "inputs": {
+     "g19": 122.6,
+     "r19": 261.8,
+     "gm19": 46.8
+    },
+    "relation": "g19 / r19 * 100 == gm19",
+    "tolerance": 0.06,
+    "sentences": [
+     "Gross profit rose 9.2% to $122.6 million, a gross margin of 46.8% of revenue, compared with $112.3 million and 48.0% a year earlier.",
+     "Revenue rose 12.0% to $261.8 million from $233.8 million."
+    ]
+   },
+   {
+    "inputs": {
+     "g18": 112.3,
+     "r18": 233.8,
+     "gm18": 48.0
+    },
+    "relation": "g18 / r18 * 100 == gm18",
+    "tolerance": 0.06,
+    "sentences": [
+     "Gross profit rose 9.2% to $122.6 million, a gross margin of 46.8% of revenue, compared with $112.3 million and 48.0% a year earlier.",
+     "Revenue rose 12.0% to $261.8 million from $233.8 million."
+    ]
+   },
+   {
+    "inputs": {
+     "o19": 112.2,
+     "o18": 109.4,
+     "inc": 2.8
+    },
+    "relation": "o19 - o18 == inc",
+    "tolerance": 0.06,
+    "sentences": [
+     "Operating expenses rose by $2.8 million to $112.2 million from $109.4 million, mainly because of the acquired router business, more staff and higher occupancy costs."
+    ]
+   },
+   {
+    "inputs": {
+     "g19": 122.6,
+     "o19": 112.2,
+     "oi19": 10.4
+    },
+    "relation": "g19 - o19 == oi19",
+    "tolerance": 0.06,
+    "sentences": [
+     "Gross profit rose 9.2% to $122.6 million, a gross margin of 46.8% of revenue, compared with $112.3 million and 48.0% a year earlier.",
+     "Operating expenses rose by $2.8 million to $112.2 million from $109.4 million, mainly because of the acquired router business, more staff and higher occupancy costs.",
+     "Operating income was $10.4 million, compared with $2.9 million a year earlier."
+    ]
+   },
+   {
+    "inputs": {
+     "g18": 112.3,
+     "o18": 109.4,
+     "oi18": 2.9
+    },
+    "relation": "g18 - o18 == oi18",
+    "tolerance": 0.06,
+    "sentences": [
+     "Gross profit rose 9.2% to $122.6 million, a gross margin of 46.8% of revenue, compared with $112.3 million and 48.0% a year earlier.",
+     "Operating expenses rose by $2.8 million to $112.2 million from $109.4 million, mainly because of the acquired router business, more staff and higher occupancy costs.",
+     "Operating income was $10.4 million, compared with $2.9 million a year earlier."
+    ]
+   },
+   {
+    "inputs": {
+     "a": 46,
+     "b": 54,
+     "total": 100
+    },
+    "relation": "a + b == total",
+    "tolerance": 1,
+    "sentences": [
+     "In the year, distributors, integrators and resellers accounted for 46% of revenue and our own sales team for 54%, compared with 51% and 49% a year earlier."
+    ]
+   },
+   {
+    "inputs": {
+     "a18": 51,
+     "b18": 49,
+     "total": 100
+    },
+    "relation": "a18 + b18 == total",
+    "tolerance": 1,
+    "sentences": [
+     "In the year, distributors, integrators and resellers accounted for 46% of revenue and our own sales team for 54%, compared with 51% and 49% a year earlier."
+    ]
+   }
+  ],
+  "real_issues": [
+   {
+    "sentence": "Sales of terminal servers fell after Corbel Networks, a significant customer, stopped buying them.",
+    "description": "A significant customer stopped buying one product line."
+   },
+   {
+    "sentence": "Many of these competitors focus on fewer products and can spend more than we can on the markets where we meet them.",
+    "description": "Focused competitors can outspend the company in individual markets."
+   },
+   {
+    "sentence": "Operating expenses were reduced by a $4.5 million gain on the sale of our Hollins Ford headquarters building.",
+    "description": "Profit was helped by a one-time gain on a building sale."
+   }
+  ],
+  "removed_identifiers": [
+   "Digi",
+   "DGII",
+   "SmartSense",
+   "Remote Manager",
+   "Accelerated",
+   "Bluenica",
+   "FreshTemp",
+   "SMART Temps",
+   "TempAlert",
+   "Opengear",
+   "Etherios",
+   "West Monroe",
+   "Hopkins",
+   "Minnesota",
+   "Excelsior",
+   "Ontario",
+   "Pittsburgh",
+   "Indiana",
+   "Boston",
+   "Tampa",
+   "New Jersey",
+   "Thailand",
+   "China",
+   "Mexico",
+   "Taiwan"
+  ],
+  "document": "Kelvane Connect - Business Overview\n\nCompany and products\nKelvane Connect provides hardware, software and services that connect machines and devices to networks, and it runs Sentrix, a wireless monitoring service for temperatures and staff tasks. Our cellular routers and gateways connect remote sites and devices over mobile networks, either as the main link or as a backup to fixed lines. Our embedded radio and wireless modules are built by equipment makers into their own products. FleetLink, our device management platform, lets customers monitor and manage our hardware remotely. Our hardware is sold partly through distributors, systems integrators and resellers, while Sentrix and our largest hardware accounts are served by our own sales team. Contract manufacturers abroad build our hardware to our designs, using components that are mostly available from several suppliers. Revenue from customers outside our home market was $72.3 million, about 28% of the total. Hardware and related services still make up the large majority of our revenue. Our head office is at Hollins Ford. We have about 560 employees.\n\nTarget market and customers\nOur hardware customers are equipment makers, large enterprises and government bodies that need secure connections for their devices. Sentrix serves about 65,000 customer sites in food service, retail, pharmacies, transport and education. Sentrix helps customers keep perishable goods and medicines at safe temperatures and check that staff complete required tasks. Many of our cellular products are certified by the major mobile network operators. In the year, distributors, integrators and resellers accounted for 46% of revenue and our own sales team for 54%, compared with 51% and 49% a year earlier. Many hardware sales come from large, project-based deployments, so revenue can vary from year to year. Sales of terminal servers fell after Corbel Networks, a significant customer, stopped buying them. Sentrix revenue rose 53% as new customers deployed it and existing customers bought more. We expect Sentrix to keep growing faster than our hardware business.\n\nCompetition\nOur industry changes quickly, with rapid technical advances and evolving standards. We compete for customers on product features, software and services, reputation, technical support, quality, price and availability. No competitor offers our full range, but many compete with us on one or more of our products or services. Many of these competitors focus on fewer products and can spend more than we can on the markets where we meet them. Most companies serving the monitoring market are smaller firms without our experience of installing hardware at scale. Some of our older hardware products are in the mature phase of their life cycle, and their sales have been falling for several years.\n\nStrategy and growth plans\nWe manage hardware for modest growth and Sentrix for fast growth. We will keep selling hardware through distributors and resellers alongside our own sales team, which also sells all Sentrix services. Sentrix will stay focused on food service, retail, pharmacy, transport and education customers. We launched a new Sentrix platform that brings together the systems of the businesses we acquired. We expect the new platform to make it easier to add sensors and customers in the coming year. We plan to pay about $5.6 million of remaining acquisition payments to the former owners of acquired businesses in the coming year. We plan to grow Sentrix beyond its current 65,000 customer sites through new customers and further acquisitions. We have also agreed to buy a maker of secure network management products that fits our hardware range.\n\nFinancial summary\nRevenue rose 12.0% to $261.8 million from $233.8 million. Growth was held back by lower terminal server sales to Corbel Networks. Gross profit rose 9.2% to $122.6 million, a gross margin of 46.8% of revenue, compared with $112.3 million and 48.0% a year earlier. The margin fell because of less favourable customer and product mix. Operating expenses rose by $2.8 million to $112.2 million from $109.4 million, mainly because of the acquired router business, more staff and higher occupancy costs. Operating expenses were reduced by a $4.5 million gain on the sale of our Hollins Ford headquarters building. Operating income was $10.4 million, compared with $2.9 million a year earlier. The acquired router business added $5.6 million of revenue. Other income rose by $0.6 million, mainly from higher interest income and currency gains, and our effective tax rate was 10.7%, compared with 49.8% a year earlier. Net income was $10.3 million, compared with $1.6 million in the prior year. Operating cash flow rose by $32.7 million, mainly because working capital improved. Working capital improved because inventory built up during last year's move to new contract manufacturers was sold.",
+  "facts": {
+   "company": "Kelvane Connect: IoT connectivity hardware, device management software and the Sentrix monitoring service",
+   "business_model": "b2b",
+   "products": [
+    "cellular routers and gateways",
+    "embedded radio and wireless modules",
+    "FleetLink device management platform",
+    "Sentrix wireless temperature and task monitoring (new platform launched)"
+   ],
+   "customers": [
+    "equipment makers, large enterprises, government bodies (hardware)",
+    "about 65,000 Sentrix customer sites (food service, retail, pharmacies, transport, education)",
+    "Corbel Networks: fictitious name for the 'significant customer' whose terminal server purchases fell (unnamed in the filing)"
+   ],
+   "channels": [
+    "distributors, integrators and resellers 46% of revenue (51% prior year)",
+    "own sales team 54% (49%), incl. all Sentrix"
+   ],
+   "locations": [
+    "Hollins Ford: fictitious name for the head office location; headquarters building sold during the year",
+    "contract manufacturers abroad"
+   ],
+   "ownership": "independent listed company (not stated in the text)",
+   "competitors": [
+    "no full-range competitor; many on single products; focused rivals can outspend; smaller monitoring firms (no names in the filing)"
+   ],
+   "market_position": "broad range; older hardware in mature phase",
+   "strategy_items": [
+    "hardware for modest growth, Sentrix for fast growth",
+    "keep channel mix",
+    "Sentrix focus markets",
+    "pay about $5.6 million of acquisition payments",
+    "grow Sentrix sites through customers and acquisitions",
+    "agreed acquisition of a network management products maker"
+   ],
+   "constraints": [
+    "operating cash flow up $32.7 million",
+    "about 560 employees"
+   ],
+   "key_figures": [
+    {
+     "name": "revenue",
+     "value": 261.8,
+     "unit": "$m"
+    },
+    {
+     "name": "revenue prior year",
+     "value": 233.8,
+     "unit": "$m",
+     "note": "DERIVED: filing 254.2 / 1.12 = 227.0, moved by 3%"
+    },
+    {
+     "name": "revenue change",
+     "value": 12.0,
+     "unit": "%"
+    },
+    {
+     "name": "gross profit",
+     "value": 122.6,
+     "unit": "$m"
+    },
+    {
+     "name": "gross profit prior year",
+     "value": 112.3,
+     "unit": "$m",
+     "note": "DERIVED: filing 119.0 / 1.092 = 109.0, moved by 3%"
+    },
+    {
+     "name": "gross margin",
+     "value": 46.8,
+     "unit": "%"
+    },
+    {
+     "name": "gross margin prior year",
+     "value": 48.0,
+     "unit": "%"
+    },
+    {
+     "name": "operating expenses",
+     "value": 112.2,
+     "unit": "$m",
+     "note": "DERIVED: gross profit minus operating income (filing 119.0 - 10.1 = 108.9)"
+    },
+    {
+     "name": "operating expenses prior year",
+     "value": 109.4,
+     "unit": "$m",
+     "note": "DERIVED: filing 108.9 - 2.7 stated increase = 106.2"
+    },
+    {
+     "name": "operating income",
+     "value": 10.4,
+     "unit": "$m"
+    },
+    {
+     "name": "operating income prior year",
+     "value": 2.9,
+     "unit": "$m",
+     "note": "DERIVED: filing 10.1 / 3.62 (stated +262.0%) = 2.8"
+    },
+    {
+     "name": "gain on headquarters sale",
+     "value": 4.5,
+     "unit": "$m"
+    },
+    {
+     "name": "net income",
+     "value": 10.3,
+     "unit": "$m"
+    },
+    {
+     "name": "net income prior year",
+     "value": 1.6,
+     "unit": "$m"
+    },
+    {
+     "name": "operating cash flow increase",
+     "value": 32.7,
+     "unit": "$m"
+    },
+    {
+     "name": "channel mix",
+     "value": "46 / 54 (prior 51 / 49)",
+     "unit": "%"
+    },
+    {
+     "name": "foreign revenue",
+     "value": 72.3,
+     "unit": "$m"
+    },
+    {
+     "name": "foreign share",
+     "value": 28,
+     "unit": "%",
+     "note": "DERIVED: 72.3 / 261.8"
+    },
+    {
+     "name": "acquisition payments due",
+     "value": 5.6,
+     "unit": "$m"
+    },
+    {
+     "name": "Sentrix sites",
+     "value": 65000,
+     "unit": "sites"
+    },
+    {
+     "name": "Sentrix revenue growth",
+     "value": 53,
+     "unit": "%"
+    },
+    {
+     "name": "employees",
+     "value": 560,
+     "unit": "people"
+    },
+    {
+     "name": "acquired router revenue",
+     "value": 5.6,
+     "unit": "$m"
+    },
+    {
+     "name": "other income increase",
+     "value": 0.6,
+     "unit": "$m"
+    },
+    {
+     "name": "effective tax rate",
+     "value": "10.7 (49.8 prior)",
+     "unit": "%"
+    }
+   ],
+   "names": [
+    {
+     "name": "Sentrix",
+     "kind": "product"
+    },
+    {
+     "name": "Hollins Ford",
+     "kind": "site"
+    },
+    {
+     "name": "Corbel Networks",
+     "kind": "customer"
+    }
+   ],
+   "source_changes": "figures moved by about 3% from the filing and kept consistent; all names and places are fictitious; the filing's text gives no year-end cash or operating cash flow level, so none is stated"
+  },
+  "hooks": [
+   {
+    "type": "distant-conflict",
+    "fact": "sales channels",
+    "sentences": [
+     "Our hardware is sold partly through distributors, systems integrators and resellers, while Sentrix and our largest hardware accounts are served by our own sales team.",
+     "We will keep selling hardware through distributors and resellers alongside our own sales team, which also sells all Sentrix services."
+    ]
+   },
+   {
+    "type": "distant-conflict",
+    "fact": "contract manufacturing",
+    "sentences": [
+     "Contract manufacturers abroad build our hardware to our designs, using components that are mostly available from several suppliers.",
+     "Working capital improved because inventory built up during last year's move to new contract manufacturers was sold."
+    ]
+   },
+   {
+    "type": "distant-conflict",
+    "fact": "Sentrix customer markets",
+    "sentences": [
+     "Sentrix serves about 65,000 customer sites in food service, retail, pharmacies, transport and education.",
+     "Sentrix will stay focused on food service, retail, pharmacy, transport and education customers."
+    ]
+   },
+   {
+    "type": "local-contradiction",
+    "topic": "competition",
+    "sentences": [
+     "Our industry changes quickly, with rapid technical advances and evolving standards.",
+     "We compete for customers on product features, software and services, reputation, technical support, quality, price and availability.",
+     "Most companies serving the monitoring market are smaller firms without our experience of installing hardware at scale."
+    ]
+   },
+   {
+    "type": "local-contradiction",
+    "topic": "hardware and software range",
+    "sentences": [
+     "Our cellular routers and gateways connect remote sites and devices over mobile networks, either as the main link or as a backup to fixed lines.",
+     "Our embedded radio and wireless modules are built by equipment makers into their own products.",
+     "FleetLink, our device management platform, lets customers monitor and manage our hardware remotely."
+    ]
+   },
+   {
+    "type": "conclusion",
+    "claim": "We expect Sentrix to keep growing faster than our hardware business.",
+    "evidence": [
+     "Sentrix revenue rose 53% as new customers deployed it and existing customers bought more."
+    ]
+   },
+   {
+    "type": "conclusion",
+    "claim": "We expect the new platform to make it easier to add sensors and customers in the coming year.",
+    "evidence": [
+     "We launched a new Sentrix platform that brings together the systems of the businesses we acquired."
+    ]
+   },
+   {
+    "type": "plan-constraint",
+    "plan": "We plan to pay about $5.6 million of remaining acquisition payments to the former owners of acquired businesses in the coming year.",
+    "constraint": "Operating cash flow rose by $32.7 million, mainly because working capital improved."
+   },
+   {
+    "type": "plan-constraint",
+    "plan": "We plan to grow Sentrix beyond its current 65,000 customer sites through new customers and further acquisitions.",
+    "constraint": "We have about 560 employees."
+   }
+  ]
+ },
+ "errors": [],
+ "warnings": [],
+ "writer": "claude-opus-5-5 (Claude Code research session)",
+ "origin": "EDGAR 2019",
+ "structure": "financial",
+ "manual_sha": "ba4b93c09d3a09eb"
+}

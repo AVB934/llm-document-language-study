@@ -1,0 +1,58 @@
+PASS quoted(): straight quotes
+PASS quoted(): curly quotes
+PASS quoted(): two quotes joined with ' | '
+PASS quoted(): apostrophes are not quotes
+PASS f1(): both 0 -> 0; precision undefined -> undefined
+PASS f1(): .75 and .5 -> .6
+PASS fake run works with the network blocked (sealed mode, open practice replies only)
+PASS per reply D1|G|1: (4, 3, 2, 2, 0.5, 0.75, 0.6, 1, 2)
+PASS per reply D1|G|2: (0, 0, 0, 0, 0.0, None, None, 0, 0)
+PASS per reply D2|G|1: (1, 1, 1, 1, 0.25, 1.0, 0.4, 0, 0)
+PASS per reply D1|N|1: (5, 3, 3, 3, 0.75, 0.6, 0.66667, 2, 2)
+PASS per reply D2|N|1: (2, 0, 0, 0, 0.0, 0.0, 0.0, 2, 2)
+PASS judge-failed reply D2|G|2 not in the per-reply results
+PASS per model gemini: all 26 expected values
+PASS per model nemotron: all 26 expected values
+PASS per model gemini+nemotron: all 20 expected values
+PASS Muse record-only values
+PASS Muse not in the main per-model scopes
+PASS per type (flaws, found, missed, recall %, matched, matched L2) for Gemini and Nemotron
+PASS found / missed / unmatched: Gemini 3/9/1, Nemotron 3/5/4, Muse 4/0/2
+PASS included: Gemini 3 in 1 out, Nemotron 2/0, Muse 1/0
+PASS output files are exactly the expected 14
+PASS no Muse in the main tables
+PASS share matched table: 80.0 / 42.9 / 58.3 beside reference 90, gaps -10.0 / -47.1 / -31.7
+PASS replies_included.csv: all 7 fake replies, D2|G|2 marked out with reason failed
+PASS spot pool: exactly the 5 unmatched Gemini/Nemotron problems, quotes as expected
+PASS spot blind file shows no model name and no call id
+PASS spot blind file has the doc, the 4 planted sentences and blank mark columns
+PASS spot key has model names, one row per blind row
+PASS hashes.csv: every output file + inputs + imported scripts
+PASS hashes.csv values match the files
+PASS reference check passes and is printed BEFORE any new number
+PASS screen says which replies are in the totals and how the failed one is handled
+PASS rerun gives a byte-identical spot list and key
+PASS draw: 10 Gemini + 10 Nemotron
+PASS draw: spread over documents (3/3/4 per model)
+PASS draw: same result whatever the input order; codes SP-01..SP-20
+PASS draw: seed is 20261221; other seed gives another pick
+PASS draw: Muse items are never drawn
+PASS reference mismatch -> STOP naming the number (gemini found), nothing written
+PASS reference mismatch: no new number printed
+PASS share matched 80.0 vs 'about 82' (more than 1 point) -> STOP
+PASS a sealed reply in the join -> STOP SEALED, nothing written
+PASS same with --unseal UNSEAL (fake data) -> runs
+PASS --unseal with another word -> STOP
+PASS output folder already exists -> STOP
+PASS input hash differs from the pin -> STOP, nothing written
+PASS a reply in the join whose latest judge status is not ok -> STOP
+PASS left_out.csv does not list the failed reply -> STOP
+PASS problem_no above the number of problems -> STOP
+PASS problem_no >= 1 with L1 FALSE -> STOP
+PASS L1 TRUE with problem_no 0 -> STOP
+PASS n_problems differs from the length of the problem list -> STOP
+PASS metrics.py has no network library and never names .env
+PASS python -I metrics.py --help works
+PASS no __pycache__ left in metrics_2026-12-21
+
+56/56 passed

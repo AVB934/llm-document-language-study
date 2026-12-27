@@ -1,0 +1,34 @@
+[start] 2026-12-20T10:14:21+00:00 argv ['--run', '--i-approve']
+[files] 8 pinned files match
+[prompts] all 24 prompts equal the frozen prompt hashes
+[endpoints] prime-intellect/intellect-4:free: provider 'PrimeIntellect', status 0, price 0/0, max out 131072 -> OK
+[limits] OpenRouter ':free' attempts in the last 24 h (local files): 10/1000
+Made run_order.json with seed 20261220 (120 calls)
+[spend] before: usage = 0 (daily 0) | free_model_daily_requests {'used': 2, 'limit': 1000, 'remaining': 998}
+Log calls.jsonl: 0 already done, 0 failed, 0 unreadable line(s) ignored | done 0 | failed 0 | left 120
+[prime-intellect/intellect-4:free] DOC-15|prime-intellect/intellect-4:free|5: rate limit / quota; waiting 30s (wait 1), same model
+[prime-intellect/intellect-4:free] DOC-15|prime-intellect/intellect-4:free|5: rate limit / quota; waiting 60s (wait 2), same model
+[prime-intellect/intellect-4:free] DOC-15|prime-intellect/intellect-4:free|5: rate limit / quota; waiting 120s (wait 3), same model
+[prime-intellect/intellect-4:free] DOC-15|prime-intellect/intellect-4:free|5: rate limit / quota; waiting 240s (wait 4), same model
+[prime-intellect/intellect-4:free] DOC-15|prime-intellect/intellect-4:free|5: rate limit / quota; waiting 480s (wait 5), same model
+[prime-intellect/intellect-4:free] DOC-15|prime-intellect/intellect-4:free|5: rate limit / quota; waiting 900s (wait 6), same model
+[prime-intellect/intellect-4:free] DOC-15|prime-intellect/intellect-4:free|5: rate limit / quota; waiting 900s (wait 7), same model
+[prime-intellect/intellect-4:free] DOC-15|prime-intellect/intellect-4:free|5: rate limit / quota; waiting 900s (wait 8), same model
+[prime-intellect/intellect-4:free] DOC-15|prime-intellect/intellect-4:free|5: ok 74.8s via PrimeIntellect | in 1715 think 11232 | done 1 | failed 0 | left 119
+[prime-intellect/intellect-4:free] DOC-19|prime-intellect/intellect-4:free|1: rate limit / quota; waiting 30s (wait 1), same model
+[prime-intellect/intellect-4:free] DOC-19|prime-intellect/intellect-4:free|1: rate limit / quota; waiting 60s (wait 2), same model
+[prime-intellect/intellect-4:free] DOC-19|prime-intellect/intellect-4:free|1: rate limit / quota; waiting 120s (wait 3), same model
+[prime-intellect/intellect-4:free] DOC-19|prime-intellect/intellect-4:free|1: rate limit / quota; waiting 240s (wait 4), same model
+[prime-intellect/intellect-4:free] DOC-19|prime-intellect/intellect-4:free|1: rate limit / quota; waiting 480s (wait 5), same model
+[prime-intellect/intellect-4:free] DOC-19|prime-intellect/intellect-4:free|1: rate limit / quota; waiting 900s (wait 6), same model
+[prime-intellect/intellect-4:free] DOC-19|prime-intellect/intellect-4:free|1: rate limit / quota; waiting 900s (wait 7), same model
+[prime-intellect/intellect-4:free] DOC-19|prime-intellect/intellect-4:free|1: rate limit / quota; waiting 900s (wait 8), same model
+
+*** STOPPING QUEUE for prime-intellect/intellect-4:free: still rate-limited after 8 waits on DOC-19|prime-intellect/intellect-4:free|1
+
+[spend] after: usage = 0 (daily 0) | free_model_daily_requests {'used': 3, 'limit': 1000, 'remaining': 997}
+
+=== summary ===
+done 1 | failed 0 | left 119 | waits (429 and retry pauses) 16 (seconds: [30, 60, 120, 240, 480, 900, 900, 900, 30, 60, 120, 240, 480, 900, 900, 900])
+STOPPED: still rate-limited after 8 waits on DOC-19|prime-intellect/intellect-4:free|1
+[end] 2026-12-20T12:16:45+00:00 exit 1

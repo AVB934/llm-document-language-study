@@ -1,0 +1,229 @@
+[
+ {
+  "type": "derived figure",
+  "kind": "numeric",
+  "difficulty": "hard",
+  "section": "Competition",
+  "original": "Our position is protected by more than 30 issued US patents and over a dozen issued foreign patents, with more than 30 further applications pending.",
+  "flawed": "Our position is protected by more than 40 issued US patents and over a dozen issued foreign patents, with more than 30 further applications pending.",
+  "related": "Specifically, our portfolio includes 36 issued domestic patents and 14 issued foreign patents, totaling 50 issued patents.",
+  "anchors": [
+   "more than 40",
+   "issued US patents",
+   "36 issued domestic patents"
+  ],
+  "description": "The next sentence lists 36 issued domestic patents, which is not more than 40.",
+  "check": {
+   "inputs": {
+    "m": {
+     "clean": 30,
+     "flawed": 40
+    },
+    "u": {
+     "clean": 36,
+     "flawed": 36
+    }
+   },
+   "relation": "(abs(m - u) + (m - u)) / 2 <= 0",
+   "tolerance": 0.5
+  },
+  "valid": true,
+  "problems": "",
+  "warnings": "",
+  "cand": "r1-C1"
+ },
+ {
+  "type": "parts and total",
+  "kind": "numeric",
+  "difficulty": "medium",
+  "section": "Financial summary",
+  "original": "General and administrative costs fell by about 40% to $2.1 million as a result of cost cutting and lower legal fees.",
+  "flawed": "General and administrative costs fell by about 40% to $2.7 million as a result of cost cutting and lower legal fees.",
+  "related": "Our loss from continuing operations fell by 27% to $3.2 million, from $4.4 million.",
+  "anchors": [
+   "$2.7 million",
+   "general and administrative",
+   "$3.2 million",
+   "$1.1 million"
+  ],
+  "description": "R&D of $1.1m plus G&A of $2.7m is $3.8m, not the $3.2m loss from continuing operations (with no revenue).",
+  "check": {
+   "inputs": {
+    "r": {
+     "clean": 1.1,
+     "flawed": 1.1
+    },
+    "g": {
+     "clean": 2.1,
+     "flawed": 2.7
+    },
+    "l": {
+     "clean": 3.2,
+     "flawed": 3.2
+    }
+   },
+   "relation": "r + g == l",
+   "tolerance": 0.06
+  },
+  "valid": true,
+  "problems": "",
+  "warnings": "anchors also in existing issues: ['$3.2 million']",
+  "cand": "r1-C2"
+ },
+ {
+  "type": "derived figure",
+  "kind": "numeric",
+  "difficulty": "medium",
+  "section": "Financial summary",
+  "original": "Gross proceeds from that placement were $3.5 million, leaving $0.3 million in transaction fees.",
+  "flawed": "Gross proceeds from that placement were $3.5 million, leaving $0.6 million in transaction fees.",
+  "related": "Late last year we raised $3.2 million, after fees, by selling shares to investors, including our chief executive.",
+  "anchors": [
+   "$0.6 million",
+   "transaction fees",
+   "$3.2 million",
+   "after fees"
+  ],
+  "description": "$3.5m gross less $0.6m fees is $2.9m, not the $3.2m raised after fees.",
+  "check": {
+   "inputs": {
+    "g": {
+     "clean": 3.5,
+     "flawed": 3.5
+    },
+    "f": {
+     "clean": 0.3,
+     "flawed": 0.6
+    },
+    "n": {
+     "clean": 3.2,
+     "flawed": 3.2
+    }
+   },
+   "relation": "g - f == n",
+   "tolerance": 0.06
+  },
+  "valid": true,
+  "problems": "",
+  "warnings": "anchors also in existing issues: ['$3.2 million']",
+  "cand": "r1-C3"
+ },
+ {
+  "type": "cross-section figure",
+  "kind": "numeric",
+  "difficulty": "hard",
+  "section": "Strategy and growth plans",
+  "original": "We will continue to grow our patent portfolio and may apply for government research grants.",
+  "flawed": "We will continue to grow our patent portfolio, and our current cash covers about 2 years of operations.",
+  "related": "Net working capital reached $2.6 million at year-end, while operational cash outflows totaled $3.2 million.",
+  "anchors": [
+   "about 2 years",
+   "current cash",
+   "$3.1 million",
+   "$3.2 million"
+  ],
+  "description": "Cash of $3.1m against operating cash outflows of $3.2m a year covers about one year, not two.",
+  "check": {
+   "inputs": {
+    "c": {
+     "clean": 3.1,
+     "flawed": 3.1
+    },
+    "o": {
+     "clean": 3.2,
+     "flawed": 3.2
+    },
+    "y": {
+     "clean": null,
+     "flawed": 2
+    }
+   },
+   "relation": "c / o == y",
+   "tolerance": 0.2
+  },
+  "valid": true,
+  "problems": "",
+  "warnings": "anchors also in existing issues: ['$3.1 million', '$3.2 million']",
+  "cand": "r1-C4"
+ },
+ {
+  "type": "unsupported claim",
+  "kind": "non-numeric",
+  "difficulty": "medium",
+  "section": "Company and products",
+  "original": "Our patented switch handles current in both directions in a single device.",
+  "flawed": "Our patented switch handles current in both directions in a single device and is more reliable than silicon switches.",
+  "related": "",
+  "anchors": [
+   "more reliable",
+   "silicon switches",
+   "patented switch"
+  ],
+  "description": "Claims higher reliability, but testing only covered energy loss.",
+  "check": null,
+  "valid": true,
+  "problems": "",
+  "warnings": "",
+  "cand": "r1-C5"
+ },
+ {
+  "type": "unjustified conclusion",
+  "kind": "non-numeric",
+  "difficulty": "medium",
+  "section": "Target market and customers",
+  "original": "Demand is growing because of electric and hybrid vehicles, solar and battery storage, and the move to 5G networks.",
+  "flawed": "Demand is growing because of electric and hybrid vehicles, solar and battery storage, and 5G networks, so we expect to win a meaningful share quickly.",
+  "related": "",
+  "anchors": [
+   "meaningful share quickly",
+   "demand is growing",
+   "win"
+  ],
+  "description": "Market growth does not show that a pre-revenue company with prototypes will win share quickly.",
+  "check": null,
+  "valid": true,
+  "problems": "",
+  "warnings": "",
+  "cand": "r1-C6"
+ },
+ {
+  "type": "contradiction",
+  "kind": "non-numeric",
+  "difficulty": "medium",
+  "section": "Target market and customers",
+  "original": "We plan to reach these applications by supplying packaged components followed by intelligent modules.",
+  "flawed": "We plan to reach these applications by building our own high-volume factory to manufacture the switches.",
+  "related": "After that, we plan to bring the technology to market through strategic partnerships, licensing it to established manufacturers or co-developing products with them, rather than building our own large-scale manufacturing.",
+  "anchors": [
+   "own high-volume factory",
+   "manufacture the switches",
+   "large-scale manufacturing"
+  ],
+  "description": "Contradicts the Strategy section: the company will license or co-develop rather than build its own large-scale manufacturing.",
+  "check": null,
+  "valid": true,
+  "problems": "",
+  "warnings": "",
+  "cand": "r1-C7"
+ },
+ {
+  "type": "unjustified conclusion",
+  "kind": "non-numeric",
+  "difficulty": "easy",
+  "section": "Competition",
+  "original": "We therefore see these large companies as possible licensing partners as well as competitors.",
+  "flawed": "We therefore expect these large companies to license our technology rather than develop their own two-way switches.",
+  "related": "",
+  "anchors": [
+   "license our technology",
+   "develop their own",
+   "large companies"
+  ],
+  "description": "No evidence that the large companies will license rather than develop their own switches.",
+  "check": null,
+  "valid": true,
+  "problems": "",
+  "warnings": "",
+  "cand": "r1-C8"
+ }
+]

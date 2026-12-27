@@ -1,0 +1,25 @@
+{
+ "doc": "BUS-02",
+ "variant": "r1-S1",
+ "k": 10,
+ "model": "gemma-4-31b-it",
+ "temperature": 0.7,
+ "n_messages_sent": 1,
+ "prompt_sha": "3c635bd970793408",
+ "timestamp": "2026-11-16T13:41:58",
+ "status": 200,
+ "content": "```json\n{\n  \"score\": 7,\n  \"strengths\": [\n    \"Comprehensive financial data showing a clear transition from loss to profitability.\",\n    \"Well-defined revenue streams and product diversification.\",\n    \"Clear identification of target customer segments and distribution channels.\",\n    \"Transparent acknowledgment of competitive disadvantages regarding resources and marketing budgets.\",\n    \"Concrete growth strategies including supply chain diversification and expansion of sales channels.\"\n  ],\n  \"weaknesses\": [\n    {\n      \"weakness\": \"Extreme revenue concentration and dependency on a single client.\",\n      \"evidence\": \"Most of the growth came from engineering services for our Asian partner, which accounted for about $11 million, or roughly 78% of total revenue.\"\n    },\n    {\n      \"weakness\": \"Lack of finalized terms for a critical future business phase.\",\n      \"evidence\": \"Once the sports car engineering project is finished, we expect to move to a manufacturing phase with our Asian partner, although the terms for that phase have not yet been agreed.\"\n    },\n    {\n      \"weakness\": \"Vague and unsubstantiated claims regarding the founder's qualifications.\",\n      \"evidence\": \"Our founder is experienced in performance vehicles.\"\n    },\n    {\n      \"weakness\": \"Overly simplistic assumption that a single product launch eliminates all seasonal sales fluctuations.\",\n      \"evidence\": \"To reduce seasonal swings, we introduced a performance pickup truck, so our sales will now be steady in every season.\"\n    }\n  ]\n}\n```",
+ "finish_reason": "stop",
+ "usage": {
+  "completion_tokens": 329,
+  "prompt_tokens": 1180,
+  "total_tokens": 2425
+ },
+ "reported_model": "gemma-4-31b-it",
+ "attempts": [
+  503,
+  503,
+  503,
+  200
+ ]
+}

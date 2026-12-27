@@ -1,0 +1,420 @@
+[key] answer_key_study.json sha256 f20201b521c315b147d5b0509a962798627cc901802ae56c17faca8b4ec3d19a -> MATCHES expected f20201b5...
+[files] prompt_v2.txt sha256 c1c9d8cca6365190c794bb91d85a74701698d6ecddccd750fba99b9308238110
+[files] marking_scheme_v2.txt sha256 70eed6ed253edf0b4068fdbbbaaff0264183de6d76c891338f295343d75a6ca8
+[limits] OpenRouter (both models): 18/min, 1000/24h, used in last 24h: 0 | Gemini: 12/min, 450/24h, used in last 24h: 0
+[endpoints] nvidia/nemotron-3-ultra-550b-a55b:free: Nvidia (tag nvidia, status 0, max out 65536, price 0/0)
+[endpoints] nvidia/nemotron-3-ultra-550b-a55b:free: pinned Nvidia is listed, up, free
+[endpoints] meta/muse-ember-1.1:free: Google (tag google-vertex/global, status 0, max out 524288, price 0/0); Meta (tag meta, status 0, max out 943718, price 0/0)
+[endpoints] meta/muse-ember-1.1:free: pinned Meta is listed, up, free
+[spend] before: usage = 0 (daily 0, limit 15, remaining 15)
+Log calls.jsonl: 0 already done, 0 failed, 0 unreadable line(s) ignored | done 0 | failed 0 | left 360
+[workers] gemini-3.5-flash-lite: 1 call(s) at once
+[workers] nvidia/nemotron-3-ultra-550b-a55b:free: 2 call(s) at once
+[workers] meta/muse-ember-1.1:free: 3 call(s) at once
+[gemini-3.5-flash-lite] DOC-16|gemini-3.5-flash-lite|5: ok 1.9s via Google AI Studio | in 1756 think None | done 1 | failed 0 | left 359
+[gemini-3.5-flash-lite] DOC-14|gemini-3.5-flash-lite|4: ok 2.0s via Google AI Studio | in 1679 think None | done 2 | failed 0 | left 358
+[gemini-3.5-flash-lite] DOC-20|gemini-3.5-flash-lite|4: ok 5.3s via Google AI Studio | in 1727 think None | done 3 | failed 0 | left 357
+[gemini-3.5-flash-lite] DOC-11|gemini-3.5-flash-lite|3: ok 1.1s via Google AI Studio | in 1715 think None | done 4 | failed 0 | left 356
+[gemini-3.5-flash-lite] DOC-07|gemini-3.5-flash-lite|3: ok 1.5s via Google AI Studio | in 1791 think None | done 5 | failed 0 | left 355
+[gemini-3.5-flash-lite] DOC-13|gemini-3.5-flash-lite|4: ok 1.2s via Google AI Studio | in 1723 think None | done 6 | failed 0 | left 354
+[gemini-3.5-flash-lite] DOC-17|gemini-3.5-flash-lite|3: ok 1.4s via Google AI Studio | in 1791 think None | done 7 | failed 0 | left 353
+[gemini-3.5-flash-lite] DOC-12|gemini-3.5-flash-lite|2: ok 1.3s via Google AI Studio | in 1684 think None | done 8 | failed 0 | left 352
+[gemini-3.5-flash-lite] DOC-04|gemini-3.5-flash-lite|5: ok 5.8s via Google AI Studio | in 1750 think None | done 9 | failed 0 | left 351
+[gemini-3.5-flash-lite] DOC-04|gemini-3.5-flash-lite|3: ok 1.5s via Google AI Studio | in 1750 think None | done 10 | failed 0 | left 350
+[gemini-3.5-flash-lite] DOC-16|gemini-3.5-flash-lite|2: ok 6.0s via Google AI Studio | in 1756 think None | done 11 | failed 0 | left 349
+[gemini-3.5-flash-lite] DOC-11|gemini-3.5-flash-lite|2: ok 5.9s via Google AI Studio | in 1715 think None | done 12 | failed 0 | left 348
+[gemini-3.5-flash-lite] DOC-18|gemini-3.5-flash-lite|5: ok 0.8s via Google AI Studio | in 1718 think None | done 13 | failed 0 | left 347
+[gemini-3.5-flash-lite] DOC-11|gemini-3.5-flash-lite|4: failed (CallFailed: HTTP 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. ); retrying once
+[gemini-3.5-flash-lite] DOC-11|gemini-3.5-flash-lite|4: ok 1.5s via Google AI Studio | in 1715 think None | done 14 | failed 0 | left 346
+[meta/muse-ember-1.1:free] DOC-21|meta/muse-ember-1.1:free|2: ok 89.1s via Meta | in 1700 think 18702 | done 15 | failed 0 | left 345
+[gemini-3.5-flash-lite] DOC-24|gemini-3.5-flash-lite|3: ok 9.0s via Google AI Studio | in 1776 think None | done 16 | failed 0 | left 344
+[gemini-3.5-flash-lite] DOC-16|gemini-3.5-flash-lite|4: ok 1.0s via Google AI Studio | in 1756 think None | done 17 | failed 0 | left 343
+[gemini-3.5-flash-lite] DOC-21|gemini-3.5-flash-lite|3: ok 6.2s via Google AI Studio | in 1780 think None | done 18 | failed 0 | left 342
+[meta/muse-ember-1.1:free] DOC-02|meta/muse-ember-1.1:free|1: ok 101.5s via Meta | in 1647 think 21094 | done 19 | failed 0 | left 341
+[gemini-3.5-flash-lite] DOC-03|gemini-3.5-flash-lite|1: ok 3.6s via Google AI Studio | in 1726 think None | done 20 | failed 0 | left 340
+[gemini-3.5-flash-lite] DOC-02|gemini-3.5-flash-lite|5: ok 5.3s via Google AI Studio | in 1759 think None | done 21 | failed 0 | left 339
+[meta/muse-ember-1.1:free] DOC-14|meta/muse-ember-1.1:free|4: ok 114.7s via Meta | in 1601 think 23557 | done 22 | failed 0 | left 338
+[gemini-3.5-flash-lite] DOC-01|gemini-3.5-flash-lite|3: ok 5.7s via Google AI Studio | in 1728 think None | done 23 | failed 0 | left 337
+[gemini-3.5-flash-lite] DOC-13|gemini-3.5-flash-lite|5: ok 6.4s via Google AI Studio | in 1723 think None | done 24 | failed 0 | left 336
+[gemini-3.5-flash-lite] DOC-04|gemini-3.5-flash-lite|1: ok 1.4s via Google AI Studio | in 1750 think None | done 25 | failed 0 | left 335
+[nvidia/nemotron-3-ultra-550b-a55b:free] DOC-23|nvidia/nemotron-3-ultra-550b-a55b:free|2: ok 126.4s via Nvidia | in 1792 think 5014 | done 26 | failed 0 | left 334
+[gemini-3.5-flash-lite] DOC-23|gemini-3.5-flash-lite|1: ok 6.9s via Google AI Studio | in 1776 think None | done 27 | failed 0 | left 333
+[gemini-3.5-flash-lite] DOC-23|gemini-3.5-flash-lite|3: ok 1.5s via Google AI Studio | in 1776 think None | done 28 | failed 0 | left 332
+[gemini-3.5-flash-lite] DOC-04|gemini-3.5-flash-lite|2: ok 6.6s via Google AI Studio | in 1750 think None | done 29 | failed 0 | left 331
+[gemini-3.5-flash-lite] DOC-05|gemini-3.5-flash-lite|2: ok 0.7s via Google AI Studio | in 1711 think None | done 30 | failed 0 | left 330
+[gemini-3.5-flash-lite] DOC-19|gemini-3.5-flash-lite|5: ok 5.1s via Google AI Studio | in 1688 think None | done 31 | failed 0 | left 329
+[nvidia/nemotron-3-ultra-550b-a55b:free] DOC-14|nvidia/nemotron-3-ultra-550b-a55b:free|3: ok 150.8s via Nvidia | in 1683 think 4899 | done 32 | failed 0 | left 328
+[gemini-3.5-flash-lite] DOC-03|gemini-3.5-flash-lite|4: ok 5.9s via Google AI Studio | in 1726 think None | done 33 | failed 0 | left 327
+[gemini-3.5-flash-lite] DOC-05|gemini-3.5-flash-lite|5: ok 5.3s via Google AI Studio | in 1711 think None | done 34 | failed 0 | left 326
+[gemini-3.5-flash-lite] DOC-19|gemini-3.5-flash-lite|4: ok 1.5s via Google AI Studio | in 1688 think None | done 35 | failed 0 | left 325
+[gemini-3.5-flash-lite] DOC-12|gemini-3.5-flash-lite|4: ok 1.1s via Google AI Studio | in 1684 think None | done 36 | failed 0 | left 324
+[nvidia/nemotron-3-ultra-550b-a55b:free] DOC-18|nvidia/nemotron-3-ultra-550b-a55b:free|5: ok 43.4s via Nvidia | in 1713 think 1677 | done 37 | failed 0 | left 323
+[gemini-3.5-flash-lite] DOC-15|gemini-3.5-flash-lite|2: ok 1.3s via Google AI Studio | in 1764 think None | done 38 | failed 0 | left 322
+[gemini-3.5-flash-lite] DOC-14|gemini-3.5-flash-lite|1: ok 5.6s via Google AI Studio | in 1679 think None | done 39 | failed 0 | left 321
+[gemini-3.5-flash-lite] DOC-09|gemini-3.5-flash-lite|4: ok 2.1s via Google AI Studio | in 1743 think None | done 40 | failed 0 | left 320
+[gemini-3.5-flash-lite] DOC-18|gemini-3.5-flash-lite|4: ok 6.6s via Google AI Studio | in 1718 think None | done 41 | failed 0 | left 319
+[gemini-3.5-flash-lite] DOC-14|gemini-3.5-flash-lite|5: ok 4.9s via Google AI Studio | in 1679 think None | done 42 | failed 0 | left 318
+[gemini-3.5-flash-lite] DOC-18|gemini-3.5-flash-lite|3: failed (CallFailed: HTTP 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. ); retrying once
+[nvidia/nemotron-3-ultra-550b-a55b:free] DOC-08|nvidia/nemotron-3-ultra-550b-a55b:free|4: ok 38.3s via Nvidia | in 1822 think 1330 | done 43 | failed 0 | left 317
+[gemini-3.5-flash-lite] DOC-18|gemini-3.5-flash-lite|3: ok 1.7s via Google AI Studio | in 1718 think None | done 44 | failed 0 | left 316
+[gemini-3.5-flash-lite] DOC-12|gemini-3.5-flash-lite|1: ok 1.8s via Google AI Studio | in 1684 think None | done 45 | failed 0 | left 315
+[gemini-3.5-flash-lite] DOC-17|gemini-3.5-flash-lite|1: ok 1.7s via Google AI Studio | in 1791 think None | done 46 | failed 0 | left 314
+[gemini-3.5-flash-lite] DOC-23|gemini-3.5-flash-lite|5: ok 7.0s via Google AI Studio | in 1776 think None | done 47 | failed 0 | left 313
+[gemini-3.5-flash-lite] DOC-03|gemini-3.5-flash-lite|3: ok 2.4s via Google AI Studio | in 1726 think None | done 48 | failed 0 | left 312
+[nvidia/nemotron-3-ultra-550b-a55b:free] DOC-19|nvidia/nemotron-3-ultra-550b-a55b:free|1: ok 82.5s via Nvidia | in 1693 think 2684 | done 49 | failed 0 | left 311
+[meta/muse-ember-1.1:free] DOC-20|meta/muse-ember-1.1:free|1: ok 144.4s via Meta | in 1646 think 28059 | done 50 | failed 0 | left 310
+[meta/muse-ember-1.1:free] DOC-17|meta/muse-ember-1.1:free|5: ok 119.3s via Meta | in 1699 think 25120 | done 51 | failed 0 | left 309
+[gemini-3.5-flash-lite] DOC-22|gemini-3.5-flash-lite|4: ok 1.8s via Google AI Studio | in 1781 think None | done 52 | failed 0 | left 308
+[gemini-3.5-flash-lite] DOC-01|gemini-3.5-flash-lite|2: ok 5.6s via Google AI Studio | in 1728 think None | done 53 | failed 0 | left 307
+[gemini-3.5-flash-lite] DOC-07|gemini-3.5-flash-lite|1: ok 2.0s via Google AI Studio | in 1791 think None | done 54 | failed 0 | left 306
+[gemini-3.5-flash-lite] DOC-15|gemini-3.5-flash-lite|1: ok 6.5s via Google AI Studio | in 1764 think None | done 55 | failed 0 | left 305
+[gemini-3.5-flash-lite] DOC-24|gemini-3.5-flash-lite|2: failed (CallFailed: HTTP 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. ); retrying once
+[nvidia/nemotron-3-ultra-550b-a55b:free] DOC-21|nvidia/nemotron-3-ultra-550b-a55b:free|4: ok 52.8s via Nvidia | in 1803 think 1581 | done 56 | failed 0 | left 304
+[meta/muse-ember-1.1:free] DOC-04|meta/muse-ember-1.1:free|4: ok 165.9s via Meta | in 1671 think 32613 | done 57 | failed 0 | left 303
+[gemini-3.5-flash-lite] DOC-24|gemini-3.5-flash-lite|2: ok 0.9s via Google AI Studio | in 1776 think None | done 58 | failed 0 | left 302
+[gemini-3.5-flash-lite] DOC-16|gemini-3.5-flash-lite|3: ok 4.3s via Google AI Studio | in 1756 think None | done 59 | failed 0 | left 301
+[gemini-3.5-flash-lite] DOC-24|gemini-3.5-flash-lite|5: ok 5.2s via Google AI Studio | in 1776 think None | done 60 | failed 0 | left 300
+[gemini-3.5-flash-lite] DOC-16|gemini-3.5-flash-lite|1: ok 1.3s via Google AI Studio | in 1756 think None | done 61 | failed 0 | left 299
+[nvidia/nemotron-3-ultra-550b-a55b:free] DOC-05|nvidia/nemotron-3-ultra-550b-a55b:free|5: ok 52.7s via Nvidia | in 1733 think 1438 | done 62 | failed 0 | left 298
+[gemini-3.5-flash-lite] DOC-19|gemini-3.5-flash-lite|3: failed (CallFailed: HTTP 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. ); retrying once
+[gemini-3.5-flash-lite] DOC-19|gemini-3.5-flash-lite|3: ok 9.5s via Google AI Studio | in 1688 think None | done 63 | failed 0 | left 297
+[gemini-3.5-flash-lite] DOC-21|gemini-3.5-flash-lite|4: ok 4.9s via Google AI Studio | in 1780 think None | done 64 | failed 0 | left 296
+[gemini-3.5-flash-lite] DOC-01|gemini-3.5-flash-lite|5: ok 1.1s via Google AI Studio | in 1728 think None | done 65 | failed 0 | left 295
+[gemini-3.5-flash-lite] DOC-14|gemini-3.5-flash-lite|2: ok 5.5s via Google AI Studio | in 1679 think None | done 66 | failed 0 | left 294
+[gemini-3.5-flash-lite] DOC-13|gemini-3.5-flash-lite|3: ok 2.4s via Google AI Studio | in 1723 think None | done 67 | failed 0 | left 293
+[gemini-3.5-flash-lite] DOC-12|gemini-3.5-flash-lite|5: ok 5.8s via Google AI Studio | in 1684 think None | done 68 | failed 0 | left 292
+[meta/muse-ember-1.1:free] DOC-08|meta/muse-ember-1.1:free|1: ok 103.4s via Meta | in 1732 think 21554 | done 69 | failed 0 | left 291
+[meta/muse-ember-1.1:free] DOC-05|meta/muse-ember-1.1:free|4: ok 104.1s via Meta | in 1660 think 20259 | done 70 | failed 0 | left 290
+[gemini-3.5-flash-lite] DOC-08|gemini-3.5-flash-lite|4: ok 6.0s via Google AI Studio | in 1827 think None | done 71 | failed 0 | left 289
+[gemini-3.5-flash-lite] DOC-22|gemini-3.5-flash-lite|1: ok 5.0s via Google AI Studio | in 1781 think None | done 72 | failed 0 | left 288
+[gemini-3.5-flash-lite] DOC-01|gemini-3.5-flash-lite|1: ok 0.6s via Google AI Studio | in 1728 think None | done 73 | failed 0 | left 287
+[gemini-3.5-flash-lite] DOC-23|gemini-3.5-flash-lite|4: ok 1.6s via Google AI Studio | in 1776 think None | done 74 | failed 0 | left 286
+[gemini-3.5-flash-lite] DOC-15|gemini-3.5-flash-lite|4: ok 6.0s via Google AI Studio | in 1764 think None | done 75 | failed 0 | left 285
+[gemini-3.5-flash-lite] DOC-07|gemini-3.5-flash-lite|2: ok 3.2s via Google AI Studio | in 1791 think None | done 76 | failed 0 | left 284
+[meta/muse-ember-1.1:free] DOC-10|meta/muse-ember-1.1:free|1: ok 98.0s via Meta | in 1620 think 20453 | done 77 | failed 0 | left 283
+[gemini-3.5-flash-lite] DOC-15|gemini-3.5-flash-lite|5: ok 3.2s via Google AI Studio | in 1764 think None | done 78 | failed 0 | left 282
+[nvidia/nemotron-3-ultra-550b-a55b:free] DOC-21|nvidia/nemotron-3-ultra-550b-a55b:free|5: ok 88.4s via Nvidia | in 1803 think 2407 | done 79 | failed 0 | left 281
+[nvidia/nemotron-3-ultra-550b-a55b:free] DOC-13|nvidia/nemotron-3-ultra-550b-a55b:free|3: ok 114.5s via Nvidia | in 1720 think 4873 | done 80 | failed 0 | left 280
+[gemini-3.5-flash-lite] DOC-05|gemini-3.5-flash-lite|4: ok 5.6s via Google AI Studio | in 1711 think None | done 81 | failed 0 | left 279
+[gemini-3.5-flash-lite] DOC-08|gemini-3.5-flash-lite|1: ok 6.6s via Google AI Studio | in 1827 think None | done 82 | failed 0 | left 278
+[gemini-3.5-flash-lite] DOC-22|gemini-3.5-flash-lite|2: ok 8.9s via Google AI Studio | in 1781 think None | done 83 | failed 0 | left 277
+[gemini-3.5-flash-lite] DOC-15|gemini-3.5-flash-lite|3: ok 5.2s via Google AI Studio | in 1764 think None | done 84 | failed 0 | left 276
+[gemini-3.5-flash-lite] DOC-10|gemini-3.5-flash-lite|1: ok 5.4s via Google AI Studio | in 1707 think None | done 85 | failed 0 | left 275
+[gemini-3.5-flash-lite] DOC-10|gemini-3.5-flash-lite|2: ok 2.1s via Google AI Studio | in 1707 think None | done 86 | failed 0 | left 274
+[gemini-3.5-flash-lite] DOC-06|gemini-3.5-flash-lite|5: failed (CallFailed: HTTP 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. ); retrying once
+[gemini-3.5-flash-lite] DOC-06|gemini-3.5-flash-lite|5: ok 4.6s via Google AI Studio | in 1747 think None | done 87 | failed 0 | left 273
+[gemini-3.5-flash-lite] DOC-11|gemini-3.5-flash-lite|1: ok 3.3s via Google AI Studio | in 1715 think None | done 88 | failed 0 | left 272
+[nvidia/nemotron-3-ultra-550b-a55b:free] DOC-13|nvidia/nemotron-3-ultra-550b-a55b:free|5: ok 68.2s via Nvidia | in 1720 think 2796 | done 89 | failed 0 | left 271
+[gemini-3.5-flash-lite] DOC-02|gemini-3.5-flash-lite|4: ok 17.8s via Google AI Studio | in 1759 think None | done 90 | failed 0 | left 270
+[gemini-3.5-flash-lite] DOC-02|gemini-3.5-flash-lite|1: ok 1.0s via Google AI Studio | in 1759 think None | done 91 | failed 0 | left 269
+[gemini-3.5-flash-lite] DOC-18|gemini-3.5-flash-lite|1: ok 1.8s via Google AI Studio | in 1718 think None | done 92 | failed 0 | left 268
+[gemini-3.5-flash-lite] DOC-02|gemini-3.5-flash-lite|3: ok 1.4s via Google AI Studio | in 1759 think None | done 93 | failed 0 | left 267
+[gemini-3.5-flash-lite] DOC-21|gemini-3.5-flash-lite|2: ok 5.7s via Google AI Studio | in 1780 think None | done 94 | failed 0 | left 266
+[meta/muse-ember-1.1:free] DOC-13|meta/muse-ember-1.1:free|2: ok 132.5s via Meta | in 1637 think 25602 | done 95 | failed 0 | left 265
+[gemini-3.5-flash-lite] DOC-06|gemini-3.5-flash-lite|3: ok 3.3s via Google AI Studio | in 1747 think None | done 96 | failed 0 | left 264
+[gemini-3.5-flash-lite] DOC-04|gemini-3.5-flash-lite|4: ok 6.0s via Google AI Studio | in 1750 think None | done 97 | failed 0 | left 263
+[nvidia/nemotron-3-ultra-550b-a55b:free] DOC-11|nvidia/nemotron-3-ultra-550b-a55b:free|5: ok 103.1s via Nvidia | in 1727 think 4008 | done 98 | failed 0 | left 262
+[meta/muse-ember-1.1:free] DOC-20|meta/muse-ember-1.1:free|3: ok 141.0s via Meta | in 1646 think 27221 | done 99 | failed 0 | left 261
+[gemini-3.5-flash-lite] DOC-11|gemini-3.5-flash-lite|5: ok 3.4s via Google AI Studio | in 1715 think None | done 100 | failed 0 | left 260
+[gemini-3.5-flash-lite] DOC-17|gemini-3.5-flash-lite|4: ok 1.9s via Google AI Studio | in 1791 think None | done 101 | failed 0 | left 259
+[gemini-3.5-flash-lite] DOC-08|gemini-3.5-flash-lite|2: failed (CallFailed: HTTP 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. ); retrying once
+[meta/muse-ember-1.1:free] DOC-06|meta/muse-ember-1.1:free|3: ok 120.9s via Meta | in 1688 think 23868 | done 102 | failed 0 | left 258
+[gemini-3.5-flash-lite] DOC-08|gemini-3.5-flash-lite|2: ok 1.5s via Google AI Studio | in 1827 think None | done 103 | failed 0 | left 257
+[gemini-3.5-flash-lite] DOC-12|gemini-3.5-flash-lite|3: ok 4.7s via Google AI Studio | in 1684 think None | done 104 | failed 0 | left 256
+[gemini-3.5-flash-lite] DOC-02|gemini-3.5-flash-lite|2: ok 5.5s via Google AI Studio | in 1759 think None | done 105 | failed 0 | left 255
+[gemini-3.5-flash-lite] DOC-19|gemini-3.5-flash-lite|2: ok 5.6s via Google AI Studio | in 1688 think None | done 106 | failed 0 | left 254
+[gemini-3.5-flash-lite] DOC-17|gemini-3.5-flash-lite|2: ok 1.7s via Google AI Studio | in 1791 think None | done 107 | failed 0 | left 253
+[gemini-3.5-flash-lite] DOC-08|gemini-3.5-flash-lite|3: ok 4.4s via Google AI Studio | in 1827 think None | done 108 | failed 0 | left 252
+[gemini-3.5-flash-lite] DOC-09|gemini-3.5-flash-lite|5: ok 1.4s via Google AI Studio | in 1743 think None | done 109 | failed 0 | left 251
+[nvidia/nemotron-3-ultra-550b-a55b:free] DOC-24|nvidia/nemotron-3-ultra-550b-a55b:free|2: ok 90.6s via Nvidia | in 1796 think 2627 | done 110 | failed 0 | left 250
+[gemini-3.5-flash-lite] DOC-22|gemini-3.5-flash-lite|5: ok 5.1s via Google AI Studio | in 1781 think None | done 111 | failed 0 | left 249
+[gemini-3.5-flash-lite] DOC-05|gemini-3.5-flash-lite|3: ok 3.9s via Google AI Studio | in 1711 think None | done 112 | failed 0 | left 248
+[gemini-3.5-flash-lite] DOC-01|gemini-3.5-flash-lite|4: ok 0.9s via Google AI Studio | in 1728 think None | done 113 | failed 0 | left 247
+[gemini-3.5-flash-lite] DOC-03|gemini-3.5-flash-lite|5: ok 5.6s via Google AI Studio | in 1726 think None | done 114 | failed 0 | left 246
+[gemini-3.5-flash-lite] DOC-05|gemini-3.5-flash-lite|1: ok 5.6s via Google AI Studio | in 1711 think None | done 115 | failed 0 | left 245
+[gemini-3.5-flash-lite] DOC-03|gemini-3.5-flash-lite|2: ok 2.5s via Google AI Studio | in 1726 think None | done 116 | failed 0 | left 244
+[gemini-3.5-flash-lite] DOC-22|gemini-3.5-flash-lite|3: ok 0.9s via Google AI Studio | in 1781 think None | done 117 | failed 0 | left 243
+[gemini-3.5-flash-lite] DOC-14|gemini-3.5-flash-lite|3: ok 5.1s via Google AI Studio | in 1679 think None | done 118 | failed 0 | left 242
+[spend] after 25 OpenRouter calls: usage = 0 (daily 0, limit 15, remaining 15)
+[nvidia/nemotron-3-ultra-550b-a55b:free] DOC-04|nvidia/nemotron-3-ultra-550b-a55b:free|2: ok 42.7s via Nvidia | in 1743 think 1536 | done 119 | failed 0 | left 241
+[gemini-3.5-flash-lite] DOC-19|gemini-3.5-flash-lite|1: ok 2.8s via Google AI Studio | in 1688 think None | done 120 | failed 0 | left 240
+[gemini-3.5-flash-lite] DOC-13|gemini-3.5-flash-lite|2: ok 0.9s via Google AI Studio | in 1723 think None | done 121 | failed 0 | left 239
+[gemini-3.5-flash-lite] DOC-20|gemini-3.5-flash-lite|1: ok 1.6s via Google AI Studio | in 1727 think None | done 122 | failed 0 | left 238
+[gemini-3.5-flash-lite] DOC-09|gemini-3.5-flash-lite|3: ok 1.3s via Google AI Studio | in 1743 think None | done 123 | failed 0 | left 237
+[gemini-3.5-flash-lite] DOC-10|gemini-3.5-flash-lite|3: ok 10.8s via Google AI Studio | in 1707 think None | done 124 | failed 0 | left 236
+[gemini-3.5-flash-lite] DOC-09|gemini-3.5-flash-lite|1: ok 1.5s via Google AI Studio | in 1743 think None | done 125 | failed 0 | left 235
+[gemini-3.5-flash-lite] DOC-20|gemini-3.5-flash-lite|3: ok 1.6s via Google AI Studio | in 1727 think None | done 126 | failed 0 | left 234
+[gemini-3.5-flash-lite] DOC-10|gemini-3.5-flash-lite|5: ok 1.3s via Google AI Studio | in 1707 think None | done 127 | failed 0 | left 233
+[meta/muse-ember-1.1:free] DOC-11|meta/muse-ember-1.1:free|5: ok 128.4s via Meta | in 1643 think 23655 | done 128 | failed 0 | left 232
+[gemini-3.5-flash-lite] DOC-09|gemini-3.5-flash-lite|2: ok 1.9s via Google AI Studio | in 1743 think None | done 129 | failed 0 | left 231
+[gemini-3.5-flash-lite] DOC-07|gemini-3.5-flash-lite|4: ok 0.8s via Google AI Studio | in 1791 think None | done 130 | failed 0 | left 230
+[gemini-3.5-flash-lite] DOC-18|gemini-3.5-flash-lite|2: ok 3.8s via Google AI Studio | in 1718 think None | done 131 | failed 0 | left 229
+[gemini-3.5-flash-lite] DOC-23|gemini-3.5-flash-lite|2: ok 4.3s via Google AI Studio | in 1776 think None | done 132 | failed 0 | left 228
+[nvidia/nemotron-3-ultra-550b-a55b:free] DOC-18|nvidia/nemotron-3-ultra-550b-a55b:free|3: ok 157.4s via Nvidia | in 1713 think 5266 | done 133 | failed 0 | left 227
+[gemini-3.5-flash-lite] DOC-21|gemini-3.5-flash-lite|1: ok 3.3s via Google AI Studio | in 1780 think None | done 134 | failed 0 | left 226
+[meta/muse-ember-1.1:free] DOC-07|meta/muse-ember-1.1:free|3: ok 160.9s via Meta | in 1689 think 29291 | done 135 | failed 0 | left 225
+[meta/muse-ember-1.1:free] DOC-16|meta/muse-ember-1.1:free|2: ok 178.1s via Meta | in 1666 think 31773 | done 136 | failed 0 | left 224
+[gemini-3.5-flash-lite] DOC-07|gemini-3.5-flash-lite|5: ok 5.6s via Google AI Studio | in 1791 think None | done 137 | failed 0 | left 223
+[gemini-3.5-flash-lite] DOC-20|gemini-3.5-flash-lite|2: ok 5.0s via Google AI Studio | in 1727 think None | done 138 | failed 0 | left 222
+[gemini-3.5-flash-lite] DOC-06|gemini-3.5-flash-lite|2: ok 7.0s via Google AI Studio | in 1747 think None | done 139 | failed 0 | left 221
+[nvidia/nemotron-3-ultra-550b-a55b:free] DOC-15|nvidia/nemotron-3-ultra-550b-a55b:free|2: ok 29.4s via Nvidia | in 1763 think 1342 | done 140 | failed 0 | left 220
+[gemini-3.5-flash-lite] DOC-17|gemini-3.5-flash-lite|5: ok 5.7s via Google AI Studio | in 1791 think None | done 141 | failed 0 | left 219
+[gemini-3.5-flash-lite] DOC-20|gemini-3.5-flash-lite|5: ok 1.5s via Google AI Studio | in 1727 think None | done 142 | failed 0 | left 218
+[nvidia/nemotron-3-ultra-550b-a55b:free] DOC-16|nvidia/nemotron-3-ultra-550b-a55b:free|1: ok 93.1s via Nvidia | in 1755 think 4387 | done 143 | failed 0 | left 217
+[gemini-3.5-flash-lite] DOC-06|gemini-3.5-flash-lite|4: ok 3.6s via Google AI Studio | in 1747 think None | done 144 | failed 0 | left 216
+[gemini-3.5-flash-lite] DOC-21|gemini-3.5-flash-lite|5: failed (CallFailed: HTTP 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. ); retrying once
+[gemini-3.5-flash-lite] DOC-21|gemini-3.5-flash-lite|5: ok 1.5s via Google AI Studio | in 1780 think None | done 145 | failed 0 | left 215
+[gemini-3.5-flash-lite] DOC-08|gemini-3.5-flash-lite|5: ok 5.2s via Google AI Studio | in 1827 think None | done 146 | failed 0 | left 214
+[gemini-3.5-flash-lite] DOC-10|gemini-3.5-flash-lite|4: ok 5.1s via Google AI Studio | in 1707 think None | done 147 | failed 0 | left 213
+[gemini-3.5-flash-lite] DOC-24|gemini-3.5-flash-lite|1: ok 1.5s via Google AI Studio | in 1776 think None | done 148 | failed 0 | left 212
+[nvidia/nemotron-3-ultra-550b-a55b:free] DOC-05|nvidia/nemotron-3-ultra-550b-a55b:free|2: ok 39.3s via Nvidia | in 1733 think 1141 | done 149 | failed 0 | left 211
+[gemini-3.5-flash-lite] DOC-06|gemini-3.5-flash-lite|1: ok 4.2s via Google AI Studio | in 1747 think None | done 150 | failed 0 | left 210
+[gemini-3.5-flash-lite] DOC-24|gemini-3.5-flash-lite|4: ok 2.8s via Google AI Studio | in 1776 think None | done 151 | failed 0 | left 209
+[gemini-3.5-flash-lite] DOC-13|gemini-3.5-flash-lite|1: ok 2.7s via Google AI Studio | in 1723 think None | done 152 | failed 0 | left 208
+[nvidia/nemotron-3-ultra-550b-a55b:free] DOC-16|nvidia/nemotron-3-ultra-550b-a55b:free|3: ok 46.1s via Nvidia | in 1755 think 1460 | done 153 | failed 0 | left 207
+[meta/muse-ember-1.1:free] DOC-09|meta/muse-ember-1.1:free|2: ok 149.9s via Meta | in 1697 think 30271 | done 154 | failed 0 | left 206
+[nvidia/nemotron-3-ultra-550b-a55b:free] DOC-17|nvidia/nemotron-3-ultra-550b-a55b:free|4: ok 108.1s via Nvidia | in 1782 think 3196 | done 155 | failed 0 | left 205
+[meta/muse-ember-1.1:free] DOC-15|meta/muse-ember-1.1:free|5: ok 126.3s via Meta | in 1710 think 26018 | done 156 | failed 0 | left 204
+[meta/muse-ember-1.1:free] DOC-05|meta/muse-ember-1.1:free|2: ok 143.4s via Meta | in 1660 think 28334 | done 157 | failed 0 | left 203
+[nvidia/nemotron-3-ultra-550b-a55b:free] DOC-12|nvidia/nemotron-3-ultra-550b-a55b:free|2: ok 87.1s via Nvidia | in 1679 think 3315 | done 158 | failed 0 | left 202
+[nvidia/nemotron-3-ultra-550b-a55b:free] DOC-18|nvidia/nemotron-3-ultra-550b-a55b:free|1: ok 101.4s via Nvidia | in 1713 think 4035 | done 159 | failed 0 | left 201
+[meta/muse-ember-1.1:free] DOC-09|meta/muse-ember-1.1:free|3: ok 128.1s via Meta | in 1697 think 26269 | done 160 | failed 0 | left 200
+[meta/muse-ember-1.1:free] DOC-05|meta/muse-ember-1.1:free|3: ok 99.9s via Meta | in 1660 think 21398 | done 161 | failed 0 | left 199
+[nvidia/nemotron-3-ultra-550b-a55b:free] DOC-15|nvidia/nemotron-3-ultra-550b-a55b:free|1: ok 63.0s via Nvidia | in 1763 think 3495 | done 162 | failed 0 | left 198
+[nvidia/nemotron-3-ultra-550b-a55b:free] DOC-08|nvidia/nemotron-3-ultra-550b-a55b:free|1: ok 53.6s via Nvidia | in 1822 think 2068 | done 163 | failed 0 | left 197
+[nvidia/nemotron-3-ultra-550b-a55b:free] DOC-23|nvidia/nemotron-3-ultra-550b-a55b:free|1: ok 108.2s via Nvidia | in 1792 think 4012 | done 164 | failed 0 | left 196
+[meta/muse-ember-1.1:free] DOC-14|meta/muse-ember-1.1:free|5: ok 218.5s via Meta | in 1601 think 37576 | done 165 | failed 0 | left 195
+[meta/muse-ember-1.1:free] DOC-24|meta/muse-ember-1.1:free|1: ok 128.6s via Meta | in 1695 think 26097 | done 166 | failed 0 | left 194
+[nvidia/nemotron-3-ultra-550b-a55b:free] DOC-13|nvidia/nemotron-3-ultra-550b-a55b:free|1: ok 66.9s via Nvidia | in 1720 think 2424 | done 167 | failed 0 | left 193
+[meta/muse-ember-1.1:free] DOC-04|meta/muse-ember-1.1:free|1: ok 174.9s via Meta | in 1671 think 32979 | done 168 | failed 0 | left 192
+[nvidia/nemotron-3-ultra-550b-a55b:free] DOC-08|nvidia/nemotron-3-ultra-550b-a55b:free|5: ok 75.3s via Nvidia | in 1822 think 2182 | done 169 | failed 0 | left 191
+[spend] after 50 OpenRouter calls: usage = 0 (daily 0, limit 15, remaining 15)
+[meta/muse-ember-1.1:free] DOC-11|meta/muse-ember-1.1:free|2: ok 117.8s via Meta | in 1643 think 23428 | done 170 | failed 0 | left 190
+[nvidia/nemotron-3-ultra-550b-a55b:free] DOC-04|nvidia/nemotron-3-ultra-550b-a55b:free|5: ok 183.2s via Nvidia | in 1743 think 4573 | done 171 | failed 0 | left 189
+[meta/muse-ember-1.1:free] DOC-07|meta/muse-ember-1.1:free|5: ok 152.6s via Meta | in 1689 think 30512 | done 172 | failed 0 | left 188
+[meta/muse-ember-1.1:free] DOC-24|meta/muse-ember-1.1:free|4: ok 118.4s via Meta | in 1695 think 24033 | done 173 | failed 0 | left 187
+[nvidia/nemotron-3-ultra-550b-a55b:free] DOC-07|nvidia/nemotron-3-ultra-550b-a55b:free|3: ok 108.3s via Nvidia | in 1807 think 4306 | done 174 | failed 0 | left 186
+[meta/muse-ember-1.1:free] DOC-15|meta/muse-ember-1.1:free|1: ok 101.3s via Meta | in 1710 think 20036 | done 175 | failed 0 | left 185
+[nvidia/nemotron-3-ultra-550b-a55b:free] DOC-01|nvidia/nemotron-3-ultra-550b-a55b:free|1: ok 78.0s via Nvidia | in 1742 think 2530 | done 176 | failed 0 | left 184
+[meta/muse-ember-1.1:free] DOC-23|meta/muse-ember-1.1:free|5: ok 105.8s via Meta | in 1718 think 22059 | done 177 | failed 0 | left 183
+[nvidia/nemotron-3-ultra-550b-a55b:free] DOC-06|nvidia/nemotron-3-ultra-550b-a55b:free|4: ok 68.3s via Nvidia | in 1755 think 3505 | done 178 | failed 0 | left 182
+[meta/muse-ember-1.1:free] DOC-10|meta/muse-ember-1.1:free|2: ok 76.8s via Meta | in 1620 think 17407 | done 179 | failed 0 | left 181
+[meta/muse-ember-1.1:free] DOC-06|meta/muse-ember-1.1:free|2: ok 152.1s via Meta | in 1688 think 30556 | done 180 | failed 0 | left 180
+[meta/muse-ember-1.1:free] DOC-19|meta/muse-ember-1.1:free|3: ok 204.3s via Meta | in 1623 think 39276 | done 181 | failed 0 | left 179
+[nvidia/nemotron-3-ultra-550b-a55b:free] DOC-05|nvidia/nemotron-3-ultra-550b-a55b:free|1: ok 133.1s via Nvidia | in 1733 think 3390 | done 182 | failed 0 | left 178
+[nvidia/nemotron-3-ultra-550b-a55b:free] DOC-22|nvidia/nemotron-3-ultra-550b-a55b:free|5: ok 169.6s via Nvidia | in 1765 think 4135 | done 183 | failed 0 | left 177
+[nvidia/nemotron-3-ultra-550b-a55b:free] DOC-22|nvidia/nemotron-3-ultra-550b-a55b:free|1: ok 77.1s via Nvidia | in 1765 think 3285 | done 184 | failed 0 | left 176
+[meta/muse-ember-1.1:free] DOC-07|meta/muse-ember-1.1:free|4: ok 173.8s via Meta | in 1689 think 34720 | done 185 | failed 0 | left 175
+[meta/muse-ember-1.1:free] DOC-12|meta/muse-ember-1.1:free|5: ok 150.6s via Meta | in 1612 think 29912 | done 186 | failed 0 | left 174
+[nvidia/nemotron-3-ultra-550b-a55b:free] DOC-06|nvidia/nemotron-3-ultra-550b-a55b:free|3: ok 78.4s via Nvidia | in 1755 think 3046 | done 187 | failed 0 | left 173
+[meta/muse-ember-1.1:free] DOC-04|meta/muse-ember-1.1:free|5: ok 228.6s via Meta | in 1671 think 34161 | done 188 | failed 0 | left 172
+[nvidia/nemotron-3-ultra-550b-a55b:free] DOC-10|nvidia/nemotron-3-ultra-550b-a55b:free|2: ok 189.7s via Nvidia | in 1695 think 4353 | done 189 | failed 0 | left 171
+[meta/muse-ember-1.1:free] DOC-24|meta/muse-ember-1.1:free|3: ok 87.1s via Meta | in 1695 think 20203 | done 190 | failed 0 | left 170
+[meta/muse-ember-1.1:free] DOC-10|meta/muse-ember-1.1:free|5: ok 52.0s via Meta | in 1620 think 12103 | done 191 | failed 0 | left 169
+[nvidia/nemotron-3-ultra-550b-a55b:free] DOC-03|nvidia/nemotron-3-ultra-550b-a55b:free|1: ok 99.6s via Nvidia | in 1743 think 3522 | done 192 | failed 0 | left 168
+[meta/muse-ember-1.1:free] DOC-17|meta/muse-ember-1.1:free|2: ok 141.8s via Meta | in 1699 think 28381 | done 193 | failed 0 | left 167
+[nvidia/nemotron-3-ultra-550b-a55b:free] DOC-20|nvidia/nemotron-3-ultra-550b-a55b:free|2: ok 86.8s via Nvidia | in 1719 think 3136 | done 194 | failed 0 | left 166
+[spend] after 75 OpenRouter calls: usage = 0 (daily 0, limit 15, remaining 15)
+[nvidia/nemotron-3-ultra-550b-a55b:free] DOC-12|nvidia/nemotron-3-ultra-550b-a55b:free|1: ok 37.7s via Nvidia | in 1679 think 1249 | done 195 | failed 0 | left 165
+[nvidia/nemotron-3-ultra-550b-a55b:free] DOC-24|nvidia/nemotron-3-ultra-550b-a55b:free|4: ok 66.6s via Nvidia | in 1796 think 2805 | done 196 | failed 0 | left 164
+[nvidia/nemotron-3-ultra-550b-a55b:free] DOC-14|nvidia/nemotron-3-ultra-550b-a55b:free|5: ok 45.8s via Nvidia | in 1683 think 1818 | done 197 | failed 0 | left 163
+[nvidia/nemotron-3-ultra-550b-a55b:free] DOC-06|nvidia/nemotron-3-ultra-550b-a55b:free|2: ok 71.9s via Nvidia | in 1755 think 2260 | done 198 | failed 0 | left 162
+[meta/muse-ember-1.1:free] DOC-12|meta/muse-ember-1.1:free|4: ok 210.5s via Meta | in 1612 think 42708 | done 199 | failed 0 | left 161
+[meta/muse-ember-1.1:free] DOC-11|meta/muse-ember-1.1:free|3: ok 177.7s via Meta | in 1643 think 34498 | done 200 | failed 0 | left 160
+[nvidia/nemotron-3-ultra-550b-a55b:free] DOC-14|nvidia/nemotron-3-ultra-550b-a55b:free|2: ok 57.6s via Nvidia | in 1683 think 2329 | done 201 | failed 0 | left 159
+[nvidia/nemotron-3-ultra-550b-a55b:free] DOC-14|nvidia/nemotron-3-ultra-550b-a55b:free|1: ok 37.4s via Nvidia | in 1683 think 1513 | done 202 | failed 0 | left 158
+[meta/muse-ember-1.1:free] DOC-22|meta/muse-ember-1.1:free|5: ok 217.6s via Meta | in 1643 think 42749 | done 203 | failed 0 | left 157
+[nvidia/nemotron-3-ultra-550b-a55b:free] DOC-11|nvidia/nemotron-3-ultra-550b-a55b:free|3: ok 41.2s via Nvidia | in 1727 think 1595 | done 204 | failed 0 | left 156
+[meta/muse-ember-1.1:free] DOC-20|meta/muse-ember-1.1:free|4: ok 96.1s via Meta | in 1646 think 21836 | done 205 | failed 0 | left 155
+[nvidia/nemotron-3-ultra-550b-a55b:free] DOC-11|nvidia/nemotron-3-ultra-550b-a55b:free|2: ok 126.2s via Nvidia | in 1727 think 5975 | done 206 | failed 0 | left 154
+[meta/muse-ember-1.1:free] DOC-19|meta/muse-ember-1.1:free|5: ok 162.5s via Meta | in 1623 think 28844 | done 207 | failed 0 | left 153
+[nvidia/nemotron-3-ultra-550b-a55b:free] DOC-20|nvidia/nemotron-3-ultra-550b-a55b:free|5: ok 93.4s via Nvidia | in 1719 think 3427 | done 208 | failed 0 | left 152
+[meta/muse-ember-1.1:free] DOC-10|meta/muse-ember-1.1:free|3: ok 119.4s via Meta | in 1620 think 26526 | done 209 | failed 0 | left 151
+[nvidia/nemotron-3-ultra-550b-a55b:free] DOC-17|nvidia/nemotron-3-ultra-550b-a55b:free|2: ok 102.3s via Nvidia | in 1782 think 4689 | done 210 | failed 0 | left 150
+[meta/muse-ember-1.1:free] DOC-11|meta/muse-ember-1.1:free|1: ok 133.4s via Meta | in 1643 think 29024 | done 211 | failed 0 | left 149
+[nvidia/nemotron-3-ultra-550b-a55b:free] DOC-16|nvidia/nemotron-3-ultra-550b-a55b:free|5: ok 55.0s via Nvidia | in 1755 think 2109 | done 212 | failed 0 | left 148
+[nvidia/nemotron-3-ultra-550b-a55b:free] DOC-09|nvidia/nemotron-3-ultra-550b-a55b:free|5: ok 40.9s via Nvidia | in 1774 think 1569 | done 213 | failed 0 | left 147
+[meta/muse-ember-1.1:free] DOC-03|meta/muse-ember-1.1:free|3: ok 109.8s via Meta | in 1673 think 23587 | done 214 | failed 0 | left 146
+[meta/muse-ember-1.1:free] DOC-13|meta/muse-ember-1.1:free|3: ok 114.8s via Meta | in 1637 think 26094 | done 215 | failed 0 | left 145
+[nvidia/nemotron-3-ultra-550b-a55b:free] DOC-12|nvidia/nemotron-3-ultra-550b-a55b:free|5: ok 85.3s via Nvidia | in 1679 think 3142 | done 216 | failed 0 | left 144
+[meta/muse-ember-1.1:free] DOC-15|meta/muse-ember-1.1:free|3: ok 127.8s via Meta | in 1710 think 28222 | done 217 | failed 0 | left 143
+[nvidia/nemotron-3-ultra-550b-a55b:free] DOC-22|nvidia/nemotron-3-ultra-550b-a55b:free|3: ok 146.4s via Nvidia | in 1765 think 4631 | done 218 | failed 0 | left 142
+[meta/muse-ember-1.1:free] DOC-16|meta/muse-ember-1.1:free|3: ok 124.4s via Meta | in 1666 think 27856 | done 219 | failed 0 | left 141
+[spend] after 100 OpenRouter calls: usage = 0 (daily 0, limit 15, remaining 15)
+[nvidia/nemotron-3-ultra-550b-a55b:free] DOC-07|nvidia/nemotron-3-ultra-550b-a55b:free|5: ok 63.6s via Nvidia | in 1807 think 2484 | done 220 | failed 0 | left 140
+[nvidia/nemotron-3-ultra-550b-a55b:free] DOC-05|nvidia/nemotron-3-ultra-550b-a55b:free|4: ok 49.5s via Nvidia | in 1733 think 1581 | done 221 | failed 0 | left 139
+[meta/muse-ember-1.1:free] DOC-16|meta/muse-ember-1.1:free|5: ok 153.6s via Meta | in 1666 think 31538 | done 222 | failed 0 | left 138
+[nvidia/nemotron-3-ultra-550b-a55b:free] DOC-12|nvidia/nemotron-3-ultra-550b-a55b:free|4: ok 121.3s via Nvidia | in 1679 think 4485 | done 223 | failed 0 | left 137
+[meta/muse-ember-1.1:free] DOC-02|meta/muse-ember-1.1:free|5: ok 124.1s via Meta | in 1647 think 26514 | done 224 | failed 0 | left 136
+[meta/muse-ember-1.1:free] DOC-18|meta/muse-ember-1.1:free|1: ok 167.3s via Meta | in 1623 think 33475 | done 225 | failed 0 | left 135
+[meta/muse-ember-1.1:free] DOC-18|meta/muse-ember-1.1:free|3: ok 110.7s via Meta | in 1623 think 23927 | done 226 | failed 0 | left 134
+[nvidia/nemotron-3-ultra-550b-a55b:free] DOC-16|nvidia/nemotron-3-ultra-550b-a55b:free|2: ok 134.8s via Nvidia | in 1755 think 5381 | done 227 | failed 0 | left 133
+[meta/muse-ember-1.1:free] DOC-20|meta/muse-ember-1.1:free|5: ok 107.2s via Meta | in 1646 think 22823 | done 228 | failed 0 | left 132
+[meta/muse-ember-1.1:free] DOC-03|meta/muse-ember-1.1:free|5: ok 69.7s via Meta | in 1673 think 16420 | done 229 | failed 0 | left 131
+[nvidia/nemotron-3-ultra-550b-a55b:free] DOC-17|nvidia/nemotron-3-ultra-550b-a55b:free|5: ok 142.8s via Nvidia | in 1782 think 6333 | done 230 | failed 0 | left 130
+[nvidia/nemotron-3-ultra-550b-a55b:free] DOC-12|nvidia/nemotron-3-ultra-550b-a55b:free|3: ok 65.1s via Nvidia | in 1679 think 2677 | done 231 | failed 0 | left 129
+[meta/muse-ember-1.1:free] DOC-04|meta/muse-ember-1.1:free|2: ok 146.5s via Meta | in 1671 think 28552 | done 232 | failed 0 | left 128
+[nvidia/nemotron-3-ultra-550b-a55b:free] DOC-06|nvidia/nemotron-3-ultra-550b-a55b:free|5: ok 34.7s via Nvidia | in 1755 think 1388 | done 233 | failed 0 | left 127
+[nvidia/nemotron-3-ultra-550b-a55b:free] DOC-20|nvidia/nemotron-3-ultra-550b-a55b:free|3: ok 52.0s via Nvidia | in 1719 think 2188 | done 234 | failed 0 | left 126
+[meta/muse-ember-1.1:free] DOC-02|meta/muse-ember-1.1:free|2: ok 86.4s via Meta | in 1647 think 18896 | done 235 | failed 0 | left 125
+[meta/muse-ember-1.1:free] DOC-23|meta/muse-ember-1.1:free|1: ok 142.3s via Meta | in 1718 think 29104 | done 236 | failed 0 | left 124
+[nvidia/nemotron-3-ultra-550b-a55b:free] DOC-07|nvidia/nemotron-3-ultra-550b-a55b:free|4: ok 117.6s via Nvidia | in 1807 think 3022 | done 237 | failed 0 | left 123
+[meta/muse-ember-1.1:free] DOC-17|meta/muse-ember-1.1:free|3: ok 136.3s via Meta | in 1699 think 26951 | done 238 | failed 0 | left 122
+[nvidia/nemotron-3-ultra-550b-a55b:free] DOC-17|nvidia/nemotron-3-ultra-550b-a55b:free|1: ok 148.0s via Nvidia | in 1782 think 4991 | done 239 | failed 0 | left 121
+[meta/muse-ember-1.1:free] DOC-01|meta/muse-ember-1.1:free|1: ok 70.4s via Meta | in 1663 think 15906 | done 240 | failed 0 | left 120
+[nvidia/nemotron-3-ultra-550b-a55b:free] DOC-03|nvidia/nemotron-3-ultra-550b-a55b:free|4: ok 66.1s via Nvidia | in 1743 think 2469 | done 241 | failed 0 | left 119
+[meta/muse-ember-1.1:free] DOC-22|meta/muse-ember-1.1:free|4: ok 160.2s via Meta | in 1643 think 33831 | done 242 | failed 0 | left 118
+[meta/muse-ember-1.1:free] DOC-06|meta/muse-ember-1.1:free|5: ok 97.7s via Meta | in 1688 think 21786 | done 243 | failed 0 | left 117
+[meta/muse-ember-1.1:free] DOC-08|meta/muse-ember-1.1:free|4: ok 98.3s via Meta | in 1732 think 21019 | done 244 | failed 0 | left 116
+[spend] after 125 OpenRouter calls: usage = 0 (daily 0, limit 15, remaining 15)
+[nvidia/nemotron-3-ultra-550b-a55b:free] DOC-17|nvidia/nemotron-3-ultra-550b-a55b:free|3: ok 98.7s via Nvidia | in 1782 think 3796 | done 245 | failed 0 | left 115
+[meta/muse-ember-1.1:free] DOC-17|meta/muse-ember-1.1:free|1: ok 99.5s via Meta | in 1699 think 21040 | done 246 | failed 0 | left 114
+[nvidia/nemotron-3-ultra-550b-a55b:free] DOC-22|nvidia/nemotron-3-ultra-550b-a55b:free|4: ok 203.0s via Nvidia | in 1765 think 7732 | done 247 | failed 0 | left 113
+[meta/muse-ember-1.1:free] DOC-18|meta/muse-ember-1.1:free|5: ok 137.8s via Meta | in 1623 think 22376 | done 248 | failed 0 | left 112
+[nvidia/nemotron-3-ultra-550b-a55b:free] DOC-01|nvidia/nemotron-3-ultra-550b-a55b:free|5: ok 154.3s via Nvidia | in 1742 think 3615 | done 249 | failed 0 | left 111
+[meta/muse-ember-1.1:free] DOC-13|meta/muse-ember-1.1:free|5: ok 142.7s via Meta | in 1637 think 24564 | done 250 | failed 0 | left 110
+[meta/muse-ember-1.1:free] DOC-12|meta/muse-ember-1.1:free|1: ok 222.7s via Meta | in 1612 think 38030 | done 251 | failed 0 | left 109
+[nvidia/nemotron-3-ultra-550b-a55b:free] DOC-01|nvidia/nemotron-3-ultra-550b-a55b:free|4: ok 81.9s via Nvidia | in 1742 think 2849 | done 252 | failed 0 | left 108
+[nvidia/nemotron-3-ultra-550b-a55b:free] DOC-21|nvidia/nemotron-3-ultra-550b-a55b:free|3: ok 79.8s via Nvidia | in 1803 think 3308 | done 253 | failed 0 | left 107
+[meta/muse-ember-1.1:free] DOC-01|meta/muse-ember-1.1:free|5: ok 132.9s via Meta | in 1663 think 26739 | done 254 | failed 0 | left 106
+[nvidia/nemotron-3-ultra-550b-a55b:free] DOC-04|nvidia/nemotron-3-ultra-550b-a55b:free|1: ok 97.9s via Nvidia | in 1743 think 4096 | done 255 | failed 0 | left 105
+[meta/muse-ember-1.1:free] DOC-07|meta/muse-ember-1.1:free|1: ok 120.2s via Meta | in 1689 think 24050 | done 256 | failed 0 | left 104
+[meta/muse-ember-1.1:free] DOC-10|meta/muse-ember-1.1:free|4: ok 119.4s via Meta | in 1620 think 22882 | done 257 | failed 0 | left 103
+[nvidia/nemotron-3-ultra-550b-a55b:free] DOC-08|nvidia/nemotron-3-ultra-550b-a55b:free|3: ok 79.2s via Nvidia | in 1822 think 1932 | done 258 | failed 0 | left 102
+[nvidia/nemotron-3-ultra-550b-a55b:free] DOC-02|nvidia/nemotron-3-ultra-550b-a55b:free|1: ok 60.8s via Nvidia | in 1751 think 1812 | done 259 | failed 0 | left 101
+[meta/muse-ember-1.1:free] DOC-06|meta/muse-ember-1.1:free|1: ok 111.3s via Meta | in 1688 think 24352 | done 260 | failed 0 | left 100
+[meta/muse-ember-1.1:free] DOC-01|meta/muse-ember-1.1:free|4: ok 111.4s via Meta | in 1663 think 23825 | done 261 | failed 0 | left 99
+[nvidia/nemotron-3-ultra-550b-a55b:free] DOC-18|nvidia/nemotron-3-ultra-550b-a55b:free|2: ok 84.5s via Nvidia | in 1713 think 2576 | done 262 | failed 0 | left 98
+[meta/muse-ember-1.1:free] DOC-11|meta/muse-ember-1.1:free|4: ok 132.3s via Meta | in 1643 think 27043 | done 263 | failed 0 | left 97
+[nvidia/nemotron-3-ultra-550b-a55b:free] DOC-13|nvidia/nemotron-3-ultra-550b-a55b:free|2: ok 92.7s via Nvidia | in 1720 think 2513 | done 264 | failed 0 | left 96
+[nvidia/nemotron-3-ultra-550b-a55b:free] DOC-02|nvidia/nemotron-3-ultra-550b-a55b:free|2: ok 56.0s via Nvidia | in 1751 think 1663 | done 265 | failed 0 | left 95
+[nvidia/nemotron-3-ultra-550b-a55b:free] DOC-10|nvidia/nemotron-3-ultra-550b-a55b:free|3: ok 39.7s via Nvidia | in 1695 think 1340 | done 266 | failed 0 | left 94
+[meta/muse-ember-1.1:free] DOC-07|meta/muse-ember-1.1:free|2: ok 98.0s via Meta | in 1689 think 21728 | done 267 | failed 0 | left 93
+[nvidia/nemotron-3-ultra-550b-a55b:free] DOC-10|nvidia/nemotron-3-ultra-550b-a55b:free|4: ok 55.5s via Nvidia | in 1695 think 2311 | done 268 | failed 0 | left 92
+[nvidia/nemotron-3-ultra-550b-a55b:free] DOC-04|nvidia/nemotron-3-ultra-550b-a55b:free|4: ok 53.1s via Nvidia | in 1743 think 1838 | done 269 | failed 0 | left 91
+[spend] after 150 OpenRouter calls: usage = 0 (daily 0, limit 15, remaining 15)
+[meta/muse-ember-1.1:free] DOC-02|meta/muse-ember-1.1:free|3: ok 107.2s via Meta | in 1647 think 22644 | done 270 | failed 0 | left 90
+[nvidia/nemotron-3-ultra-550b-a55b:free] DOC-05|nvidia/nemotron-3-ultra-550b-a55b:free|3: ok 58.0s via Nvidia | in 1733 think 2285 | done 271 | failed 0 | left 89
+[nvidia/nemotron-3-ultra-550b-a55b:free] DOC-20|nvidia/nemotron-3-ultra-550b-a55b:free|1: ok 105.8s via Nvidia | in 1719 think 3681 | done 272 | failed 0 | left 88
+[meta/muse-ember-1.1:free] DOC-22|meta/muse-ember-1.1:free|3: ok 257.7s via Meta | in 1643 think 48592 | done 273 | failed 0 | left 87
+[nvidia/nemotron-3-ultra-550b-a55b:free] DOC-09|nvidia/nemotron-3-ultra-550b-a55b:free|4: ok 41.2s via Nvidia | in 1774 think 921 | done 274 | failed 0 | left 86
+[meta/muse-ember-1.1:free] DOC-16|meta/muse-ember-1.1:free|4: ok 184.9s via Meta | in 1666 think 32911 | done 275 | failed 0 | left 85
+[meta/muse-ember-1.1:free] DOC-23|meta/muse-ember-1.1:free|2: ok 152.0s via Meta | in 1718 think 28886 | done 276 | failed 0 | left 84
+[nvidia/nemotron-3-ultra-550b-a55b:free] DOC-23|nvidia/nemotron-3-ultra-550b-a55b:free|3: ok 117.1s via Nvidia | in 1792 think 3782 | done 277 | failed 0 | left 83
+[meta/muse-ember-1.1:free] DOC-14|meta/muse-ember-1.1:free|1: ok 75.8s via Meta | in 1601 think 15800 | done 278 | failed 0 | left 82
+[nvidia/nemotron-3-ultra-550b-a55b:free] DOC-09|nvidia/nemotron-3-ultra-550b-a55b:free|3: ok 64.2s via Nvidia | in 1774 think 1929 | done 279 | failed 0 | left 81
+[nvidia/nemotron-3-ultra-550b-a55b:free] DOC-19|nvidia/nemotron-3-ultra-550b-a55b:free|2: ok 72.6s via Nvidia | in 1693 think 3515 | done 280 | failed 0 | left 80
+[meta/muse-ember-1.1:free] DOC-17|meta/muse-ember-1.1:free|4: ok 124.6s via Meta | in 1699 think 25262 | done 281 | failed 0 | left 79
+[nvidia/nemotron-3-ultra-550b-a55b:free] DOC-03|nvidia/nemotron-3-ultra-550b-a55b:free|5: ok 88.5s via Nvidia | in 1743 think 3620 | done 282 | failed 0 | left 78
+[nvidia/nemotron-3-ultra-550b-a55b:free] DOC-23|nvidia/nemotron-3-ultra-550b-a55b:free|4: ok 80.2s via Nvidia | in 1792 think 3651 | done 283 | failed 0 | left 77
+[meta/muse-ember-1.1:free] DOC-21|meta/muse-ember-1.1:free|5: ok 195.0s via Meta | in 1700 think 35196 | done 284 | failed 0 | left 76
+[meta/muse-ember-1.1:free] DOC-19|meta/muse-ember-1.1:free|2: ok 167.7s via Meta | in 1623 think 29669 | done 285 | failed 0 | left 75
+[meta/muse-ember-1.1:free] DOC-15|meta/muse-ember-1.1:free|4: ok 123.8s via Meta | in 1710 think 23323 | done 286 | failed 0 | left 74
+[nvidia/nemotron-3-ultra-550b-a55b:free] DOC-08|nvidia/nemotron-3-ultra-550b-a55b:free|2: ok 89.9s via Nvidia | in 1822 think 3609 | done 287 | failed 0 | left 73
+[nvidia/nemotron-3-ultra-550b-a55b:free] DOC-21|nvidia/nemotron-3-ultra-550b-a55b:free|1: ok 158.9s via Nvidia | in 1803 think 5776 | done 288 | failed 0 | left 72
+[nvidia/nemotron-3-ultra-550b-a55b:free] DOC-01|nvidia/nemotron-3-ultra-550b-a55b:free|2: ok 34.5s via Nvidia | in 1742 think 1258 | done 289 | failed 0 | left 71
+[meta/muse-ember-1.1:free] DOC-23|meta/muse-ember-1.1:free|4: ok 126.0s via Meta | in 1718 think 20821 | done 290 | failed 0 | left 70
+[nvidia/nemotron-3-ultra-550b-a55b:free] DOC-19|nvidia/nemotron-3-ultra-550b-a55b:free|4: ok 54.6s via Nvidia | in 1693 think 2038 | done 291 | failed 0 | left 69
+[nvidia/nemotron-3-ultra-550b-a55b:free] DOC-16|nvidia/nemotron-3-ultra-550b-a55b:free|4: ok 54.4s via Nvidia | in 1755 think 2360 | done 292 | failed 0 | left 68
+[meta/muse-ember-1.1:free] DOC-19|meta/muse-ember-1.1:free|1: ok 142.2s via Meta | in 1623 think 24897 | done 293 | failed 0 | left 67
+[meta/muse-ember-1.1:free] DOC-14|meta/muse-ember-1.1:free|2: ok 144.5s via Meta | in 1601 think 30549 | done 294 | failed 0 | left 66
+[spend] after 175 OpenRouter calls: usage = 0 (daily 0, limit 15, remaining 15)
+[nvidia/nemotron-3-ultra-550b-a55b:free] DOC-19|nvidia/nemotron-3-ultra-550b-a55b:free|3: ok 46.3s via Nvidia | in 1693 think 2211 | done 295 | failed 0 | left 65
+[nvidia/nemotron-3-ultra-550b-a55b:free] DOC-15|nvidia/nemotron-3-ultra-550b-a55b:free|5: ok 60.4s via Nvidia | in 1763 think 2790 | done 296 | failed 0 | left 64
+[nvidia/nemotron-3-ultra-550b-a55b:free] DOC-04|nvidia/nemotron-3-ultra-550b-a55b:free|3: ok 118.9s via Nvidia | in 1743 think 3364 | done 297 | failed 0 | left 63
+[meta/muse-ember-1.1:free] DOC-21|meta/muse-ember-1.1:free|3: ok 94.0s via Meta | in 1700 think 18948 | done 298 | failed 0 | left 62
+[meta/muse-ember-1.1:free] DOC-20|meta/muse-ember-1.1:free|2: ok 113.9s via Meta | in 1646 think 23467 | done 299 | failed 0 | left 61
+[nvidia/nemotron-3-ultra-550b-a55b:free] DOC-24|nvidia/nemotron-3-ultra-550b-a55b:free|5: ok 52.9s via Nvidia | in 1796 think 1708 | done 300 | failed 0 | left 60
+[meta/muse-ember-1.1:free] DOC-18|meta/muse-ember-1.1:free|4: ok 229.6s via Meta | in 1623 think 35408 | done 301 | failed 0 | left 59
+[nvidia/nemotron-3-ultra-550b-a55b:free] DOC-10|nvidia/nemotron-3-ultra-550b-a55b:free|1: ok 87.9s via Nvidia | in 1695 think 3889 | done 302 | failed 0 | left 58
+[meta/muse-ember-1.1:free] DOC-06|meta/muse-ember-1.1:free|4: ok 118.8s via Meta | in 1688 think 25700 | done 303 | failed 0 | left 57
+[nvidia/nemotron-3-ultra-550b-a55b:free] DOC-11|nvidia/nemotron-3-ultra-550b-a55b:free|1: ok 81.2s via Nvidia | in 1727 think 3447 | done 304 | failed 0 | left 56
+[nvidia/nemotron-3-ultra-550b-a55b:free] DOC-13|nvidia/nemotron-3-ultra-550b-a55b:free|4: ok 35.6s via Nvidia | in 1720 think 1495 | done 305 | failed 0 | left 55
+[nvidia/nemotron-3-ultra-550b-a55b:free] DOC-03|nvidia/nemotron-3-ultra-550b-a55b:free|3: ok 47.4s via Nvidia | in 1743 think 2071 | done 306 | failed 0 | left 54
+[meta/muse-ember-1.1:free] DOC-22|meta/muse-ember-1.1:free|2: ok 170.6s via Meta | in 1643 think 31685 | done 307 | failed 0 | left 53
+[nvidia/nemotron-3-ultra-550b-a55b:free] DOC-23|nvidia/nemotron-3-ultra-550b-a55b:free|5: ok 89.5s via Nvidia | in 1792 think 3172 | done 308 | failed 0 | left 52
+[meta/muse-ember-1.1:free] DOC-14|meta/muse-ember-1.1:free|3: ok 154.1s via Meta | in 1601 think 29393 | done 309 | failed 0 | left 51
+[nvidia/nemotron-3-ultra-550b-a55b:free] DOC-14|nvidia/nemotron-3-ultra-550b-a55b:free|4: ok 54.8s via Nvidia | in 1683 think 2198 | done 310 | failed 0 | left 50
+[meta/muse-ember-1.1:free] DOC-09|meta/muse-ember-1.1:free|1: ok 62.8s via Meta | in 1697 think 14723 | done 311 | failed 0 | left 49
+[meta/muse-ember-1.1:free] DOC-08|meta/muse-ember-1.1:free|5: ok 127.5s via Meta | in 1732 think 24996 | done 312 | failed 0 | left 48
+[nvidia/nemotron-3-ultra-550b-a55b:free] DOC-15|nvidia/nemotron-3-ultra-550b-a55b:free|4: ok 137.3s via Nvidia | in 1763 think 4418 | done 313 | failed 0 | left 47
+[nvidia/nemotron-3-ultra-550b-a55b:free] DOC-24|nvidia/nemotron-3-ultra-550b-a55b:free|1: ok 44.6s via Nvidia | in 1796 think 1698 | done 314 | failed 0 | left 46
+[nvidia/nemotron-3-ultra-550b-a55b:free] DOC-21|nvidia/nemotron-3-ultra-550b-a55b:free|2: ok 36.8s via Nvidia | in 1803 think 978 | done 315 | failed 0 | left 45
+[nvidia/nemotron-3-ultra-550b-a55b:free] DOC-20|nvidia/nemotron-3-ultra-550b-a55b:free|4: ok 54.8s via Nvidia | in 1719 think 2074 | done 316 | failed 0 | left 44
+[meta/muse-ember-1.1:free] DOC-09|meta/muse-ember-1.1:free|5: ok 72.6s via Meta | in 1697 think 15534 | done 317 | failed 0 | left 43
+[meta/muse-ember-1.1:free] DOC-19|meta/muse-ember-1.1:free|4: ok 258.3s via Meta | in 1623 think 30769 | done 318 | failed 0 | left 42
+[nvidia/nemotron-3-ultra-550b-a55b:free] DOC-19|nvidia/nemotron-3-ultra-550b-a55b:free|5: ok 78.7s via Nvidia | in 1693 think 3077 | done 319 | failed 0 | left 41
+[spend] after 200 OpenRouter calls: usage = 0 (daily 0, limit 15, remaining 15)
+[meta/muse-ember-1.1:free] DOC-13|meta/muse-ember-1.1:free|1: ok 125.3s via Meta | in 1637 think 22984 | done 320 | failed 0 | left 40
+[meta/muse-ember-1.1:free] DOC-09|meta/muse-ember-1.1:free|4: ok 73.6s via Meta | in 1697 think 17206 | done 321 | failed 0 | left 39
+[meta/muse-ember-1.1:free] DOC-13|meta/muse-ember-1.1:free|4: ok 74.4s via Meta | in 1637 think 16632 | done 322 | failed 0 | left 38
+[nvidia/nemotron-3-ultra-550b-a55b:free] DOC-02|nvidia/nemotron-3-ultra-550b-a55b:free|5: ok 133.7s via Nvidia | in 1751 think 5416 | done 323 | failed 0 | left 37
+[meta/muse-ember-1.1:free] DOC-05|meta/muse-ember-1.1:free|1: ok 75.5s via Meta | in 1660 think 14693 | done 324 | failed 0 | left 36
+[nvidia/nemotron-3-ultra-550b-a55b:free] DOC-18|nvidia/nemotron-3-ultra-550b-a55b:free|4: ok 107.0s via Nvidia | in 1713 think 5049 | done 325 | failed 0 | left 35
+[meta/muse-ember-1.1:free] DOC-24|meta/muse-ember-1.1:free|2: ok 110.0s via Meta | in 1695 think 23733 | done 326 | failed 0 | left 34
+[nvidia/nemotron-3-ultra-550b-a55b:free] DOC-24|nvidia/nemotron-3-ultra-550b-a55b:free|3: ok 58.6s via Nvidia | in 1796 think 2601 | done 327 | failed 0 | left 33
+[nvidia/nemotron-3-ultra-550b-a55b:free] DOC-06|nvidia/nemotron-3-ultra-550b-a55b:free|1: ok 59.2s via Nvidia | in 1755 think 1787 | done 328 | failed 0 | left 32
+[meta/muse-ember-1.1:free] DOC-22|meta/muse-ember-1.1:free|1: ok 211.1s via Meta | in 1643 think 40268 | done 329 | failed 0 | left 31
+[nvidia/nemotron-3-ultra-550b-a55b:free] DOC-07|nvidia/nemotron-3-ultra-550b-a55b:free|1: ok 158.1s via Nvidia | in 1807 think 7055 | done 330 | failed 0 | left 30
+[meta/muse-ember-1.1:free] DOC-15|meta/muse-ember-1.1:free|2: ok 133.7s via Meta | in 1710 think 26653 | done 331 | failed 0 | left 29
+[meta/muse-ember-1.1:free] DOC-21|meta/muse-ember-1.1:free|1: ok 127.8s via Meta | in 1700 think 27439 | done 332 | failed 0 | left 28
+[nvidia/nemotron-3-ultra-550b-a55b:free] DOC-09|nvidia/nemotron-3-ultra-550b-a55b:free|1: ok 91.0s via Nvidia | in 1774 think 1959 | done 333 | failed 0 | left 27
+[meta/muse-ember-1.1:free] DOC-18|meta/muse-ember-1.1:free|2: ok 84.0s via Meta | in 1623 think 19721 | done 334 | failed 0 | left 26
+[nvidia/nemotron-3-ultra-550b-a55b:free] DOC-03|nvidia/nemotron-3-ultra-550b-a55b:free|2: ok 82.8s via Nvidia | in 1743 think 2554 | done 335 | failed 0 | left 25
+[meta/muse-ember-1.1:free] DOC-01|meta/muse-ember-1.1:free|2: ok 118.5s via Meta | in 1663 think 22719 | done 336 | failed 0 | left 24
+[meta/muse-ember-1.1:free] DOC-23|meta/muse-ember-1.1:free|3: ok 132.3s via Meta | in 1718 think 23312 | done 337 | failed 0 | left 23
+[meta/muse-ember-1.1:free] DOC-03|meta/muse-ember-1.1:free|2: ok 58.1s via Meta | in 1673 think 12920 | done 338 | failed 0 | left 22
+[meta/muse-ember-1.1:free] DOC-16|meta/muse-ember-1.1:free|1: ok 105.2s via Meta | in 1666 think 15031 | done 339 | failed 0 | left 21
+[nvidia/nemotron-3-ultra-550b-a55b:free] DOC-09|nvidia/nemotron-3-ultra-550b-a55b:free|2: ok 119.2s via Nvidia | in 1774 think 4324 | done 340 | failed 0 | left 20
+[nvidia/nemotron-3-ultra-550b-a55b:free] DOC-10|nvidia/nemotron-3-ultra-550b-a55b:free|5: ok 143.9s via Nvidia | in 1695 think 3765 | done 341 | failed 0 | left 19
+[nvidia/nemotron-3-ultra-550b-a55b:free] DOC-11|nvidia/nemotron-3-ultra-550b-a55b:free|4: ok 50.9s via Nvidia | in 1727 think 2057 | done 342 | failed 0 | left 18
+[meta/muse-ember-1.1:free] DOC-21|meta/muse-ember-1.1:free|4: ok 73.8s via Meta | in 1700 think 15459 | done 343 | failed 0 | left 17
+[meta/muse-ember-1.1:free] DOC-01|meta/muse-ember-1.1:free|3: ok 140.4s via Meta | in 1663 think 27284 | done 344 | failed 0 | left 16
+[spend] after 225 OpenRouter calls: usage = 0 (daily 0, limit 15, remaining 15)
+[meta/muse-ember-1.1:free] DOC-02|meta/muse-ember-1.1:free|4: ok 102.5s via Meta | in 1647 think 21772 | done 345 | failed 0 | left 15
+[meta/muse-ember-1.1:free] DOC-05|meta/muse-ember-1.1:free|5: ok 86.6s via Meta | in 1660 think 18760 | done 346 | failed 0 | left 14
+[nvidia/nemotron-3-ultra-550b-a55b:free] DOC-02|nvidia/nemotron-3-ultra-550b-a55b:free|4: ok 101.8s via Nvidia | in 1751 think 3639 | done 347 | failed 0 | left 13
+[nvidia/nemotron-3-ultra-550b-a55b:free] DOC-01|nvidia/nemotron-3-ultra-550b-a55b:free|3: ok 159.4s via Nvidia | in 1742 think 4954 | done 348 | failed 0 | left 12
+[nvidia/nemotron-3-ultra-550b-a55b:free] DOC-07|nvidia/nemotron-3-ultra-550b-a55b:free|2: ok 87.4s via Nvidia | in 1807 think 2203 | done 349 | failed 0 | left 11
+[meta/muse-ember-1.1:free] DOC-04|meta/muse-ember-1.1:free|3: ok 165.7s via Meta | in 1671 think 34860 | done 350 | failed 0 | left 10
+[meta/muse-ember-1.1:free] DOC-12|meta/muse-ember-1.1:free|2: ok 156.9s via Meta | in 1612 think 32344 | done 351 | failed 0 | left 9
+[meta/muse-ember-1.1:free] DOC-08|meta/muse-ember-1.1:free|2: ok 110.6s via Meta | in 1732 think 19194 | done 352 | failed 0 | left 8
+[nvidia/nemotron-3-ultra-550b-a55b:free] DOC-22|nvidia/nemotron-3-ultra-550b-a55b:free|2: ok 54.1s via Nvidia | in 1765 think 1866 | done 353 | failed 0 | left 7
+[nvidia/nemotron-3-ultra-550b-a55b:free] DOC-15|nvidia/nemotron-3-ultra-550b-a55b:free|3: ok 148.1s via Nvidia | in 1763 think 5214 | done 354 | failed 0 | left 6
+[nvidia/nemotron-3-ultra-550b-a55b:free] DOC-02|nvidia/nemotron-3-ultra-550b-a55b:free|3: ok 51.0s via Nvidia | in 1751 think 1985 | done 355 | failed 0 | left 5
+[meta/muse-ember-1.1:free] DOC-12|meta/muse-ember-1.1:free|3: ok 125.9s via Meta | in 1612 think 26245 | done 356 | failed 0 | left 4
+[meta/muse-ember-1.1:free] DOC-24|meta/muse-ember-1.1:free|5: ok 134.3s via Meta | in 1695 think 27761 | done 357 | failed 0 | left 3
+[meta/muse-ember-1.1:free] DOC-08|meta/muse-ember-1.1:free|3: ok 146.5s via Meta | in 1732 think 31110 | done 358 | failed 0 | left 2
+[meta/muse-ember-1.1:free] DOC-03|meta/muse-ember-1.1:free|4: ok 100.1s via Meta | in 1673 think 22782 | done 359 | failed 0 | left 1
+[meta/muse-ember-1.1:free] DOC-03|meta/muse-ember-1.1:free|1: ok 151.6s via Meta | in 1673 think 30778 | done 360 | failed 0 | left 0
+[spend] after: usage = 0 (daily 0, limit 15, remaining 15)
+
+=== summary ===
+done 360 | failed 0 | left 0
+  gemini-3.5-flash-lite: done 120, failed 0, left 0
+  nvidia/nemotron-3-ultra-550b-a55b:free: done 120, failed 0, left 0
+  meta/muse-ember-1.1:free: done 120, failed 0, left 0
+replies with a finish reason that is not a normal stop (this session): none
+most calls in flight at once (this session): {'gemini-3.5-flash-lite': 1, 'nvidia/nemotron-3-ultra-550b-a55b:free': 2, 'meta/muse-ember-1.1:free': 3}
+exit 0

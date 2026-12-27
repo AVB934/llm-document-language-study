@@ -1,0 +1,8 @@
+{
+  "_about": "FILL IN BY HAND from Google AI Studio (Dashboard > Rate limits) for the project behind GEMINI_API_KEY. run_pilot.py will not run --test or --run until both numbers are whole numbers above 0. Also check that this project has NO billing account attached.",
+  "gemini-3.5-flash-lite": {
+    "requests_per_minute": 12,
+    "requests_per_day": 450,
+    "_filled": "2026-12-14 by user: AI Studio free tier shows 15/min, 250K tokens/min, 500/day; no billing attached (user confirmed). 12 and 450 leave a margin."
+  }
+}

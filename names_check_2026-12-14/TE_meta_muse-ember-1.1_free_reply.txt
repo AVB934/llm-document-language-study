@@ -1,0 +1,10 @@
+Score: 17/20
+Company and products: 4/4
+Target market and customers: 4/4
+Competition: 3/4
+Strategy and growth plans: 3/4
+Financial summary: 3/4
+Problems:
+1. ప్రిప్‌మేట్ టెర్మినల్స్ యొక్క తుది కాన్ఫిగరేషన్ మా సాఫ్ట్‌వేర్ డెవలపర్‌లకు దగ్గరగా, రెడ్‌మేసాలోనే ఉంటుంది. - This says the final configuration of PrepMate terminals will be in Redmesa, but the company section says it is at the Ashford Falls site with headquarters and hardware engineering, so the reader cannot tell where it is located.
+2. ప్రధానంగా ప్రిప్‌మేట్ ప్రారంభంపై చేసిన ఖర్చుల కారణంగా, నిర్వహణ వ్యయాలు 8% తగ్గి $19.7 మిలియన్ల నుండి $21.3 మిలియన్లకు పడిపోయాయి. - This says operating expenses fell 8% from $19.7 million to $21.3 million, but $21.3 million is higher than $19.7 million, which is an increase of about 8%, not a fall.
+3. నిర్వహణ చర్య కార్యకలాపాల ద్వారా $4.9 మిలియన్ల నగదు సమకూరింది, మరియు మేము సంవత్సరంలో ఎటువంటి డివిడెండ్‌లు చెల్లించలేదు. - This says no dividends were paid this year, but the strategy section says the quarterly dividend was suspended after the last payment in the fourth quarter, implying a dividend payment in the fourth quarter of this year, so the reader cannot tell whether a dividend was paid this year.

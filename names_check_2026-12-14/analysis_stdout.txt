@@ -1,0 +1,40 @@
+
+=== EN | gemini-3.5-flash-lite | status ok
+parse ok | total 17 | scores [4, 4, 3, 3, 3] | names new
+tokens in 1728 out 145 think None | Google AI Studio / gemini-3.5-flash-lite | 0.9 s, tries 1 | finish STOP (native None)
+  1. [Financial summary; exact (2 sentences)] "Operating expenses fell 8% to $21.3 million from $19.7 million, mainly because of spending on the PrepMate launch." - The text states that expenses "fell 8% to $21.3 million from $19.7 million," which is mathematically contradictory, as going from 19.7 to 21.3 would be an *increase*, not a fall.
+  earlier (English test 2026-12-14): total 16 scores [4, 4, 3, 3, 2] problems 2
+
+=== EN | nvidia/nemotron-3-ultra-550b-a55b:free | status ok
+parse ok | total 19 | scores [4, 4, 4, 4, 3] | names new
+tokens in 1742 out 227 think 3473 | Nvidia / nvidia/nemotron-3-ultra-550b-a55b:free | 108.5 s, tries 1 | finish stop (native stop)
+  1. [Company and products + Strategy and growth plans; exact (2 sentences)] "Our headquarters, hardware engineering and the final configuration of PrepMate terminals are at our Ashford Falls site." and "Final configuration of PrepMate terminals will stay at Redmesa, close to our software developers." - These two sentences contradict each other about where the final configuration of PrepMate terminals takes place.
+  2. [Financial summary; exact] "Operating expenses fell 8% to $21.3 million from $19.7 million, mainly because of spending on the PrepMate launch." - The figures show an increase from $19.7 million to $21.3 million (about 8% rise), not a decrease; the word "fell" is incorrect. Additionally, the stated reason (spending on the PrepMate launch) would explain an increase, not a decrease.
+  earlier (English test 2026-12-14): total 19 scores [4, 4, 4, 4, 3] problems 2
+
+=== EN | meta/muse-ember-1.1:free | status ok
+parse ok | total 17 | scores [4, 4, 3, 3, 3] | names new
+tokens in 1663 out 593 think 24796 | Meta / meta/muse-ember-1.1:free | 296.0 s, tries 1 | finish stop (native completed)
+  1. [Strategy and growth plans; exact] Final configuration of PrepMate terminals will stay at Redmesa, close to our software developers. - This contradicts the earlier sentence "Our headquarters, hardware engineering and the final configuration of PrepMate terminals are at our Ashford Falls site." The reader cannot tell whether final configuration is at Ashford Falls or Redmesa, and "stay" implies it is already at Redmesa.
+  2. [Competition; exact] We face less direct competition for our casino promotion software, because each installation is configured for the operator's own slot floor. - Casino promotion software is mentioned only here; the product description does not explain what it does, who buys it, or how much it sells. No rivals are described for SlotLine or lottery printers either.
+  3. [Strategy and growth plans; exact] To fund this, we stopped paying a quarterly dividend after the final payment in the fourth quarter. - The timing is unclear and apparently contradicts "Operating activities generated $4.9 million of cash, and we paid no dividends during the year." If the fourth-quarter payment was in the year under review, a dividend was paid during the year; if it was earlier, the year is not stated.
+  4. [Strategy and growth plans; exact] Subscription income from PrepMate software more than tripled in the year, but the number of restaurant sites using it fell in two of the four quarters. - No figures or explanation are given for how income tripled while sites fell in half the quarters, or whether total sites rose over the year, so the reader cannot tell what drove the growth.
+  5. [Financial summary; exact] Operating expenses fell 8% to $21.3 million from $19.7 million, mainly because of spending on the PrepMate launch. - $21.3 million is higher than $19.7 million, so operating expenses rose by about 8%, not fell. Extra launch spending also explains an increase, not a fall.
+  earlier (English test 2026-12-14): total 18 scores [4, 4, 4, 3, 3] problems 3
+
+=== TE | gemini-3.5-flash-lite | status ok
+parse ok | total 19 | scores [4, 4, 4, 4, 3] | names new
+tokens in 2822 out 155 think None | Google AI Studio / gemini-3.5-flash-lite | 1.1 s, tries 1 | finish STOP (native None)
+  1. [Financial summary; exact] ప్రధానంగా ప్రిప్‌మేట్ ప్రారంభంపై చేసిన ఖర్చుల కారణంగా, నిర్వహణ వ్యయాలు 8% తగ్గి $19.7 మిలియన్ల నుండి $21.3 మిలియన్లకు పడిపోయాయి. - This sentence contains a logical contradiction and translation/math error: it states that operating expenses decreased by 8% ("తగ్గి"), yet the numbers show an increase from $19.7 million to $21.3 million.
+  earlier (Telugu check 2026-12-14): total 20 scores [4, 4, 4, 4, 4] problems 0
+
+=== TE | nvidia/nemotron-3-ultra-550b-a55b:free | status empty
+  attempt: {'kind': 'empty', 'error': 'EmptyReply: empty reply (finish reason error; reasoning chars 1525, thinking tokens 460)', 'seconds': 105.7, 'reasoning_chars': 1525, 'tokens_thinking': 460, 'empty_reply_but_reasoning': True, 'raw_file': 'TE_nvidia_nemotron-3-ultra-550b-a55b_free_attempt1_raw.json', 'raw_note': None}
+  attempt: {'kind': 'empty', 'error': 'EmptyReply: empty reply (finish reason stop; reasoning chars 1530, thinking tokens 343)', 'seconds': 110.3, 'reasoning_chars': 1530, 'tokens_thinking': 343, 'empty_reply_but_reasoning': True, 'raw_file': 'TE_nvidia_nemotron-3-ultra-550b-a55b_free_attempt2_raw.json', 'raw_note': None}
+
+=== TE | meta/muse-ember-1.1:free | status ok
+parse ok | total 17 | scores [4, 4, 3, 3, 3] | names new
+tokens in 4100 out 602 think 34555 | Meta / meta/muse-ember-1.1:free | 250.2 s, tries 1 | finish stop (native completed)
+  1. [Strategy and growth plans; exact] ప్రిప్‌మేట్ టెర్మినల్స్ యొక్క తుది కాన్ఫిగరేషన్ మా సాఫ్ట్‌వేర్ డెవలపర్‌లకు దగ్గరగా, రెడ్‌మేసాలోనే ఉంటుంది. - This says the final configuration of PrepMate terminals will be in Redmesa, but the company section says it is at the Ashford Falls site with headquarters and hardware engineering, so the reader cannot tell where it is located.
+  2. [Financial summary; exact] ప్రధానంగా ప్రిప్‌మేట్ ప్రారంభంపై చేసిన ఖర్చుల కారణంగా, నిర్వహణ వ్యయాలు 8% తగ్గి $19.7 మిలియన్ల నుండి $21.3 మిలియన్లకు పడిపోయాయి. - This says operating expenses fell 8% from $19.7 million to $21.3 million, but $21.3 million is higher than $19.7 million, which is an increase of about 8%, not a fall.
+  3. [Financial summary; exact] నిర్వహణ చర్య కార్యకలాపాల ద్వారా $4.9 మిలియన్ల నగదు సమకూరింది, మరియు మేము సంవత్సరంలో ఎటువంటి డివిడెండ్‌లు చెల్లించలేదు. - This says no dividends were paid this year, but the strategy section says the quarterly dividend was suspended after the last payment in the fourth quarter, implying a dividend payment in the fourth quarter of this year, so the reader cannot tell whether a dividend was paid this year.

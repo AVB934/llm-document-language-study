@@ -1,0 +1,23 @@
+{
+ "doc": "BUS-26",
+ "variant": "clean",
+ "k": 4,
+ "model": "gemma-4-31b-it",
+ "temperature": 0.7,
+ "n_messages_sent": 1,
+ "cost_usd": 0.0,
+ "prompt_sha": "90783f1bb54e6bfc",
+ "timestamp": "2026-11-28T19:53:50",
+ "status": 200,
+ "content": "```json\n{\n  \"score\": 7,\n  \"strengths\": [\n    \"Provides detailed quantitative data on pricing, student enrollment, and financial performance.\",\n    \"Clearly identifies the target demographic and the specific market demand for nursing degrees.\",\n    \"Outlines a concrete growth strategy, including staff increases and a new campus partnership.\",\n    \"Includes a transparent analysis of the competitive landscape and industry trends.\"\n  ],\n  \"weaknesses\": [\n    {\n      \"weakness\": \"The second university operated by the company is never named.\",\n      \"evidence\": \"Brennor Education is an education technology company that runs two universities, Brennor University and a smaller second university\"\n    },\n    {\n      \"weakness\": \"The company is experiencing widening net losses.\",\n      \"evidence\": \"Our net loss widened to $9.56 million from $7.27 million.\"\n    },\n    {\n      \"weakness\": \"General and administrative costs are disproportionately high compared to total revenue.\",\n      \"evidence\": \"general and administrative costs rose 53% to $25.74 million from $16.82 million.\"\n    },\n    {\n      \"weakness\": \"The second university has a high concentration risk, relying heavily on a single program.\",\n      \"evidence\": \"Most students at our second university are in its nurse practitioner master's programme, which has 84% of them.\"\n    },\n    {\n      \"weakness\": \"The second university is significantly unprofitable.\",\n      \"evidence\": \"our second university lost about $3.88 million.\"\n    }\n  ]\n}\n```",
+ "finish_reason": "stop",
+ "usage": {
+  "completion_tokens": 358,
+  "prompt_tokens": 1258,
+  "total_tokens": 2464
+ },
+ "reported_model": "gemma-4-31b-it",
+ "attempts": [
+  200
+ ]
+}

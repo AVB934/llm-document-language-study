@@ -1,0 +1,149 @@
+{
+ "relations": [
+  {
+   "inputs": {
+    "r19": 33.5,
+    "r18": 37.0,
+    "chg": 9.5
+   },
+   "relation": "(r18 - r19) / r18 * 100 == chg",
+   "tolerance": 0.06,
+   "sentences": [
+    "Revenue fell 9.5% to $33.5 million from $37.0 million."
+   ]
+  },
+  {
+   "inputs": {
+    "c19": 30.6,
+    "c18": 32.0,
+    "cchg": 4
+   },
+   "relation": "(c18 - c19) / c18 * 100 == cchg",
+   "tolerance": 0.6,
+   "sentences": [
+    "Total operating costs fell 4% to $30.6 million from $32.0 million."
+   ]
+  },
+  {
+   "inputs": {
+    "r19": 33.5,
+    "c19": 30.6,
+    "oi19": 2.9
+   },
+   "relation": "r19 - c19 == oi19",
+   "tolerance": 0.06,
+   "sentences": [
+    "Revenue fell 9.5% to $33.5 million from $37.0 million.",
+    "Total operating costs fell 4% to $30.6 million from $32.0 million.",
+    "Operating income fell 42% to $2.9 million from $5.0 million."
+   ]
+  },
+  {
+   "inputs": {
+    "r18": 37.0,
+    "c18": 32.0,
+    "oi18": 5.0
+   },
+   "relation": "r18 - c18 == oi18",
+   "tolerance": 0.06,
+   "sentences": [
+    "Revenue fell 9.5% to $33.5 million from $37.0 million.",
+    "Total operating costs fell 4% to $30.6 million from $32.0 million.",
+    "Operating income fell 42% to $2.9 million from $5.0 million."
+   ]
+  },
+  {
+   "inputs": {
+    "oi19": 2.9,
+    "oi18": 5.0,
+    "ochg": 42
+   },
+   "relation": "(oi18 - oi19) / oi18 * 100 == ochg",
+   "tolerance": 0.6,
+   "sentences": [
+    "Operating income fell 42% to $2.9 million from $5.0 million."
+   ]
+  },
+  {
+   "inputs": {
+    "p19": 3.0,
+    "r19": 33.5,
+    "ps19": 9
+   },
+   "relation": "p19 / r19 * 100 == ps19",
+   "tolerance": 0.6,
+   "sentences": [
+    "Purchases by Pinemont Markets, our largest customer outside our store network, fell to $3.0 million, or 9% of revenue, from $4.9 million, or 13%.",
+    "Revenue fell 9.5% to $33.5 million from $37.0 million."
+   ]
+  },
+  {
+   "inputs": {
+    "p18": 4.9,
+    "r18": 37.0,
+    "ps18": 13
+   },
+   "relation": "p18 / r18 * 100 == ps18",
+   "tolerance": 0.6,
+   "sentences": [
+    "Purchases by Pinemont Markets, our largest customer outside our store network, fell to $3.0 million, or 9% of revenue, from $4.9 million, or 13%.",
+    "Revenue fell 9.5% to $33.5 million from $37.0 million."
+   ]
+  },
+  {
+   "inputs": {
+    "a": 70,
+    "b": 20,
+    "c": 10,
+    "total": 100
+   },
+   "relation": "a + b + c == total",
+   "tolerance": 1,
+   "sentences": [
+    "In the year, sales of chocolates and other products to franchisees and other buyers made up 70% of revenue, franchise fees and royalties 20% and sales at our own stores 10%."
+   ]
+  }
+ ],
+ "real_issues": [
+  {
+   "sentence": "Purchases by Pinemont Markets, our largest customer outside our store network, fell to $3.0 million, or 9% of revenue, from $4.9 million, or 13%.",
+   "description": "Purchases by the largest outside customer fell by about 40%."
+  },
+  {
+   "sentence": "Operating income fell 42% to $2.9 million from $5.0 million.",
+   "description": "Operating income fell 42%."
+  },
+  {
+   "sentence": "Factory gross margin fell by about 4.5 percentage points because production volume fell about 13.5% and we wrote off more old stock.",
+   "description": "Factory margin fell as production volume dropped."
+  },
+  {
+   "sentence": "The number of franchised units in operation fell about 9% during the year.",
+   "description": "The franchise network is shrinking."
+  }
+ ],
+ "removed_identifiers": [
+  "Rocky Mountain Chocolate Factory",
+  "Rocky Mountain",
+  "RMCF",
+  "U-Swirl",
+  "Yogurtini",
+  "CherryBerry",
+  "Yogli Mogli",
+  "Fuzzy Peach",
+  "Let's Yo",
+  "Aspen Leaf",
+  "SWRL",
+  "Cold Stone",
+  "Wells Fargo",
+  "Durango",
+  "Colorado",
+  "Delaware",
+  "Panama",
+  "Philippines",
+  "South Korea",
+  "Qatar",
+  "Canada",
+  "Packaged Facts"
+ ]
+}

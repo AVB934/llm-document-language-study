@@ -1,0 +1,68 @@
+[
+ {
+  "type": "distant-conflict",
+  "fact": "market position (prices below department stores)",
+  "sentences": [
+   "Wrenfield Stores is an off-price retailer of branded clothing, footwear, accessories, home goods, toys and gifts, sold at prices below those of department stores.",
+   "Our prices on comparable brands are set below those of department stores, which remain our main reference point."
+  ]
+ },
+ {
+  "type": "distant-conflict",
+  "fact": "customer type (women aged 25 to 49)",
+  "sentences": [
+   "Our core shopper is a woman aged 25 to 49 who buys for herself, her family and her home.",
+   "Our advertising will remain aimed mainly at women aged 25 to 49 who shop for themselves, their families and their homes."
+  ]
+ },
+ {
+  "type": "distant-conflict",
+  "fact": "location (western distribution at Calder Springs)",
+  "sentences": [
+   "Our two eastern distribution centres are at Millbrook and our two western centres are at Calder Springs.",
+   "The Ostley Ridge centre will serve our western stores alongside Calder Springs."
+  ]
+ },
+ {
+  "type": "local-contradiction",
+  "topic": "competitors and their pricing",
+  "sentences": [
+   "We compete with department stores, other off-price retailers, specialty stores, discount stores, wholesale clubs and outlet stores.",
+   "Several full-price chains have also opened off-price stores of their own.",
+   "At times, department stores and specialty shops cut prices on branded goods so deeply that their prices come close to ours."
+  ]
+ },
+ {
+  "type": "local-contradiction",
+  "topic": "the core shopper",
+  "sentences": [
+   "Most of these shoppers have household incomes between $26,000 and $103,000 a year.",
+   "They tend to live in mid-sized and large cities and pay close attention to brands, fit and style.",
+   "They are price-driven and visit often, because our assortment changes from week to week."
+  ]
+ },
+ {
+  "type": "conclusion",
+  "claim": "We expect comparable store sales to keep growing in the coming year as we keep stock on store floors lean and hold extra goods in our distribution centres instead.",
+  "evidence": [
+   "Comparable store sales rose 3.3%, helped by fresher merchandise and leaner stock in each store."
+  ]
+ },
+ {
+  "type": "conclusion",
+  "claim": "We expect these changes to lower our interest expense in the coming year.",
+  "evidence": [
+   "In the fourth quarter we repriced our term loan, cutting its interest margin by half a percentage point, and repaid $155 million of it early."
+  ]
+ },
+ {
+  "type": "plan-constraint",
+  "plan": "We plan to raise goods bought ahead to about a third of inventory once the Ostley Ridge centre opens, using its 930,000 square feet to hold them until stores need them.",
+  "constraint": "These centres also hold goods bought ahead of need, and a new 930,000-square-foot centre at Ostley Ridge will add space for such goods when it opens in two years."
+ },
+ {
+  "type": "plan-constraint",
+  "plan": "We plan capital spending of about $319 million in the coming year, net of about $57 million of landlord allowances, funded from operating cash flow.",
+  "constraint": "Operating activities generated $659 million of cash, and we spent $307 million, mainly on new and remodelled stores."
+ }
+]

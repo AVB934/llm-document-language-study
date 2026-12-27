@@ -1,0 +1,22 @@
+PASS fake run works (sealed mode, open practice replies only)
+PASS Gemini S1: n 4, L1 4, seen only 3, L2 1, 25.0%
+PASS Gemini S2: n 4, L1 2, seen only 2, L2 0, 0.0%
+PASS Gemini S3: L1 3, L2 3 -> 100.0%
+PASS Gemini S4: no L1 -> share blank
+PASS Gemini all: n 16, L1 9, seen only 5, L2 4, 44.4%
+PASS Nemotron all: n 8, L1 6, seen only 4, L2 2, 33.3%; S3 0.0%
+PASS Muse all: n 4, L1 4, seen only 4, 0.0%
+PASS all 3 pooled: n 28, L1 19, seen only 13, L2 6, 31.6%
+PASS LOW flaws = D1-a, D1-b (20%) + the 4 with 0 found; zero set matches the named list, no [check] line
+PASS table B order: named first, then other LOW
+PASS D1-d: Gemini 0/3, Muse 0/0, Nemotron 0/2, pooled L1 0/5, L2 0
+PASS D2-b: Gemini 0/1, Muse 1/1, pooled L1 1/2
+PASS D1-a: Gemini 3/3, Nemotron 2/2, pooled L1 5/5, L2 1
+PASS output files written
+PASS named list differs from the data -> [check] line on screen, named flaws still listed
+PASS L2 TRUE with L1 FALSE -> STOP, nothing written
+PASS SEALED: a sealed reply in the join file -> STOP, nothing written
+PASS existing output folder -> STOP (nothing overwritten)
+PASS python -I seen_not_understood.py --help starts
+
+20/20 passed

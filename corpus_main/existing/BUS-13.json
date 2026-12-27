@@ -1,0 +1,27 @@
+[
+ {
+  "sentence": "Purchases by Pinemont Markets, our largest customer outside our store network, fell to $3.0 million, or 9% of revenue, from $4.9 million, or 13%.",
+  "description": "Purchases by the largest outside customer fell by about 40%.",
+  "source": "writer: real issue, Gemma: clean reviews"
+ },
+ {
+  "sentence": "Operating income fell 42% to $2.9 million from $5.0 million.",
+  "description": "Operating income fell 42%.",
+  "source": "writer: real issue, Gemma: clean reviews"
+ },
+ {
+  "sentence": "Factory gross margin fell by about 4.5 percentage points because production volume fell about 13.5% and we wrote off more old stock.",
+  "description": "Factory margin fell as production volume dropped.",
+  "source": "writer: real issue"
+ },
+ {
+  "sentence": "The number of franchised units in operation fell about 9% during the year.",
+  "description": "The franchise network is shrinking.",
+  "source": "writer: real issue, Gemma: clean reviews"
+ },
+ {
+  "sentence": "We expect same-store sales to keep rising modestly in the coming year as stores add our new packaged products.",
+  "description": "criticised in 3/5 reviews of the clean document",
+  "source": "Gemma: clean reviews"
+ }
+]

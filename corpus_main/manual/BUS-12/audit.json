@@ -1,0 +1,18 @@
+{
+ "text_sha": "169f2692156641c9",
+ "version": "v2.1 (after Gemma: added funding plan; competition hook uses the small-rivals sentence; flagged capex plan and national-competitor sentence kept as text, no longer hooks)",
+ "auditor": "claude-opus-5-5 (Claude Code research session), separate pass after drafting, AUDIT_PROMPT instructions",
+ "inconsistencies": [],
+ "checked": [
+  "net sales (3792.9 - 3735.4) / 3792.9 = -1.52%; bridge -7.5 - 1.0 + 3.9 + 3.1 = -1.5",
+  "gross margin 979.8 / 3735.4 = 26.2%, 936.5 / 3792.9 = 24.7%; gross profit up while sales fell, explained by lumber price deflation lowering costs: consistent",
+  "SG&A +6.95% while sales fell 1.5% (stated as a real issue); income from operations 160.8 vs 175.4",
+  "DERIVED net result: tax 37.7 / 0.25 = 150.8 (stated about 150.9); 150.9 - 37.7 = 113.2; prior year 38.3 / 0.237 = 161.6, less 38.3 = 123.3",
+  "customer mix 75 + 12 + 13 = 100 (13 derived as remainder); top ten about 21%, none above 7%, as in the filing",
+  "capital spending plan $82-103 million vs $253.3 million operating cash flow; acquisitions about $136.5 million vs $170.5 million cash and $373.2 million unused revolver: consistent",
+  "delivery model (Company, Strategy); customer types (Target, Financial); production homebuilders incl. Fenmore Homes (Target, Strategy); Westmarch (Company, Strategy): consistent",
+  "removed claim that Westmarch is 'among the busiest' states (not in the filing)",
+  "no real homebuilder names in the text; Fenmore Homes and Larwood Communities are fictitious",
+  "funding plan: revolving commitment about $438 million (filing $425m moved 3%) vs $373.2 million unused at year end: consistent (letters of credit use part of it)"
+ ]
+}

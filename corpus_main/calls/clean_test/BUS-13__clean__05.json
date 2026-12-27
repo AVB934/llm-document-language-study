@@ -1,0 +1,23 @@
+{
+ "doc": "BUS-13",
+ "variant": "clean",
+ "k": 5,
+ "model": "gemma-4-31b-it",
+ "temperature": 0.7,
+ "n_messages_sent": 1,
+ "cost_usd": 0.0,
+ "prompt_sha": "1f54efd9a8d0e355",
+ "timestamp": "2026-11-28T16:28:40",
+ "status": 200,
+ "content": "```json\n{\n  \"score\": 8,\n  \"strengths\": [\n    \"Comprehensive overview of the business model, covering production, franchising, and retail operations.\",\n    \"Detailed breakdown of revenue streams and customer concentration.\",\n    \"Clear identification of competitive advantages and market positioning.\",\n    \"Transparent financial reporting including net income, cash flow, and liquidity.\"\n  ],\n  \"weaknesses\": [\n    {\n      \"weakness\": \"Significant contraction of the franchise network.\",\n      \"evidence\": \"The number of franchised units in operation fell about 9% during the year.\"\n    },\n    {\n      \"weakness\": \"High dependency on a major external customer whose purchases are declining.\",\n      \"evidence\": \"Purchases by Pinemont Markets, our largest customer outside our store network, fell to $3.0 million, or 9% of revenue, from $4.9 million, or 13%.\"\n    },\n    {\n      \"weakness\": \"Severe drop in operating profitability that outweighs the decline in revenue.\",\n      \"evidence\": \"Operating income fell 42% to $2.9 million from $5.0 million.\"\n    },\n    {\n      \"weakness\": \"Vague and non-committal projections for future growth.\",\n      \"evidence\": \"We expect same-store sales to keep rising modestly in the coming year\"\n    }\n  ]\n}\n```",
+ "finish_reason": "stop",
+ "usage": {
+  "completion_tokens": 309,
+  "prompt_tokens": 1206,
+  "total_tokens": 2616
+ },
+ "reported_model": "gemma-4-31b-it",
+ "attempts": [
+  200
+ ]
+}

@@ -1,0 +1,204 @@
+{
+ "relations": [
+  {
+   "inputs": {
+    "rev19": 47.1,
+    "rev18": 56.1,
+    "chg": -16
+   },
+   "relation": "(rev19 - rev18) / rev18 * 100 == chg",
+   "tolerance": 0.6,
+   "sentences": [
+    "Revenue fell 16% to $47.1 million from $56.1 million, mainly because of lower sales to Tollgate Lottery Systems and to casino customers."
+   ]
+  },
+  {
+   "inputs": {
+    "gp19": 21.9,
+    "rev19": 47.1,
+    "gm19": 46.5
+   },
+   "relation": "gp19 / rev19 * 100 == gm19",
+   "tolerance": 0.06,
+   "sentences": [
+    "Gross profit was $21.9 million, a gross margin of 46.5% of revenue, compared with $26.7 million and 47.6% a year earlier."
+   ]
+  },
+  {
+   "inputs": {
+    "gp18": 26.7,
+    "rev18": 56.1,
+    "gm18": 47.6
+   },
+   "relation": "gp18 / rev18 * 100 == gm18",
+   "tolerance": 0.06,
+   "sentences": [
+    "Gross profit was $21.9 million, a gross margin of 46.5% of revenue, compared with $26.7 million and 47.6% a year earlier."
+   ]
+  },
+  {
+   "inputs": {
+    "opex19": 21.3,
+    "opex18": 19.7,
+    "ochg": 8
+   },
+   "relation": "(opex19 - opex18) / opex18 * 100 == ochg",
+   "tolerance": 0.6,
+   "sentences": [
+    "Operating expenses rose 8% to $21.3 million from $19.7 million, mainly because of spending on the PrepMate launch."
+   ]
+  },
+  {
+   "inputs": {
+    "gp19": 21.9,
+    "opex19": 21.3,
+    "oi19": 0.6
+   },
+   "relation": "gp19 - opex19 == oi19",
+   "tolerance": 0.06,
+   "sentences": [
+    "Operating income was therefore $0.6 million, or about 1.3% of revenue, compared with $7.0 million, or 12.5%, a year earlier."
+   ]
+  },
+  {
+   "inputs": {
+    "gp18": 26.7,
+    "opex18": 19.7,
+    "oi18": 7.0
+   },
+   "relation": "gp18 - opex18 == oi18",
+   "tolerance": 0.06,
+   "sentences": [
+    "Operating income was therefore $0.6 million, or about 1.3% of revenue, compared with $7.0 million, or 12.5%, a year earlier."
+   ]
+  },
+  {
+   "inputs": {
+    "oi19": 0.6,
+    "rev19": 47.1,
+    "om19": 1.3
+   },
+   "relation": "oi19 / rev19 * 100 == om19",
+   "tolerance": 0.06,
+   "sentences": [
+    "Operating income was therefore $0.6 million, or about 1.3% of revenue, compared with $7.0 million, or 12.5%, a year earlier."
+   ]
+  },
+  {
+   "inputs": {
+    "oi18": 7.0,
+    "rev18": 56.1,
+    "om18": 12.5
+   },
+   "relation": "oi18 / rev18 * 100 == om18",
+   "tolerance": 0.06,
+   "sentences": [
+    "Operating income was therefore $0.6 million, or about 1.3% of revenue, compared with $7.0 million, or 12.5%, a year earlier."
+   ]
+  },
+  {
+   "inputs": {
+    "casino": 39,
+    "kitchen": 28,
+    "checkout": 16,
+    "other": 17,
+    "total": 100
+   },
+   "relation": "casino + kitchen + checkout + other == total",
+   "tolerance": 1,
+   "sentences": [
+    "In the year, casino and gaming products made up 39% of sales, kitchen and food service technology 28%, restaurant checkout printers 16% and supplies, service and legacy products 17%."
+   ]
+  },
+  {
+   "inputs": {
+    "fs19": 13.2,
+    "fs18": 11.0,
+    "fsg": 20
+   },
+   "relation": "(fs19 - fs18) / fs18 * 100 == fsg",
+   "tolerance": 0.6,
+   "sentences": [
+    "PrepMate and its related hardware produced sales of $13.2 million in the year, up 20% from $11.0 million a year earlier."
+   ]
+  },
+  {
+   "inputs": {
+    "fs19": 13.2,
+    "rev19": 47.1,
+    "kitchen": 28
+   },
+   "relation": "fs19 / rev19 * 100 == kitchen",
+   "tolerance": 0.6,
+   "sentences": [
+    "PrepMate and its related hardware produced sales of $13.2 million in the year, up 20% from $11.0 million a year earlier.",
+    "In the year, casino and gaming products made up 39% of sales, kitchen and food service technology 28%, restaurant checkout printers 16% and supplies, service and legacy products 17%."
+   ]
+  },
+  {
+   "inputs": {
+    "tg": 6.6,
+    "rev19": 47.1,
+    "tgs": 14
+   },
+   "relation": "tg / rev19 * 100 == tgs",
+   "tolerance": 0.6,
+   "sentences": [
+    "Tollgate Lottery Systems, our largest customer, bought about $6.6 million of lottery and casino printers, or 14% of sales, down from 18% a year earlier."
+   ]
+  }
+ ],
+ "real_issues": [
+  {
+   "sentence": "Operating income was therefore $0.6 million, or about 1.3% of revenue, compared with $7.0 million, or 12.5%, a year earlier.",
+   "description": "Profitability almost disappeared: operating margin fell from 12.5% to about 1.3% as sales fell and costs rose."
+  },
+  {
+   "sentence": "Orders from Brightway Burgers, the largest buyer of our checkout printers, slowed this year after two years of unusually heavy purchases.",
+   "description": "Checkout printer sales depend on one chain whose orders are falling."
+  },
+  {
+   "sentence": "The margin was reduced by new import tariffs and a one-time write-off of tooling after a product design change.",
+   "description": "Gross margin is exposed to import tariffs on products made abroad."
+  }
+ ],
+ "removed_identifiers": [
+  "TransAct",
+  "TransAct Technologies",
+  "Tridex",
+  "BOHA",
+  "AccuDate",
+  "Epic",
+  "EPICENTRAL",
+  "Ithaca",
+  "Printrex",
+  "Hamden",
+  "Connecticut",
+  "New York",
+  "Las Vegas",
+  "Nevada",
+  "Macau",
+  "Doncaster",
+  "Suzo-Happ",
+  "International Gaming Technology",
+  "IGT",
+  "McDonald",
+  "Avery Dennison",
+  "Ecolab",
+  "ITD Food Safety",
+  "CMC Daymark",
+  "Integrated Control",
+  "Digi International",
+  "Squadle",
+  "Jolt Software",
+  "Zenput",
+  "Epson",
+  "Canon",
+  "Thailand",
+  "China",
+  "United Kingdom",
+  "Shuldman",
+  "DeMartino",
+  "Acres"
+ ]
+}

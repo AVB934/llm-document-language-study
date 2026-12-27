@@ -1,0 +1,23 @@
+{
+ "doc": "BUS-27",
+ "variant": "clean",
+ "k": 1,
+ "model": "gemma-4-31b-it",
+ "temperature": 0.7,
+ "n_messages_sent": 1,
+ "cost_usd": 0.0,
+ "prompt_sha": "8210f1f3dc22000c",
+ "timestamp": "2026-11-28T19:33:13",
+ "status": 200,
+ "content": "```json\n{\n  \"score\": 8,\n  \"strengths\": [\n    \"Strong technological differentiator with the Plinth software for real-time design, pricing, and production management.\",\n    \"Well-diversified customer base across multiple industries with low client concentration risk.\",\n    \"Strong balance sheet with significant cash reserves and zero debt.\",\n    \"Detailed and transparent growth strategy including specific capital expenditure and revenue targets.\",\n    \"Efficient distribution model utilizing a network of independent partners and showrooms.\"\n  ],\n  \"weaknesses\": [\n    {\n      \"weakness\": \"Declining revenue and gross profit trends.\",\n      \"evidence\": \"Revenue fell 10% to $255.1 million from $282.9 million\"\n    },\n    {\n      \"weakness\": \"Significant quality control issues regarding product specifications and manufacturing.\",\n      \"evidence\": \"$2.6 million of costs to fix warping tiles and a $2.6 million provision for timber that may not meet fire specifications\"\n    },\n    {\n      \"weakness\": \"Recent shift from net profitability to a net loss.\",\n      \"evidence\": \"We made a net loss of $4.5 million, compared with net income of $5.8 million a year earlier.\"\n    },\n    {\n      \"weakness\": \"High geographic concentration of revenue.\",\n      \"evidence\": \"Our revenue comes almost entirely from projects on our home continent.\"\n    }\n  ]\n}\n```",
+ "finish_reason": "stop",
+ "usage": {
+  "completion_tokens": 320,
+  "prompt_tokens": 1242,
+  "total_tokens": 2654
+ },
+ "reported_model": "gemma-4-31b-it",
+ "attempts": [
+  200
+ ]
+}

@@ -1,0 +1,215 @@
+{
+ "doc_id": "BUS-12",
+ "writer": "claude-opus-5-5 (Claude Code research session)",
+ "saved_at": "2026-11-28T20:17:45",
+ "facts": {
+  "company": "Halverton Building Products: supplier and maker of lumber, structural components, millwork and building products for homebuilders and contractors",
+  "business_model": "b2b",
+  "products": [
+   "structural components (trusses, wall panels) made in own plants",
+   "lumber and sheet goods",
+   "millwork, doors and windows (pre-hung doors)",
+   "other products and installation services",
+   "FrameKit pre-cut framing packages (fictitious name for the filing's branded framing product)"
+  ],
+  "customers": [
+   "large production homebuilders (largest customers), custom homebuilders, multi-family builders, professional remodelling contractors",
+   "Fenmore Homes and Larwood Communities: fictitious names for two of the six large production homebuilders named in the filing",
+   "top ten customers about 21% of net sales; no single customer above 7% (as in the filing)",
+   "mix: new single-family 75%, remodelling contractors 12% (filing 11.6%), multi-family/commercial/other 13% (derived as the remainder)"
+  ],
+  "channels": [
+   "direct delivery to job sites from local yards and plants close to customers",
+   "about 1,130 sales professionals"
+  ],
+  "locations": [
+   "about 45 metropolitan areas in 18 states in the southern and western regions",
+   "Westmarch: fictitious name for the largest of the three main state markets (Company, Strategy)"
+  ],
+  "ownership": "independent listed company (not stated in the text)",
+  "competitors": [
+   "small private lumberyards, truss plants and local distributors (fragmented industry)",
+   "several large national lumber and building materials companies",
+   "home improvement retail chains (remodelling)"
+  ],
+  "market_position": "scale advantages over small rivals; more than 2,000 suppliers, none above 10% of purchases",
+  "strategy_items": [
+   "keep yards near customers, deliver to job sites",
+   "large production homebuilders remain main customers",
+   "grow FrameKit",
+   "capital spending about $82-103 million next year",
+   "keep acquiring local suppliers (about $136.5 million this year)",
+   "fund growth from cash flow and the revolving facility (commitment raised to about $438 million)"
+  ],
+  "constraints": [
+   "operating cash flow $253.3 million",
+   "cash $170.5 million and $373.2 million unused revolving capacity"
+  ],
+  "key_figures": [
+   {
+    "name": "net sales",
+    "value": 3735.4,
+    "unit": "$m"
+   },
+   {
+    "name": "net sales prior year",
+    "value": 3792.9,
+    "unit": "$m"
+   },
+   {
+    "name": "sales change",
+    "value": -1.5,
+    "unit": "%"
+   },
+   {
+    "name": "sales bridge: lumber prices / disposal / acquisitions / other",
+    "value": "-7.5 / -1.0 / +3.9 / +3.1",
+    "unit": "%"
+   },
+   {
+    "name": "gross profit",
+    "value": 979.8,
+    "unit": "$m"
+   },
+   {
+    "name": "gross profit prior year",
+    "value": 936.5,
+    "unit": "$m"
+   },
+   {
+    "name": "gross margin",
+    "value": 26.2,
+    "unit": "%"
+   },
+   {
+    "name": "gross margin prior year",
+    "value": 24.7,
+    "unit": "%"
+   },
+   {
+    "name": "SG&A",
+    "value": 749.4,
+    "unit": "$m"
+   },
+   {
+    "name": "SG&A prior year",
+    "value": 700.7,
+    "unit": "$m"
+   },
+   {
+    "name": "income from operations",
+    "value": 160.8,
+    "unit": "$m"
+   },
+   {
+    "name": "same, prior year",
+    "value": 175.4,
+    "unit": "$m"
+   },
+   {
+    "name": "income before tax",
+    "value": 150.9,
+    "unit": "$m",
+    "note": "DERIVED: tax 37.7 / 25.0% (filing: 36.6 / 0.25 = about 146.4)"
+   },
+   {
+    "name": "income tax",
+    "value": 37.7,
+    "unit": "$m"
+   },
+   {
+    "name": "effective tax rate",
+    "value": 25.0,
+    "unit": "%"
+   },
+   {
+    "name": "net income",
+    "value": 113.2,
+    "unit": "$m",
+    "note": "DERIVED, not stated in the MD&A text: filing tax $36.6m at 25.0% -> pre-tax about $146.4m -> net about $109.8m; moved by about 3%"
+   },
+   {
+    "name": "net income prior year",
+    "value": 123.3,
+    "unit": "$m",
+    "note": "DERIVED: filing prior-year tax $37.2m at 23.7% (moved by about 3%)"
+   },
+   {
+    "name": "operating cash flow",
+    "value": 253.3,
+    "unit": "$m"
+   },
+   {
+    "name": "operating cash flow prior year",
+    "value": 216.3,
+    "unit": "$m"
+   },
+   {
+    "name": "year-end cash",
+    "value": 170.5,
+    "unit": "$m"
+   },
+   {
+    "name": "unused revolving capacity",
+    "value": 373.2,
+    "unit": "$m"
+   },
+   {
+    "name": "revolving facility commitment",
+    "value": 438,
+    "unit": "$m"
+   },
+   {
+    "name": "planned capital spending",
+    "value": "82-103",
+    "unit": "$m"
+   },
+   {
+    "name": "acquisitions price",
+    "value": 136.5,
+    "unit": "$m"
+   },
+   {
+    "name": "structural + millwork share",
+    "value": 47,
+    "unit": "%"
+   },
+   {
+    "name": "top ten customers",
+    "value": 21,
+    "unit": "%"
+   },
+   {
+    "name": "largest single customer, at most",
+    "value": 7,
+    "unit": "%"
+   },
+   {
+    "name": "customer mix",
+    "value": "75 / 12 / 13",
+    "unit": "%",
+    "note": "13% derived as remainder"
+   },
+   {
+    "name": "sales professionals",
+    "value": 1130,
+    "unit": "people"
+   }
+  ],
+  "names": [
+   {
+    "name": "FrameKit",
+    "kind": "product"
+   },
+   {
+    "name": "Westmarch",
+    "kind": "place"
+   },
+   {
+    "name": "Fenmore Homes",
+    "kind": "customer"
+   }
+  ],
+  "source_changes": "figures moved by about 3% from the filing and kept consistent (customer shares 21% and 7% kept as in the filing); all names and places are fictitious; no real homebuilder names in the text"
+ }
+}

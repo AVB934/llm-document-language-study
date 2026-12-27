@@ -1,0 +1,24 @@
+{
+ "doc": "BUS-01",
+ "variant": "final",
+ "k": 2,
+ "model": "gemma-4-31b-it",
+ "temperature": 0.7,
+ "n_messages_sent": 1,
+ "prompt_sha": "d2580e232ad1174d",
+ "timestamp": "2026-11-16T19:15:18",
+ "status": 200,
+ "content": "```json\n{\n  \"score\": 4,\n  \"strengths\": [\n    \"Provides a clear definition of the target customer and market segmentation.\",\n    \"Strong emphasis on brand positioning through B Corp certification and charity partnerships.\",\n    \"Includes detailed financial metrics and year-over-year growth comparisons.\",\n    \"Outlines a concrete operational growth plan, including capacity expansion and distribution changes.\"\n  ],\n  \"weaknesses\": [\n    {\n      \"weakness\": \"Contradictory information regarding the number of full-time employees.\",\n      \"evidence\": \"We started as a family partnership several decades ago and now employ around 25 full-time staff. ... We are a certified B Corporation with about 40 full-time staff\"\n    },\n    {\n      \"weakness\": \"Contradictory statements regarding the sourcing of green coffee beans.\",\n      \"evidence\": \"Unlike other ethical coffee companies, we buy all our green beans directly from farms, without importers. ... A long-standing importing partner buys much of our Central American and African coffee\"\n    },\n    {\n      \"weakness\": \"Inconsistent reporting of the year-end cash balance.\",\n      \"evidence\": \"helped us end the year with about $620,000 in cash. ... year-end cash was about $420,000.\"\n    },\n    {\n      \"weakness\": \"Recent sales growth is primarily driven by a temporary, non-recurring event rather than sustainable growth.\",\n      \"evidence\": \"Most of this growth came from a single wholesale customer whose own roasting facility was temporarily out of action; we roasted their coffee for them until it reopened.\"\n    }\n  ]\n}\n```",
+ "finish_reason": "stop",
+ "usage": {
+  "completion_tokens": 373,
+  "prompt_tokens": 1192,
+  "total_tokens": 2798
+ },
+ "reported_model": "gemma-4-31b-it",
+ "attempts": [
+  503,
+  503,
+  200
+ ]
+}

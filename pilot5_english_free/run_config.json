@@ -1,0 +1,50 @@
+{
+  "_about": "Settings for run_pilot.py. Pilot 5: English, free models only. Written 2026-12-14.",
+  "docs": ["DOC-01", "DOC-02", "DOC-03", "DOC-04", "DOC-05", "DOC-06", "DOC-07", "DOC-08",
+           "DOC-09", "DOC-10", "DOC-11", "DOC-12", "DOC-13", "DOC-14", "DOC-15", "DOC-16",
+           "DOC-17", "DOC-18", "DOC-19", "DOC-20", "DOC-21", "DOC-22", "DOC-23", "DOC-24"],
+  "replicas": 5,
+  "answer_key_file": "../corpus_main/flaw_build/answer_key_study.json",
+  "answer_key_sha256": "f20201b521c315b147d5b0509a962798627cc901802ae56c17faca8b4ec3d19a",
+  "prompt_file": "../corpus_main/study_config/prompt_v2.txt",
+  "scheme_file": "../corpus_main/study_config/marking_scheme_v2.txt",
+  "build_prompt_dir": "../corpus_main/study_config",
+  "models": {
+    "gemini-3.5-flash-lite": {
+      "api": "google",
+      "expected_model_version": "gemini-3.5-flash-lite",
+      "served_by": "Google AI Studio",
+      "max_output_tokens": 65536,
+      "_note": "65,536 is the model's own output limit (models list). Defaults for everything else; thinking not changed."
+    },
+    "nvidia/nemotron-3-ultra-550b-a55b:free": {
+      "api": "openrouter",
+      "provider_slug": "nvidia",
+      "provider_name": "Nvidia",
+      "max_output_tokens": 65536,
+      "_note": "Only provider listed on 2026-12-14. 65,536 is that provider's output limit."
+    },
+    "meta/muse-ember-1.1:free": {
+      "api": "openrouter",
+      "provider_slug": "meta",
+      "provider_name": "Meta",
+      "max_output_tokens": 131072,
+      "_note": "Pinned to Meta (user's choice 2026-12-14; Google Vertex also offers it). About 4x the 35k tokens used on DOC-01."
+    }
+  },
+  "openrouter_limits": {
+    "per_minute": 18,
+    "per_day": 1000,
+    "_note": "Shared by BOTH OpenRouter models. Every attempt counts (failed and 429 too). Per day = any rolling 24 hours, which is stricter than a calendar day. 18 leaves a margin under the 20/min limit."
+  },
+  "spend_check_every_n_openrouter_calls": 25,
+  "request_timeout_seconds": 1800,
+  "retry_pause_seconds": 20,
+  "max_rate_limit_waits_per_call": 8,
+  "stop_model_after_failed_calls_in_a_row": 3,
+  "openrouter_calls_at_once": {
+    "nvidia/nemotron-3-ultra-550b-a55b:free": 2,
+    "meta/muse-ember-1.1:free": 3,
+    "_note": "Calls each OpenRouter model may run at the same time: 1, 2 or 3 (anything else is refused). Gemini always runs one at a time. The OpenRouter per-minute and per-day limits above still count every attempt from all workers together."
+  }
+}

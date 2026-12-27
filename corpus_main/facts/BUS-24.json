@@ -1,0 +1,171 @@
+{
+ "doc_id": "BUS-24",
+ "writer": "claude-opus-5-5 (Claude Code research session)",
+ "saved_at": "2026-11-28T20:17:46",
+ "facts": {
+  "company": "Pellam Industries: aerospace and defence electronics and aerostructures manufacturer (two segments)",
+  "business_model": "b2b",
+  "products": [
+   "Electronic Systems: cable, circuit board and electromechanical assemblies, lightning protection, enclosures, engineered products",
+   "Structural Systems: contoured aerostructure parts, winglets, engine parts, bonded assemblies",
+   "Corvex: fictitious name for the filing's acquired ammunition-handling business (Nobles)"
+  ],
+  "customers": [
+   "prime contractors (OEMs) in aerospace and defence; top ten customers a significant share",
+   "Arden Defence Systems: fictitious name for one of the top-ten customers the filing names (Raytheon)",
+   "two large aircraft and aerostructure makers (Boeing, Spirit in the filing; not named)"
+  ],
+  "channels": [
+   "subcontracts with prime contractors"
+  ],
+  "locations": [
+   "Ostmere: fictitious name for the home country (the filing's 'U.S. Federal Government' and its budget law); the filing's text names no sites"
+  ],
+  "ownership": "independent listed company (not stated in the text)",
+  "competitors": [
+   "second- and third-tier aerospace suppliers (none named in the filing)"
+  ],
+  "market_position": "second-tier supplier aiming for more complex assemblies",
+  "strategy_items": [
+   "acquisitions",
+   "customised engineered products with aftermarket",
+   "more complex assemblies for primes",
+   "capex $16.5-18.5 million from operations",
+   "repay 1.25% of the $144.2 million term loan each quarter",
+   "acquisitions funded by borrowing"
+  ],
+  "constraints": [
+   "operating cash flow $52.5 million",
+   "net income $33.5 million",
+   "credit facilities $494.4 million"
+  ],
+  "key_figures": [
+   {
+    "name": "net revenue",
+    "value": 742.7,
+    "unit": "$m",
+    "note": "filing 721.1, moved by 3%"
+   },
+   {
+    "name": "net revenue prior year",
+    "value": 648.2,
+    "unit": "$m",
+    "note": "filing 629.3, moved by 3%"
+   },
+   {
+    "name": "revenue change",
+    "value": 14.6,
+    "unit": "%"
+   },
+   {
+    "name": "increase by end market",
+    "value": "47.6 / 46.4 / 0.5",
+    "unit": "$m",
+    "note": "filing military and space 46.2, commercial 45.0 (moved 47.6, 46.4); industrial 0.5 is DERIVED: 94.5 - 47.6 - 46.4 (filing 91.8 - 46.2 - 45.0 = 0.6)"
+   },
+   {
+    "name": "increase by segment",
+    "value": "71.4 / 23.1",
+    "unit": "$m",
+    "note": "filing Structural 69.3 and Electronic 22.5, moved by 3% (22.5 x 1.03 = 23.2, rounded down to 23.1 so the segments add to the 94.5 total increase)"
+   },
+   {
+    "name": "end-market shares",
+    "value": "48 / 45 / 7",
+    "unit": "%",
+    "note": "filing 48% commercial, 45% military and space, 93% A&D; other 7% DERIVED as 100 - 93"
+   },
+   {
+    "name": "gross margin",
+    "value": "21.1 (19.5 prior)",
+    "unit": "%"
+   },
+   {
+    "name": "SG&A increase",
+    "value": 12.4,
+    "unit": "$m"
+   },
+   {
+    "name": "interest increase",
+    "value": 5.5,
+    "unit": "$m"
+   },
+   {
+    "name": "restructuring decrease",
+    "value": 15.2,
+    "unit": "$m"
+   },
+   {
+    "name": "pre-tax income",
+    "value": "38.9 (10.6 prior)",
+    "unit": "$m"
+   },
+   {
+    "name": "tax",
+    "value": 5.4,
+    "unit": "$m",
+    "note": "filing 5.3 at 14.0%; moved 5.46 rounded to 5.4 so that 38.9 - 5.4 = 33.5 (the moved net income)"
+   },
+   {
+    "name": "net income",
+    "value": "33.5 (9.3 prior)",
+    "unit": "$m"
+   },
+   {
+    "name": "operating cash flow",
+    "value": "52.5 (47.6 prior)",
+    "unit": "$m"
+   },
+   {
+    "name": "credit facilities",
+    "value": "103.0 + 144.2 + 247.2 = 494.4",
+    "unit": "$m",
+    "note": "filing 100 + 140 + 240 = 480, moved by 3%"
+   },
+   {
+    "name": "acquisition price",
+    "value": 79.3,
+    "unit": "$m",
+    "note": "filing 77.0, moved by 3%"
+   },
+   {
+    "name": "capex plan",
+    "value": "16.5-18.5",
+    "unit": "$m",
+    "note": "filing 16.0-18.0, moved by 3%"
+   },
+   {
+    "name": "aircraft forecast",
+    "value": 45000,
+    "unit": "aircraft",
+    "note": "filing 'more than 44,000', moved by 3%"
+   },
+   {
+    "name": "passenger traffic growth",
+    "value": "4 (5 average)",
+    "unit": "%"
+   },
+   {
+    "name": "history",
+    "value": 170,
+    "unit": "years",
+    "note": "filing founded 1849"
+   }
+  ],
+  "names": [
+   {
+    "name": "Corvex",
+    "kind": "product"
+   },
+   {
+    "name": "Ostmere",
+    "kind": "place"
+   },
+   {
+    "name": "Arden Defence Systems",
+    "kind": "customer"
+   }
+  ],
+  "source_changes": "money figures moved by about 3% and kept consistent; shares, margins and rates kept; all names and places fictitious; the filing's MD&A text gives no year-end cash, opex totals or employee count, so none is stated"
+ }
+}

@@ -1,0 +1,24 @@
+{
+ "doc": "BUS-01",
+ "variant": "r2-S1",
+ "k": 2,
+ "model": "gemma-4-31b-it",
+ "temperature": 0.7,
+ "n_messages_sent": 1,
+ "prompt_sha": "ead75c5d2403c308",
+ "timestamp": "2026-11-16T14:03:56",
+ "status": 200,
+ "content": "```json\n{\n  \"score\": 6,\n  \"strengths\": [\n    \"Provides detailed financial metrics, including revenue growth, gross margins, and debt levels.\",\n    \"Clearly defines the company's unique value proposition through B Corp certification and charity partnerships.\",\n    \"Demonstrates a diversified customer base with low concentration risk among wholesale accounts.\",\n    \"Outlines a concrete operational growth plan, including capacity expansion and distribution changes.\"\n  ],\n  \"weaknesses\": [\n    {\n      \"weakness\": \"Mathematical inconsistency in revenue distribution percentages.\",\n      \"evidence\": \"Most of our revenue (about 92%) comes from wholesale customers... The rest, about 14% of sales, comes from online sales\"\n    },\n    {\n      \"weakness\": \"Direct contradiction regarding the company's online sales capabilities.\",\n      \"evidence\": \"We do not sell online, so mail-order coffee brands and the major coffee chains are not direct competitors.\"\n    },\n    {\n      \"weakness\": \"Revenue growth is primarily driven by a non-recurring, temporary event rather than sustainable organic growth.\",\n      \"evidence\": \"Most of this growth came from a single wholesale customer whose own roasting facility was temporarily out of action; we roasted their coffee for them until it reopened.\"\n    },\n    {\n      \"weakness\": \"Makes an unrealistic claim regarding the total elimination of commodity price risk on margins.\",\n      \"evidence\": \"Green coffee prices are likely to stay volatile, but our quarterly purchasing review means bean costs will not affect our margins.\"\n    }\n  ]\n}\n```",
+ "finish_reason": "stop",
+ "usage": {
+  "completion_tokens": 344,
+  "prompt_tokens": 1196,
+  "total_tokens": 2441
+ },
+ "reported_model": "gemma-4-31b-it",
+ "attempts": [
+  503,
+  503,
+  200
+ ]
+}

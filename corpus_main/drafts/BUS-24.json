@@ -1,0 +1,417 @@
+{
+ "doc_id": "BUS-24",
+ "attempts": [
+  {
+   "at": "2026-11-28T19:30:05",
+   "errors": [],
+   "manual_sha": "5a339d26278a168d"
+  },
+  {
+   "at": "2026-11-28T19:57:46",
+   "errors": [],
+   "manual_sha": "7cd5026fe4c6a473"
+  },
+  {
+   "at": "2026-11-28T20:12:01",
+   "errors": [],
+   "manual_sha": "d246830346428f88"
+  }
+ ],
+ "final": {
+  "relations": [
+   {
+    "inputs": {
+     "r19": 742.7,
+     "r18": 648.2,
+     "chg": 14.6
+    },
+    "relation": "(r19 - r18) / r18 * 100 == chg",
+    "tolerance": 0.06,
+    "sentences": [
+     "Net revenue rose 14.6% to $742.7 million from $648.2 million."
+    ]
+   },
+   {
+    "inputs": {
+     "m": 47.6,
+     "c": 46.4,
+     "i": 0.5,
+     "r19": 742.7,
+     "r18": 648.2
+    },
+    "relation": "m + c + i == r19 - r18",
+    "tolerance": 0.06,
+    "sentences": [
+     "Military and space revenue rose by $47.6 million, commercial aerospace by $46.4 million and industrial by $0.5 million, mainly on higher build rates.",
+     "Net revenue rose 14.6% to $742.7 million from $648.2 million."
+    ]
+   },
+   {
+    "inputs": {
+     "st": 71.4,
+     "el": 23.1,
+     "r19": 742.7,
+     "r18": 648.2
+    },
+    "relation": "st + el == r19 - r18",
+    "tolerance": 0.06,
+    "sentences": [
+     "Structural Systems revenue rose by $71.4 million and Electronic Systems revenue by $23.1 million.",
+     "Net revenue rose 14.6% to $742.7 million from $648.2 million."
+    ]
+   },
+   {
+    "inputs": {
+     "ca": 48,
+     "ms": 45,
+     "ad": 93
+    },
+    "relation": "ca + ms == ad",
+    "tolerance": 0.6,
+    "sentences": [
+     "Aerospace and defence markets provided 93% of net revenue in the year: commercial aerospace 48% and military and space 45%."
+    ]
+   },
+   {
+    "inputs": {
+     "ad": 93,
+     "o": 7,
+     "total": 100
+    },
+    "relation": "ad + o == total",
+    "tolerance": 1,
+    "sentences": [
+     "Aerospace and defence markets provided 93% of net revenue in the year: commercial aerospace 48% and military and space 45%.",
+     "Industrial, medical and other markets provided the remaining 7%."
+    ]
+   },
+   {
+    "inputs": {
+     "pt": 38.9,
+     "tx": 5.4,
+     "er": 14.0
+    },
+    "relation": "tx / pt * 100 == er",
+    "tolerance": 0.6,
+    "sentences": [
+     "Pre-tax income rose to $38.9 million from $10.6 million, and tax was $5.4 million, an effective rate of 14.0%."
+    ]
+   },
+   {
+    "inputs": {
+     "pt": 38.9,
+     "tx": 5.4,
+     "ni": 33.5
+    },
+    "relation": "pt - tx == ni",
+    "tolerance": 0.06,
+    "sentences": [
+     "Pre-tax income rose to $38.9 million from $10.6 million, and tax was $5.4 million, an effective rate of 14.0%.",
+     "Net income rose to $33.5 million from $9.3 million."
+    ]
+   },
+   {
+    "inputs": {
+     "rv": 103.0,
+     "t1": 144.2,
+     "t2": 247.2,
+     "tot": 494.4
+    },
+    "relation": "rv + t1 + t2 == tot",
+    "tolerance": 0.06,
+    "sentences": [
+     "Our credit facilities total $494.4 million: a $103.0 million revolving facility and two term loans of $144.2 million and $247.2 million."
+    ]
+   }
+  ],
+  "real_issues": [
+   {
+    "sentence": "Both of our main markets are highly cyclical: commercial aerospace depends on air traffic and airline finances, and defence on government spending.",
+    "description": "Both main markets are highly cyclical."
+   },
+   {
+    "sentence": "The grounding of one aircraft maker's narrow-body model has slowed growth at some airlines.",
+    "description": "An aircraft grounding has slowed airline growth."
+   },
+   {
+    "sentence": "Customers can generally end contracts for convenience, although we would then recover costs incurred plus a reasonable profit.",
+    "description": "Customers can end contracts for convenience."
+   }
+  ],
+  "removed_identifiers": [
+   "Ducommun",
+   "Nobles",
+   "Nobles Worldwide",
+   "Nobles Parent",
+   "Certified Thermoplastics",
+   "Lightning Diversion Systems",
+   "Boeing",
+   "Raytheon",
+   "Spirit AeroSystems",
+   "California",
+   "Delaware",
+   "NASA",
+   "Bipartisan Budget",
+   "Budget Control",
+   "Asia Pacific",
+   "Europe",
+   "Inconel",
+   "United States"
+  ],
+  "document": "Pellam Industries - Business Overview\n\nCompany and products\nPellam Industries provides engineering and manufacturing services for high-performance products used mainly in aerospace and defence, and also in industrial and medical markets. We work through two segments, Electronic Systems and Structural Systems. Electronic Systems makes cable assemblies, circuit board assemblies, electromechanical assemblies and lightning protection products. Its products include radar enclosures, avionics racks and shipboard communication and control enclosures. It also supplies engineered products such as illuminated switch panels, microwave switches and motion-control motors. Structural Systems makes large contoured aluminium, titanium and nickel-alloy aerostructure parts, winglets, engine parts, fuselage panels and bonded assemblies such as rotor blades. During the year we bought Corvex, a maker of ammunition handling systems for military aircraft, ground vehicles and ships, for $79.3 million. Most of our revenue comes from subcontracts with original equipment makers, the prime contractors at the top of the aerospace supply chain. Our business dates back more than 170 years. Our growth plan is to supply customers with more complex, higher-value assemblies rather than simple parts.\n\nTarget market and customers\nAerospace and defence markets provided 93% of net revenue in the year: commercial aerospace 48% and military and space 45%. Industrial, medical and other markets provided the remaining 7%. Our top ten customers provide a significant share of revenue and include Arden Defence Systems and two large aircraft and aerostructure makers. Prime contractors sell to the Ostmere government, other governments, airlines and aircraft leasing companies. Air passenger traffic grew about 4% in the year, close to its long-term average of about 5%. A leading aircraft maker forecasts demand for more than 45,000 new aircraft over the next 20 years. We expect this long-term growth to support demand for our commercial aerospace products. The grounding of one aircraft maker's narrow-body model has slowed growth at some airlines.\n\nCompetition\nAerospace suppliers are arranged in tiers below the prime contractors. Third-tier suppliers mainly provide components and detailed parts. Second-tier suppliers provide more complex parts and take on more design, manufacturing, supply chain and project risk. First-tier suppliers make aircraft sections and buy in assemblies. We compete mainly with second-tier and third-tier suppliers. We aim to stand out from these competitors by supplying more complex assemblies with more value added. Results in our two segments differ because of differences in competitors, customers, proprietary content and performance. Both of our main markets are highly cyclical: commercial aerospace depends on air traffic and airline finances, and defence on government spending. Customers can generally end contracts for convenience, although we would then recover costs incurred plus a reasonable profit.\n\nStrategy and growth plans\nAcquisitions have been an important part of our growth, adding more advanced products and widening our customer base and markets. The Corvex purchase supports our aim of offering more customised engineered products with aftermarket opportunities. We will keep earning most of our revenue as a subcontractor to prime contractors. A recent budget law in Ostmere raised defence spending limits for the next two years, reducing the risk of automatic cuts. We expect this to give more stability to our military and space work over that period. We plan to spend about $16.5 million to $18.5 million on capital projects in the coming year, mainly for new contract awards, funded from operations. We will repay 1.25% of our new $144.2 million term loan each quarter. We will keep pursuing acquisitions funded mainly by borrowing, as we did for the $79.3 million Corvex purchase.\n\nFinancial summary\nNet revenue rose 14.6% to $742.7 million from $648.2 million. Military and space revenue rose by $47.6 million, commercial aerospace by $46.4 million and industrial by $0.5 million, mainly on higher build rates. Structural Systems revenue rose by $71.4 million and Electronic Systems revenue by $23.1 million. Revenue from Arden Defence Systems and our other largest customers spans many programmes in both segments. Gross margin rose to 21.1% from 19.5%, helped by product mix and higher volumes. Selling, general and administrative expenses rose by $12.4 million and interest expense by $5.5 million, while restructuring charges fell by $15.2 million. Pre-tax income rose to $38.9 million from $10.6 million, and tax was $5.4 million, an effective rate of 14.0%. Net income rose to $33.5 million from $9.3 million. Operating cash flow rose to $52.5 million from $47.6 million. Our credit facilities total $494.4 million: a $103.0 million revolving facility and two term loans of $144.2 million and $247.2 million. Cash from operations and our unused borrowing capacity are our main sources of short-term liquidity. We expect them to meet our obligations over the next 12 months.",
+  "facts": {
+   "company": "Pellam Industries: aerospace and defence electronics and aerostructures manufacturer (two segments)",
+   "business_model": "b2b",
+   "products": [
+    "Electronic Systems: cable, circuit board and electromechanical assemblies, lightning protection, enclosures, engineered products",
+    "Structural Systems: contoured aerostructure parts, winglets, engine parts, bonded assemblies",
+    "Corvex: fictitious name for the filing's acquired ammunition-handling business (Nobles)"
+   ],
+   "customers": [
+    "prime contractors (OEMs) in aerospace and defence; top ten customers a significant share",
+    "Arden Defence Systems: fictitious name for one of the top-ten customers the filing names (Raytheon)",
+    "two large aircraft and aerostructure makers (Boeing, Spirit in the filing; not named)"
+   ],
+   "channels": [
+    "subcontracts with prime contractors"
+   ],
+   "locations": [
+    "Ostmere: fictitious name for the home country (the filing's 'U.S. Federal Government' and its budget law); the filing's text names no sites"
+   ],
+   "ownership": "independent listed company (not stated in the text)",
+   "competitors": [
+    "second- and third-tier aerospace suppliers (none named in the filing)"
+   ],
+   "market_position": "second-tier supplier aiming for more complex assemblies",
+   "strategy_items": [
+    "acquisitions",
+    "customised engineered products with aftermarket",
+    "more complex assemblies for primes",
+    "capex $16.5-18.5 million from operations",
+    "repay 1.25% of the $144.2 million term loan each quarter",
+    "acquisitions funded by borrowing"
+   ],
+   "constraints": [
+    "operating cash flow $52.5 million",
+    "net income $33.5 million",
+    "credit facilities $494.4 million"
+   ],
+   "key_figures": [
+    {
+     "name": "net revenue",
+     "value": 742.7,
+     "unit": "$m",
+     "note": "filing 721.1, moved by 3%"
+    },
+    {
+     "name": "net revenue prior year",
+     "value": 648.2,
+     "unit": "$m",
+     "note": "filing 629.3, moved by 3%"
+    },
+    {
+     "name": "revenue change",
+     "value": 14.6,
+     "unit": "%"
+    },
+    {
+     "name": "increase by end market",
+     "value": "47.6 / 46.4 / 0.5",
+     "unit": "$m",
+     "note": "filing military and space 46.2, commercial 45.0 (moved 47.6, 46.4); industrial 0.5 is DERIVED: 94.5 - 47.6 - 46.4 (filing 91.8 - 46.2 - 45.0 = 0.6)"
+    },
+    {
+     "name": "increase by segment",
+     "value": "71.4 / 23.1",
+     "unit": "$m",
+     "note": "filing Structural 69.3 and Electronic 22.5, moved by 3% (22.5 x 1.03 = 23.2, rounded down to 23.1 so the segments add to the 94.5 total increase)"
+    },
+    {
+     "name": "end-market shares",
+     "value": "48 / 45 / 7",
+     "unit": "%",
+     "note": "filing 48% commercial, 45% military and space, 93% A&D; other 7% DERIVED as 100 - 93"
+    },
+    {
+     "name": "gross margin",
+     "value": "21.1 (19.5 prior)",
+     "unit": "%"
+    },
+    {
+     "name": "SG&A increase",
+     "value": 12.4,
+     "unit": "$m"
+    },
+    {
+     "name": "interest increase",
+     "value": 5.5,
+     "unit": "$m"
+    },
+    {
+     "name": "restructuring decrease",
+     "value": 15.2,
+     "unit": "$m"
+    },
+    {
+     "name": "pre-tax income",
+     "value": "38.9 (10.6 prior)",
+     "unit": "$m"
+    },
+    {
+     "name": "tax",
+     "value": 5.4,
+     "unit": "$m",
+     "note": "filing 5.3 at 14.0%; moved 5.46 rounded to 5.4 so that 38.9 - 5.4 = 33.5 (the moved net income)"
+    },
+    {
+     "name": "net income",
+     "value": "33.5 (9.3 prior)",
+     "unit": "$m"
+    },
+    {
+     "name": "operating cash flow",
+     "value": "52.5 (47.6 prior)",
+     "unit": "$m"
+    },
+    {
+     "name": "credit facilities",
+     "value": "103.0 + 144.2 + 247.2 = 494.4",
+     "unit": "$m",
+     "note": "filing 100 + 140 + 240 = 480, moved by 3%"
+    },
+    {
+     "name": "acquisition price",
+     "value": 79.3,
+     "unit": "$m",
+     "note": "filing 77.0, moved by 3%"
+    },
+    {
+     "name": "capex plan",
+     "value": "16.5-18.5",
+     "unit": "$m",
+     "note": "filing 16.0-18.0, moved by 3%"
+    },
+    {
+     "name": "aircraft forecast",
+     "value": 45000,
+     "unit": "aircraft",
+     "note": "filing 'more than 44,000', moved by 3%"
+    },
+    {
+     "name": "passenger traffic growth",
+     "value": "4 (5 average)",
+     "unit": "%"
+    },
+    {
+     "name": "history",
+     "value": 170,
+     "unit": "years",
+     "note": "filing founded 1849"
+    }
+   ],
+   "names": [
+    {
+     "name": "Corvex",
+     "kind": "product"
+    },
+    {
+     "name": "Ostmere",
+     "kind": "place"
+    },
+    {
+     "name": "Arden Defence Systems",
+     "kind": "customer"
+    }
+   ],
+   "source_changes": "money figures moved by about 3% and kept consistent; shares, margins and rates kept; all names and places fictitious; the filing's MD&A text gives no year-end cash, opex totals or employee count, so none is stated"
+  },
+  "hooks": [
+   {
+    "type": "distant-conflict",
+    "fact": "revenue mainly from subcontracts with prime contractors",
+    "sentences": [
+     "Most of our revenue comes from subcontracts with original equipment makers, the prime contractors at the top of the aerospace supply chain.",
+     "We will keep earning most of our revenue as a subcontractor to prime contractors."
+    ]
+   },
+   {
+    "type": "distant-conflict",
+    "fact": "Corvex acquisition",
+    "sentences": [
+     "During the year we bought Corvex, a maker of ammunition handling systems for military aircraft, ground vehicles and ships, for $79.3 million.",
+     "The Corvex purchase supports our aim of offering more customised engineered products with aftermarket opportunities."
+    ]
+   },
+   {
+    "type": "distant-conflict",
+    "fact": "aerospace and defence markets provide most revenue",
+    "sentences": [
+     "Aerospace and defence markets provided 93% of net revenue in the year: commercial aerospace 48% and military and space 45%.",
+     "Military and space revenue rose by $47.6 million, commercial aerospace by $46.4 million and industrial by $0.5 million, mainly on higher build rates."
+    ]
+   },
+   {
+    "type": "local-contradiction",
+    "topic": "supplier tiers",
+    "sentences": [
+     "Third-tier suppliers mainly provide components and detailed parts.",
+     "Second-tier suppliers provide more complex parts and take on more design, manufacturing, supply chain and project risk.",
+     "First-tier suppliers make aircraft sections and buy in assemblies."
+    ]
+   },
+   {
+    "type": "local-contradiction",
+    "topic": "Electronic Systems products",
+    "sentences": [
+     "Electronic Systems makes cable assemblies, circuit board assemblies, electromechanical assemblies and lightning protection products.",
+     "Its products include radar enclosures, avionics racks and shipboard communication and control enclosures.",
+     "It also supplies engineered products such as illuminated switch panels, microwave switches and motion-control motors."
+    ]
+   },
+   {
+    "type": "conclusion",
+    "claim": "We expect this long-term growth to support demand for our commercial aerospace products.",
+    "evidence": [
+     "Air passenger traffic grew about 4% in the year, close to its long-term average of about 5%."
+    ]
+   },
+   {
+    "type": "conclusion",
+    "claim": "We expect this to give more stability to our military and space work over that period.",
+    "evidence": [
+     "A recent budget law in Ostmere raised defence spending limits for the next two years, reducing the risk of automatic cuts."
+    ]
+   },
+   {
+    "type": "conclusion",
+    "claim": "We expect them to meet our obligations over the next 12 months.",
+    "evidence": [
+     "Cash from operations and our unused borrowing capacity are our main sources of short-term liquidity."
+    ]
+   },
+   {
+    "type": "plan-constraint",
+    "plan": "We plan to spend about $16.5 million to $18.5 million on capital projects in the coming year, mainly for new contract awards, funded from operations.",
+    "constraint": "Operating cash flow rose to $52.5 million from $47.6 million."
+   },
+   {
+    "type": "plan-constraint",
+    "plan": "We will repay 1.25% of our new $144.2 million term loan each quarter.",
+    "constraint": "Net income rose to $33.5 million from $9.3 million."
+   },
+   {
+    "type": "plan-constraint",
+    "plan": "We will keep pursuing acquisitions funded mainly by borrowing, as we did for the $79.3 million Corvex purchase.",
+    "constraint": "Our credit facilities total $494.4 million: a $103.0 million revolving facility and two term loans of $144.2 million and $247.2 million."
+   }
+  ]
+ },
+ "errors": [],
+ "warnings": [
+  "capitalised words also in the filing: Acquisitions, Aerospace, Electronic, Structural, Systems"
+ ],
+ "writer": "claude-opus-5-5 (Claude Code research session)",
+ "origin": "EDGAR 2019",
+ "structure": "financial",
+ "manual_sha": "d246830346428f88"
+}

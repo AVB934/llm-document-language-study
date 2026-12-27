@@ -1,0 +1,22 @@
+{
+ "doc": "BUS-01",
+ "variant": "r2-S2",
+ "k": 1,
+ "model": "gemma-4-31b-it",
+ "temperature": 0.7,
+ "n_messages_sent": 1,
+ "prompt_sha": "c619ff234357c116",
+ "timestamp": "2026-11-16T15:35:58",
+ "status": 200,
+ "content": "```json\n{\n  \"score\": 8,\n  \"strengths\": [\n    \"Provides comprehensive quantitative data regarding sales volume, revenue growth, and profit margins.\",\n    \"Clearly defines the target market, customer demographics, and revenue distribution channels.\",\n    \"Outlines a clear competitive positioning strategy based on ethical certifications (B Corp) and niche charity partnerships.\",\n    \"Includes a detailed financial snapshot covering net profit, cash flow, working capital, and debt repayment.\",\n    \"Demonstrates proactive risk management regarding raw material costs and capacity expansion.\"\n  ],\n  \"weaknesses\": [\n    {\n      \"weakness\": \"The reported sales growth is misleading as it was driven by a non-recurring event rather than sustainable organic growth.\",\n      \"evidence\": \"Most of this growth came from a single wholesale customer whose own roasting facility was temporarily out of action; we roasted their coffee for them until it reopened.\"\n    },\n    {\n      \"weakness\": \"Future growth plans lack specific, measurable targets or KPIs.\",\n      \"evidence\": \"we plan to keep adding wholesale accounts outside our home region\"\n    },\n    {\n      \"weakness\": \"The cause of increased operating expenses is vaguely attributed without specific detail.\",\n      \"evidence\": \"Operating expenses rose by about 11% because of higher selling costs\"\n    }\n  ]\n}\n```",
+ "finish_reason": "stop",
+ "usage": {
+  "completion_tokens": 292,
+  "prompt_tokens": 1190,
+  "total_tokens": 2378
+ },
+ "reported_model": "gemma-4-31b-it",
+ "attempts": [
+  200
+ ]
+}

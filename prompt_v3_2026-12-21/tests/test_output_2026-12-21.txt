@@ -1,0 +1,206 @@
+
+== prompt_v3.txt
+PASS  prompt: UTF-8, LF only, no BOM
+PASS  prompt: exactly one [document] placeholder
+PASS  prompt: ends exactly like v2 ('\n\nOverview:\n[document]\n', one final newline)
+PASS  prompt: one 'Marking scheme:' and one 'Overview:'
+PASS  prompt: marking scheme byte-identical to marking_scheme_v2.txt
+PASS  prompt: no square brackets, braces or angle brackets outside the placeholder
+PASS  prompt: no 'N/4', 'N/20' or any digit/digit pattern
+PASS  prompt: no code fence, no JSON example (no colon-quote, no '{')
+PASS  prompt: no 'Score:' line and no 'Problems:' line
+PASS  prompt: first paragraph identical to v2
+PASS  prompt: language paragraph identical to v2 (English reply, copy sentence in original language)
+PASS  prompt: second paragraph no longer says 'out of 20'
+PASS  prompt: six field lines 'key - description', keys exactly as specified and in order
+PASS  prompt: each of the five score fields says 'whole number from 0 to 4'
+PASS  prompt: flaw_description line says one string, numbered list, new line, 'None'
+PASS  prompt: says JSON and nothing else, no code fences
+PASS  prompt: says the model writes no total
+PASS  prompt: key names are plain ASCII letters and underscores
+
+== build_prompt_v3.py
+PASS  build: 24 flawed documents found
+PASS  build: check_scheme() says identical
+PASS  build: check_template() finds nothing copyable
+PASS  build: all 24 prompts = template with the LF document filled in; no CR; no bracket or N/4 anywhere
+PASS  build: same document twice -> byte-identical prompt
+PASS  build: unknown document refused
+
+== schema_v3.json
+PASS  schema: type object, additionalProperties false
+PASS  schema: properties are exactly the six keys, in order
+PASS  schema: required = the six keys, in order
+PASS  schema: five scores are integer, minimum 0, maximum 4
+PASS  schema: flaw_description is a string with minLength 1
+PASS  schema: no 'total' anywhere
+PASS  schema: parser KEYS equal the schema keys
+
+== settings_v3.json
+PASS  settings: no 'temperature' key anywhere (left out)
+PASS  settings: no 'reasoning_effort' or 'reasoning' key anywhere (model defaults)
+PASS  settings: the 3 study models + the Flash-Lite re-run
+PASS  settings: Qwen pinned to Alibaba, fallbacks off
+PASS  settings: Nano called at Mistral directly
+PASS  settings: google/gemini-3.8-flash max_tokens = the largest output its endpoint allows (65536)
+PASS  settings: mistral-5-nano max_tokens = the largest output its endpoint allows (256000)
+PASS  settings: qwen/qwen4-35b-a3b max_tokens = the largest output its endpoint allows (131072)
+PASS  settings: google/gemini-3.5-flash-lite max_tokens = the largest output its endpoint allows (65536)
+PASS  settings: every max_tokens >= 1.3 x (largest pilot thinking + largest pilot visible reply)
+PASS  settings: every model says why its max_tokens was chosen and what it does by default
+PASS  settings: response format = schema_v3.json
+PASS  settings: marked DRAFT, not frozen
+
+== parse_reply_v3.py: replies that must be ok
+PASS  ok: clean reply -> ok
+PASS  ok: scores read as given
+PASS  ok: total = sum of the five = 13
+PASS  ok: three problems, numbers removed, text exact
+PASS  ok: n_problems 3, no_problems False
+PASS  ok: no stated total field from the model
+PASS  ok: "None" -> ok, no problems, no_problems True
+PASS  ok: "none." -> ok (as v2) with a note
+PASS  ok: blank space or newlines around the JSON, pretty-printed -> ok
+PASS  ok: keys in another order -> ok, values read by name, with a note
+PASS  ok: continuation line joined with one space (as v2)
+PASS  ok: markdown bold removed (as v2) with a note
+PASS  ok: CRLF inside the string treated as LF (as v2)
+
+== numbering that could confuse the splitter
+PASS  confuse: "2." and "2019. 3." INSIDE a line do not split
+PASS  confuse: a wrapped line that STARTS with "2019. " -> needs a look (numbers 1, 2019, 2), never guessed
+PASS  confuse: a copied sentence broken so a line starts "2." -> needs a look (1, 2, 2)
+PASS  confuse: gap 1, 3 -> needs a look
+PASS  confuse: starts at 2 -> needs a look
+PASS  confuse: text before item 1 -> needs a look
+PASS  confuse: "None" followed by more text -> needs a look
+PASS  confuse: "1)" numbering accepted (as v2)
+
+== escaped quotes, Arabic and Telugu
+PASS  quotes: in the raw JSON the inner quote marks are written as \"
+PASS  quotes: escaped quote marks come out as plain " characters, 2 problems
+PASS  quotes: a written backslash before a quote survives (\\\" in JSON -> \" in text)
+PASS  Arabic: \u-escaped text differs from plain letters as raw JSON
+PASS  Arabic: plain letters and \u codes give the same parse, ok, 2 problems
+PASS  Arabic: problem text keeps the original letters exactly
+PASS  Telugu: \u-escaped text differs from plain letters as raw JSON
+PASS  Telugu: plain letters and \u codes give the same parse, ok, 2 problems
+PASS  Telugu: problem text keeps the original letters exactly
+
+== parse_reply_v3.py: replies that must be 'needs a look' (reason given, nothing guessed)
+PASS  score: competition = the text "3" -> needs a look, competition None, total None, other scores kept
+PASS  score: competition = 5 -> needs a look, competition None, total None, other scores kept
+PASS  score: competition = -1 -> needs a look, competition None, total None, other scores kept
+PASS  score: competition = 3.5 -> needs a look, competition None, total None, other scores kept
+PASS  score: competition = true -> needs a look, competition None, total None, other scores kept
+PASS  score: competition = false -> needs a look, competition None, total None, other scores kept
+PASS  score: competition = null -> needs a look, competition None, total None, other scores kept
+PASS  score: competition = 3.0 -> needs a look, competition None, total None, other scores kept
+PASS  score: competition = [3] -> needs a look, competition None, total None, other scores kept
+PASS  score: competition = "three" -> needs a look, competition None, total None, other scores kept
+PASS  keys: missing "financial_summary" -> needs a look, total None
+PASS  keys: missing "flaw_description" -> needs a look, no problems
+PASS  keys: extra "total" -> needs a look
+PASS  keys: "Competition" (capital C) -> needs a look: missing + extra
+PASS  keys: a key written twice -> needs a look, value not picked
+PASS  json: a list, not an object -> needs a look
+PASS  json: broken JSON -> needs a look
+PASS  json: NaN -> needs a look
+PASS  json: inside ```json fences -> needs a look, nothing read
+PASS  json: inside plain ``` fences -> needs a look
+PASS  json: text before the JSON -> needs a look, nothing read
+PASS  json: text after the JSON -> needs a look, nothing read
+PASS  json: two JSON objects -> needs a look
+PASS  json: no JSON at all -> needs a look
+PASS  json: empty reply '' -> needs a look
+PASS  json: empty reply '   \n' -> needs a look
+PASS  json: reply None -> needs a look
+PASS  flaw_description: empty string -> needs a look
+PASS  flaw_description: blank string -> needs a look
+PASS  flaw_description: null -> needs a look
+PASS  flaw_description: a list -> needs a look
+PASS  flaw_description: a number -> needs a look
+PASS  cut off: the reply cut at 5 points -> always needs a look, nothing read
+PASS  cut off: reason says the JSON is not closed
+PASS  cut off: complete JSON but finish_reason "length" -> needs a look
+PASS  finish_reason "stop" -> ok
+PASS  json: byte-order mark before the JSON -> needs a look (text before)
+
+== KEY TEST: same problems -> judge input byte-for-byte the same as from a v2-style reply
+PASS  key [three problems]: v2 and v3 give the same problem list and the same ok / needs-a-look
+PASS  key [three problems]: judge message byte-for-byte identical
+PASS  key [three problems]: message equals the v7 layout rebuilt by hand
+PASS  key [none]: v2 and v3 give the same problem list and the same ok / needs-a-look
+PASS  key [none]: judge message byte-for-byte identical
+PASS  key [none]: message equals the v7 layout rebuilt by hand
+PASS  key [none. lower]: v2 and v3 give the same problem list and the same ok / needs-a-look
+PASS  key [none. lower]: judge message byte-for-byte identical
+PASS  key [none. lower]: message equals the v7 layout rebuilt by hand
+PASS  key [continuation lines]: v2 and v3 give the same problem list and the same ok / needs-a-look
+PASS  key [continuation lines]: judge message byte-for-byte identical
+PASS  key [continuation lines]: message equals the v7 layout rebuilt by hand
+PASS  key [bold]: v2 and v3 give the same problem list and the same ok / needs-a-look
+PASS  key [bold]: judge message byte-for-byte identical
+PASS  key [bold]: message equals the v7 layout rebuilt by hand
+PASS  key [numbers inside lines]: v2 and v3 give the same problem list and the same ok / needs-a-look
+PASS  key [numbers inside lines]: judge message byte-for-byte identical
+PASS  key [numbers inside lines]: message equals the v7 layout rebuilt by hand
+PASS  key [Arabic]: v2 and v3 give the same problem list and the same ok / needs-a-look
+PASS  key [Arabic]: judge message byte-for-byte identical
+PASS  key [Arabic]: message equals the v7 layout rebuilt by hand
+PASS  key [Telugu]: v2 and v3 give the same problem list and the same ok / needs-a-look
+PASS  key [Telugu]: judge message byte-for-byte identical
+PASS  key [Telugu]: message equals the v7 layout rebuilt by hand
+PASS  key [escaped quotes]: v2 and v3 give the same problem list and the same ok / needs-a-look
+PASS  key [escaped quotes]: judge message byte-for-byte identical
+PASS  key [escaped quotes]: message equals the v7 layout rebuilt by hand
+PASS  key [1) numbering]: v2 and v3 give the same problem list and the same ok / needs-a-look
+PASS  key [1) numbering]: judge message byte-for-byte identical
+PASS  key [1) numbering]: message equals the v7 layout rebuilt by hand
+PASS  key [blank lines between items]: v2 and v3 give the same problem list and the same ok / needs-a-look
+PASS  key [blank lines between items]: judge message byte-for-byte identical
+PASS  key [blank lines between items]: message equals the v7 layout rebuilt by hand
+PASS  key [long single problem]: v2 and v3 give the same problem list and the same ok / needs-a-look
+PASS  key [long single problem]: judge message byte-for-byte identical
+PASS  key [long single problem]: message equals the v7 layout rebuilt by hand
+PASS  key [wrapped 2019 (needs a look)]: v2 and v3 give the same problem list and the same ok / needs-a-look
+PASS  key [gap (needs a look)]: v2 and v3 give the same problem list and the same ok / needs-a-look
+PASS  key [text first (needs a look)]: v2 and v3 give the same problem list and the same ok / needs-a-look
+PASS  key [None then text (needs a look)]: v2 and v3 give the same problem list and the same ok / needs-a-look
+PASS  key: judge_input_v3.py copies the v7 line unchanged: problems = "(no problems listed)"
+PASS  key: judge_input_v3.py copies the v7 line unchanged: problems = "\n".join(f"{i}. {p}" for i, p in enumerate(rep["
+PASS  key: judge_input_v3.py copies the v7 line unchanged: blocks = [f"{lab}\nCHANGED SENTENCE: {f['changed_sentence']}
+PASS  key: judge_input_v3.py copies the v7 line unchanged: for lab, f in zip(LABELS, fl)]
+PASS  key: judge_input_v3.py copies the v7 line unchanged: user = ("PLANTED FLAWS (use these ids in your JSON: F1, F2, 
+PASS  key: judge_input_v3.py copies the v7 line unchanged: + "\n\nREVIEWER'S NUMBERED PROBLEM LIST\n" + problems)
+PASS  key: judge_input_v3.py copies the v7 line unchanged: LABELS = ["F1", "F2", "F3", "F4"]
+
+== judge_input_v3.py
+PASS  judge: refuses a reply with needs a look
+PASS  judge: refuses a reply with problem count mismatch
+PASS  judge: refuses unless exactly 4 flaws
+PASS  judge: no problems -> "(no problems listed)"
+PASS  judge: message holds no score, total or key name
+PASS  judge: parsed record has the same fields, in the same order, as parsed_pilot_2026-12-16.jsonl
+PASS  judge: parsed record scores keyed by the v2 criterion names, in order
+PASS  judge: parsed record total 13, stated_total None, total_differs None, parse_status ok
+PASS  judge: parsed record serialises to one JSON line
+
+== safety
+PASS  safety: parse_reply_v3.py has no network, key or .env code
+PASS  safety: parse_reply_v3.py writes no files
+PASS  safety: build_prompt_v3.py has no network, key or .env code
+PASS  safety: build_prompt_v3.py writes no files
+PASS  safety: judge_input_v3.py has no network, key or .env code
+PASS  safety: judge_input_v3.py writes no files
+PASS  safety: corpus_main/study_config/prompt_v2.txt unchanged
+PASS  safety: corpus_main/study_config/marking_scheme_v2.txt unchanged
+PASS  safety: corpus_main/study_config/build_prompt.py unchanged
+PASS  safety: corpus_main/study_config/README.md unchanged
+PASS  safety: parser_fix_2026-12-16/parse_reply_2026-12-16.py unchanged
+PASS  safety: judge_2026-12-17/run_judge_2026-12-18_v7.py unchanged
+PASS  safety: judge_2026-12-16/judge_instructions_v1.txt unchanged
+PASS  safety: 24 documents unchanged
+PASS  safety: no __pycache__ created
+
+182/182 passed
