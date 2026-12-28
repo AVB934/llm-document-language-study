@@ -1,20 +1,8 @@
 # Can language models find planted flaws in business documents?
 
-Code, data and results of the English pilot rounds. **Everything here is pilot data, not the main study.** The main English replies are
-planned for January 2027.
+Code, data and results of the English pilot rounds.The main English replies are not strated yet
 
-**New here? [MODELS.md](MODELS.md) follows each model one by one:** what it was used for, its settings, replies, results and problems.
-
-## Task status (27 December 2026)
-
-| Task | Status |
-|---|---|
-| Mistral 5 Flash on 24 documents | Done: 120 of 120 replies usable |
-| GLM 5.4 on 24 documents | Not done: 3 of 4 test replies unusable |
-| Judging with GLM 5.3 Flash | Done for Mistral 5 Flash; both judge checks NOT PASSED (kappa 0.459 and 0.636) |
-| Thinking | No thinking setting sent to any study model; the Flash-Lite baseline did no thinking |
-| Mistral 5 Flash results | Score 16.06 of 20; flaws found (recall) 86.9%; precision 62.2%; F1 72.5%. All but the score carry the judge warning |
-| Flaw swaps | Not decided |
+[MODELS.md](MODELS.md) follows each model one by one:** what it was used for, its settings, replies, results and problems.
 
 ## The study in short
 
@@ -44,50 +32,6 @@ names both sides. **Found means level 2 or 3.** Full rule: `judge_2026-12-16/sco
 | Paid round 1, 22 to 27 Dec | Gemini 3.8 Flash, Mistral 5 Nano, Qwen4-35B-A3B, Gemini 3.5 Flash-Lite | GLM 5.3 Flash; 18 replies marked by hand | Done | `paid_round_2026-12-22/results_2026-12-26/out/`, `paid_round_2026-12-22/metrics_round_2026-12-27/out/` |
 | Paid round 2, 27 Dec | Mistral 5 Flash | GLM 5.3 Flash | 120 of 120 judged; **both hand checks of the judge NOT PASSED** | `paid_round2_2026-12-27/results_flash/out/` |
 
-GLM 5.4 was left out of paid round 2: 3 of its 4 test replies were unusable. Those replies are in `paid_round2_2026-12-27/test_calls/`
-and `paid_round2_2026-12-27/glm_32k_test/`.
-
-### Paid round 1: main figures
-
-| Model | Flaws found (recall, 480 replies) | Precision (462 judged replies) | F1 (462 judged replies) |
-|---|---|---|---|
-| Gemini 3.8 Flash | 85.4% | 94.0% | 89.6% |
-| Mistral 5 Nano | 76.9% | 82.3% | 79.5% |
-| Qwen4-35B-A3B | 88.3% | 25.7% | 39.8% |
-| Gemini 3.5 Flash-Lite (see note) | 46.5% | 87.8% | 59.0% |
-
-> **Note on Gemini 3.5 Flash-Lite:** a counting error in our script affects its number of listed problems, its precision and its F1. The error
-> is **not yet corrected**. Details: [MODELS.md](MODELS.md#gemini-35-flash-lite).
-
-- **Precision** is the share of listed problems that match a planted flaw. A problem that matches none may still be a real weakness of
-  the document, so low precision does not prove that a model is wrong.
-- **Judge against hand marks:** L2 kappa 0.720 on 92 flaws (rule: at least 0.70). On the 32 flaws whose marks were locked before any
-  totals were opened, kappa was 0.636. Source: `paid_round_2026-12-22/handcheck_compare_2026-12-26/out/results.txt`.
-
-### Paid round 2: main figures
-
-> **Warning: the judge did not pass either hand check for this model.** The rule was an L2 kappa of at least 0.70. The figures for flaws
-> found, precision and F1 below depend on this judge, so please read them with caution. The score does not depend on the judge.
-
-| Model | Flaws found (recall, 120 replies) | Precision | F1 | Average score (out of 20) |
-|---|---|---|---|---|
-| Mistral 5 Flash | 86.9% | 62.2% | 72.5% | 16.06 |
-
-| Hand check of the judge | Replies | Flaws marked | L2 kappa | L2 agreement (extra information) | Result |
-|---|---|---|---|---|---|
-| First | 10 | 40 | 0.459 | 90.0% | **NOT PASSED** |
-| Second | 24 new ones | 96 | 0.636 | 93.8% | **NOT PASSED** |
-
-- In every L2 disagreement (4 in the first check, 6 in the second), the hand mark counted the flaw as found and the judge did not.
-- The second check was added after the first one did not pass. Its rule was written down before its replies were picked, and it was set as
-  the only further check. The judge had already answered all 120 replies by then, but its answers for the 24 replies were still sealed.
-- Sources: `paid_round2_2026-12-27/compare_flash10/out/results.txt`, `paid_round2_2026-12-27/compare_flash24/out/results.txt`,
-  `paid_round2_2026-12-27/results_flash/out/results.txt`.
-
-## Not done yet
-
-- **The reported numbers have not been recomputed from this copy.** The files were checked by hash and some tests were run, but the
-  results scripts were not run again. `REPRODUCE.md` says how to do it.
 
 ## Folder guide
 
@@ -144,14 +88,6 @@ Note: `paid_round2_2026-12-27/README.md` is an older note, written before the Fl
 | `_backups/`, `replant_21-C4_2026-12-15/`, `gemma_screen_2026-12-14/` | Inputs and records of the last answer key changes |
 | `facts_2026-12-24/` | Running times and costs: `FACTS.md` |
 
-## What was left out
-
-- API keys, installed packages, temporary files, old versions and duplicates.
-- The November pilots, including the Arabic and Spanish ones.
-- Saved web pages of other companies, and lists of available models.
-- Keys that link hand-mark sheets to replies: `handcheck2_code_key_2026-12-20.csv`, `spot_check_key.csv`,
-  `handmark_code_key_2026-12-16.csv`. Some of those marks are not finished or not compared yet.
-
 **These do not run in this copy**, because they need a file that was left out:
 
 | What | Missing file |
@@ -165,8 +101,6 @@ Note: `paid_round2_2026-12-27/README.md` is an older note, written before the Fl
 original project folder. They are kept as a record.
 
 ## Tests
-
-Run in this copy on 27 December 2026, offline:
 
 | Test | Result |
 |---|---|
@@ -209,15 +143,3 @@ These checks describe the project as it was on the day they were written. The fi
 | `test_build_handcheck18.py` | layout equals the 24-reply sheet … | It compares with the blank 24-reply sheet, which has since been filled in. |
 | `test_compare_flash24.py` | no real output folder was made | The `out/` folder exists now, because the comparison has been run. |
 
-## File safety
-
-- This repository has 2,372 files. `MANIFEST_sha256.csv` lists the SHA-256 hash of the other 2,371. Many scripts refuse to run if a file they need has changed,
-  so please do not edit or re-save files.
-- `.gitattributes` stops git from changing line endings, which would change the hashes.
-- The copied files equal the originals, except these. In the scripts, only comment lines were added; the code is unchanged.
-  - `.gitignore` has different content here.
-  - 11 `mk_*.py` files in `corpus_main/tools/` got two comment lines at the top.
-  - 7 small tools got comment lines that explain the steps: `brief.py`, `build_final.py`, `precheck.py`, `replace_doc.py` and `report.py`
-    in `corpus_main/tools/`, `corpus_main/flaw_build/check_candidates.py`, and `model_check_2026-12-13/count_tokens.py`.
-- 15 folder notes named `README.md` and `paid_round2_2026-12-27/GLM_5.4_STORY.md` were written for this repository, and so was `MODELS.md`. They have no original.
-- Keep this repository private. Some saved replies hold an OpenRouter account ID. It is not an API key.
