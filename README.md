@@ -2,7 +2,7 @@
 
 Code, data and results of the English pilot rounds. The main study runs have not started yet.
 
-[MODELS.md](MODELS.md) follows each model one by one:** what it was used for, its settings, replies, results and problems.
+[MODELS.md](MODELS.md) follows each model one by one: what it was used for, its settings, replies, results and problems.
 
 ## The study in short
 
