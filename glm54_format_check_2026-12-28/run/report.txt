@@ -1,0 +1,54 @@
+GLM 5.4 through Mistral, strict JSON format OFF: 6 test calls (NOT study data)
+
+1. DOC-14:
+  A. Usable: yes
+  B. Each problem on its own numbered line: yes
+  Correctly written backslashes: yes (\n 2, \" 4)
+  Problems (new split): 3 | longest run of blanks: 1
+  Finish reason: stop | output tokens: 14028, of them thinking: 13625
+  Cost: $0.0642 (worked out from tokens) | model named: zai-glm-5-4 | 222.8 s
+
+2. DOC-05:
+  A. Usable: yes
+  B. Each problem on its own numbered line: yes
+  Correctly written backslashes: yes (\n 3, \" 14)
+  Problems (new split): 4 | longest run of blanks: 1
+  Finish reason: stop | output tokens: 6859, of them thinking: 6466
+  Cost: $0.0327 (worked out from tokens) | model named: zai-glm-5-4 | 48.3 s
+
+3. DOC-18:
+  A. Usable: yes
+  B. Each problem on its own numbered line: yes
+  Correctly written backslashes: yes (\n 3, \" 0)
+  Problems (new split): 4 | longest run of blanks: 1
+  Finish reason: stop | output tokens: 7718, of them thinking: 7328
+  Cost: $0.0364 (worked out from tokens) | model named: zai-glm-5-4 | 63.3 s
+
+4. DOC-14:
+  A. Usable: yes
+  B. Each problem on its own numbered line: yes
+  Correctly written backslashes: yes (\n 2, \" 4)
+  Problems (new split): 3 | longest run of blanks: 1
+  Finish reason: stop | output tokens: 7337, of them thinking: 7039
+  Cost: $0.0347 (worked out from tokens) | model named: zai-glm-5-4 | 100.9 s
+
+5. DOC-05:
+  A. Usable: yes
+  B. Each problem on its own numbered line: yes
+  Correctly written backslashes: yes (\n 3, \" 12)
+  Problems (new split): 4 | longest run of blanks: 1
+  Finish reason: stop | output tokens: 6819, of them thinking: 6425
+  Cost: $0.0325 (worked out from tokens) | model named: zai-glm-5-4 | 70.1 s
+
+6. DOC-18:
+  A. Usable: yes
+  B. Each problem on its own numbered line: yes
+  Correctly written backslashes: yes (\n 3, \" 14)
+  Problems (new split): 4 | longest run of blanks: 1
+  Finish reason: stop | output tokens: 7770, of them thinking: 7305
+  Cost: $0.0367 (worked out from tokens) | model named: zai-glm-5-4 | 59.4 s
+
+A. Usable replies: 6 of 6 (6 sent). TEST PASSED
+B. List format (reported only): no failure found
+Backslashes (reported only): written correctly in 6 of 6 answers. GLM can write them without the strict format, which supports the explanation.
+Total cost: $0.2372 of $0.50 (Mistral gives no balance to compare with)

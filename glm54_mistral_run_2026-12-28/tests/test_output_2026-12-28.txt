@@ -1,0 +1,96 @@
+PASS request = the one really sent in the passed test, only the limit differs (16,000 -> 32,000)
+PASS 120 different calls, 24 documents x 5
+PASS stop limits and re-send limits = the other paid study models
+PASS prices $1.40 / $4.40, cap $8
+PASS full: no part of the key on screen or in files
+PASS full run: 120 calls, each once, in the fixed order, exit 0
+PASS full run: right prompt for every call, sent to Mistral, key only in the header
+PASS full run: 120 usable, 240 problems, cost added up
+PASS full run: 120 raw files, 24 saved requests, lock gone
+PASS full: no part of the key on screen or in files
+PASS started again when finished: nothing sent
+PASS stop1: no part of the key on screen or in files
+PASS stop1: no part of the key on screen or in files
+PASS restart after 7: sends the other 113, none twice
+PASS kill: no part of the key on screen or in files
+PASS killed during call 3: call 3 is unclear, lock gone, counted at worst case
+PASS kill: no part of the key on screen or in files
+PASS restart after the kill: call 3 is NOT sent again, the other 117 are
+PASS raw: no part of the key on screen or in files
+PASS raw: no part of the key on screen or in files
+PASS killed after the answer was saved: read from the raw file, not sent again
+PASS raw: no part of the key on screen or in files
+PASS broken last log line: refused, nothing sent
+PASS lock: no part of the key on screen or in files
+PASS a second run at the same time is refused
+PASS tmo: no part of the key on screen or in files
+PASS tmo: no part of the key on screen or in files
+PASS timeout: never sent again, not even with --retry-refused
+PASS r429: no part of the key on screen or in files
+PASS 429: goes on with the next call, not sent again by itself
+PASS r429: no part of the key on screen or in files
+PASS r429: no part of the key on screen or in files
+PASS r429: no part of the key on screen or in files
+PASS r429: no part of the key on screen or in files
+PASS 429: at most 3 re-sends
+PASS r500: no part of the key on screen or in files
+PASS r500: no part of the key on screen or in files
+PASS r500: no part of the key on screen or in files
+PASS other refusal: at most 1 re-send
+PASS three: no part of the key on screen or in files
+PASS 3 in a row without an answer: stops
+PASS ten: no part of the key on screen or in files
+PASS 10 in total without an answer: stops
+PASS ten: no part of the key on screen or in files
+PASS ... and a restart is refused
+PASS t429: no part of the key on screen or in files
+PASS 20 times 429: stops
+PASS auth: no part of the key on screen or in files
+PASS key refused: stops at once
+PASS redir: no part of the key on screen or in files
+PASS redirects are not followed
+PASS fence: no part of the key on screen or in files
+PASS code fence and extra text: not usable, run goes on, all 120 sent once
+PASS the unusable reply is saved as it came
+PASS fence: no part of the key on screen or in files
+PASS an unusable reply is never sent again
+PASS u score 5: no part of the key on screen or in files
+PASS score 5: not usable, reason given, goes on
+PASS u no numbers in the list: no part of the key on screen or in files
+PASS no numbers in the list: not usable, reason given, goes on
+PASS u item without real text: no part of the key on screen or in files
+PASS item without real text: not usable, reason given, goes on
+PASS u missing key: no part of the key on screen or in files
+PASS missing key: not usable, reason given, goes on
+PASS cut: no part of the key on screen or in files
+PASS 2 cut-off replies in total: stops
+PASS cut: no part of the key on screen or in files
+PASS ... and a restart is refused
+PASS empty: no part of the key on screen or in files
+PASS 3 empty replies in a row: stops
+PASS json: no part of the key on screen or in files
+PASS 5 non-JSON replies in a row: stops (4 do not)
+PASS count: no part of the key on screen or in files
+PASS one-line list counted as 2 and listed; stray ending listed; both usable
+PASS another model: no part of the key on screen or in files
+PASS another model: stops at once, not counted as usable
+PASS another model: no part of the key on screen or in files
+PASS another model: later runs refused until the user decides
+PASS no token counts: no part of the key on screen or in files
+PASS no token counts: stops at once, not counted as usable
+PASS no token counts: no part of the key on screen or in files
+PASS no token counts: later runs refused until the user decides
+PASS cap: no part of the key on screen or in files
+PASS cap: stops before the call that could pass $8
+PASS cap: no part of the key on screen or in files
+PASS cap: a restart sends nothing
+PASS nokey: no part of the key on screen or in files
+PASS no key: nothing sent
+PASS refused: --run
+PASS refused: --report --i-approve
+PASS refused: --dry-run --max-calls 3
+PASS refused: --run --i-approve --max-calls 0
+PASS no other file here changed, no logs/ made
+PASS reused original files unchanged
+
+94/94 passed

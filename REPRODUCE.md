@@ -73,7 +73,7 @@ The three scripts do not need each other's output. Without `--unseal UNSEAL`, th
 open the judge's answers and show no result.
 
 The judge did not pass either hand check for this model (L2 kappa 0.459 and 0.636; the rule was at least 0.70). See the warning in
-`README.md`.
+`MODELS.md`.
 
 ### Paid round 2: earlier steps, already done
 
@@ -90,7 +90,7 @@ otherwise.
 | Parse the replies | `python -I -B -X utf8 parse_round2_flash.py --parse --i-approve` | Offline. Stops if `parsed/` or `judge_inputs/` exists |
 | First blank mark sheet, in `handcheck_flash10/` | `python -I -B -X utf8 build_handcheck_flash10.py --pick --i-approve` | Offline. Stops if the sheet exists. The saved sheet now holds the hand marks |
 | Second blank mark sheet, in `handcheck_flash24/` | `python -I -B -X utf8 build_handcheck_flash24.py --pick --i-approve` | Offline. Same as above |
-| Judge | `python -I -B -X utf8 run_judge_round2.py --run --i-approve --model zai-glm-5-3-flash` | **Paid calls**, needs a key. Does not run in this copy (see "What was left out" in `README.md`) |
+| Judge | `python -I -B -X utf8 run_judge_round2.py --run --i-approve --model zai-glm-5-3-flash` | **Paid calls**, needs a key. Does not run in this copy (see "These do not run in this copy" in `README.md`) |
 
 ## 5. New model calls
 

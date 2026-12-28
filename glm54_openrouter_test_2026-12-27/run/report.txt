@@ -1,0 +1,28 @@
+GLM 5.4 through OpenRouter, served by Z.ai: 3 test calls (NOT study data)
+
+DOC-14:
+  A. Usable: yes
+  B. Each problem on its own numbered line: NO - 3 numbered problems on one line
+  Problems: 3 | score: 18 of 20
+  Finish reason: stop | output tokens: 7148, of them thinking: 6734
+  Cost: $0.0339 (reported by OpenRouter) | provider: Z.AI | 53.1 s
+
+DOC-18:
+  A. Usable: yes
+  B. Each problem on its own numbered line: yes
+  Problems: 1 | score: 17 of 20
+  Finish reason: stop | output tokens: 6768, of them thinking: 6645
+  Cost: $0.0323 (reported by OpenRouter) | provider: Z.AI | 53.6 s
+
+DOC-05:
+  A. Usable: yes
+  B. Each problem on its own numbered line: NO - 5 numbered problems on one line
+  Problems: 5 | score: 18 of 20
+  Finish reason: stop | output tokens: 8772, of them thinking: 8051
+  Cost: $0.0411 (reported by OpenRouter) | provider: Z.AI | 64.4 s
+
+Total cost: $0.1073 of $0.50
+A. Usable replies: 3 of 3. TEST PASSED
+B. List format: FAILED in 2 reply/replies: DOC-14, DOC-05. To be decided before any full run.
+Spend check on the key: matches the counted cost
+Balance after: usage $2.846841 | limit $15.000000 | limit remaining $12.153159

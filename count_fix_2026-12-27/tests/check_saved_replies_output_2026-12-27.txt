@@ -1,0 +1,58 @@
+round 1 (study): 480 replies, 11 files without a reply (refused calls)
+   google_gemini-3.5-flash-lite: 120 replies | problems before 245, now 275 | replies changed 17
+   google_gemini-3.8-flash: 120 replies | problems before 458, now 458 | replies changed 0
+   mistral-5-nano: 120 replies | problems before 480, now 480 | replies changed 0
+   qwen_qwen4-35b-a3b: 120 replies | problems before 1838, now 1838 | replies changed 0
+round 2 (study): 120 replies, 0 files without a reply (refused calls)
+   mistral-5-flash: 120 replies | problems before 723, now 723 | replies changed 0
+first paid test: 7 replies, 0 files without a reply (refused calls)
+   google_gemini-3.5-flash-lite: 2 replies | problems before 3, now 3 | replies changed 0
+   google_gemini-3.8-flash: 2 replies | problems before 7, now 7 | replies changed 0
+   mistral-5-nano: 1 replies | problems before 5, now 5 | replies changed 0
+   qwen_qwen4-35b-a3b: 2 replies | problems before 30, now 30 | replies changed 0
+round 2 test calls: 3 replies, 0 files without a reply (refused calls)
+   mistral-5-flash: 2 replies | problems before 10, now 10 | replies changed 0
+   zai-glm-5-4: 1 replies | problems before 0, now 0 | replies changed 0
+GLM 32k test (Mistral): 3 replies, 0 files without a reply (refused calls)
+   zai-glm-5-4: 3 replies | problems before 1, now 4 | replies changed 1
+GLM test (OpenRouter): 3 replies, 0 files without a reply (refused calls)
+   z-ai/glm-5.4: 3 replies | problems before 3, now 9 | replies changed 2
+
+Replies whose count changes:
+   round 1 (study) google_gemini-3.5-flash-lite DOC-02_r1_try1 1 -> 2
+   round 1 (study) google_gemini-3.5-flash-lite DOC-02_r2_try1 1 -> 2
+   round 1 (study) google_gemini-3.5-flash-lite DOC-05_r1_try1 1 -> 4
+   round 1 (study) google_gemini-3.5-flash-lite DOC-05_r2_try1 1 -> 4
+   round 1 (study) google_gemini-3.5-flash-lite DOC-05_r4_try1 1 -> 4
+   round 1 (study) google_gemini-3.5-flash-lite DOC-06_r1_try1 1 -> 3
+   round 1 (study) google_gemini-3.5-flash-lite DOC-06_r3_try1 1 -> 3
+   round 1 (study) google_gemini-3.5-flash-lite DOC-10_r4_try1 1 -> 2
+   round 1 (study) google_gemini-3.5-flash-lite DOC-11_r2_try1 1 -> 2
+   round 1 (study) google_gemini-3.5-flash-lite DOC-11_r3_try1 1 -> 2
+   round 1 (study) google_gemini-3.5-flash-lite DOC-11_r5_try1 1 -> 2
+   round 1 (study) google_gemini-3.5-flash-lite DOC-14_r2_try1 1 -> 2
+   round 1 (study) google_gemini-3.5-flash-lite DOC-15_r1_try1 1 -> 3
+   round 1 (study) google_gemini-3.5-flash-lite DOC-16_r5_try1 1 -> 2
+   round 1 (study) google_gemini-3.5-flash-lite DOC-17_r4_try1 1 -> 2
+   round 1 (study) google_gemini-3.5-flash-lite DOC-18_r3_try1 1 -> 3
+   round 1 (study) google_gemini-3.5-flash-lite DOC-21_r3_try1 1 -> 5
+   GLM 32k test (Mistral) zai-glm-5-4 DOC-18_r1_try1 1 -> 4
+   GLM test (OpenRouter) z-ai/glm-5.4 DOC-05 1 -> 5
+   GLM test (OpenRouter) z-ai/glm-5.4 DOC-14 1 -> 3
+Warnings:
+   GLM test (OpenRouter) z-ai/glm-5.4 DOC-18 ['stray ending (JSON signs near the end); the list may be incomplete: ...d to be “rose” or “grew”.”}XXX']
+
+Free-model replies (older text format)
+   warning pilot5_english_free DOC-15|meta/muse-ember-1.1:free|3 stray ending (the last sentence has no end); the list may be incomplete: ...nly bought from outside makers
+   warning pilot5_english_free DOC-14|meta/muse-ember-1.1:free|2 stray ending (the last sentence has no end); the list may be incomplete: ...ion revenue is actually earned
+   warning pilot5_english_free DOC-24|meta/muse-ember-1.1:free|5 stray ending (the last sentence has no end); the list may be incomplete: ...ash flow with the fall in cash
+   flint_check_2026-12-20: 1 same
+   intellect_check_2026-12-20: 2 same
+   intellect_pilot_2026-12-20: 1 same
+   model_check_2026-12-13: 4 no Problems: section, not compared
+   model_check_2026-12-13: 4 same
+   names_check_2026-12-14: 5 same
+   pilot5_english_free: 360 same
+   telugu_check_2026-12-14: 1 same
+
+RESULT: AS EXPECTED

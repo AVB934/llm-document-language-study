@@ -1,6 +1,6 @@
 # The models, one by one
 
-Every model that was run or tried up to 27 December 2026. **All of it is pilot data, not the main study.** Every number comes from a file
+Every model that was run or tried up to 28 December 2026. **All of it is pilot data, not the main study.** Every number comes from a file
 saved in this repository. "Not recorded" means that no saved file says it.
 
 ## Overview
@@ -14,7 +14,7 @@ saved in this repository. "Not recorded" means that no saved file says it.
 | [Mistral 5 Nano](#mistral-5-nano) | Study model | Paid round 1 | 120 | 120 | Done |
 | [Qwen4-35B-A3B](#qwen4-35b-a3b) | Study model | Paid round 1 | 120 | 120 | Done |
 | [Mistral 5 Flash](#mistral-5-flash) | Study model | Paid round 2 | 120 | 120 | Done; **judge NOT PASSED for this model** |
-| [GLM 5.4](#glm-54) | Planned study model | Paid round 2 | 120 planned, 0 sent; 4 test calls | 1 of the 4 tests | **Dropped** |
+| [GLM 5.4](#glm-54) | Study model | Own run, 28 December | 120 | 120 | Replies done; **not judged, not scored** |
 | [Gemma 4 31B](#gemma-4-31b) | Judge, first try | Free pilot | 20 practice replies, 3 runs | 0 | **Dropped as judge** |
 | [GLM 5.3](#glm-53) | Judge | Free pilot; tried in paid round 1 | 360; 480 | 350; 0 | Replaced in paid round 1 |
 | [GLM 5.3 Flash](#glm-53-flash) | Judge | Paid rounds 1 and 2 | 480 + 120 | 462 + 120 | Done; passed for round 1, **not for round 2** |
@@ -36,8 +36,10 @@ saved in this repository. "Not recorded" means that no saved file says it.
 | | Free pilot | Paid rounds 1 and 2 |
 |---|---|---|
 | Prompt | [Prompt v2](corpus_main/study_config/prompt_v2.txt) with [marking scheme v2](corpus_main/study_config/marking_scheme_v2.txt) | [Prompt v3](prompt_v3_2026-12-21/prompt_v3.txt) with [marking scheme v3](prompt_v3_2026-12-21/marking_scheme_v3.txt) |
-| Answer format | Free text | Strict JSON, fixed by [schema_v3.json](prompt_v3_2026-12-21/schema_v3.json) |
+| Answer format | Free text | Strict JSON, fixed by [schema_v3.json](prompt_v3_2026-12-21/schema_v3.json). **Not for the GLM 5.4 run** |
 | Thinking, temperature, seed | Not sent, so each model used its own default | Not sent, so each model used its own default |
+
+The GLM 5.4 run of 28 December used the same prompt v3 and marking scheme v3, but with the strict JSON format off (see [GLM 5.4](#glm-54)).
 
 Each model read the 24 documents 5 times. Results of different rounds should not be compared directly, because the prompt and the judge
 were different.
@@ -65,6 +67,8 @@ were different.
   of these lists as one problem, so 245 listed problems should be 275. The judge's answers for 16 of the 17 were unusable, because they
   used problem numbers that our list did not have. Those 16 replies were marked by hand, so recall includes them. Precision and F1 leave
   them out. The 17th is in the precision figure with too few listed problems.
+- On 27 December a [new counting script](count_fix_2026-12-27/parse_reply_v3b.py) was built that counts these lists correctly (275). The
+  results on this page still use the old count.
 
 **Files:** free pilot [script](pilot5_english_free/run_pilot.py), [settings](pilot5_english_free/run_config.json),
 [replies and log](pilot5_results_2026-12-16/calls.jsonl), [results](metrics_2026-12-21/out/metrics_join_judge_pilot_run1/per_model.csv),
@@ -193,48 +197,52 @@ Telugu tests [1](telugu_check_2026-12-14/) and [2](names_check_2026-12-14/).
 
 ## GLM 5.4
 
-- **Used for:** planned as the second study model of paid round 2, with 120 replies. **None of the 120 was sent.** Only test calls were made.
-- **Settings sent:** output limit 128,000 in the first test and 32,000 in the second; no thinking setting. Mistral's own service. Strict JSON
-  answer format, as for the other paid models.
-- **Replies:** 4 test calls sent, 1 usable, 3 unusable. Total cost $0.77.
-- **Results:** none. The judge never saw a reply of this model.
+- **Used for:** study model, in its own run of 120 replies on 28 December. It was first planned for paid round 2 and left out there, because
+  3 of 4 test replies were unusable.
+- **Settings of the full run:** output limit 32,000; no thinking setting; **strict JSON format off**. Mistral's own service.
+- **Thinking used:** on average 10,033 tokens a reply.
 
-**The four test replies, in the order they were sent (27 December 2026)**
+> **Difference from the other models.** GLM 5.4 ran with the strict JSON format off. The other models of the paid rounds had it on. The prompt
+> still asked for the same JSON answer, and the documents were the same. This must be stated with every GLM 5.4 result.
 
-| # | Document | Output limit | What came back | Usable? | Cost |
-|---|---|---|---|---|---|
-| 1 | DOC-14 | 128,000 | Five scores and the start of the first problem. Then 3,802,080 blank characters, until the limit cut it off. 128,000 tokens, 9,022 of them thinking | **No** | $0.5656 |
-| 2 | DOC-18 | 32,000 | A complete answer: score 17 and four problems. 6,073 tokens, 5,659 of them thinking | Yes | $0.0292 |
-| 3 | DOC-05 | 32,000 | Complete, with five scores (total 19), but the problem list held only "1." and no text. 7,089 tokens, 7,035 of them thinking | **No** | $0.0337 |
-| 4 | DOC-14 | 32,000 | The same as reply 1: five scores and the start of the first problem. Then 783,582 blank characters, until the limit cut it off. 32,000 tokens, 7,288 of them thinking | **No** | $0.1432 |
+**The full run (28 December 2026)**
 
-Reply 2 put its four problems on one line, so our script counted them as one. This would have needed a correction before any study use.
+| Asked | Usable | Unusable | No answer | Problems listed | Cost | Time | Average score, recall, precision, F1 |
+|---|---|---|---|---|---|---|---|
+| 120 | 120 | 0 | 0 | 521 (2 to 9 a reply) | $5.82 | 3 h 53 min | **None yet: not judged and not scored** |
 
-**What we did**
-- After reply 1 the first test stopped by its own rule. Its second call (DOC-08) was not sent.
-- We tried again with a lower output limit of 32,000. Five calls were planned. After two unusable replies this test stopped too, by its rule.
-- GLM 5.4 was then left out of the round.
+All 120 replies finished normally, and none reached the output limit. The longest used 26,369 of the 32,000 tokens (DOC-22). The cost is
+worked out from the tokens, because Mistral does not report it.
+
+**The tests before it**
+
+| Test | Service | Strict JSON format | Usable | Cost |
+|---|---|---|---|---|
+| Two tests, 27 December | Mistral | On | 1 of 4 | $0.77 |
+| One test, 27 December | OpenRouter, provider fixed to Z.ai | On | 3 of 3 | $0.11 |
+| One test, 28 December | Mistral | **Off** | 6 of 6 | $0.24 |
+
+These 13 test replies are not study data.
+
+**Problems and what we did**
+- With the strict format on, 2 replies broke off and were filled with blank characters until the limit, and 1 had an empty problem list.
+- In all 3, a plain quote mark ended the text too early. JSON needs a backslash before a quote mark inside a text. GLM 5.4 wrote no backslash in
+  any of its 7 answers with the strict format on, and wrote them correctly in all 6 test answers with it off.
+- So the strict format is the **likely** cause. It is not proven where the backslash gets lost.
+- OpenRouter gave 3 usable replies, but 2 of them put all problems on one line and 1 ended with stray signs. The same weakness may be there.
+- We built a new counting script for problems on one line. In the full run it was not needed: every problem was on its own line.
 
 **What is not known**
-- **The cause is not proven.** The strict answer format is only a **suspected** cause. No call was made without it.
-- **Another provider has not been tried yet.** All four calls went to Mistral's service. Other settings were not tried either.
-- Four calls are too few to say how often it would fail, or how good it is at finding flaws.
+- How good GLM 5.4 is at finding the planted flaws. The judge has not seen its replies.
+- How much the strict format changes the answers themselves. No other model was run with it off.
 
-**The full request text was not logged.** The log holds the address, the output limit and a hash of the prompt. These files build the request:
-
-| File | What it adds |
-|---|---|
-| [glm_32k_test.py](paid_round2_2026-12-27/glm_32k_test.py) | Second test only: the 32,000 limit |
-| [run_round2.py](paid_round2_2026-12-27/run_round2.py) and [settings_round2.json](paid_round2_2026-12-27/settings_round2.json) | Model name and the 128,000 limit |
-| [run_round_rev1.py](paid_round_2026-12-22/run_round_rev1.py) | Sends the request |
-| [paid_test_rev1.py](paid_test_2026-12-21/paid_test_rev1.py) | Puts the request together (`build_body`) |
-| [build_prompt_v3.py](prompt_v3_2026-12-21/build_prompt_v3.py), [prompt_v3.txt](prompt_v3_2026-12-21/prompt_v3.txt), [marking_scheme_v3.txt](prompt_v3_2026-12-21/marking_scheme_v3.txt) | The prompt |
-| [schema_v3.json](prompt_v3_2026-12-21/schema_v3.json) | The strict answer format |
-| [flaw_build/flawed/](corpus_main/flaw_build/flawed/) | The document |
-
-**Files:** first test [log](paid_round2_2026-12-27/test_calls/logs/zai-glm-5-4.jsonl) and
-[reply](paid_round2_2026-12-27/test_calls/raw/zai-glm-5-4/); second test [log](paid_round2_2026-12-27/glm_32k_test/logs/zai-glm-5-4.jsonl) and
-[replies](paid_round2_2026-12-27/glm_32k_test/raw/zai-glm-5-4/); [the story in more words](paid_round2_2026-12-27/GLM_5.4_STORY.md).
+**Files:** full run [plan](glm54_mistral_run_2026-12-28/PLAN_glm54_mistral_2026-12-28_rev1.md),
+[script](glm54_mistral_run_2026-12-28/run_glm54_mistral_rev1.py), [requests](glm54_mistral_run_2026-12-28/requests/),
+[replies](glm54_mistral_run_2026-12-28/raw/zai-glm-5-4/), [log](glm54_mistral_run_2026-12-28/logs/zai-glm-5-4.jsonl);
+[why the first tests failed](glm54_format_check_2026-12-28/CHECK_AND_PLAN.md); test reports
+[OpenRouter](glm54_openrouter_test_2026-12-27/run/report.txt) and [strict format off](glm54_format_check_2026-12-28/run/report.txt); first
+tests [1](paid_round2_2026-12-27/test_calls/) and [2](paid_round2_2026-12-27/glm_32k_test/);
+[counting script](count_fix_2026-12-27/parse_reply_v3b.py); [the story in more words](paid_round2_2026-12-27/GLM_5.4_STORY.md).
 
 ---
 

@@ -1,6 +1,6 @@
 # Can language models find planted flaws in business documents?
 
-Code, data and results of the English pilot rounds.The main English replies are not strated yet
+Code, data and results of the English pilot rounds. The main study runs have not started yet.
 
 [MODELS.md](MODELS.md) follows each model one by one:** what it was used for, its settings, replies, results and problems.
 
@@ -31,6 +31,26 @@ names both sides. **Found means level 2 or 3.** Full rule: `judge_2026-12-16/sco
 | Free pilot, 15 to 21 Dec | Gemini 3.5 Flash-Lite, Nemotron 3 Ultra, Muse Ember 1.1 | GLM 5.3 | Done; 350 of 360 replies judged | `metrics_2026-12-21/out/`, `english_analysis_2026-12-19/out/` |
 | Paid round 1, 22 to 27 Dec | Gemini 3.8 Flash, Mistral 5 Nano, Qwen4-35B-A3B, Gemini 3.5 Flash-Lite | GLM 5.3 Flash; 18 replies marked by hand | Done | `paid_round_2026-12-22/results_2026-12-26/out/`, `paid_round_2026-12-22/metrics_round_2026-12-27/out/` |
 | Paid round 2, 27 Dec | Mistral 5 Flash | GLM 5.3 Flash | 120 of 120 judged; **both hand checks of the judge NOT PASSED** | `paid_round2_2026-12-27/results_flash/out/` |
+| GLM 5.4 run, 28 Dec | GLM 5.4 | None yet | 120 of 120 replies usable; **not judged, not scored** | `glm54_mistral_run_2026-12-28/` (replies only) |
+
+## GLM 5.4 in short
+
+GLM 5.4 first failed most of its test calls. The strict JSON format setting was the likely reason, so it was switched off for this model.
+
+| Step | Service | Strict JSON format | Usable replies |
+|---|---|---|---|
+| First tests, 27 Dec | Mistral | On | 1 of 4 |
+| Second test, 27 Dec | OpenRouter (run by Z.ai) | On | 3 of 3 |
+| Third test, 28 Dec | Mistral | **Off** | 6 of 6 |
+| **Full run, 28 Dec** | Mistral | **Off** | **120 of 120** |
+
+- **The full run is finished:** 24 documents, 5 replies each. It lists 521 problems, took 3 hours 53 minutes and cost $5.82 (worked out from
+  the tokens).
+- **It is not judged or scored yet.** So there is no result for how many planted flaws GLM 5.4 finds.
+- **One difference from the other models:** GLM 5.4 ran with the strict JSON format off. The other models of the paid rounds had it on. This
+  must be stated with every GLM 5.4 result.
+
+The whole story: `paid_round2_2026-12-27/GLM_5.4_STORY.md`. Settings and files: [MODELS.md](MODELS.md#glm-54).
 
 
 ## Folder guide
@@ -44,7 +64,7 @@ Note: `paid_round2_2026-12-27/README.md` is an older note, written before the Fl
 
 | To see | Open |
 |---|---|
-| Main figures | The tables above in this file |
+| Main figures | The results table of each model in `MODELS.md` |
 | Each model, one by one | `MODELS.md` |
 | Paid round 2 results. **The judge did not pass its hand checks** | `paid_round2_2026-12-27/results_flash/out/results.txt` |
 | Paid round 1 results | `paid_round_2026-12-22/results_2026-12-26/out/results.txt`, `paid_round_2026-12-22/metrics_round_2026-12-27/out/metrics.txt` |
@@ -67,12 +87,21 @@ Note: `paid_round2_2026-12-27/README.md` is an older note, written before the Fl
 | Paid round 1 | `paid_round_2026-12-22/raw/` | `paid_round_2026-12-22/judge_v9/` | `paid_round_2026-12-22/handcheck_locked_final_2026-12-26/` | `paid_round_2026-12-22/results_2026-12-26/`, `paid_round_2026-12-22/metrics_round_2026-12-27/` |
 | Paid round 2 | `paid_round2_2026-12-27/raw/` | `paid_round2_2026-12-27/judge_runs/` | `paid_round2_2026-12-27/handcheck_flash10/`, `paid_round2_2026-12-27/handcheck_flash24/` | `paid_round2_2026-12-27/results_flash/` |
 
+**GLM 5.4 (27 and 28 December), in the order it was done**
+
+| Folder | What it holds |
+|---|---|
+| `glm54_openrouter_test_2026-12-27/` | 3 test calls through OpenRouter: plan, script, requests, replies, log, report |
+| `count_fix_2026-12-27/` | New counting script: also counts problems that are written on one line. No finished result uses it |
+| `glm54_format_check_2026-12-28/` | Why the first tests failed (`CHECK_AND_PLAN.md`), and 6 test calls with the strict format off |
+| `glm54_mistral_run_2026-12-28/` | The full run: plans, scripts, 120 requests and replies, log. `run_glm54_mistral_rev1.py` made the run; `run_glm54_mistral.py` is an older version that was never used |
+
 ### 4. Checks that failed and models left out
 
 | What | Where |
 |---|---|
 | Judge checks for Mistral 5 Flash: both NOT PASSED | `paid_round2_2026-12-27/compare_flash10/`, `paid_round2_2026-12-27/compare_flash24/` |
-| GLM 5.4: 3 of 4 test replies unusable | `paid_round2_2026-12-27/GLM_5.4_STORY.md` |
+| GLM 5.4, first tests: 3 of 4 replies unusable (solved later) | `paid_round2_2026-12-27/GLM_5.4_STORY.md` |
 | Gemma as judge: three practice runs without an answer | `judge_2026-12-17/` |
 | Other models that were looked at | `model_check_2026-12-13/`, `qwen_check_2026-12-19/`, `intellect_check_2026-12-20/`, `intellect_pilot_2026-12-20/`, `flint_check_2026-12-20/` |
 | Small Telugu tests | `telugu_check_2026-12-14/`, `names_check_2026-12-14/`, `telugu_doc/` |
@@ -88,17 +117,28 @@ Note: `paid_round2_2026-12-27/README.md` is an older note, written before the Fl
 | `_backups/`, `replant_21-C4_2026-12-15/`, `gemma_screen_2026-12-14/` | Inputs and records of the last answer key changes |
 | `facts_2026-12-24/` | Running times and costs: `FACTS.md` |
 
-**These do not run in this copy**, because they need a file that was left out:
+## These do not run in this copy
 
-| What | Missing file |
-|---|---|
-| Free pilot analysis on the real data (`english_analysis_2026-12-19/`, `metrics_2026-12-21/`) | 16 December code key |
-| Judge scripts v7, v8, v9 and round 2, and the tests that load their real inputs, such as `test_judge_v8.py`, `test_judge_v9.py`, `test_round2.py` part B, `test_a_compare.py` | 16 December code key |
-| `prompt_v3_2026-12-21/tests/test_v3.py` | Saved web pages |
-| `names_check_2026-12-15/check_prompts.py` | Old backup |
+Each one needs a file that was left out. **All reported study results are still here.** "Reason" is what the project records say; where
+they say nothing, the table says so.
 
-`parser_fix_2026-12-16/test_parser_fix.py`, the scripts in `corpus_main/tools/` and a few other older scripts contain the path of the
-original project folder. They are kept as a record.
+| Missing file | What it is | Reason it was left out | What cannot run | Are the results still here? |
+|---|---|---|---|---|
+| `judge_2026-12-16/handmark_code_key_2026-12-16.csv` ("16 December code key") | List that links the codes on the hand-marking sheets (80 replies) to the replies, and so to the models | Recorded: some of those marks are not finished. 50 of the 60 replies on the test sheet are still unmarked. (Our explanation: the key would show the marker which model wrote them) | The free pilot analysis on the real data (`english_analysis_2026-12-19/`, `metrics_2026-12-21/`). The judge scripts v7, v8, v9 and round 2. Tests that load their real inputs: `test_judge_v8.py`, `test_judge_v9.py`, `test_round2.py` part B, `test_a_compare.py`. Also `pick_handcheck_2026-12-19.py` | **Yes.** Results in both `out/` folders. Judge answers in `judge_2026-12-17/judge_pilot_run1/`, `paid_round_2026-12-22/judge_v9/runs/` and `paid_round2_2026-12-27/judge_runs/` |
+| `paid_plan_2026-12-21/public_pages/` | Saved web pages of OpenRouter and Mistral with the limits and prices of the models | **Not recorded.** The records only list them as left out | `prompt_v3_2026-12-21/tests/test_v3.py` | **Yes.** Test output (192 of 192) in `prompt_v3_2026-12-21/tests/`, page hashes in `paid_plan_2026-12-21/hashes_2026-12-21.csv` |
+| `_backups/study_config_2026-12-14_before_name_change/` | The prompt before the names of the marking criteria were changed | Recorded only as a group: "old versions and duplicates" | `check_prompts.py` in `names_check_2026-12-14/` and in `names_check_2026-12-15/` | **Yes.** `check_prompts_stdout.txt` in both folders |
+| `pilot5_english_free/calls.jsonl` | The 360 replies of the free pilot (44 MB) | Recorded only as a group: "old versions and duplicates". The same file is in `pilot5_results_2026-12-16/` | `count_fix_2026-12-27/check_saved_replies.py`. It runs if you copy the file from `pilot5_results_2026-12-16/` | **Yes.** Output in `count_fix_2026-12-27/tests/` |
+| `corpus_main/tools/candidate_flaws_batch1_BUS-05_to_BUS-10_v4.csv` | Old list of possible flaws | Recorded: it was retired and replaced by v5 | `corpus_main/flaw_build/check_candidates.py` | **Partly.** The first report is here, the later one (v4) is not. Both are checks from the planning of the flaws, not study results |
+| `judge_2026-12-16/clash_sentences_v1_DRAFT.json` | Draft of the sentences that say what does not fit | Recorded only as a group: "old versions and duplicates". The approved version is here | `judge_2026-12-16/build_judge_prep.py` | **Yes.** All its outputs except the code key |
+| `corpus_main/tools/pick_sim.py` | Helper script for choosing company filings | **Not recorded** | `corpus_main/tools/replace_doc.py` | **Yes.** The final documents are in `corpus_main/` |
+| `.env` | The API keys | Recorded: it must never be added to git | Every script that sends new model calls | **Yes.** All replies used in the results are saved |
+
+- The reasons marked "recorded" come from an earlier version of this README (27 December 2026, still in the git history), from `REPRODUCE.md`
+  and from a note inside `check_candidates.py`.
+- Two more keys were left out: `handcheck2_code_key_2026-12-20.csv` and `spot_check_key.csv`. Those sheets are not filled in. No script needs
+  the two keys as input.
+- `parser_fix_2026-12-16/test_parser_fix.py`, `replant_21-C4_2026-12-15/`, the scripts in `corpus_main/tools/` and a few other older scripts
+  contain the path of the original project folder. They are kept as a record.
 
 ## Tests
 
@@ -119,6 +159,14 @@ original project folder. They are kept as a record.
 | `paid_round_2026-12-22/tests/test_run_round_rev1.py` | 186 of 193, 7 expected failures |
 | `paid_round_2026-12-22/tests/test_parse_round.py` | 104 of 105, 1 expected failure |
 | `paid_round_2026-12-22/handcheck18/tests/test_build_handcheck18.py` | 24 of 25, 1 expected failure |
+| `glm54_openrouter_test_2026-12-27/tests/test_glm54.py` | 78 of 79, 1 expected failure |
+| `count_fix_2026-12-27/tests/test_parse_reply_v3b.py` | 56 of 56 |
+| `glm54_format_check_2026-12-28/tests/test_mistral_noformat.py` | 62 of 63, 1 expected failure |
+| `glm54_mistral_run_2026-12-28/tests/test_run_glm54_mistral_rev1.py` | 280 of 281, 1 expected failure |
+| `glm54_mistral_run_2026-12-28/tests/test_run_glm54_mistral.py` (older version) | 93 of 94, 1 expected failure |
+
+The last five were run on 28 December 2026 in a temporary copy of this repository. Their expected failures are one and the same check: "no
+run/ made" or "no logs/ made". It fails because the real runs have been done since. Without those run folders, all checks passed.
 
 After the folder notes and code comments were added, these tests were run again in a temporary copy, with the same results. Four were not
 run again, because they open the real judge file or do not block it: `test_results_round.py`, `test_metrics_round.py`,
@@ -126,7 +174,7 @@ run again, because they open the real judge file or do not block it: `test_resul
 
 The other tests were not run in this copy. Run the tests one at a time: some of them check that no other file changes meanwhile.
 
-### The 10 expected failures
+### The 10 expected failures of the older tests
 
 These checks describe the project as it was on the day they were written. The files have moved on since then.
 

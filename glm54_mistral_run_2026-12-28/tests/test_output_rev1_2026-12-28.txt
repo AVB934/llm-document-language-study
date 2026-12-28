@@ -1,0 +1,283 @@
+PASS request = the one really sent in the passed test, only the limit differs (16,000 -> 32,000)
+PASS 120 different calls, 24 documents x 5
+PASS stop limits and re-send limits = the other paid study models
+PASS prices $1.40 / $4.40, cap $8
+PASS full: no part of the key on screen or in files
+PASS full run: 120 calls, each once, in the fixed order, exit 0
+PASS full run: right prompt for every call, sent to Mistral, key only in the header
+PASS full run: 120 usable, 240 problems, cost added up
+PASS full run: 120 raw files, 24 saved requests, lock gone
+PASS full: no part of the key on screen or in files
+PASS started again when finished: nothing sent
+PASS stop1: no part of the key on screen or in files
+PASS stop1: no part of the key on screen or in files
+PASS restart after 7: sends the other 113, none twice
+PASS kill: no part of the key on screen or in files
+PASS killed during call 3: call 3 is unclear, lock gone, counted at worst case
+PASS kill: no part of the key on screen or in files
+PASS restart after the kill: call 3 is NOT sent again, the other 117 are
+PASS raw: no part of the key on screen or in files
+PASS raw: no part of the key on screen or in files
+PASS killed after the answer was saved: read from the raw file, not sent again
+PASS raw: no part of the key on screen or in files
+PASS broken last log line: refused, nothing sent
+PASS lock: no part of the key on screen or in files
+PASS a second run at the same time is refused
+PASS tmo: no part of the key on screen or in files
+PASS tmo: no part of the key on screen or in files
+PASS timeout: never sent again, not even with --retry-refused
+PASS r429: no part of the key on screen or in files
+PASS 429: goes on with the next call, not sent again by itself
+PASS r429: no part of the key on screen or in files
+PASS r429: no part of the key on screen or in files
+PASS r429: no part of the key on screen or in files
+PASS r429: no part of the key on screen or in files
+PASS 429: at most 3 re-sends
+PASS r500: no part of the key on screen or in files
+PASS r500: no part of the key on screen or in files
+PASS r500: no part of the key on screen or in files
+PASS other refusal: at most 1 re-send
+PASS three: no part of the key on screen or in files
+PASS 3 in a row without an answer: stops
+PASS ten: no part of the key on screen or in files
+PASS 10 in total without an answer: stops
+PASS ten: no part of the key on screen or in files
+PASS ... and a restart is refused
+PASS t429: no part of the key on screen or in files
+PASS 20 times 429: stops
+PASS auth: no part of the key on screen or in files
+PASS key refused: stops at once
+PASS redir: no part of the key on screen or in files
+PASS redirects are not followed
+PASS na own waiting time over: no part of the key on screen or in files
+PASS own waiting time over: counts $0.1466 towards the cap
+PASS own waiting time over: not 'answered', timeout yes
+PASS na own waiting time over: no part of the key on screen or in files
+PASS own waiting time over: a restart does not send it again
+PASS na own waiting time over: no part of the key on screen or in files
+PASS na own waiting time over: no part of the key on screen or in files
+PASS na own waiting time over: no part of the key on screen or in files
+PASS na own waiting time over: no part of the key on screen or in files
+PASS na own waiting time over: no part of the key on screen or in files
+PASS own waiting time over: sent again at most 0 time(s) on request, every attempt counted
+PASS na read timeout wrapped: no part of the key on screen or in files
+PASS read timeout wrapped: counts $0.1466 towards the cap
+PASS read timeout wrapped: not 'answered', timeout yes
+PASS na read timeout wrapped: no part of the key on screen or in files
+PASS read timeout wrapped: a restart does not send it again
+PASS na read timeout wrapped: no part of the key on screen or in files
+PASS na read timeout wrapped: no part of the key on screen or in files
+PASS na read timeout wrapped: no part of the key on screen or in files
+PASS na read timeout wrapped: no part of the key on screen or in files
+PASS na read timeout wrapped: no part of the key on screen or in files
+PASS read timeout wrapped: sent again at most 0 time(s) on request, every attempt counted
+PASS na connection lost: no part of the key on screen or in files
+PASS connection lost: counts $0.1466 towards the cap
+PASS connection lost: not 'answered', timeout no
+PASS na connection lost: no part of the key on screen or in files
+PASS connection lost: a restart does not send it again
+PASS na connection lost: no part of the key on screen or in files
+PASS na connection lost: no part of the key on screen or in files
+PASS na connection lost: no part of the key on screen or in files
+PASS na connection lost: no part of the key on screen or in files
+PASS na connection lost: no part of the key on screen or in files
+PASS connection lost: sent again at most 0 time(s) on request, every attempt counted
+PASS na HTTP 408: no part of the key on screen or in files
+PASS HTTP 408: counts $0.1466 towards the cap
+PASS HTTP 408: not 'answered', timeout yes
+PASS na HTTP 408: no part of the key on screen or in files
+PASS HTTP 408: a restart does not send it again
+PASS na HTTP 408: no part of the key on screen or in files
+PASS na HTTP 408: no part of the key on screen or in files
+PASS na HTTP 408: no part of the key on screen or in files
+PASS na HTTP 408: no part of the key on screen or in files
+PASS na HTTP 408: no part of the key on screen or in files
+PASS HTTP 408: sent again at most 0 time(s) on request, every attempt counted
+PASS na HTTP 504: no part of the key on screen or in files
+PASS HTTP 504: counts $0.1466 towards the cap
+PASS HTTP 504: not 'answered', timeout yes
+PASS na HTTP 504: no part of the key on screen or in files
+PASS HTTP 504: a restart does not send it again
+PASS na HTTP 504: no part of the key on screen or in files
+PASS na HTTP 504: no part of the key on screen or in files
+PASS na HTTP 504: no part of the key on screen or in files
+PASS na HTTP 504: no part of the key on screen or in files
+PASS na HTTP 504: no part of the key on screen or in files
+PASS HTTP 504: sent again at most 0 time(s) on request, every attempt counted
+PASS na HTTP 500: no part of the key on screen or in files
+PASS HTTP 500: counts $0.1466 towards the cap
+PASS HTTP 500: not 'answered', timeout no
+PASS na HTTP 500: no part of the key on screen or in files
+PASS HTTP 500: a restart does not send it again
+PASS na HTTP 500: no part of the key on screen or in files
+PASS na HTTP 500: no part of the key on screen or in files
+PASS na HTTP 500: no part of the key on screen or in files
+PASS na HTTP 500: no part of the key on screen or in files
+PASS na HTTP 500: no part of the key on screen or in files
+PASS HTTP 500: sent again at most 1 time(s) on request, every attempt counted
+PASS na HTTP 502: no part of the key on screen or in files
+PASS HTTP 502: counts $0.1466 towards the cap
+PASS HTTP 502: not 'answered', timeout no
+PASS na HTTP 502: no part of the key on screen or in files
+PASS HTTP 502: a restart does not send it again
+PASS na HTTP 502: no part of the key on screen or in files
+PASS na HTTP 502: no part of the key on screen or in files
+PASS na HTTP 502: no part of the key on screen or in files
+PASS na HTTP 502: no part of the key on screen or in files
+PASS na HTTP 502: no part of the key on screen or in files
+PASS HTTP 502: sent again at most 1 time(s) on request, every attempt counted
+PASS na HTTP 503: no part of the key on screen or in files
+PASS HTTP 503: counts $0.1466 towards the cap
+PASS HTTP 503: not 'answered', timeout no
+PASS na HTTP 503: no part of the key on screen or in files
+PASS HTTP 503: a restart does not send it again
+PASS na HTTP 503: no part of the key on screen or in files
+PASS na HTTP 503: no part of the key on screen or in files
+PASS na HTTP 503: no part of the key on screen or in files
+PASS na HTTP 503: no part of the key on screen or in files
+PASS na HTTP 503: no part of the key on screen or in files
+PASS HTTP 503: sent again at most 1 time(s) on request, every attempt counted
+PASS na HTTP 524: no part of the key on screen or in files
+PASS HTTP 524: counts $0.1466 towards the cap
+PASS HTTP 524: not 'answered', timeout no
+PASS na HTTP 524: no part of the key on screen or in files
+PASS HTTP 524: a restart does not send it again
+PASS na HTTP 524: no part of the key on screen or in files
+PASS na HTTP 524: no part of the key on screen or in files
+PASS na HTTP 524: no part of the key on screen or in files
+PASS na HTTP 524: no part of the key on screen or in files
+PASS na HTTP 524: no part of the key on screen or in files
+PASS HTTP 524: sent again at most 1 time(s) on request, every attempt counted
+PASS na HTTP 307: no part of the key on screen or in files
+PASS HTTP 307: counts $0.1466 towards the cap
+PASS HTTP 307: not 'answered', timeout no
+PASS na HTTP 307: no part of the key on screen or in files
+PASS HTTP 307: a restart does not send it again
+PASS na HTTP 307: no part of the key on screen or in files
+PASS na HTTP 307: no part of the key on screen or in files
+PASS na HTTP 307: no part of the key on screen or in files
+PASS na HTTP 307: no part of the key on screen or in files
+PASS na HTTP 307: no part of the key on screen or in files
+PASS HTTP 307: sent again at most 0 time(s) on request, every attempt counted
+PASS na HTTP 200 with an error: no part of the key on screen or in files
+PASS HTTP 200 with an error: counts $0.1466 towards the cap
+PASS HTTP 200 with an error: not 'answered', timeout no
+PASS na HTTP 200 with an error: no part of the key on screen or in files
+PASS HTTP 200 with an error: a restart does not send it again
+PASS na HTTP 200 with an error: no part of the key on screen or in files
+PASS na HTTP 200 with an error: no part of the key on screen or in files
+PASS na HTTP 200 with an error: no part of the key on screen or in files
+PASS na HTTP 200 with an error: no part of the key on screen or in files
+PASS na HTTP 200 with an error: no part of the key on screen or in files
+PASS HTTP 200 with an error: sent again at most 0 time(s) on request, every attempt counted
+PASS na HTTP 200 unreadable: no part of the key on screen or in files
+PASS HTTP 200 unreadable: counts $0.1466 towards the cap
+PASS HTTP 200 unreadable: not 'answered', timeout no
+PASS na HTTP 200 unreadable: no part of the key on screen or in files
+PASS HTTP 200 unreadable: a restart does not send it again
+PASS na HTTP 200 unreadable: no part of the key on screen or in files
+PASS na HTTP 200 unreadable: no part of the key on screen or in files
+PASS na HTTP 200 unreadable: no part of the key on screen or in files
+PASS na HTTP 200 unreadable: no part of the key on screen or in files
+PASS na HTTP 200 unreadable: no part of the key on screen or in files
+PASS HTTP 200 unreadable: sent again at most 0 time(s) on request, every attempt counted
+PASS na HTTP 200 without choices: no part of the key on screen or in files
+PASS HTTP 200 without choices: counts $0.1466 towards the cap
+PASS HTTP 200 without choices: not 'answered', timeout no
+PASS na HTTP 200 without choices: no part of the key on screen or in files
+PASS HTTP 200 without choices: a restart does not send it again
+PASS na HTTP 200 without choices: no part of the key on screen or in files
+PASS na HTTP 200 without choices: no part of the key on screen or in files
+PASS na HTTP 200 without choices: no part of the key on screen or in files
+PASS na HTTP 200 without choices: no part of the key on screen or in files
+PASS na HTTP 200 without choices: no part of the key on screen or in files
+PASS HTTP 200 without choices: sent again at most 0 time(s) on request, every attempt counted
+PASS na HTTP 429: no part of the key on screen or in files
+PASS HTTP 429: counts $0.0000 towards the cap
+PASS HTTP 429: not 'answered', timeout no
+PASS na HTTP 429: no part of the key on screen or in files
+PASS HTTP 429: a restart does not send it again
+PASS na HTTP 429: no part of the key on screen or in files
+PASS na HTTP 429: no part of the key on screen or in files
+PASS na HTTP 429: no part of the key on screen or in files
+PASS na HTTP 429: no part of the key on screen or in files
+PASS na HTTP 429: no part of the key on screen or in files
+PASS HTTP 429: sent again at most 3 time(s) on request, every attempt counted
+PASS na HTTP 400: no part of the key on screen or in files
+PASS HTTP 400: counts $0.0000 towards the cap
+PASS HTTP 400: not 'answered', timeout no
+PASS na HTTP 400: no part of the key on screen or in files
+PASS HTTP 400: a restart does not send it again
+PASS na HTTP 400: no part of the key on screen or in files
+PASS na HTTP 400: no part of the key on screen or in files
+PASS na HTTP 400: no part of the key on screen or in files
+PASS na HTTP 400: no part of the key on screen or in files
+PASS na HTTP 400: no part of the key on screen or in files
+PASS HTTP 400: sent again at most 1 time(s) on request, every attempt counted
+PASS na HTTP 404: no part of the key on screen or in files
+PASS HTTP 404: counts $0.0000 towards the cap
+PASS HTTP 404: not 'answered', timeout no
+PASS na HTTP 404: no part of the key on screen or in files
+PASS HTTP 404: a restart does not send it again
+PASS na HTTP 404: no part of the key on screen or in files
+PASS na HTTP 404: no part of the key on screen or in files
+PASS na HTTP 404: no part of the key on screen or in files
+PASS na HTTP 404: no part of the key on screen or in files
+PASS na HTTP 404: no part of the key on screen or in files
+PASS HTTP 404: sent again at most 1 time(s) on request, every attempt counted
+PASS cap504: no part of the key on screen or in files
+PASS cap: 9 server timeouts are counted and the total still stays within $8
+PASS r500ok: no part of the key on screen or in files
+PASS r500ok: no part of the key on screen or in files
+PASS server error, then answered on the re-send: usable, both attempts counted
+PASS t3: no part of the key on screen or in files
+PASS 3 timeouts in a row: stops
+PASS old version unchanged
+PASS same order, limits, cap, prices, waiting time and pinned files as the old version
+PASS same request for all 24 documents
+PASS same code for usable, session, checks before the run, dry run and main
+PASS fence: no part of the key on screen or in files
+PASS code fence and extra text: not usable, run goes on, all 120 sent once
+PASS the unusable reply is saved as it came
+PASS fence: no part of the key on screen or in files
+PASS an unusable reply is never sent again
+PASS u score 5: no part of the key on screen or in files
+PASS score 5: not usable, reason given, goes on
+PASS u no numbers in the list: no part of the key on screen or in files
+PASS no numbers in the list: not usable, reason given, goes on
+PASS u item without real text: no part of the key on screen or in files
+PASS item without real text: not usable, reason given, goes on
+PASS u missing key: no part of the key on screen or in files
+PASS missing key: not usable, reason given, goes on
+PASS cut: no part of the key on screen or in files
+PASS 2 cut-off replies in total: stops
+PASS cut: no part of the key on screen or in files
+PASS ... and a restart is refused
+PASS empty: no part of the key on screen or in files
+PASS 3 empty replies in a row: stops
+PASS json: no part of the key on screen or in files
+PASS 5 non-JSON replies in a row: stops (4 do not)
+PASS count: no part of the key on screen or in files
+PASS one-line list counted as 2 and listed; stray ending listed; both usable
+PASS another model: no part of the key on screen or in files
+PASS another model: stops at once, not counted as usable
+PASS another model: no part of the key on screen or in files
+PASS another model: later runs refused until the user decides
+PASS no token counts: no part of the key on screen or in files
+PASS no token counts: stops at once, not counted as usable
+PASS no token counts: no part of the key on screen or in files
+PASS no token counts: later runs refused until the user decides
+PASS cap: no part of the key on screen or in files
+PASS cap: stops before the call that could pass $8
+PASS cap: no part of the key on screen or in files
+PASS cap: a restart sends nothing
+PASS nokey: no part of the key on screen or in files
+PASS no key: nothing sent
+PASS refused: --run
+PASS refused: --report --i-approve
+PASS refused: --dry-run --max-calls 3
+PASS refused: --run --i-approve --max-calls 0
+PASS no other file here changed, no logs/ made
+PASS reused original files unchanged
+
+281/281 passed

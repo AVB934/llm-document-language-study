@@ -1,0 +1,58 @@
+ok    three problems on one line
+ok    texts complete, numbers removed
+ok    a note says old and new count
+ok    scores and total kept
+ok    one per line: unchanged
+ok    brackets 1) 2)
+ok    after a closing quote mark
+ok    after a curly quote mark
+ok    after a closing bracket
+ok    line breaks and one line mixed
+ok    missing number is inside the line above
+ok    twelve on one line
+ok    item 12 text
+ok    amounts and years
+ok    number out of order (3 after 1)
+ok    number 1 again
+ok    number 4 in problem 2
+ok    year that ends a sentence
+ok    no space after the number
+ok    next number, not after a sentence end: no split, warning
+ok    text untouched
+ok    next number inside, but a real line has it: no split, warning
+ok    text untouched (2)
+ok    missing number stays needs a look
+ok    only part of a gap can be filled
+ok    list starts at 2
+ok    lines out of order
+ok    text before number 1
+ok    DOC-18 ending: warning, still ok
+ok    DOC-18 text not repaired
+ok    quote mark and brace
+ok    code fence at the end
+ok    glued letters
+ok    glued capitals
+ok    cut in the middle
+ok    normal ending 'is wrong.': no warning
+ok    normal ending "ys 'fell'": no warning
+ok    normal ending 's "fell."': no warning
+ok    normal ending '. Really?': no warning
+ok    normal ending 'l (by 3%)': no warning
+ok    normal ending 's wrong.\n': no warning
+ok    split and warning together
+ok    None
+ok    same as the old reader: empty
+ok    same as the old reader: cut-off JSON
+ok    same as the old reader: not JSON
+ok    same as the old reader: list
+ok    same as the old reader: code fence
+ok    same as the old reader: None and more
+ok    same as the old reader: bad score
+ok    same as the old reader: text after JSON
+ok    same as the old reader: key twice
+ok    same as the old reader: not text
+ok    same as the old reader: finish length
+ok    same as the old reader: bold
+ok    bad score with a split list: score issue kept
+
+56/56 passed

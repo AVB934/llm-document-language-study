@@ -1,0 +1,80 @@
+PASS rule: good list: A True, B True, 2 problems
+PASS rule: None: A True, B None, 0 problems
+PASS rule: two problems on one line: A True, B False, 2 problems
+PASS rule: list without numbers: A True, B False, 0 problems
+PASS rule: wrong numbering: A True, B False, 2 problems
+PASS rule: empty second item: A True, B False, 2 problems
+PASS rule: only '1. ': A False, B None, 0 problems
+PASS rule: cut off: A False, B True, 2 problems
+PASS rule: at the output limit: A False, B True, 2 problems
+PASS rule: JSON not closed: A False, B None, 0 problems
+PASS rule: score missing: A False, B True, 2 problems
+PASS rule: score 5: A False, B True, 2 problems
+PASS rule: score as text: A False, B True, 2 problems
+PASS rule: list missing: A False, B None, 0 problems
+PASS rule: empty reply: A False, B None, 0 problems
+PASS rule: code fence: A False, B None, 0 problems
+PASS rule: no finish reason: A False, B True, 2 problems
+PASS rule on the saved GLM reply test_calls/r DOC-14: A False, B None
+PASS rule on the saved GLM reply glm_32k_test DOC-18: A True, B False
+PASS rule on the saved GLM reply glm_32k_test DOC-05: A False, B None
+PASS rule on the saved GLM reply glm_32k_test DOC-14: A False, B None
+PASS request: same keys as the paid study models on OpenRouter
+PASS request: messages, JSON format and usage identical to theirs
+PASS request: Z.ai only, no fallback
+PASS request: limit 32,000; no thinking, temperature, seed, top_p
+PASS request: one user message, no system message
+PASS worst case of the 3 calls is under $0.50
+PASS run 1: no part of the key or its label on screen or in files
+PASS all good: passed, 3 calls in order, each once
+PASS all good: key only in the header, provider list read without it
+PASS all good: full request saved = request sent
+PASS all good: report has finish reason, tokens, cost, provider
+PASS a second start is refused, nothing sent
+PASS run 2: no part of the key or its label on screen or in files
+PASS one-line list: test passes on A, B failure said clearly
+PASS run 3: no part of the key or its label on screen or in files
+PASS unusable replies: all 3 still sent, NOT PASSED, 1 of 3 usable
+PASS run 4: no part of the key or its label on screen or in files
+PASS three replies at the limit stay under the cap
+PASS run 5: no part of the key or its label on screen or in files
+PASS HTTP 429: stops after 1 call, no retry, NOT PASSED, cost counted $0.0000
+PASS run 6: no part of the key or its label on screen or in files
+PASS HTTP 500: stops after 1 call, no retry, NOT PASSED, cost counted $0.1464
+PASS run 7: no part of the key or its label on screen or in files
+PASS redirect 307: stops after 1 call, no retry, NOT PASSED, cost counted $0.1464
+PASS run 8: no part of the key or its label on screen or in files
+PASS timeout: stops after 1 call, no retry, NOT PASSED, cost counted $0.1464
+PASS run 9: no part of the key or its label on screen or in files
+PASS error body: stops after 1 call, no retry, NOT PASSED, cost counted $0.1464
+PASS run 10: no part of the key or its label on screen or in files
+PASS another provider: stops after 1 call, no retry, NOT PASSED, cost counted $0.0300
+PASS run 11: no part of the key or its label on screen or in files
+PASS another model: stops after 1 call, no retry, NOT PASSED, cost counted $0.0300
+PASS run 12: no part of the key or its label on screen or in files
+PASS cost too high: stops after 1 call, no retry, NOT PASSED, cost counted $0.0900
+PASS run 13: no part of the key or its label on screen or in files
+PASS no cost given: worked out from the tokens
+PASS run 14: no part of the key or its label on screen or in files
+PASS the key was charged more: waits 60 s, reads again, says so
+PASS run 15: no part of the key or its label on screen or in files
+PASS balance lags: a note only
+PASS run 16: no part of the key or its label on screen or in files
+PASS provider list, status -2: nothing sent, nothing written
+PASS run 17: no part of the key or its label on screen or in files
+PASS provider list, no strict JSON: nothing sent, nothing written
+PASS run 18: no part of the key or its label on screen or in files
+PASS provider list, higher price: nothing sent, nothing written
+PASS run 19: no part of the key or its label on screen or in files
+PASS provider list, limit too low: nothing sent, nothing written
+PASS run 20: no part of the key or its label on screen or in files
+PASS provider list, Z.ai not listed: nothing sent, nothing written
+PASS run 21: no part of the key or its label on screen or in files
+PASS too little left on the key: nothing sent
+PASS run 22: no part of the key or its label on screen or in files
+PASS no key: nothing sent
+PASS --run without --i-approve is refused
+PASS redirects are never followed
+PASS no other file in this folder changed, no run/ made
+PASS the reused original files are unchanged
+79/79 passed
