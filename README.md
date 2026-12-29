@@ -37,13 +37,6 @@ names both sides. **Found means level 2 or 3.** Full rule: `judge_2026-12-16/sco
 
 GLM 5.4 first failed most of its test calls. The strict JSON format setting was the likely reason, so it was switched off for this model.
 
-| Step | Service | Strict JSON format | Usable replies |
-|---|---|---|---|
-| First tests, 27 Dec | Mistral | On | 1 of 4 |
-| Second test, 27 Dec | OpenRouter (run by Z.ai) | On | 3 of 3 |
-| Third test, 28 Dec | Mistral | **Off** | 6 of 6 |
-| **Full run, 28 Dec** | Mistral | **Off** | **120 of 120** |
-
 - **The full run is finished:** 24 documents, 5 replies each. It lists 521 problems, took 3 hours 53 minutes and cost $5.82 (worked out from
   the tokens).
 - **Results, 29 December:** average score 18.24 out of 20. It found 424 of the 480 planted flaws (recall 88.3%), with precision 84.8% and
