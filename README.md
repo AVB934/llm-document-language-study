@@ -31,7 +31,7 @@ names both sides. **Found means level 2 or 3.** Full rule: `judge_2026-12-16/sco
 | Free pilot, 15 to 21 Dec | Gemini 3.5 Flash-Lite, Nemotron 3 Ultra, Muse Ember 1.1 | GLM 5.3 | Done; 350 of 360 replies judged | `metrics_2026-12-21/out/`, `english_analysis_2026-12-19/out/` |
 | Paid round 1, 22 to 27 Dec | Gemini 3.8 Flash, Mistral 5 Nano, Qwen4-35B-A3B, Gemini 3.5 Flash-Lite | GLM 5.3 Flash; 18 replies marked by hand | Done | `paid_round_2026-12-22/results_2026-12-26/out/`, `paid_round_2026-12-22/metrics_round_2026-12-27/out/` |
 | Paid round 2, 27 Dec | Mistral 5 Flash | GLM 5.3 Flash | 120 of 120 judged; **both hand checks of the judge NOT PASSED** | `paid_round2_2026-12-27/results_flash/out/` |
-| GLM 5.4 run, 28 Dec | GLM 5.4 | None yet | 120 of 120 replies usable; **not judged, not scored** | `glm54_mistral_run_2026-12-28/` (replies only) |
+| GLM 5.4 run, 28 to 29 Dec | GLM 5.4 (strict JSON format off) | GLM 5.3 Flash | 120 of 120 judged; **hand check of the judge passed narrowly (kappa 0.715)** | `results_glm54_2026-12-29/out/` |
 
 ## GLM 5.4 in short
 
@@ -92,7 +92,7 @@ Note: `paid_round2_2026-12-27/README.md` is an older note, written before the Fl
 | Paid round 1 | `paid_round_2026-12-22/raw/` | `paid_round_2026-12-22/judge_v9/` | `paid_round_2026-12-22/handcheck_locked_final_2026-12-26/` | `paid_round_2026-12-22/results_2026-12-26/`, `paid_round_2026-12-22/metrics_round_2026-12-27/` |
 | Paid round 2 | `paid_round2_2026-12-27/raw/` | `paid_round2_2026-12-27/judge_runs/` | `paid_round2_2026-12-27/handcheck_flash10/`, `paid_round2_2026-12-27/handcheck_flash24/` | `paid_round2_2026-12-27/results_flash/` |
 
-**GLM 5.4 (27 and 28 December), in the order it was done**
+**GLM 5.4 (27 to 29 December), in the order it was done**
 
 | Folder | What it holds |
 |---|---|
@@ -100,6 +100,8 @@ Note: `paid_round2_2026-12-27/README.md` is an older note, written before the Fl
 | `count_fix_2026-12-27/` | New counting script: also counts problems that are written on one line. No finished result uses it |
 | `glm54_format_check_2026-12-28/` | Why the first tests failed (`CHECK_AND_PLAN.md`), and 6 test calls with the strict format off |
 | `glm54_mistral_run_2026-12-28/` | The full run: plans, scripts, 120 requests and replies, log. `run_glm54_mistral_rev1.py` made the run; `run_glm54_mistral.py` is an older version that was never used |
+| `glm54_judging_2026-12-28/` | Judge inputs and answers, the 24 hand-marked replies, and the judge check (`compare_glm24/`). Note: `NOTE.md`, written before the results were opened |
+| `results_glm54_2026-12-29/` | Results of GLM 5.4, with a table beside the other five paid models: `out/results.txt` |
 
 ### 4. Checks that failed and models left out
 
@@ -164,6 +166,9 @@ they say nothing, the table says so.
 | `paid_round_2026-12-22/tests/test_run_round_rev1.py` | 186 of 193, 7 expected failures |
 | `paid_round_2026-12-22/tests/test_parse_round.py` | 104 of 105, 1 expected failure |
 | `paid_round_2026-12-22/handcheck18/tests/test_build_handcheck18.py` | 24 of 25, 1 expected failure |
+| `glm54_judging_2026-12-28/tests/test_glm54_judging.py` | not run in this copy (34 of 34 in the original project folder) |
+| `glm54_judging_2026-12-28/compare_glm24/tests/test_compare_glm24.py` | not run in this copy (37 of 37 in the original project folder) |
+| `results_glm54_2026-12-29/tests/test_results_glm54.py` | not run in this copy (21 of 21 in the original project folder) |
 | `glm54_openrouter_test_2026-12-27/tests/test_glm54.py` | 78 of 79, 1 expected failure |
 | `count_fix_2026-12-27/tests/test_parse_reply_v3b.py` | 56 of 56 |
 | `glm54_format_check_2026-12-28/tests/test_mistral_noformat.py` | 62 of 63, 1 expected failure |
