@@ -1,0 +1,4 @@
+GLM 5.4, 120 replies, score out of 20 (strict JSON format off)
+Mean 18.24 | SD 1.10 | lowest 16 | highest 20 | median 18 | scored 20: 15 | average gap within a document 1.54
+Average of each part (out of 4): Company and products 3.90 | Target market and customers 3.91 | Competition 3.32 | Strategy and growth plans 3.73 | Financial summary 3.38
+Second count from the raw replies: same

@@ -1,0 +1,38 @@
+PASS block proven on a made-up file (6 ways to open it), the network, other programs and writing outside 
+PASS the real judge answers, the real sheet and .env are refused in all 6 ways 
+PASS without --unseal: SEALED, nothing written 
+PASS wrong unseal word refused 
+PASS L1, L2, L3: kappa and all four cells equal a separate calculation 
+PASS 2 by 2 table for L2 in the report has the right cells 
+PASS level table adds up to 96 
+PASS 5 disagreements listed one by one, 3 of them at L2 
+PASS judge higher 3, lower 2, equal 91 
+PASS states: same family, strict format off, one check only 
+PASS replies outside the check are not counted, no judge text shown 
+PASS saved files match hashes.csv 
+PASS a second run is refused 
+PASS kappa 0.7083: PASS 
+PASS kappa 0.69987 is shown as 0.700 but NOT PASSED (not rounded) 
+PASS 93.8% agreement but kappa 0.217: NOT PASSED, still reported in full 
+PASS kappa not defined: NOT PASSED 
+PASS STOP, no result: marks not locked yet 
+PASS STOP, no result: lock file shows 95 filled 
+PASS STOP, no result: sheet changed after locking 
+PASS STOP, no result: empty mark 
+PASS STOP, no result: mark 4 
+PASS STOP, no result: mark 2.5 
+PASS STOP, no result: 95 marks 
+PASS STOP, no result: a box twice 
+PASS STOP, no result: a reply that was not picked 
+PASS STOP, no result: changed pass rule 
+PASS STOP, no result: missing judge answer 
+PASS STOP, no result: double judge answer 
+PASS STOP, no result: another judge model 
+PASS STOP, no result: unusable judge answer 
+PASS STOP, no result: changed judge file 
+PASS a made-up sheet from the real sheet builder, filled in, is read correctly (96 marks) 
+PASS pass rule: 0.70 in the script and in the saved file, one check only 
+PASS real input files (hash only): all 5 match the pinned values 
+PASS no real output folder was made 
+PASS during the tests nothing tried to reach a blocked file, the network or an outside folder 
+37/37 passed

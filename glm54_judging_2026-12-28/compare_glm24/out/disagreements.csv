@@ -1,0 +1,8 @@
+reply_code,doc,flaw_id,hand_mark,judge_level,L2_differs
+V-56BY,DOC-24,28-L1,3,1,yes
+V-DD8K,DOC-04,08-D2,3,1,yes
+V-W58D,DOC-11,15-L1,0,3,yes
+V-NUUY,DOC-22,26-L1,3,1,yes
+V-GQK2,DOC-13,17-C1,0,1,no
+V-UBH9,DOC-15,19-L1,3,1,yes
+V-V2NC,DOC-16,20-C1,3,1,yes

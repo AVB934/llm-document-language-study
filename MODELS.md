@@ -1,6 +1,6 @@
 # The models, one by one
 
-Every model that was run or tried up to 28 December 2026. **All of it is pilot data, not the main study.** Every number comes from a file
+Every model that was run or tried up to 29 December 2026. **All of it is pilot data, not the main study.** Every number comes from a file
 saved in this repository. "Not recorded" means that no saved file says it.
 
 ## Overview
@@ -14,10 +14,10 @@ saved in this repository. "Not recorded" means that no saved file says it.
 | [Mistral 5 Nano](#mistral-5-nano) | Study model | Paid round 1 | 120 | 120 | Done |
 | [Qwen4-35B-A3B](#qwen4-35b-a3b) | Study model | Paid round 1 | 120 | 120 | Done |
 | [Mistral 5 Flash](#mistral-5-flash) | Study model | Paid round 2 | 120 | 120 | Done; **judge NOT PASSED for this model** |
-| [GLM 5.4](#glm-54) | Study model | Own run, 28 December | 120 | 120 | Replies done; **not judged, not scored** |
+| [GLM 5.4](#glm-54) | Study model | Own run, 28 December | 120 | 120 | Done; judge check **passed narrowly**; strict JSON format off |
 | [Gemma 4 31B](#gemma-4-31b) | Judge, first try | Free pilot | 20 practice replies, 3 runs | 0 | **Dropped as judge** |
 | [GLM 5.3](#glm-53) | Judge | Free pilot; tried in paid round 1 | 360; 480 | 350; 0 | Replaced in paid round 1 |
-| [GLM 5.3 Flash](#glm-53-flash) | Judge | Paid rounds 1 and 2 | 480 + 120 | 462 + 120 | Done; passed for round 1, **not for round 2** |
+| [GLM 5.3 Flash](#glm-53-flash) | Judge | Paid rounds 1 and 2; GLM 5.4 run | 480 + 120 + 120 | 462 + 120 + 120 | Done; passed for round 1, **not for round 2**, narrowly for GLM 5.4 |
 | [Intellect-4](#intellect-4) | Tried as third study model | After the free pilot | 120 | 1 | **Dropped** |
 | [Flint v1.1](#flint-v11) | Tried as third study model | After the free pilot | 2 test calls | 1 | **Dropped** |
 | [Other models](#other-models) | Small tests, document building, look-ups | None | see there | see there | Not study models |
@@ -205,11 +205,27 @@ Telugu tests [1](telugu_check_2026-12-14/) and [2](names_check_2026-12-14/).
 > **Difference from the other models.** GLM 5.4 ran with the strict JSON format off. The other models of the paid rounds had it on. The prompt
 > still asked for the same JSON answer, and the documents were the same. This must be stated with every GLM 5.4 result.
 
+> **Judge note.** The hand check of the judge passed narrowly: kappa 0.715 on 24 replies (96 flaws). The rule was at least 0.70. The judge
+> (GLM 5.3 Flash) and GLM 5.4 are from the same model family, and we did not test whether this affects the result. Recall, precision and F1
+> depend on this judge. The score does not.
+
 **The full run (28 December 2026)**
 
-| Asked | Usable | Unusable | No answer | Problems listed | Cost | Time | Average score, recall, precision, F1 |
-|---|---|---|---|---|---|---|---|
-| 120 | 120 | 0 | 0 | 521 (2 to 9 a reply) | $5.82 | 3 h 53 min | **None yet: not judged and not scored** |
+| Asked | Usable | Unusable | No answer | Problems listed | Cost | Time |
+|---|---|---|---|---|---|---|
+| 120 | 120 | 0 | 0 | 521 (2 to 9 a reply) | $5.82 | 3 h 53 min |
+
+**Results (opened 29 December 2026)**
+
+| Average score | SD | Range | Recall | Precision | F1 | Judge |
+|---|---|---|---|---|---|---|
+| 18.24 | 1.10 | 16 to 20 | 88.3% | 84.8% | 86.5% | GLM 5.3 Flash, all 120 replies, **passed narrowly** |
+
+| Found, S1 | Found, S2 | Found, S3 | Found, S4 | Found, all |
+|---|---|---|---|---|
+| 119 of 120 | 103 of 120 | 82 of 120 | 120 of 120 | 424 of 480 |
+
+Of the 521 listed problems, 442 match a planted flaw and 79 do not. Of the 96 flaws, 78 were found in all 5 replies and 7 in none.
 
 All 120 replies finished normally, and none reached the output limit. The longest used 26,369 of the 32,000 tokens (DOC-22). The cost is
 worked out from the tokens, because Mistral does not report it.
@@ -233,10 +249,12 @@ These 13 test replies are not study data.
 - We built a new counting script for problems on one line. In the full run it was not needed: every problem was on its own line.
 
 **What is not known**
-- How good GLM 5.4 is at finding the planted flaws. The judge has not seen its replies.
+- Whether a judge from another model family would give the same results.
 - How much the strict format changes the answers themselves. No other model was run with it off.
 
-**Files:** full run [plan](glm54_mistral_run_2026-12-28/PLAN_glm54_mistral_2026-12-28_rev1.md),
+**Files:** [results](results_glm54_2026-12-29/out/results.txt), [each flaw](results_glm54_2026-12-29/out/per_flaw.csv),
+[judging](glm54_judging_2026-12-28/), [hand check](glm54_judging_2026-12-28/compare_glm24/out/results.txt); full run
+[plan](glm54_mistral_run_2026-12-28/PLAN_glm54_mistral_2026-12-28_rev1.md),
 [script](glm54_mistral_run_2026-12-28/run_glm54_mistral_rev1.py), [requests](glm54_mistral_run_2026-12-28/requests/),
 [replies](glm54_mistral_run_2026-12-28/raw/zai-glm-5-4/), [log](glm54_mistral_run_2026-12-28/logs/zai-glm-5-4.jsonl);
 [why the first tests failed](glm54_format_check_2026-12-28/CHECK_AND_PLAN.md); test reports
@@ -294,7 +312,7 @@ hand checks [1](judge_2026-12-17/practice_compare_2026-12-17.csv) and
 
 ## GLM 5.3 Flash
 
-- **Used for:** judge of paid rounds 1 and 2. The professor suggested it on 26 December.
+- **Used for:** judge of paid rounds 1 and 2, and of the GLM 5.4 run. The professor suggested it on 26 December.
 - **Settings sent:** temperature 0, JSON answer, output limit 65,536, **thinking setting "high"**. Mistral's own service.
 
 | Job | Replies to judge | Usable answers | Unusable |
@@ -303,8 +321,9 @@ hand checks [1](judge_2026-12-17/practice_compare_2026-12-17.csv) and
 | 30 replies already marked by hand | 30 | 30 | 0 |
 | Paid round 1 | 480 | 462 | 18 |
 | Paid round 2 (Mistral 5 Flash) | 120 | 120 | 0 |
+| GLM 5.4 run | 120 | 120 | 0 |
 
-Total cost: $0.23.
+Total cost: $0.28.
 
 | Hand check | Flaws | Kappa | Result |
 |---|---|---|---|
@@ -313,6 +332,7 @@ Total cost: $0.23.
 | 23 replies of paid round 1 | 92 | 0.720 | Passed, by a small margin |
 | 10 replies of Mistral 5 Flash | 40 | 0.459 | **NOT PASSED** |
 | 24 new replies of Mistral 5 Flash | 96 | 0.636 | **NOT PASSED** |
+| 24 replies of GLM 5.4 | 96 | 0.715 | Passed narrowly |
 
 In the round 1 check, 32 of the 92 flaws were marked before any totals were opened. On those alone, kappa was 0.636.
 
@@ -322,13 +342,16 @@ In the round 1 check, 32 of the 92 flaws were marked before any totals were open
   whose problems our script had counted as one (see [Gemini 3.5 Flash-Lite](#gemini-35-flash-lite)). So our script is the likely cause, not the
   judge. The other 2 answers had the wrong form.
 - It did not pass for Mistral 5 Flash. We report those results with a warning and changed nothing afterwards.
+- It is from the same model family as GLM 5.4. We state this with every GLM 5.4 result.
 
 **Files:** [freeze note](paid_round_2026-12-22/judge_v9/judge_freeze_v9_2026-12-26.md),
 [script](paid_round_2026-12-22/judge_v9/run_judge_v9.py), [settings](paid_round_2026-12-22/judge_v9/judge_config_v9.json), answers and logs of
-[round 1](paid_round_2026-12-22/judge_v9/runs/) and [round 2](paid_round2_2026-12-27/judge_runs/), hand checks of the free pilot replies
+[round 1](paid_round_2026-12-22/judge_v9/runs/), [round 2](paid_round2_2026-12-27/judge_runs/) and the
+[GLM 5.4 run](glm54_judging_2026-12-28/judge_runs/), hand checks of the free pilot replies
 [1](english_analysis_2026-12-19/out/compare_v9_practice20/summary.csv) and [2](english_analysis_2026-12-19/out/compare_v9_later10/summary.csv), of
 [round 1](paid_round_2026-12-22/handcheck_compare_2026-12-26/out/results.txt), and of round 2
-[1](paid_round2_2026-12-27/compare_flash10/out/results.txt) and [2](paid_round2_2026-12-27/compare_flash24/out/results.txt).
+[1](paid_round2_2026-12-27/compare_flash10/out/results.txt) and [2](paid_round2_2026-12-27/compare_flash24/out/results.txt), and of
+[GLM 5.4](glm54_judging_2026-12-28/compare_glm24/out/results.txt).
 
 ---
 

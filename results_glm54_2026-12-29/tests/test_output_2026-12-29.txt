@@ -1,0 +1,22 @@
+PASS real open inputs and saved results: checks pass, SEALED, nothing written 
+PASS made-up data, sealed: no result shown 
+PASS wrong unseal word refused 
+PASS scores 
+PASS found by type 
+PASS listed, matched, unmatched 
+PASS precision, recall, F1 
+PASS per flaw of 5, 96 flaws 
+PASS other models equal their published figures 
+PASS GLM column of the table 
+PASS hash list matches the files 
+PASS four markings shown 
+PASS second run refused 
+PASS stops: unusable judge answer 
+PASS stops: missing judge answer 
+PASS stops: double judge answer 
+PASS stops: another judge 
+PASS stops: total not the sum 
+PASS stops: judge file hash differs 
+PASS stops: second count differs 
+PASS no forbidden file touched 
+21/21 passed

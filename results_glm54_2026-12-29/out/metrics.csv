@@ -1,0 +1,2 @@
+study_model,n_replies,n_prec_defined,n_zero_problems,flaws,found,missed,listed,matched,unmatched,matched_L2,unmatched_L2,recall,precision,f1,precision_L2,mean_recall,sd_recall,mean_precision,sd_precision,mean_f1,sd_f1,mean_fp,sd_fp,mean_listed,mean_score,sd_score,note
+zai-glm-5-4,120,120,0,480,424,56,521,442,79,421,100,0.8833,0.8484,0.8655,0.8081,0.8833,0.1518,0.8845,0.172,0.8726,0.1413,0.6583,1.0962,4.34,18.2417,1.1,unmatched does not mean proven false

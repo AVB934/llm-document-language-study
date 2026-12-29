@@ -46,9 +46,14 @@ GLM 5.4 first failed most of its test calls. The strict JSON format setting was 
 
 - **The full run is finished:** 24 documents, 5 replies each. It lists 521 problems, took 3 hours 53 minutes and cost $5.82 (worked out from
   the tokens).
-- **It is not judged or scored yet.** So there is no result for how many planted flaws GLM 5.4 finds.
-- **One difference from the other models:** GLM 5.4 ran with the strict JSON format off. The other models of the paid rounds had it on. This
-  must be stated with every GLM 5.4 result.
+- **Results, 29 December:** average score 18.24 out of 20. It found 424 of the 480 planted flaws (recall 88.3%), with precision 84.8% and
+  F1 86.5%.
+- **The judge check passed narrowly:** kappa 0.715 on 24 replies (96 flaws) marked by hand. The rule was at least 0.70.
+- **Same model family:** the judge (GLM 5.3 Flash) and GLM 5.4 are from the same family. We did not test whether this affects the result.
+- **One difference from the other models:** GLM 5.4 ran with the strict JSON format off. The other models of the paid rounds had it on.
+
+The last three points must be stated with every GLM 5.4 result. Judging and hand check: `glm54_judging_2026-12-28/`. Results, beside the
+other five paid models: `results_glm54_2026-12-29/out/results.txt`.
 
 The whole story: `paid_round2_2026-12-27/GLM_5.4_STORY.md`. Settings and files: [MODELS.md](MODELS.md#glm-54).
 

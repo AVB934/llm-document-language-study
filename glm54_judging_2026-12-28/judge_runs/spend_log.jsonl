@@ -1,0 +1,240 @@
+{"event": "reserve", "n": 1, "t": 1798481086.9131434, "at": "2026-12-28T18:04:46+00:00", "set": "glm54", "code": "V-87CK", "kind": "main first", "units": 3353000}
+{"event": "settle", "n": 1, "at": "2026-12-28T18:04:51+00:00", "units": 52795, "why": "token counts"}
+{"event": "reserve", "n": 2, "t": 1798481091.2053516, "at": "2026-12-28T18:04:51+00:00", "set": "glm54", "code": "V-RA62", "kind": "main first", "units": 3349745}
+{"event": "settle", "n": 2, "at": "2026-12-28T18:04:54+00:00", "units": 35420, "why": "token counts"}
+{"event": "reserve", "n": 3, "t": 1798481094.9547586, "at": "2026-12-28T18:04:54+00:00", "set": "glm54", "code": "V-6EWJ", "kind": "main first", "units": 3358235}
+{"event": "settle", "n": 3, "at": "2026-12-28T18:04:56+00:00", "units": 30000, "why": "token counts"}
+{"event": "reserve", "n": 4, "t": 1798481096.9175627, "at": "2026-12-28T18:04:56+00:00", "set": "glm54", "code": "V-HXMX", "kind": "main first", "units": 3353495}
+{"event": "settle", "n": 4, "at": "2026-12-28T18:04:58+00:00", "units": 30570, "why": "token counts"}
+{"event": "reserve", "n": 5, "t": 1798481098.8635104, "at": "2026-12-28T18:04:58+00:00", "set": "glm54", "code": "V-UQQK", "kind": "main first", "units": 3357725}
+{"event": "settle", "n": 5, "at": "2026-12-28T18:04:59+00:00", "units": 23505, "why": "token counts"}
+{"event": "reserve", "n": 6, "t": 1798481099.9175534, "at": "2026-12-28T18:04:59+00:00", "set": "glm54", "code": "V-MV58", "kind": "main first", "units": 3356840}
+{"event": "settle", "n": 6, "at": "2026-12-28T18:05:00+00:00", "units": 23870, "why": "token counts"}
+{"event": "reserve", "n": 7, "t": 1798481100.888909, "at": "2026-12-28T18:05:00+00:00", "set": "glm54", "code": "V-5FEA", "kind": "main first", "units": 3357755}
+{"event": "settle", "n": 7, "at": "2026-12-28T18:05:03+00:00", "units": 32480, "why": "token counts"}
+{"event": "reserve", "n": 8, "t": 1798481103.2302158, "at": "2026-12-28T18:05:03+00:00", "set": "glm54", "code": "V-FAVJ", "kind": "main first", "units": 3353375}
+{"event": "settle", "n": 8, "at": "2026-12-28T18:05:04+00:00", "units": 27925, "why": "token counts"}
+{"event": "reserve", "n": 9, "t": 1798481104.5503957, "at": "2026-12-28T18:05:04+00:00", "set": "glm54", "code": "V-V2NC", "kind": "main first", "units": 3354965}
+{"event": "settle", "n": 9, "at": "2026-12-28T18:05:06+00:00", "units": 32090, "why": "token counts"}
+{"event": "reserve", "n": 10, "t": 1798481106.7506793, "at": "2026-12-28T18:05:06+00:00", "set": "glm54", "code": "V-6PMZ", "kind": "main first", "units": 3374555}
+{"event": "settle", "n": 10, "at": "2026-12-28T18:05:08+00:00", "units": 30920, "why": "token counts"}
+{"event": "reserve", "n": 11, "t": 1798481108.9462564, "at": "2026-12-28T18:05:08+00:00", "set": "glm54", "code": "V-NAV5", "kind": "main first", "units": 3352445}
+{"event": "settle", "n": 11, "at": "2026-12-28T18:05:12+00:00", "units": 33380, "why": "token counts"}
+{"event": "reserve", "n": 12, "t": 1798481112.3496785, "at": "2026-12-28T18:05:12+00:00", "set": "glm54", "code": "V-6KYD", "kind": "main first", "units": 3364010}
+{"event": "settle", "n": 12, "at": "2026-12-28T18:05:13+00:00", "units": 28340, "why": "token counts"}
+{"event": "reserve", "n": 13, "t": 1798481113.8129938, "at": "2026-12-28T18:05:13+00:00", "set": "glm54", "code": "V-UYWU", "kind": "main first", "units": 3359030}
+{"event": "settle", "n": 13, "at": "2026-12-28T18:05:15+00:00", "units": 26975, "why": "token counts"}
+{"event": "reserve", "n": 14, "t": 1798481115.4917111, "at": "2026-12-28T18:05:15+00:00", "set": "glm54", "code": "V-2NTQ", "kind": "main first", "units": 3353990}
+{"event": "settle", "n": 14, "at": "2026-12-28T18:05:18+00:00", "units": 29985, "why": "token counts"}
+{"event": "reserve", "n": 15, "t": 1798481118.4163232, "at": "2026-12-28T18:05:18+00:00", "set": "glm54", "code": "V-9RW5", "kind": "main first", "units": 3348845}
+{"event": "settle", "n": 15, "at": "2026-12-28T18:05:21+00:00", "units": 31220, "why": "token counts"}
+{"event": "reserve", "n": 16, "t": 1798481121.4748034, "at": "2026-12-28T18:05:21+00:00", "set": "glm54", "code": "V-TJJC", "kind": "main first", "units": 3374855}
+{"event": "settle", "n": 16, "at": "2026-12-28T18:05:24+00:00", "units": 40240, "why": "token counts"}
+{"event": "reserve", "n": 17, "t": 1798481124.7294433, "at": "2026-12-28T18:05:24+00:00", "set": "glm54", "code": "V-3ASA", "kind": "main first", "units": 3358970}
+{"event": "settle", "n": 17, "at": "2026-12-28T18:05:28+00:00", "units": 36415, "why": "token counts"}
+{"event": "reserve", "n": 18, "t": 1798481128.3249745, "at": "2026-12-28T18:05:28+00:00", "set": "glm54", "code": "V-UEEE", "kind": "main first", "units": 3352085}
+{"event": "settle", "n": 18, "at": "2026-12-28T18:05:30+00:00", "units": 32105, "why": "token counts"}
+{"event": "reserve", "n": 19, "t": 1798481148.7457097, "at": "2026-12-28T18:05:48+00:00", "set": "glm54", "code": "V-B66R", "kind": "main first", "units": 3352145}
+{"event": "settle", "n": 19, "at": "2026-12-28T18:05:50+00:00", "units": 29295, "why": "token counts"}
+{"event": "reserve", "n": 20, "t": 1798481152.4034169, "at": "2026-12-28T18:05:52+00:00", "set": "glm54", "code": "V-NUNY", "kind": "main first", "units": 3360785}
+{"event": "settle", "n": 20, "at": "2026-12-28T18:05:54+00:00", "units": 27515, "why": "token counts"}
+{"event": "reserve", "n": 21, "t": 1798481156.47855, "at": "2026-12-28T18:05:56+00:00", "set": "glm54", "code": "V-QZWF", "kind": "main first", "units": 3356285}
+{"event": "settle", "n": 21, "at": "2026-12-28T18:05:58+00:00", "units": 29005, "why": "token counts"}
+{"event": "reserve", "n": 22, "t": 1798481158.186268, "at": "2026-12-28T18:05:58+00:00", "set": "glm54", "code": "V-GASE", "kind": "main first", "units": 3359315}
+{"event": "settle", "n": 22, "at": "2026-12-28T18:06:07+00:00", "units": 99625, "why": "token counts"}
+{"event": "reserve", "n": 23, "t": 1798481167.2233899, "at": "2026-12-28T18:06:07+00:00", "set": "glm54", "code": "V-CRA2", "kind": "main first", "units": 3347870}
+{"event": "settle", "n": 23, "at": "2026-12-28T18:06:14+00:00", "units": 55585, "why": "token counts"}
+{"event": "reserve", "n": 24, "t": 1798481174.8688893, "at": "2026-12-28T18:06:14+00:00", "set": "glm54", "code": "V-8VXS", "kind": "main first", "units": 3351740}
+{"event": "settle", "n": 24, "at": "2026-12-28T18:06:16+00:00", "units": 29645, "why": "token counts"}
+{"event": "reserve", "n": 25, "t": 1798481177.0063474, "at": "2026-12-28T18:06:17+00:00", "set": "glm54", "code": "V-UTMF", "kind": "main first", "units": 3365270}
+{"event": "settle", "n": 25, "at": "2026-12-28T18:06:19+00:00", "units": 25360, "why": "token counts"}
+{"event": "reserve", "n": 26, "t": 1798481179.0353668, "at": "2026-12-28T18:06:19+00:00", "set": "glm54", "code": "V-AM59", "kind": "main first", "units": 3364430}
+{"event": "settle", "n": 26, "at": "2026-12-28T18:06:21+00:00", "units": 35385, "why": "token counts"}
+{"event": "reserve", "n": 27, "t": 1798481181.4642208, "at": "2026-12-28T18:06:21+00:00", "set": "glm54", "code": "V-6S85", "kind": "main first", "units": 3361295}
+{"event": "settle", "n": 27, "at": "2026-12-28T18:06:22+00:00", "units": 27850, "why": "token counts"}
+{"event": "reserve", "n": 28, "t": 1798481182.8931763, "at": "2026-12-28T18:06:22+00:00", "set": "glm54", "code": "V-9NV2", "kind": "main first", "units": 3353150}
+{"event": "settle", "n": 28, "at": "2026-12-28T18:06:25+00:00", "units": 28400, "why": "token counts"}
+{"event": "reserve", "n": 29, "t": 1798481185.0766773, "at": "2026-12-28T18:06:25+00:00", "set": "glm54", "code": "V-G4EZ", "kind": "main first", "units": 3355985}
+{"event": "settle", "n": 29, "at": "2026-12-28T18:06:36+00:00", "units": 26525, "why": "token counts"}
+{"event": "reserve", "n": 30, "t": 1798481196.1179829, "at": "2026-12-28T18:06:36+00:00", "set": "glm54", "code": "V-F7MS", "kind": "main first", "units": 3355445}
+{"event": "settle", "n": 30, "at": "2026-12-28T18:06:37+00:00", "units": 24305, "why": "token counts"}
+{"event": "reserve", "n": 31, "t": 1798481197.1968977, "at": "2026-12-28T18:06:37+00:00", "set": "glm54", "code": "V-JY88", "kind": "main first", "units": 3370295}
+{"event": "settle", "n": 31, "at": "2026-12-28T18:06:39+00:00", "units": 34650, "why": "token counts"}
+{"event": "reserve", "n": 32, "t": 1798481199.7454624, "at": "2026-12-28T18:06:39+00:00", "set": "glm54", "code": "V-7MB8", "kind": "main first", "units": 3360020}
+{"event": "settle", "n": 32, "at": "2026-12-28T18:06:42+00:00", "units": 35960, "why": "token counts"}
+{"event": "reserve", "n": 33, "t": 1798481202.3761935, "at": "2026-12-28T18:06:42+00:00", "set": "glm54", "code": "V-NUUY", "kind": "main first", "units": 3351980}
+{"event": "settle", "n": 33, "at": "2026-12-28T18:06:45+00:00", "units": 31560, "why": "token counts"}
+{"event": "reserve", "n": 34, "t": 1798481205.0867767, "at": "2026-12-28T18:06:45+00:00", "set": "glm54", "code": "V-PSU3", "kind": "main first", "units": 3357260}
+{"event": "settle", "n": 34, "at": "2026-12-28T18:06:46+00:00", "units": 23940, "why": "token counts"}
+{"event": "reserve", "n": 35, "t": 1798481206.1586618, "at": "2026-12-28T18:06:46+00:00", "set": "glm54", "code": "V-3TKZ", "kind": "main first", "units": 3360935}
+{"event": "settle", "n": 35, "at": "2026-12-28T18:06:48+00:00", "units": 35600, "why": "token counts"}
+{"event": "reserve", "n": 36, "t": 1798481208.2670946, "at": "2026-12-28T18:06:48+00:00", "set": "glm54", "code": "V-TARP", "kind": "main first", "units": 3355565}
+{"event": "settle", "n": 36, "at": "2026-12-28T18:06:50+00:00", "units": 27630, "why": "token counts"}
+{"event": "reserve", "n": 37, "t": 1798481210.4033267, "at": "2026-12-28T18:06:50+00:00", "set": "glm54", "code": "V-GV5P", "kind": "main first", "units": 3355370}
+{"event": "settle", "n": 37, "at": "2026-12-28T18:06:51+00:00", "units": 28060, "why": "token counts"}
+{"event": "reserve", "n": 38, "t": 1798481213.834365, "at": "2026-12-28T18:06:53+00:00", "set": "glm54", "code": "V-F59H", "kind": "main first", "units": 3364355}
+{"event": "settle", "n": 38, "at": "2026-12-28T18:06:55+00:00", "units": 32525, "why": "token counts"}
+{"event": "reserve", "n": 39, "t": 1798481217.311706, "at": "2026-12-28T18:06:57+00:00", "set": "glm54", "code": "V-99M4", "kind": "main first", "units": 3356105}
+{"event": "settle", "n": 39, "at": "2026-12-28T18:06:59+00:00", "units": 46015, "why": "token counts"}
+{"event": "reserve", "n": 40, "t": 1798481219.9692, "at": "2026-12-28T18:06:59+00:00", "set": "glm54", "code": "V-RNZS", "kind": "main first", "units": 3353915}
+{"event": "settle", "n": 40, "at": "2026-12-28T18:07:01+00:00", "units": 26910, "why": "token counts"}
+{"event": "reserve", "n": 41, "t": 1798481229.1858623, "at": "2026-12-28T18:07:09+00:00", "set": "glm54", "code": "V-25GF", "kind": "main first", "units": 3355895}
+{"event": "settle", "n": 41, "at": "2026-12-28T18:07:11+00:00", "units": 26630, "why": "token counts"}
+{"event": "reserve", "n": 42, "t": 1798481235.9339502, "at": "2026-12-28T18:07:15+00:00", "set": "glm54", "code": "V-98FR", "kind": "main first", "units": 3354710}
+{"event": "settle", "n": 42, "at": "2026-12-28T18:07:18+00:00", "units": 33240, "why": "token counts"}
+{"event": "reserve", "n": 43, "t": 1798481238.390763, "at": "2026-12-28T18:07:18+00:00", "set": "glm54", "code": "V-597T", "kind": "main first", "units": 3356180}
+{"event": "settle", "n": 43, "at": "2026-12-28T18:07:23+00:00", "units": 59055, "why": "token counts"}
+{"event": "reserve", "n": 44, "t": 1798481243.3242686, "at": "2026-12-28T18:07:23+00:00", "set": "glm54", "code": "V-FFZF", "kind": "main first", "units": 3361115}
+{"event": "settle", "n": 44, "at": "2026-12-28T18:08:00+00:00", "units": 367740, "why": "token counts"}
+{"event": "reserve", "n": 45, "t": 1798481280.808495, "at": "2026-12-28T18:08:00+00:00", "set": "glm54", "code": "V-BHSA", "kind": "main first", "units": 3350945}
+{"event": "settle", "n": 45, "at": "2026-12-28T18:08:02+00:00", "units": 25675, "why": "token counts"}
+{"event": "reserve", "n": 46, "t": 1798481282.4583442, "at": "2026-12-28T18:08:02+00:00", "set": "glm54", "code": "V-RVME", "kind": "main first", "units": 3352820}
+{"event": "settle", "n": 46, "at": "2026-12-28T18:08:03+00:00", "units": 22965, "why": "token counts"}
+{"event": "reserve", "n": 47, "t": 1798481283.8809044, "at": "2026-12-28T18:08:03+00:00", "set": "glm54", "code": "V-6KZ4", "kind": "main first", "units": 3358055}
+{"event": "settle", "n": 47, "at": "2026-12-28T18:08:07+00:00", "units": 35210, "why": "token counts"}
+{"event": "reserve", "n": 48, "t": 1798481287.1915224, "at": "2026-12-28T18:08:07+00:00", "set": "glm54", "code": "V-BDYF", "kind": "main first", "units": 3352865}
+{"event": "settle", "n": 48, "at": "2026-12-28T18:08:09+00:00", "units": 33760, "why": "token counts"}
+{"event": "reserve", "n": 49, "t": 1798481289.947395, "at": "2026-12-28T18:08:09+00:00", "set": "glm54", "code": "V-Q4AE", "kind": "main first", "units": 3349505}
+{"event": "settle", "n": 49, "at": "2026-12-28T18:08:11+00:00", "units": 26545, "why": "token counts"}
+{"event": "reserve", "n": 50, "t": 1798481291.999628, "at": "2026-12-28T18:08:11+00:00", "set": "glm54", "code": "V-BUY7", "kind": "main first", "units": 3356885}
+{"event": "settle", "n": 50, "at": "2026-12-28T18:08:13+00:00", "units": 27410, "why": "token counts"}
+{"event": "reserve", "n": 51, "t": 1798481293.6719196, "at": "2026-12-28T18:08:13+00:00", "set": "glm54", "code": "V-PXYX", "kind": "main first", "units": 3357890}
+{"event": "settle", "n": 51, "at": "2026-12-28T18:08:15+00:00", "units": 23635, "why": "token counts"}
+{"event": "reserve", "n": 52, "t": 1798481295.3496194, "at": "2026-12-28T18:08:15+00:00", "set": "glm54", "code": "V-WSP3", "kind": "main first", "units": 3353570}
+{"event": "settle", "n": 52, "at": "2026-12-28T18:08:17+00:00", "units": 32440, "why": "token counts"}
+{"event": "reserve", "n": 53, "t": 1798481297.1387312, "at": "2026-12-28T18:08:17+00:00", "set": "glm54", "code": "V-WPTX", "kind": "main first", "units": 3357245}
+{"event": "settle", "n": 53, "at": "2026-12-28T18:08:19+00:00", "units": 29815, "why": "token counts"}
+{"event": "reserve", "n": 54, "t": 1798481299.7053401, "at": "2026-12-28T18:08:19+00:00", "set": "glm54", "code": "V-94UF", "kind": "main first", "units": 3351335}
+{"event": "settle", "n": 54, "at": "2026-12-28T18:08:20+00:00", "units": 25290, "why": "token counts"}
+{"event": "reserve", "n": 55, "t": 1798481300.9408016, "at": "2026-12-28T18:08:20+00:00", "set": "glm54", "code": "V-QDD3", "kind": "main first", "units": 3350435}
+{"event": "settle", "n": 55, "at": "2026-12-28T18:08:23+00:00", "units": 25780, "why": "token counts"}
+{"event": "reserve", "n": 56, "t": 1798481303.63, "at": "2026-12-28T18:08:23+00:00", "set": "glm54", "code": "V-KT28", "kind": "main first", "units": 3353120}
+{"event": "settle", "n": 56, "at": "2026-12-28T18:08:25+00:00", "units": 26905, "why": "token counts"}
+{"event": "reserve", "n": 57, "t": 1798481305.882345, "at": "2026-12-28T18:08:25+00:00", "set": "glm54", "code": "V-7AMJ", "kind": "main first", "units": 3351050}
+{"event": "settle", "n": 57, "at": "2026-12-28T18:08:27+00:00", "units": 28495, "why": "token counts"}
+{"event": "reserve", "n": 58, "t": 1798481307.8823674, "at": "2026-12-28T18:08:27+00:00", "set": "glm54", "code": "V-4EVG", "kind": "main first", "units": 3352700}
+{"event": "settle", "n": 58, "at": "2026-12-28T18:08:33+00:00", "units": 64700, "why": "token counts"}
+{"event": "reserve", "n": 59, "t": 1798481313.498746, "at": "2026-12-28T18:08:33+00:00", "set": "glm54", "code": "V-79ZX", "kind": "main first", "units": 3361595}
+{"event": "settle", "n": 59, "at": "2026-12-28T18:08:34+00:00", "units": 31515, "why": "token counts"}
+{"event": "reserve", "n": 60, "t": 1798481314.9461038, "at": "2026-12-28T18:08:34+00:00", "set": "glm54", "code": "V-9C4M", "kind": "main first", "units": 3353060}
+{"event": "settle", "n": 60, "at": "2026-12-28T18:08:36+00:00", "units": 26565, "why": "token counts"}
+{"event": "reserve", "n": 61, "t": 1798481316.148609, "at": "2026-12-28T18:08:36+00:00", "set": "glm54", "code": "V-G56M", "kind": "main first", "units": 3353315}
+{"event": "settle", "n": 61, "at": "2026-12-28T18:08:37+00:00", "units": 22830, "why": "token counts"}
+{"event": "reserve", "n": 62, "t": 1798481317.4544413, "at": "2026-12-28T18:08:37+00:00", "set": "glm54", "code": "V-KWQU", "kind": "main first", "units": 3358955}
+{"event": "settle", "n": 62, "at": "2026-12-28T18:08:39+00:00", "units": 35990, "why": "token counts"}
+{"event": "reserve", "n": 63, "t": 1798481341.6255276, "at": "2026-12-28T18:09:01+00:00", "set": "glm54", "code": "V-GQK2", "kind": "main first", "units": 3357380}
+{"event": "settle", "n": 63, "at": "2026-12-28T18:09:04+00:00", "units": 37100, "why": "token counts"}
+{"event": "reserve", "n": 64, "t": 1798481344.4087923, "at": "2026-12-28T18:09:04+00:00", "set": "glm54", "code": "V-APWR", "kind": "main first", "units": 3354875}
+{"event": "settle", "n": 64, "at": "2026-12-28T18:09:06+00:00", "units": 32430, "why": "token counts"}
+{"event": "reserve", "n": 65, "t": 1798481346.258621, "at": "2026-12-28T18:09:06+00:00", "set": "glm54", "code": "V-KEAN", "kind": "main first", "units": 3355115}
+{"event": "settle", "n": 65, "at": "2026-12-28T18:09:09+00:00", "units": 28370, "why": "token counts"}
+{"event": "reserve", "n": 66, "t": 1798481349.1751344, "at": "2026-12-28T18:09:09+00:00", "set": "glm54", "code": "V-5B9E", "kind": "main first", "units": 3357110}
+{"event": "settle", "n": 66, "at": "2026-12-28T18:09:10+00:00", "units": 28095, "why": "token counts"}
+{"event": "reserve", "n": 67, "t": 1798481350.6696897, "at": "2026-12-28T18:09:10+00:00", "set": "glm54", "code": "V-W3K4", "kind": "main first", "units": 3360320}
+{"event": "settle", "n": 67, "at": "2026-12-28T18:09:13+00:00", "units": 46800, "why": "token counts"}
+{"event": "reserve", "n": 68, "t": 1798481353.5994043, "at": "2026-12-28T18:09:13+00:00", "set": "glm54", "code": "V-9J23", "kind": "main first", "units": 3372095}
+{"event": "settle", "n": 68, "at": "2026-12-28T18:09:15+00:00", "units": 43930, "why": "token counts"}
+{"event": "reserve", "n": 69, "t": 1798481355.961465, "at": "2026-12-28T18:09:15+00:00", "set": "glm54", "code": "V-WT4M", "kind": "main first", "units": 3365735}
+{"event": "settle", "n": 69, "at": "2026-12-28T18:09:17+00:00", "units": 34680, "why": "token counts"}
+{"event": "reserve", "n": 70, "t": 1798481357.7497246, "at": "2026-12-28T18:09:17+00:00", "set": "glm54", "code": "V-DD8K", "kind": "main first", "units": 3353060}
+{"event": "settle", "n": 70, "at": "2026-12-28T18:09:20+00:00", "units": 43275, "why": "token counts"}
+{"event": "reserve", "n": 71, "t": 1798481360.8610103, "at": "2026-12-28T18:09:20+00:00", "set": "glm54", "code": "V-YS48", "kind": "main first", "units": 3350375}
+{"event": "settle", "n": 71, "at": "2026-12-28T18:09:22+00:00", "units": 26620, "why": "token counts"}
+{"event": "reserve", "n": 72, "t": 1798481362.4412513, "at": "2026-12-28T18:09:22+00:00", "set": "glm54", "code": "V-K9FD", "kind": "main first", "units": 3350825}
+{"event": "settle", "n": 72, "at": "2026-12-28T18:09:24+00:00", "units": 29010, "why": "token counts"}
+{"event": "reserve", "n": 73, "t": 1798481364.3945208, "at": "2026-12-28T18:09:24+00:00", "set": "glm54", "code": "V-QEQZ", "kind": "main first", "units": 3349415}
+{"event": "settle", "n": 73, "at": "2026-12-28T18:09:32+00:00", "units": 78270, "why": "token counts"}
+{"event": "reserve", "n": 74, "t": 1798481372.3987434, "at": "2026-12-28T18:09:32+00:00", "set": "glm54", "code": "V-3QKF", "kind": "main first", "units": 3360815}
+{"event": "settle", "n": 74, "at": "2026-12-28T18:09:34+00:00", "units": 30270, "why": "token counts"}
+{"event": "reserve", "n": 75, "t": 1798481374.0520873, "at": "2026-12-28T18:09:34+00:00", "set": "glm54", "code": "V-PQ7G", "kind": "main first", "units": 3353960}
+{"event": "settle", "n": 75, "at": "2026-12-28T18:09:35+00:00", "units": 28525, "why": "token counts"}
+{"event": "reserve", "n": 76, "t": 1798481375.4186184, "at": "2026-12-28T18:09:35+00:00", "set": "glm54", "code": "V-ZWGS", "kind": "main first", "units": 3356015}
+{"event": "settle", "n": 76, "at": "2026-12-28T18:09:36+00:00", "units": 26880, "why": "token counts"}
+{"event": "reserve", "n": 77, "t": 1798481376.8323643, "at": "2026-12-28T18:09:36+00:00", "set": "glm54", "code": "V-JH46", "kind": "main first", "units": 3355310}
+{"event": "settle", "n": 77, "at": "2026-12-28T18:09:38+00:00", "units": 26665, "why": "token counts"}
+{"event": "reserve", "n": 78, "t": 1798481378.7362118, "at": "2026-12-28T18:09:38+00:00", "set": "glm54", "code": "V-8Q7G", "kind": "main first", "units": 3355040}
+{"event": "settle", "n": 78, "at": "2026-12-28T18:09:39+00:00", "units": 23310, "why": "token counts"}
+{"event": "reserve", "n": 79, "t": 1798481379.8684194, "at": "2026-12-28T18:09:39+00:00", "set": "glm54", "code": "V-R9VS", "kind": "main first", "units": 3366245}
+{"event": "settle", "n": 79, "at": "2026-12-28T18:09:42+00:00", "units": 39960, "why": "token counts"}
+{"event": "reserve", "n": 80, "t": 1798481382.7039342, "at": "2026-12-28T18:09:42+00:00", "set": "glm54", "code": "V-56BY", "kind": "main first", "units": 3360935}
+{"event": "settle", "n": 80, "at": "2026-12-28T18:09:46+00:00", "units": 43440, "why": "token counts"}
+{"event": "reserve", "n": 81, "t": 1798481402.615289, "at": "2026-12-28T18:10:02+00:00", "set": "glm54", "code": "V-AKCV", "kind": "main first", "units": 3350915}
+{"event": "settle", "n": 81, "at": "2026-12-28T18:10:05+00:00", "units": 30595, "why": "token counts"}
+{"event": "reserve", "n": 82, "t": 1798481405.3340528, "at": "2026-12-28T18:10:05+00:00", "set": "glm54", "code": "V-G7UZ", "kind": "main first", "units": 3354755}
+{"event": "settle", "n": 82, "at": "2026-12-28T18:10:08+00:00", "units": 36455, "why": "token counts"}
+{"event": "reserve", "n": 83, "t": 1798481408.2109895, "at": "2026-12-28T18:10:08+00:00", "set": "glm54", "code": "V-W58D", "kind": "main first", "units": 3355490}
+{"event": "settle", "n": 83, "at": "2026-12-28T18:10:17+00:00", "units": 116905, "why": "token counts"}
+{"event": "reserve", "n": 84, "t": 1798481417.4251707, "at": "2026-12-28T18:10:17+00:00", "set": "glm54", "code": "V-GSDD", "kind": "main first", "units": 3361715}
+{"event": "settle", "n": 84, "at": "2026-12-28T18:10:19+00:00", "units": 30500, "why": "token counts"}
+{"event": "reserve", "n": 85, "t": 1798481419.3522182, "at": "2026-12-28T18:10:19+00:00", "set": "glm54", "code": "V-CYGF", "kind": "main first", "units": 3351785}
+{"event": "settle", "n": 85, "at": "2026-12-28T18:10:20+00:00", "units": 26475, "why": "token counts"}
+{"event": "reserve", "n": 86, "t": 1798481420.5333679, "at": "2026-12-28T18:10:20+00:00", "set": "glm54", "code": "V-3RGY", "kind": "main first", "units": 3354770}
+{"event": "settle", "n": 86, "at": "2026-12-28T18:10:22+00:00", "units": 27185, "why": "token counts"}
+{"event": "reserve", "n": 87, "t": 1798481422.4750986, "at": "2026-12-28T18:10:22+00:00", "set": "glm54", "code": "V-AKK8", "kind": "main first", "units": 3362330}
+{"event": "settle", "n": 87, "at": "2026-12-28T18:10:23+00:00", "units": 27340, "why": "token counts"}
+{"event": "reserve", "n": 88, "t": 1798481423.8270864, "at": "2026-12-28T18:10:23+00:00", "set": "glm54", "code": "V-VR69", "kind": "main first", "units": 3355790}
+{"event": "settle", "n": 88, "at": "2026-12-28T18:10:25+00:00", "units": 29975, "why": "token counts"}
+{"event": "reserve", "n": 89, "t": 1798481425.5664194, "at": "2026-12-28T18:10:25+00:00", "set": "glm54", "code": "V-8E7Z", "kind": "main first", "units": 3360455}
+{"event": "settle", "n": 89, "at": "2026-12-28T18:10:27+00:00", "units": 28140, "why": "token counts"}
+{"event": "reserve", "n": 90, "t": 1798481427.0327332, "at": "2026-12-28T18:10:27+00:00", "set": "glm54", "code": "V-QDCQ", "kind": "main first", "units": 3353060}
+{"event": "settle", "n": 90, "at": "2026-12-28T18:10:29+00:00", "units": 28375, "why": "token counts"}
+{"event": "reserve", "n": 91, "t": 1798481429.8353372, "at": "2026-12-28T18:10:29+00:00", "set": "glm54", "code": "V-KB2W", "kind": "main first", "units": 3353195}
+{"event": "settle", "n": 91, "at": "2026-12-28T18:10:31+00:00", "units": 22920, "why": "token counts"}
+{"event": "reserve", "n": 92, "t": 1798481433.316777, "at": "2026-12-28T18:10:33+00:00", "set": "glm54", "code": "V-UBH9", "kind": "main first", "units": 3360470}
+{"event": "settle", "n": 92, "at": "2026-12-28T18:10:35+00:00", "units": 40880, "why": "token counts"}
+{"event": "reserve", "n": 93, "t": 1798481436.0016775, "at": "2026-12-28T18:10:36+00:00", "set": "glm54", "code": "V-4SP6", "kind": "main first", "units": 3350015}
+{"event": "settle", "n": 93, "at": "2026-12-28T18:10:37+00:00", "units": 25370, "why": "token counts"}
+{"event": "reserve", "n": 94, "t": 1798481437.7160392, "at": "2026-12-28T18:10:37+00:00", "set": "glm54", "code": "V-EYGZ", "kind": "main first", "units": 3370415}
+{"event": "settle", "n": 94, "at": "2026-12-28T18:10:39+00:00", "units": 37940, "why": "token counts"}
+{"event": "reserve", "n": 95, "t": 1798481439.9270198, "at": "2026-12-28T18:10:39+00:00", "set": "glm54", "code": "V-GUSH", "kind": "main first", "units": 3346445}
+{"event": "settle", "n": 95, "at": "2026-12-28T18:10:41+00:00", "units": 26230, "why": "token counts"}
+{"event": "reserve", "n": 96, "t": 1798481441.7073233, "at": "2026-12-28T18:10:41+00:00", "set": "glm54", "code": "V-K222", "kind": "main first", "units": 3351215}
+{"event": "settle", "n": 96, "at": "2026-12-28T18:10:43+00:00", "units": 27045, "why": "token counts"}
+{"event": "reserve", "n": 97, "t": 1798481443.1182232, "at": "2026-12-28T18:10:43+00:00", "set": "glm54", "code": "V-8KVY", "kind": "main first", "units": 3342260}
+{"event": "settle", "n": 97, "at": "2026-12-28T18:10:46+00:00", "units": 25775, "why": "token counts"}
+{"event": "reserve", "n": 98, "t": 1798481446.250996, "at": "2026-12-28T18:10:46+00:00", "set": "glm54", "code": "V-URAC", "kind": "main first", "units": 3349760}
+{"event": "settle", "n": 98, "at": "2026-12-28T18:10:47+00:00", "units": 26270, "why": "token counts"}
+{"event": "reserve", "n": 99, "t": 1798481463.6481495, "at": "2026-12-28T18:11:03+00:00", "set": "glm54", "code": "V-9FHH", "kind": "main first", "units": 3362660}
+{"event": "settle", "n": 99, "at": "2026-12-28T18:11:05+00:00", "units": 32015, "why": "token counts"}
+{"event": "reserve", "n": 100, "t": 1798481467.2176888, "at": "2026-12-28T18:11:07+00:00", "set": "glm54", "code": "V-8C5R", "kind": "main first", "units": 3357050}
+{"event": "settle", "n": 100, "at": "2026-12-28T18:11:09+00:00", "units": 29020, "why": "token counts"}
+{"event": "reserve", "n": 101, "t": 1798481469.3976607, "at": "2026-12-28T18:11:09+00:00", "set": "glm54", "code": "V-DNY5", "kind": "main first", "units": 3344945}
+{"event": "settle", "n": 101, "at": "2026-12-28T18:11:12+00:00", "units": 28075, "why": "token counts"}
+{"event": "reserve", "n": 102, "t": 1798481478.1189578, "at": "2026-12-28T18:11:18+00:00", "set": "glm54", "code": "V-SF8X", "kind": "main first", "units": 3354515}
+{"event": "settle", "n": 102, "at": "2026-12-28T18:11:40+00:00", "units": 157960, "why": "token counts"}
+{"event": "reserve", "n": 103, "t": 1798481500.080322, "at": "2026-12-28T18:11:40+00:00", "set": "glm54", "code": "V-SVUP", "kind": "main first", "units": 3360680}
+{"event": "settle", "n": 103, "at": "2026-12-28T18:11:42+00:00", "units": 29635, "why": "token counts"}
+{"event": "reserve", "n": 104, "t": 1798481502.4573007, "at": "2026-12-28T18:11:42+00:00", "set": "glm54", "code": "V-29YH", "kind": "main first", "units": 3347150}
+{"event": "settle", "n": 104, "at": "2026-12-28T18:11:44+00:00", "units": 26955, "why": "token counts"}
+{"event": "reserve", "n": 105, "t": 1798481504.1961207, "at": "2026-12-28T18:11:44+00:00", "set": "glm54", "code": "V-QJZN", "kind": "main first", "units": 3355160}
+{"event": "settle", "n": 105, "at": "2026-12-28T18:11:46+00:00", "units": 27885, "why": "token counts"}
+{"event": "reserve", "n": 106, "t": 1798481506.1647885, "at": "2026-12-28T18:11:46+00:00", "set": "glm54", "code": "V-KP54", "kind": "main first", "units": 3359945}
+{"event": "settle", "n": 106, "at": "2026-12-28T18:11:48+00:00", "units": 28355, "why": "token counts"}
+{"event": "reserve", "n": 107, "t": 1798481508.4231045, "at": "2026-12-28T18:11:48+00:00", "set": "glm54", "code": "V-CT29", "kind": "main first", "units": 3356720}
+{"event": "settle", "n": 107, "at": "2026-12-28T18:11:50+00:00", "units": 27485, "why": "token counts"}
+{"event": "reserve", "n": 108, "t": 1798481510.1235244, "at": "2026-12-28T18:11:50+00:00", "set": "glm54", "code": "V-PRSE", "kind": "main first", "units": 3357665}
+{"event": "settle", "n": 108, "at": "2026-12-28T18:11:54+00:00", "units": 33215, "why": "token counts"}
+{"event": "reserve", "n": 109, "t": 1798481514.9792943, "at": "2026-12-28T18:11:54+00:00", "set": "glm54", "code": "V-C6NP", "kind": "main first", "units": 3361280}
+{"event": "settle", "n": 109, "at": "2026-12-28T18:11:56+00:00", "units": 28755, "why": "token counts"}
+{"event": "reserve", "n": 110, "t": 1798481516.606478, "at": "2026-12-28T18:11:56+00:00", "set": "glm54", "code": "V-2ZT4", "kind": "main first", "units": 3351680}
+{"event": "settle", "n": 110, "at": "2026-12-28T18:11:58+00:00", "units": 30705, "why": "token counts"}
+{"event": "reserve", "n": 111, "t": 1798481518.3376195, "at": "2026-12-28T18:11:58+00:00", "set": "glm54", "code": "V-4Q9A", "kind": "main first", "units": 3353315}
+{"event": "settle", "n": 111, "at": "2026-12-28T18:12:00+00:00", "units": 25805, "why": "token counts"}
+{"event": "reserve", "n": 112, "t": 1798481520.73747, "at": "2026-12-28T18:12:00+00:00", "set": "glm54", "code": "V-FD66", "kind": "main first", "units": 3361610}
+{"event": "settle", "n": 112, "at": "2026-12-28T18:12:02+00:00", "units": 24495, "why": "token counts"}
+{"event": "reserve", "n": 113, "t": 1798481522.3225405, "at": "2026-12-28T18:12:02+00:00", "set": "glm54", "code": "V-P9X8", "kind": "main first", "units": 3360875}
+{"event": "settle", "n": 113, "at": "2026-12-28T18:12:04+00:00", "units": 29225, "why": "token counts"}
+{"event": "reserve", "n": 114, "t": 1798481524.6286335, "at": "2026-12-28T18:12:04+00:00", "set": "glm54", "code": "V-KQ69", "kind": "main first", "units": 3361400}
+{"event": "settle", "n": 114, "at": "2026-12-28T18:12:11+00:00", "units": 73005, "why": "token counts"}
+{"event": "reserve", "n": 115, "t": 1798481531.1869953, "at": "2026-12-28T18:12:11+00:00", "set": "glm54", "code": "V-WYRX", "kind": "main first", "units": 3364325}
+{"event": "settle", "n": 115, "at": "2026-12-28T18:12:13+00:00", "units": 33255, "why": "token counts"}
+{"event": "reserve", "n": 116, "t": 1798481533.381017, "at": "2026-12-28T18:12:13+00:00", "set": "glm54", "code": "V-WHF8", "kind": "main first", "units": 3355100}
+{"event": "settle", "n": 116, "at": "2026-12-28T18:12:14+00:00", "units": 23220, "why": "token counts"}
+{"event": "reserve", "n": 117, "t": 1798481534.4611645, "at": "2026-12-28T18:12:14+00:00", "set": "glm54", "code": "V-YFDW", "kind": "main first", "units": 3361265}
+{"event": "settle", "n": 117, "at": "2026-12-28T18:12:19+00:00", "units": 45120, "why": "token counts"}
+{"event": "reserve", "n": 118, "t": 1798481539.0893683, "at": "2026-12-28T18:12:19+00:00", "set": "glm54", "code": "V-WNE4", "kind": "main first", "units": 3356690}
+{"event": "settle", "n": 118, "at": "2026-12-28T18:12:21+00:00", "units": 28055, "why": "token counts"}
+{"event": "reserve", "n": 119, "t": 1798481541.0361717, "at": "2026-12-28T18:12:21+00:00", "set": "glm54", "code": "V-4GG4", "kind": "main first", "units": 3353840}
+{"event": "settle", "n": 119, "at": "2026-12-28T18:12:24+00:00", "units": 35335, "why": "token counts"}
+{"event": "reserve", "n": 120, "t": 1798481544.4035294, "at": "2026-12-28T18:12:24+00:00", "set": "glm54", "code": "V-ABER", "kind": "main first", "units": 3353885}
+{"event": "settle", "n": 120, "at": "2026-12-28T18:12:27+00:00", "units": 30395, "why": "token counts"}

@@ -1,0 +1,8 @@
+parse_glm54.py report (PILOT, GLM 5.4, 2026-12-28). Counts only; no scores.
+
+zai-glm-5-4: 120 replies (answered attempt used: try1 120) | refused attempts skipped 0 | parse ok 120 | left out 0 | copied exact 498/521 | all quotes found TRUE 104 FALSE 16 n/a 0
+total: 120 replies = 1 x 120, each id once: YES | judge inputs 120 | left out 0
+problems, new split: 521
+warnings: 0
+leak check: 0 hits (whole words: model names, qwen, qwen4, mistral, nano, gemini, flash, lite, alibaba, glm, zai, z-ai, zhipu, reply ids)
+blind codes: V-XXXX, seed 20261228

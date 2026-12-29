@@ -1,0 +1,43 @@
+HAND MARKS AGAINST THE JUDGE (PILOT, GLM 5.4): 24 replies, 96 flaws
+
+RESULT: L2 kappa 0.715: PASS (rule: at least 0.70, not rounded)
+
+READ WITH THIS RESULT
+- Same family: the judge (GLM 5.3 Flash) and the study model (GLM 5.4) are from the same model family.
+- GLM 5.4 ran with the strict JSON format off. The other study models of the paid rounds had it on.
+- This is the one and only hand check for GLM 5.4. It is reported whether it passes or not.
+
+1. AGREEMENT (only the L2 kappa decides; the rest is extra information)
+level         agree       %        kappa  hand only  judge only
+L1         94 of 96   97.9%        0.878          0           2
+L2         90 of 96   93.8%        0.715          5           1
+L3         90 of 96   93.8%        0.715          5           1
+L1 = points at the flaw. L2 = also gives the clash as the reason (counts as found). L3 = also names both sides.
+
+2. TWO BY TWO TABLES (yes = level reached)
+L1                judge yes  judge no
+  hand yes               86         0
+  hand no                 2         8
+L2 (decides)      judge yes  judge no
+  hand yes               81         5
+  hand no                 1         9
+L3                judge yes  judge no
+  hand yes               81         5
+  hand no                 1         9
+
+3. JUDGE LEVEL AGAINST HAND MARK (0 to 3)
+Judge higher: 2   Judge lower: 5   Equal: 89
+            judge 0  judge 1  judge 2  judge 3
+hand 0            8        1        0        1
+hand 1            0        0        0        0
+hand 2            0        0        0        0
+hand 3            0        5        0       81
+
+4. DISAGREEMENTS: 7
+  V-56BY  DOC-24  28-L1    hand 3  judge 1  judge lower  L2 DIFFERS
+  V-DD8K  DOC-04  08-D2    hand 3  judge 1  judge lower  L2 DIFFERS
+  V-W58D  DOC-11  15-L1    hand 0  judge 3  judge higher  L2 DIFFERS
+  V-NUUY  DOC-22  26-L1    hand 3  judge 1  judge lower  L2 DIFFERS
+  V-GQK2  DOC-13  17-C1    hand 0  judge 1  judge higher
+  V-UBH9  DOC-15  19-L1    hand 3  judge 1  judge lower  L2 DIFFERS
+  V-V2NC  DOC-16  20-C1    hand 3  judge 1  judge lower  L2 DIFFERS

@@ -1,0 +1,35 @@
+PASS refused without --i-approve 
+PASS 120 made-up replies parsed 
+PASS blind file: codes V-XXXX, no model, reply number, score or total 
+PASS one-line list of 4 counted as 4 
+PASS second parse refused 
+PASS same seed, same files 
+PASS STOP and nothing written: changed log 
+PASS STOP and nothing written: changed raw file 
+PASS STOP and nothing written: extra raw file 
+PASS STOP and nothing written: 119 replies 
+PASS STOP and nothing written: reply twice 
+PASS STOP and nothing written: unusable reply 
+PASS STOP and nothing written: other model 
+PASS STOP and nothing written: log has another count 
+PASS STOP and nothing written: leak GLM 
+PASS STOP and nothing written: leak Mistral 
+PASS STOP and nothing written: leak zai_glm_5_4 
+PASS STOP and nothing written: leak DOC_01_r3 
+PASS no sheet before the pass rule is saved 
+PASS 24 replies, 24 documents, all with problems 
+PASS over 300 other seeds every reply with problems is drawn, no empty one 
+PASS 96 empty boxes that take 0 to 3 
+PASS no model name or reply id anywhere in the file 
+PASS a second sheet is refused 
+PASS same seed, same sheet 
+PASS no pick once a judge run exists 
+PASS judge: --run refused before the sheet exists 
+PASS judge: --run refused without --i-approve 
+PASS judge dry run: 120 messages saved, nothing sent 
+PASS each message holds exactly the numbered problems 
+PASS one-line list reaches the judge as 4 numbered lines 
+PASS one made-up call: the settings used for Mistral 5 Flash 
+PASS score: mean, SD, lowest, highest 
+PASS no key, real reply, judge answer or outside file touched 
+34/34 passed
