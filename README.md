@@ -97,7 +97,7 @@ Note: `paid_round2_2026-12-27/README.md` is an older note, written before the Fl
 | Folder | What it holds |
 |---|---|
 | `glm54_openrouter_test_2026-12-27/` | 3 test calls through OpenRouter: plan, script, requests, replies, log, report |
-| `count_fix_2026-12-27/` | New counting script: also counts problems that are written on one line. No finished result uses it |
+| `count_fix_2026-12-27/` | New counting script: also counts problems that are written on one line. The GLM 5.4 replies were read with this script; the earlier reported results did not use it |
 | `glm54_format_check_2026-12-28/` | Why the first tests failed (`CHECK_AND_PLAN.md`), and 6 test calls with the strict format off |
 | `glm54_mistral_run_2026-12-28/` | The full run: plans, scripts, 120 requests and replies, log. `run_glm54_mistral_rev1.py` made the run; `run_glm54_mistral.py` is an older version that was never used |
 | `glm54_judging_2026-12-28/` | Judge inputs and answers, the 24 hand-marked replies, and the judge check (`compare_glm24/`). Note: `NOTE.md`, written before the results were opened |
