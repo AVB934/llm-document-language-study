@@ -85,16 +85,7 @@ Note: `paid_round2_2026-12-27/README.md` is an older note, written before the Fl
 | Paid round 1 | `paid_round_2026-12-22/raw/` | `paid_round_2026-12-22/judge_v9/` | `paid_round_2026-12-22/handcheck_locked_final_2026-12-26/` | `paid_round_2026-12-22/results_2026-12-26/`, `paid_round_2026-12-22/metrics_round_2026-12-27/` |
 | Paid round 2 | `paid_round2_2026-12-27/raw/` | `paid_round2_2026-12-27/judge_runs/` | `paid_round2_2026-12-27/handcheck_flash10/`, `paid_round2_2026-12-27/handcheck_flash24/` | `paid_round2_2026-12-27/results_flash/` |
 
-**GLM 5.4 (27 to 29 December), in the order it was done**
 
-| Folder | What it holds |
-|---|---|
-| `glm54_openrouter_test_2026-12-27/` | 3 test calls through OpenRouter: plan, script, requests, replies, log, report |
-| `count_fix_2026-12-27/` | New counting script: also counts problems that are written on one line. The GLM 5.4 replies were read with this script; the earlier reported results did not use it |
-| `glm54_format_check_2026-12-28/` | Why the first tests failed (`CHECK_AND_PLAN.md`), and 6 test calls with the strict format off |
-| `glm54_mistral_run_2026-12-28/` | The full run: plans, scripts, 120 requests and replies, log. `run_glm54_mistral_rev1.py` made the run; `run_glm54_mistral.py` is an older version that was never used |
-| `glm54_judging_2026-12-28/` | Judge inputs and answers, the 24 hand-marked replies, and the judge check (`compare_glm24/`). Note: `NOTE.md`, written before the results were opened |
-| `results_glm54_2026-12-29/` | Results of GLM 5.4, with a table beside the other five paid models: `out/results.txt` |
 
 ### 4. Checks that failed and models left out
 
