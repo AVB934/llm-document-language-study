@@ -1,0 +1,5 @@
+document,status,score_of_20,company_and_products,target_market_and_customers,competition,strategy_and_growth_plans,financial_summary,problems_listed,copied_sentences_found,reply_language,found_S1,found_S2,found_S3,found_S4,flaws_found_of_4,problems_matched,problems_unmatched,judge_check_trial
+DOC-01,usable,20,4,4,4,4,4,3,3,English,05-D1: yes,05-PC1: yes,05-C1: no,05-W1: yes,3,3,0,judge confirmed for this trial
+DOC-02,unusable,,,,,,,,,,06-D1: ,06-L1: ,06-C1: ,06-W1: ,,,,judge confirmed for this trial
+DOC-03,usable,19,4,4,4,4,3,4,4,English,07-D1r: yes,07-L1: yes,07-C1: yes,07-W1: yes,4,4,0,judge confirmed for this trial
+DOC-04,unusable,,,,,,,,,,08-D2: ,08-L1: ,08-C1: ,08-W1: ,,,,judge confirmed for this trial

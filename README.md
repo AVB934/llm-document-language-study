@@ -112,6 +112,7 @@ Note: `paid_round2_2026-12-27/README.md` is an older note, written before the Fl
 | Gemma as judge: three practice runs without an answer | `judge_2026-12-17/` |
 | Other models that were looked at | `model_check_2026-12-13/`, `qwen_check_2026-12-19/`, `intellect_check_2026-12-20/`, `intellect_pilot_2026-12-20/`, `flint_check_2026-12-20/` |
 | Small Telugu tests | `telugu_check_2026-12-14/`, `names_check_2026-12-14/`, `telugu_doc/` |
+| Language trial, Telugu part: GLM 5.4 on 4 Telugu documents, 2 of 4 replies usable. Trial, not main data | `trial_languages_2026-12-30/` (start with its `README.md`), `translations_trial_2026-12-30/telugu/` |
 
 ### 5. Plans, early tests and old records (safe to skip)
 
@@ -139,6 +140,7 @@ they say nothing, the table says so.
 | `judge_2026-12-16/clash_sentences_v1_DRAFT.json` | Draft of the sentences that say what does not fit | Recorded only as a group: "old versions and duplicates". The approved version is here | `judge_2026-12-16/build_judge_prep.py` | **Yes.** All its outputs except the code key |
 | `corpus_main/tools/pick_sim.py` | Helper script for choosing company filings | **Not recorded** | `corpus_main/tools/replace_doc.py` | **Yes.** The final documents are in `corpus_main/` |
 | `.env` | The API keys | Recorded: it must never be added to git | Every script that sends new model calls | **Yes.** All replies used in the results are saved |
+| German, Arabic and Spanish files, run log, judge answers and hand marks of the language trial | The rest of the trial of 30 December | Only the Telugu part was added | The scripts in `trial_languages_2026-12-30/` | **Telugu: yes**, in `trial_languages_2026-12-30/out/` |
 
 - The reasons marked "recorded" come from an earlier version of this README (27 December 2026, still in the git history), from `REPRODUCE.md`
   and from a note inside `check_candidates.py`.
