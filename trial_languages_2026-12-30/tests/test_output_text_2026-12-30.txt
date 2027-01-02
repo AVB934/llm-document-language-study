@@ -1,0 +1,31 @@
+
+== Copied-sentence check
+PASS quote marks German „ “: exact 
+PASS quote marks German „ ”: exact 
+PASS quote marks German » «: exact 
+PASS quote marks single ‚ ‘: exact 
+PASS quote marks straight: exact 
+PASS quote marks English: exact 
+PASS Telugu copied without its hidden characters: found, not exact 
+PASS Arabic copied without its zero-width space: found, not exact 
+PASS Arabic with added direction marks: found, not exact 
+PASS Spanish no-break space copied as a normal space: found, not exact 
+PASS a sentence with one changed number is NOT found 
+PASS a sentence of another document is NOT found 
+PASS every sentence of all 16 files is found exactly 
+
+== Reply-language check
+PASS all sentences of all 16 files + English explanation = English 
+PASS explanation in Telugu: 172 of 178 caught, none called English 
+PASS explanation in German: 146 of 150 caught, none called English 
+PASS explanation in Arabic: 158 of 165 caught, none called English 
+PASS explanation in Spanish: 159 of 161 caught, none called English 
+PASS English explanation naming a foreign word = English 
+PASS a sentence with no explanation = too short to judge 
+PASS the 521 real English GLM problems: 0 false alarms, 0 'too short to judge' 
+
+== Safety
+PASS no forbidden file was opened (.env, other judge answers, writes outside tests/_tmp_*) 
+PASS no script names the main results folders 
+
+23 of 23 tests passed

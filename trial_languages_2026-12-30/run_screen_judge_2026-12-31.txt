@@ -1,0 +1,30 @@
+judge_runs/trial/messages.jsonl: OK
+[hash] instructions: d022b766... OK
+[hash] scoring_rule: a453519b... OK
+[hash] clash: f80117f4... OK
+[hash] flaws: 0e67d3cf... OK
+[hash] answer_key: f20201b5... OK
+[hash] validator: 5773aca9... OK
+[hash] message_builder: 8240ce46... OK
+[hash] replies: 779e4540... OK
+[hash] practice_messages: 8d45ec27... OK
+[hash] practice_code_key: 42b5e308... OK
+[hash] practice_replies: 561ca541... OK
+[messages] 14 built, leak check 0 hits
+[plan] not yet sent: 14 | spent before $0.000000
+[progress] trial: replies with a record 1/14 | this session: usable 1, failed 0, not usable 0 | spent in all $0.000323 of $1.000000
+[progress] trial: replies with a record 2/14 | this session: usable 2, failed 0, not usable 0 | spent in all $0.000602 of $1.000000
+[progress] trial: replies with a record 3/14 | this session: usable 3, failed 0, not usable 0 | spent in all $0.000907 of $1.000000
+[progress] trial: replies with a record 4/14 | this session: usable 4, failed 0, not usable 0 | spent in all $0.001352 of $1.000000
+[progress] trial: replies with a record 5/14 | this session: usable 5, failed 0, not usable 0 | spent in all $0.001674 of $1.000000
+[progress] trial: replies with a record 6/14 | this session: usable 6, failed 0, not usable 0 | spent in all $0.002105 of $1.000000
+[progress] trial: replies with a record 7/14 | this session: usable 7, failed 0, not usable 0 | spent in all $0.002426 of $1.000000
+[progress] trial: replies with a record 8/14 | this session: usable 8, failed 0, not usable 0 | spent in all $0.002775 of $1.000000
+[progress] trial: replies with a record 9/14 | this session: usable 9, failed 0, not usable 0 | spent in all $0.003088 of $1.000000
+[progress] trial: replies with a record 10/14 | this session: usable 10, failed 0, not usable 0 | spent in all $0.003375 of $1.000000
+[progress] trial: replies with a record 11/14 | this session: usable 11, failed 0, not usable 0 | spent in all $0.003746 of $1.000000
+[progress] trial: replies with a record 12/14 | this session: usable 12, failed 0, not usable 0 | spent in all $0.004703 of $1.000000
+[progress] trial: replies with a record 13/14 | this session: usable 13, failed 0, not usable 0 | spent in all $0.005149 of $1.000000
+[progress] trial: replies with a record 14/14 | this session: usable 14, failed 0, not usable 0 | spent in all $0.005588 of $1.000000
+=== summary === usable 14/14, with a record 14, open to the later round 0 | this session $0.005588, in all $0.005588 | answers only in judge_runs/trial/calls.jsonl (SEALED)
+exit 0

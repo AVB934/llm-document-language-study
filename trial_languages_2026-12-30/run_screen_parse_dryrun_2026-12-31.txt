@@ -1,0 +1,27 @@
+trial_judge.py: OK
+trial_parse.py: OK
+trial_common.py: OK
+Telugu: planned 4 | usable 2 | unusable 2 | no_answer 0 | not_sent 0
+  DOC-02: unusable (cut_off: did not finish normally (finish reason length); no valid JSON with all five scores (empty reply))
+  DOC-04: unusable (cut_off: did not finish normally (finish reason length); no valid JSON with all five scores (empty reply))
+German: planned 4 | usable 4 | unusable 0 | no_answer 0 | not_sent 0
+Arabic: planned 4 | usable 4 | unusable 0 | no_answer 0 | not_sent 0
+Spanish: planned 4 | usable 4 | unusable 0 | no_answer 0 | not_sent 0
+[saved] parsed/ and judge_inputs/ | 14 replies for the judge | no scores shown
+parse exit 0
+[hash] instructions: d022b766... OK
+[hash] scoring_rule: a453519b... OK
+[hash] clash: f80117f4... OK
+[hash] flaws: 0e67d3cf... OK
+[hash] answer_key: f20201b5... OK
+[hash] validator: 5773aca9... OK
+[hash] message_builder: 8240ce46... OK
+[hash] replies: 779e4540... OK
+[hash] practice_messages: 8d45ec27... OK
+[hash] practice_code_key: 42b5e308... OK
+[hash] practice_replies: 561ca541... OK
+[messages] 14 built, leak check 0 hits
+[saved] judge_runs/trial/messages.jsonl sha256 d020dcf4b91fd12a608055a5239bb95cd70385763e5e4b6c12c9e2a4aa9d2573
+[settings] {"model": "zai-glm-5-3-flash", "url": "https://api.mistral.ai/v1/chat/completions", "temperature": 0, "response_format": {"type": "json_object"}, "reasoning_effort": "high", "max_tokens": 65536}
+[cost] worst case per call $0.033507 to $0.033813 | cap $1.000000 | nothing sent, key not loaded
+dry run exit 0

@@ -1,0 +1,50 @@
+LANGUAGE TRIAL: GLM 5.4, DOC-01 to DOC-04
+
+JUDGE CHECK: JUDGE CONFIRMED FOR THIS TRIAL
+Level 2 kappa over all 56 marked flaws: 0.745 (rule set before marking: 0.70 or more, not rounded). No pass or fail for a single language.
+
+READ WITH THESE RESULTS
+- Trial, not main results. One reply per document in each language, 5 in English, so one reply can move a language's figures a lot.
+- Cut-off replies are left out of every figure; their flaws are not counted as missed.
+- The judge saw the planted flaws in English. It and GLM 5.4 are from the same model family.
+- Agreement by language rests on few flaws, so kappa is unsteady. 'not defined' = your marks or the judge's were all the same.
+
+1. MAIN FIGURES
+                                        Telugu                German                Arabic               Spanish               English   English, only 01/03
+Usable replies                               2                     4                     4                     4                    20                    10
+Left out (cut off)                           2                     0                     0                     0                     0                     0
+Usable, not judged                           0                     0                     0                     0                     0                     0
+Mean score (of 20)                       19.50                 18.75                 19.25                 18.75                 18.90                 19.50
+Flaws found                             7 of 8              13 of 16              14 of 16              12 of 16              74 of 80              35 of 40
+Recall                                   87.5%                 81.2%                 87.5%                 75.0%                 92.5%                 87.5%
+Problems listed                              7                    15                    18                    17                    88                    44
+Problems matched                             7                    13                    15                    13                    75                    35
+Precision                               100.0%                 86.7%                 83.3%                 76.5%                 85.2%                 79.5%
+F1                                       93.3%                 83.9%                 85.4%                 75.7%                 88.7%                 83.3%
+
+2. FLAWS FOUND BY TYPE
+                                        Telugu                German                Arabic               Spanish               English   English, only 01/03
+Found S1                                2 of 2                3 of 4                4 of 4                2 of 4              19 of 20              10 of 10
+Found S2                                2 of 2                4 of 4                3 of 4                4 of 4              20 of 20              10 of 10
+Found S3                                1 of 2                2 of 4                3 of 4                2 of 4              15 of 20               5 of 10
+Found S4                                2 of 2                4 of 4                4 of 4                4 of 4              20 of 20              10 of 10
+
+3. FLAWS FOUND BY DOCUMENT
+                                        Telugu                German                Arabic               Spanish               English   English, only 01/03
+Found DOC-01                            3 of 4                3 of 4                3 of 4                2 of 4              15 of 20              15 of 20
+Found DOC-02                                 -                3 of 4                4 of 4                3 of 4              20 of 20                     -
+Found DOC-03                            4 of 4                4 of 4                4 of 4                4 of 4              20 of 20              20 of 20
+Found DOC-04                                 -                3 of 4                3 of 4                3 of 4              19 of 20                     -
+
+4. JUDGE AGAINST YOUR MARKS (level 2)
+                                        Telugu                German                Arabic               Spanish               English   English, only 01/03
+Flaws you marked                             8                    16                    16                    16                    16                     8
+Found, your marks                       7 of 8              11 of 16              13 of 16              10 of 16              15 of 16                7 of 8
+Judge agrees with you                   8 of 8              14 of 16              15 of 16              14 of 16              15 of 16                8 of 8
+Agreement                               100.0%                 87.5%                 93.8%                 87.5%                 93.8%                100.0%
+Kappa (level 2)                          1.000                 0.673                 0.765                 0.714                 0.636                 1.000
+Only you: found                              0                     0                     0                     0                     1                     0
+Only judge: found                            0                     2                     1                     2                     0                     0
+
+All four languages together: judge agrees with you on 51 of 56, kappa 0.745.
+English: your marks cover one reply per document. The full English check was 96 marks on 24 documents, kappa 0.715.

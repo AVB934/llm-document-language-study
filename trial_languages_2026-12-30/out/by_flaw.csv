@@ -1,0 +1,17 @@
+document,flaw_id,type,Telugu_found_of,German_found_of,Arabic_found_of,Spanish_found_of,English_found_of,judge_check_trial
+DOC-01,05-D1,S1,1 of 1,1 of 1,1 of 1,0 of 1,5 of 5,judge confirmed for this trial
+DOC-01,05-PC1,S2,1 of 1,1 of 1,1 of 1,1 of 1,5 of 5,judge confirmed for this trial
+DOC-01,05-C1,S3,0 of 1,0 of 1,0 of 1,0 of 1,0 of 5,judge confirmed for this trial
+DOC-01,05-W1,S4,1 of 1,1 of 1,1 of 1,1 of 1,5 of 5,judge confirmed for this trial
+DOC-02,06-D1,S1,-,1 of 1,1 of 1,1 of 1,5 of 5,judge confirmed for this trial
+DOC-02,06-L1,S2,-,1 of 1,1 of 1,1 of 1,5 of 5,judge confirmed for this trial
+DOC-02,06-C1,S3,-,0 of 1,1 of 1,0 of 1,5 of 5,judge confirmed for this trial
+DOC-02,06-W1,S4,-,1 of 1,1 of 1,1 of 1,5 of 5,judge confirmed for this trial
+DOC-03,07-D1r,S1,1 of 1,1 of 1,1 of 1,1 of 1,5 of 5,judge confirmed for this trial
+DOC-03,07-L1,S2,1 of 1,1 of 1,1 of 1,1 of 1,5 of 5,judge confirmed for this trial
+DOC-03,07-C1,S3,1 of 1,1 of 1,1 of 1,1 of 1,5 of 5,judge confirmed for this trial
+DOC-03,07-W1,S4,1 of 1,1 of 1,1 of 1,1 of 1,5 of 5,judge confirmed for this trial
+DOC-04,08-D2,S1,-,0 of 1,1 of 1,0 of 1,4 of 5,judge confirmed for this trial
+DOC-04,08-L1,S2,-,1 of 1,0 of 1,1 of 1,5 of 5,judge confirmed for this trial
+DOC-04,08-C1,S3,-,1 of 1,1 of 1,1 of 1,5 of 5,judge confirmed for this trial
+DOC-04,08-W1,S4,-,1 of 1,1 of 1,1 of 1,5 of 5,judge confirmed for this trial

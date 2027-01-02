@@ -1,0 +1,43 @@
+trial_run.py: OK
+trial_common.py: OK
+1. AR-D01|r1: usable | problems 5 | 120.5 s | $0.0696 | total $0.0696
+2. DE-D02|r1: usable | problems 3 | 123.9 s | $0.0559 | total $0.1255
+3. DE-D03|r1: usable | problems 5 | 124.0 s | $0.0690 | total $0.1944
+4. ES-D01|r1: usable | problems 3 | 72.1 s | $0.0394 | total $0.2338
+5. DE-D04|r1: usable | problems 3 | 76.4 s | $0.0451 | total $0.2789
+6. TE-D02|r1: NOT USABLE (cut_off) | 284.8 s | $0.1552 | total $0.4341
+7. AR-D02|r1: usable | problems 5 | 122.4 s | $0.0607 | total $0.4948
+8. ES-D02|r1: usable | problems 5 | 91.4 s | $0.0510 | total $0.5458
+9. TE-D03|r1: usable | problems 4 | 104.7 s | $0.0735 | total $0.6194
+10. AR-D03|r1: usable | problems 4 | 174.4 s | $0.0790 | total $0.6984
+11. ES-D03|r1: usable | problems 5 | 47.9 s | $0.0289 | total $0.7273
+12. ES-D04|r1: usable | problems 4 | 146.7 s | $0.0716 | total $0.7989
+13. TE-D01|r1: usable | problems 3 | 163.9 s | $0.1075 | total $0.9065
+14. DE-D01|r1: usable | problems 4 | 150.1 s | $0.0709 | total $0.9774
+15. TE-D04|r1: NOT USABLE (cut_off) | 229.2 s | $0.1562 | total $1.1336
+STOP after TE-D04|r1: 2 cut-off replies in total
+
+LANGUAGE TRIAL, GLM 5.4 | answered 15 of 16 | never sent 1 | refused 0 | unclear 0 | usable 13
+Telugu:
+  DOC-01: 20933 tokens, 163.9 s, $0.1075 | usable | problems 3 | copied sentences found 3/3, exact 3/3 | language: English
+  DOC-02: 32000 tokens, 284.8 s, $0.1552 | NOT USABLE (cut_off): did not finish normally (finish reason length); no valid JSON with all five scores (empty reply)
+  DOC-03: 13338 tokens, 104.7 s, $0.0735 | usable | problems 4 | copied sentences found 4/4, exact 4/4 | language: English
+  DOC-04: 32000 tokens, 229.2 s, $0.1562 | NOT USABLE (cut_off): did not finish normally (finish reason length); no valid JSON with all five scores (empty reply)
+German:
+  DOC-01: 15368 tokens, 150.1 s, $0.0709 | usable | problems 4 | copied sentences found 4/4, exact 4/4 | language: English
+  DOC-02: 11962 tokens, 123.9 s, $0.0559 | usable | problems 3 | copied sentences found 3/3, exact 3/3 | language: English
+  DOC-03: 14908 tokens, 124.0 s, $0.0690 | usable | problems 5 | copied sentences found 5/5, exact 5/5 | language: English
+  DOC-04: 9486 tokens, 76.4 s, $0.0451 | usable | problems 3 | copied sentences found 3/3, exact 3/3 | language: English
+Arabic:
+  DOC-01: 14928 tokens, 120.5 s, $0.0696 | usable | problems 5 | copied sentences found 3/5, exact 3/5 | language: English
+  DOC-02: 12908 tokens, 122.4 s, $0.0607 | usable | problems 5 | copied sentences found 5/5, exact 5/5 | language: English
+  DOC-03: 17056 tokens, 174.4 s, $0.0790 | usable | problems 4 | copied sentences found 4/4, exact 4/4 | language: English
+  DOC-04: not sent
+Spanish:
+  DOC-01: 8235 tokens, 72.1 s, $0.0394 | usable | problems 3 | copied sentences found 3/3, exact 3/3 | language: English
+  DOC-02: 10908 tokens, 91.4 s, $0.0510 | usable | problems 5 | copied sentences found 5/5, exact 5/5 | language: English
+  DOC-03: 5834 tokens, 47.9 s, $0.0289 | usable | problems 5 | copied sentences found 3/5, exact 3/5 | language: English
+  DOC-04: 15559 tokens, 146.7 s, $0.0716 | usable | problems 4 | copied sentences found 4/4, exact 4/4 | language: English
+Spent: $1.1336 of $3, worked out from tokens (a call without an answer counts at its worst case)
+Last stop: 2 cut-off replies in total
+exit 1

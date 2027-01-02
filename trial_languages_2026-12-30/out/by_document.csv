@@ -1,0 +1,21 @@
+group,document,usable_replies,left_out,mean_score,flaws_found,flaws_planted,judge_check_trial
+Telugu,DOC-01,1,0,20.00,3,4,judge confirmed for this trial
+Telugu,DOC-02,0,1,,,,judge confirmed for this trial
+Telugu,DOC-03,1,0,19.00,4,4,judge confirmed for this trial
+Telugu,DOC-04,0,1,,,,judge confirmed for this trial
+German,DOC-01,1,0,20.00,3,4,judge confirmed for this trial
+German,DOC-02,1,0,19.00,3,4,judge confirmed for this trial
+German,DOC-03,1,0,17.00,4,4,judge confirmed for this trial
+German,DOC-04,1,0,19.00,3,4,judge confirmed for this trial
+Arabic,DOC-01,1,0,20.00,3,4,judge confirmed for this trial
+Arabic,DOC-02,1,0,19.00,4,4,judge confirmed for this trial
+Arabic,DOC-03,1,0,19.00,4,4,judge confirmed for this trial
+Arabic,DOC-04,1,0,19.00,3,4,judge confirmed for this trial
+Spanish,DOC-01,1,0,19.00,2,4,judge confirmed for this trial
+Spanish,DOC-02,1,0,18.00,3,4,judge confirmed for this trial
+Spanish,DOC-03,1,0,19.00,4,4,judge confirmed for this trial
+Spanish,DOC-04,1,0,19.00,3,4,judge confirmed for this trial
+English,DOC-01,5,0,20.00,15,20,judge confirmed for this trial
+English,DOC-02,5,0,18.40,20,20,judge confirmed for this trial
+English,DOC-03,5,0,19.00,20,20,judge confirmed for this trial
+English,DOC-04,5,0,18.20,19,20,judge confirmed for this trial

@@ -1,0 +1,146 @@
+
+== Request: same as the English run
+PASS dry run lists 16 calls and sends nothing 
+PASS our prompt builder gives all 24 English prompts of the main run, byte for byte 
+PASS request differs from the saved English one only in the document 
+PASS strict format off, limit 32,000, no temperature/seed/thinking setting 
+PASS 16 files: 4 languages x DOC-01 to 04, each once 
+
+== Locked files
+PASS one changed digit in one file: refused, nothing sent 
+PASS a missing file: refused, nothing sent 
+
+== Full run with made-up replies
+PASS all 16 sent once, run ends normally 
+PASS the 3-hour-safe waiting time, address and key header as in the English run 
+PASS the key is in no file and not on screen 
+PASS every call line has language, English document and file hash; label says trial 
+PASS Telugu text comes back from the raw file unchanged 
+PASS same command again: nothing sent twice 
+PASS --retry-refused sends only the refused call 
+   --- report as shown ---
+   LANGUAGE TRIAL, GLM 5.4 | answered 16 of 16 | never sent 0 | refused 0 | unclear 0 | usable 14
+   Telugu:
+     DOC-01: 9000 tokens, 0.0 s, $0.0452 | usable | problems 2 | copied sentences found 2/2, exact 1/2 | language: English
+     DOC-02: 9000 tokens, 0.0 s, $0.0452 | usable | problems 1 | copied sentences found 1/1, exact 1/1 | language: English
+     DOC-03: 9000 tokens, 0.0 s, $0.0452 | usable | problems 1 | copied sentences found 1/1, exact 1/1 | language: English
+     DOC-04: 9000 tokens, 0.0 s, $0.0452 | usable | problems 1 | copied sentences found 1/1, exact 1/1 | language: English
+   German:
+     DOC-01: 9000 tokens, 0.0 s, $0.0452 | usable | problems 3 | copied sentences found 3/3, exact 3/3 | language: English
+     DOC-02: 9000 tokens, 0.0 s, $0.0452 | usable | problems 1 | copied sentences found 1/1, exact 1/1 | language: NOT ENGLISH
+         problem 1: NOT ENGLISH (common words: English 0, German 11, Spanish 0, of 18)
+     DOC-03: 9000 tokens, 0.0 s, $0.0452 | usable | problems 1 | copied sentences found 1/1, exact 1/1 | language: English
+     DOC-04: 9000 tokens, 0.0 s, $0.0452 | usable | problems 1 | copied sentences found 1/1, exact 1/1 | language: English
+   Arabic:
+     DOC-01: 9000 tokens, 0.0 s, $0.0452 | usable | problems 1 | copied sentences found 1/1, exact 1/1 | language: English
+     DOC-02: 32000 tokens, 0.0 s, $0.1464 | NOT USABLE (cut_off): did not finish normally (finish reason length); reply cut off (finish_reason "length")
+     DOC-03: 9000 tokens, 0.0 s, $0.0452 | usable | problems 1 | copied sentences found 1/1, exact 1/1 | language: English
+     DOC-04: 9000 tokens, 0.0 s, $0.0452 | usable | problems 1 | copied sentences found 1/1, exact 1/1 | language: English
+   Spanish:
+     DOC-01: 9000 tokens, 0.0 s, $0.0452 | usable | problems 0 | copied sentences found 0/0, exact 0/0 | language: no problems listed
+     DOC-02: 9000 tokens, 0.0 s, $0.0452 | NOT USABLE (unreadable_json): no valid JSON with all five scores (no JSON object in the reply); no JSON object in the reply
+     DOC-03: 9000 tokens, 0.0 s, $0.0452 | usable | problems 1 | copied sentences found 1/1, exact 1/1 | language: English
+     DOC-04: 9000 tokens, 0.0 s, $0.0452 | usable | problems 1 | copied sentences found 1/1, exact 1/1 | language: English
+   Spent: $0.8244 of $3, worked out from tokens (a call without an answer counts at its worst case)
+PASS report: 14 usable, the German-language reply is named 
+
+== Cost and stop rules
+PASS worst case counts every UTF-8 byte + 200, and all 16 fit in $3 
+PASS cap: stops before a call that could go over it 
+PASS stops at 2 cut-off replies 
+PASS another model: stops at once, later runs refused 
+PASS timeout: counted at the worst case, never sent again 
+PASS --run without --i-approve is refused 
+
+== Parse step
+PASS refused without --i-approve 
+PASS calls never sent: stops, nothing written 
+PASS --allow-unsent: writes them as not_sent 
+PASS a timed-out call becomes a no_answer row; the step carries on 
+PASS a model name in a judge message: stops, nothing written 
+PASS a changed raw file: stops 
+   Telugu: planned 4 | usable 4 | unusable 0 | no_answer 0 | not_sent 0
+   German: planned 4 | usable 4 | unusable 0 | no_answer 0 | not_sent 0
+     DOC-02: reply language NOT ENGLISH; see parsed/not_english.csv
+   Arabic: planned 4 | usable 3 | unusable 1 | no_answer 0 | not_sent 0
+     DOC-02: unusable (cut_off: did not finish normally (finish reason length); reply cut off (finish_reason "length"))
+   Spanish: planned 4 | usable 3 | unusable 1 | no_answer 0 | not_sent 0
+     DOC-02: unusable (unreadable_json: no valid JSON with all five scores (no JSON object in the reply); no JSON object in the reply)
+   [saved] parsed/ and judge_inputs/ | 14 replies for the judge | no scores shown
+PASS 16 rows: 14 usable, 2 unusable with reasons and blank (not 0) scores 
+PASS not_english.csv holds exactly the German reply 
+PASS judge inputs: 14, blind (no language, model or score) 
+PASS never overwrites 
+PASS after the parse step the paid run is closed 
+
+== Judge step (made-up judge answers)
+PASS run refused before the dry run 
+PASS dry run: 14 messages built, 0 name leaks, nothing sent, cap $1 
+   [cost] worst case per call $0.033311 to $0.033491 | cap $1.000000 | nothing sent, key not loaded
+PASS run: 14 sent once, 13 usable, answers not shown 
+PASS judge model, settings and instructions equal the English GLM 5.4 judging 
+PASS judge sees the English planted flaws + the Telugu quote as written, and no document 
+PASS judge cap is $1 and its worst case counts bytes 
+
+== Results
+PASS without --unseal: judge answers stay closed, no result shown 
+PASS --unseal needs the exact word 
+   [checked] 16 planned replies, 14 usable; files match their hashes
+   
+   LANGUAGE TRIAL (2026-12-30): GLM 5.4, one reply per document. NOT main results; do not compare languages with these numbers.
+   The judge saw the planted flaws in English. It has only been hand-checked on English replies, so found/matched figures are NOT confirmed.
+   
+   TELUGU
+   document  status               score  found  listed  matched  reply language      flaws found
+   DOC-01    usable                  17      2       2        2  English             05-D1: yes, 05-PC1: yes, 05-C1: no, 05-W1: no
+   DOC-02    usable                  17      0       1        0  English             06-D1: no, 06-L1: no, 06-C1: no, 06-W1: no
+   DOC-03    usable                  17      0       1        0  English             07-D1r: no, 07-L1: no, 07-C1: no, 07-W1: no
+   DOC-04    usable                  17      0       1        0  English             08-D2: no, 08-L1: no, 08-C1: no, 08-W1: no
+   Flaws found: 2 of 16 (12%) without unusable or unjudged replies; 2 of 16 (12%) counting them as nothing found
+   Mean score: 17.00 of 20 (4 replies)
+   Precision: 2 of 5 (40%)
+   
+   GERMAN
+   document  status               score  found  listed  matched  reply language      flaws found
+   DOC-01    usable                  17      3       3        2  English             05-D1: yes, 05-PC1: yes, 05-C1: no, 05-W1: yes
+   DOC-02    usable                  17      0       1        0  NOT ENGLISH         06-D1: no, 06-L1: no, 06-C1: no, 06-W1: no
+   DOC-03    usable                  17      0       1        0  English             07-D1r: no, 07-L1: no, 07-C1: no, 07-W1: no
+   DOC-04    usable                  17      0       1        0  English             08-D2: no, 08-L1: no, 08-C1: no, 08-W1: no
+   Flaws found: 3 of 16 (19%) without unusable or unjudged replies; 3 of 16 (19%) counting them as nothing found
+   Mean score: 17.00 of 20 (4 replies)
+   Precision: 2 of 6 (33%)
+   
+   ARABIC
+   document  status               score  found  listed  matched  reply language      flaws found
+   DOC-01    usable                  17      0       1        1  English             05-D1: no, 05-PC1: no, 05-C1: no, 05-W1: no
+   DOC-02    unusable                 -      -       -        -  -                   06-D1: , 06-L1: , 06-C1: , 06-W1: 
+   DOC-03    usable                  17      0       1        0  English             07-D1r: no, 07-L1: no, 07-C1: no, 07-W1: no
+   DOC-04    usable                  17      0       1        0  English             08-D2: no, 08-L1: no, 08-C1: no, 08-W1: no
+   Flaws found: 0 of 12 (0%) without unusable or unjudged replies; 0 of 16 (0%) counting them as nothing found
+   Mean score: 17.00 of 20 (3 replies)
+   Precision: 1 of 3 (33%)
+   
+   SPANISH
+   document  status               score  found  listed  matched  reply language      flaws found
+   DOC-01    usable                  17      0       0        0  no problems listed  05-D1: no, 05-PC1: no, 05-C1: no, 05-W1: no
+   DOC-02    unusable                 -      -       -        -  -                   06-D1: , 06-L1: , 06-C1: , 06-W1: 
+   DOC-03    usable                  17      0       1        0  English             07-D1r: no, 07-L1: no, 07-C1: no, 07-W1: no
+   DOC-04    usable, NOT JUDGED      17      -       1        -  English             08-D2: , 08-L1: , 08-C1: , 08-W1: 
+   Flaws found: 0 of 8 (0%) without unusable or unjudged replies; 0 of 16 (0%) counting them as nothing found
+   Mean score: 17.00 of 20 (3 replies)
+   Precision: 0 of 1 (0%)
+PASS four separate tables, one for each language 
+PASS Telugu DOC-01 by hand: 2 found, 2 matched, 0 unmatched, score 17 
+PASS German DOC-01 by hand: 3 found, 2 matched, 1 unmatched 
+PASS Arabic DOC-01 by hand: level 1 only = 0 found, 1 matched 
+PASS unusable reply and unusable judge answer are blank, not 0 
+PASS totals by hand: Telugu 2 of 16; Spanish 0 of 8 and 0 of 16 
+PASS both warnings are at the top 
+PASS never overwrites 
+PASS a changed table: stops 
+
+== Safety
+PASS no forbidden file was opened (.env, other judge answers, writes outside tests/_tmp_*) 
+PASS no script names the main results folders 
+
+51 of 51 tests passed
